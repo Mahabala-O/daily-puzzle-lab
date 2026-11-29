@@ -6,7 +6,7 @@ are part of the fun, not just right-or-wrong.
 
 Built with [Vite](https://vite.dev) and TypeScript.
 
-**Play it:** https://mahabala-o.github.io/daily-puzzle-lab/
+Deployed on [Vercel](https://vercel.com) from `main`.
 
 ## Puzzle 1: How Early?
 
@@ -74,10 +74,6 @@ npm run preview
 
 ## Deployment
 
-`.github/workflows/pages.yml` runs the tests and the build on every pull
-request. On each push to `main` it also deploys `dist/` to GitHub Pages.
-`vite.config.ts` uses relative asset paths so the build works under
-`/daily-puzzle-lab/`.
-
-One-time setup: in the repo's **Settings → Pages**, set **Source** to
-**GitHub Actions**.
+Vercel builds and deploys `main` on every push, and builds a preview for
+each pull request. `.github/workflows/ci.yml` runs the tests and the build
+on every push to `main` and every pull request.
