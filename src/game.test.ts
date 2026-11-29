@@ -1,61 +1,83 @@
 import { describe, expect, it } from 'vitest';
-import { finalScore, guess, newGame, pointsInPlay, reveal, shareText } from './game.ts';
+import { clueValue, finish, guess, newGame, picks, reveal, shareText, totalScore } from './game.ts';
 import { ROUNDS } from './rounds.ts';
 
-const undo = ROUNDS.find((r) => r.answer === 'Undo')!;
+const keys = ROUNDS.find((r) => r.id === 'keys')!;
 
 describe('scoring', () => {
-  it('starts with one clue and five points', () => {
-    const s = newGame();
-    expect(s.revealed).toBe(1);
-    expect(pointsInPlay(s)).toBe(5);
+  it('starts with one clue worth five', () => {
+    expect(newGame().revealed).toBe(1);
+    expect(clueValue(newGame())).toBe(5);
   });
-  it('costs a point per revealed clue and stops at five', () => {
+  it('scores clue value × rarity', () => {
+    let s = guess(newGame(), keys, 'Florida').state; // rare ×3 at clue 1
+    s = reveal(s);
+    s = guess(s, keys, 'typewriter').state; // uncommon ×2 at clue 2
+    expect(picks(s).map((p) => p.points)).toEqual([15, 8]);
+    expect(totalScore(s)).toBe(23);
+  });
+  it('ends after three picks', () => {
     let s = newGame();
-    for (let i = 0; i < 10; i++) s = reveal(s);
-    expect(s.revealed).toBe(5);
-    expect(pointsInPlay(s)).toBe(1);
+    for (const g of ['piano', 'car', 'door']) s = guess(s, keys, g).state;
+    expect(s.status).toBe('done');
+    expect(totalScore(s)).toBe(15);
   });
-  it('wins with the points in play', () => {
-    const r = guess(reveal(newGame()), undo, 'undo');
-    expect(r.event).toBe('correct');
-    expect(r.state.status).toBe('won');
-    expect(finalScore(r.state)).toBe(4);
+  it('can bank early', () => {
+    const s = finish(guess(newGame(), keys, 'piano').state);
+    expect(s.status).toBe('done');
+    expect(totalScore(s)).toBe(5);
   });
 });
 
-describe('wrong guesses', () => {
-  it('open the next clue and record the reply', () => {
-    const r = guess(newGame(), undo, 'redo');
-    expect(r.event).toBe('near');
+describe('guesses', () => {
+  it('a miss opens the next clue and keeps the reply', () => {
+    const r = guess(newGame(), keys, 'xylophone');
+    expect(r.outcome.type).toBe('miss');
     expect(r.state.revealed).toBe(2);
-    expect(r.state.guesses[0]).toMatchObject({ text: 'redo', atClue: 0, result: 'near' });
+    expect(r.state.log[0]).toMatchObject({ kind: 'near', reply: 'Those are bars, not keys.' });
   });
-  it('get a generic reply when not a listed near miss', () => {
-    const r = guess(newGame(), undo, 'banana');
-    expect(r.event).toBe('wrong');
-    expect(r.state.guesses[0].reply).toBeTruthy();
-  });
-  it('lose the round when all clues are showing', () => {
+  it('a miss with every clue open ends the round', () => {
     let s = newGame();
     for (let i = 0; i < 4; i++) s = reveal(s);
-    const r = guess(s, undo, 'banana');
-    expect(r.state.status).toBe('lost');
-    expect(finalScore(r.state)).toBe(0);
+    expect(guess(s, keys, 'banana').state.status).toBe('done');
   });
-  it('ignore repeats without costing a clue', () => {
-    const first = guess(newGame(), undo, 'banana').state;
-    const again = guess(first, undo, 'Banana!');
-    expect(again.event).toBe('repeat');
-    expect(again.state).toBe(first);
+  it('a close spelling asks first, then counts once accepted', () => {
+    const asked = guess(newGame(), keys, 'keybord');
+    expect(asked.outcome).toMatchObject({ type: 'suggest', answer: { id: 'keyboard' } });
+    expect(asked.state).toEqual(newGame());
+    const used = guess(newGame(), keys, 'keybord', { acceptId: 'keyboard' });
+    expect(used.outcome.type).toBe('pick');
+    expect(picks(used.state)[0]).toMatchObject({ answerId: 'keyboard', points: 5 });
+  });
+  it('turning a suggestion down judges the text as typed', () => {
+    expect(guess(newGame(), keys, 'keybord', { literal: true }).outcome.type).toBe('miss');
+  });
+  it('a rule fit costs nothing', () => {
+    const palindromes = ROUNDS.find((r) => r.id === 'palindromes')!;
+    const r = guess(newGame(), palindromes, 'rotavator');
+    expect(r.outcome.type).toBe('fits');
+    expect(r.state.revealed).toBe(1);
+  });
+  it('the same answer cannot be picked twice, even via an alias', () => {
+    const s = guess(newGame(), keys, 'computer').state;
+    expect(guess(s, keys, 'laptop').outcome).toEqual({ type: 'repeat', message: 'You already have Computer.' });
+  });
+  it('repeating a miss is free', () => {
+    const s = guess(newGame(), keys, 'banana').state;
+    const again = guess(s, keys, 'Banana!');
+    expect(again.outcome.type).toBe('repeat');
+    expect(again.state).toBe(s);
   });
 });
 
 describe('shareText', () => {
-  it('marks misses, opened clues, the solve and unused clues', () => {
-    let s = guess(newGame(), undo, 'redo').state; // miss at clue 1
-    s = reveal(s); // clue 3 open
-    s = guess(s, undo, 'undo').state; // solve at clue 3
-    expect(shareText(s, 'Nº 7')).toBe('How Early? Nº 7: got it on clue 3 · 3/5\n🟥⬛🟩⬜⬜');
+  it('lists rarity and clue for each pick without naming answers', () => {
+    let s = guess(newGame(), keys, 'Florida').state;
+    s = guess(s, keys, 'banana').state;
+    s = guess(s, keys, 'piano').state;
+    s = finish(s);
+    const text = shareText(s, keys, 'Nº 7', 'https://example.test/');
+    expect(text).toBe('How Early? Nº 7 · 19 pts\n🟥 rare on clue 1\n⬜ common on clue 2\nhttps://example.test/');
+    expect(text).not.toMatch(/florida|piano/i);
   });
 });

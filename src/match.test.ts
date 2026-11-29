@@ -1,24 +1,29 @@
 import { describe, expect, it } from 'vitest';
-import { judge, levenshtein, normalize } from './match.ts';
-import { ROUNDS } from './rounds.ts';
+import { fold, judge, keyFor, levenshtein, normalize } from './match.ts';
+import { ROUNDS, type Round } from './rounds.ts';
 
-const byAnswer = (a: string) => ROUNDS.find((r) => r.answer === a)!;
+const round = (id: string) => ROUNDS.find((r) => r.id === id)!;
+const keys = round('keys');
 
 describe('normalize', () => {
-  it('ignores case, punctuation, spacing and leading articles', () => {
+  it('ignores case, accents, punctuation, spacing and leading articles', () => {
     expect(normalize("  The Rubik's Cube! ")).toBe('rubikscube');
     expect(normalize('Ctrl + Z')).toBe('ctrlz');
-    expect(normalize('control z')).toBe('ctrlz');
-    expect(normalize('⌘Z')).toBe('cmdz');
-    expect(normalize('π')).toBe('pi');
     expect(normalize('Bashō')).toBe('basho');
-  });
-  it('spells out lone punctuation marks', () => {
-    expect(normalize(';')).toBe('semicolon');
-    expect(normalize(' : ')).toBe('colon');
-  });
-  it('keeps a lone article as a word', () => {
     expect(normalize('a')).toBe('a');
+  });
+  it('drops listed prefix words before the article', () => {
+    expect(normalize('break the ice', ['break'])).toBe('ice');
+  });
+});
+
+describe('fold', () => {
+  it('makes simple plurals match their singular', () => {
+    expect(fold('keys')).toBe('key');
+    expect(fold('boxes')).toBe('box');
+    expect(fold('glasses')).toBe('glass');
+    expect(fold('glass')).toBe('glass');
+    expect(fold('bus')).toBe('bus');
   });
 });
 
@@ -26,34 +31,50 @@ describe('levenshtein', () => {
   it('counts edits', () => {
     expect(levenshtein('kitten', 'sitting')).toBe(3);
     expect(levenshtein('', 'abc')).toBe(3);
-    expect(levenshtein('same', 'same')).toBe(0);
   });
 });
 
 describe('judge', () => {
-  it('accepts listed answers in any format', () => {
-    expect(judge(byAnswer('Undo'), 'CTRL+Z')).toEqual({ kind: 'correct', typo: false });
-    expect(judge(byAnswer('Pi'), '3.14')).toEqual({ kind: 'correct', typo: false });
-    expect(judge(byAnswer('Semicolon'), ';')).toEqual({ kind: 'correct', typo: false });
-    expect(judge(byAnswer('The letter E'), 'the letter e')).toEqual({ kind: 'correct', typo: false });
+  it('finds listed answers through aliases and plurals', () => {
+    expect(judge(keys, 'Pianos')).toMatchObject({ kind: 'answer', answer: { id: 'piano' } });
+    expect(judge(keys, 'the Florida Keys')).toMatchObject({ kind: 'answer', answer: { id: 'florida' } });
+    expect(judge(keys, 'laptop')).toMatchObject({ kind: 'answer', answer: { id: 'computer' } });
   });
-  it('forgives small typos in longer answers', () => {
-    expect(judge(byAnswer('Onomatopoeia'), 'onomatopeia')).toEqual({ kind: 'correct', typo: true });
-    expect(judge(byAnswer('Palindrome'), 'palindrom')).toEqual({ kind: 'correct', typo: true });
+  it('suggests a close spelling instead of silently accepting it', () => {
+    expect(judge(keys, 'keybord')).toMatchObject({ kind: 'suggest', answer: { id: 'keyboard' } });
+    expect(judge(keys, 'harpsicord')).toMatchObject({ kind: 'suggest', answer: { id: 'harpsichord' } });
   });
-  it('does not forgive typos in short answers', () => {
-    expect(judge(byAnswer('Pi'), 'po').kind).toBe('wrong');
-    expect(judge(byAnswer('Undo'), 'undp').kind).toBe('wrong');
+  it('can judge the literal text once a suggestion is turned down', () => {
+    expect(judge(keys, 'keybord', { fuzzy: false }).kind).toBe('wrong');
   });
-  it('prefers a near miss over typo forgiveness', () => {
-    const v = judge(byAnswer('Semicolon'), 'colon');
-    expect(v.kind).toBe('near');
+  it('does not suggest for short words or numbers', () => {
+    expect(judge(keys, 'cap').kind).toBe('wrong');
+    expect(judge(round('primes-under-100'), '98').kind).toBe('wrong');
   });
-  it('returns the custom near-miss reply', () => {
-    expect(judge(byAnswer('Undo'), 'Redo')).toEqual({ kind: 'near', reply: 'Right family, wrong direction. That is its sibling.' });
+  it('prefers hand-written near misses', () => {
+    expect(judge(keys, 'xylophone')).toEqual({ kind: 'near', reply: 'Those are bars, not keys.' });
+  });
+  it('uses the round rule for unlisted guesses', () => {
+    expect(judge(round('palindromes'), 'Rotavator').kind).toBe('fits');
+    expect(judge(round('palindromes'), 'hello', { fuzzy: false })).toEqual({ kind: 'wrong', reply: 'Backwards that\'s “olleh”.' });
+    expect(judge(round('primes-under-100'), '101').kind).toBe('fits');
+    expect(judge(round('primes-under-100'), '51')).toEqual({ kind: 'wrong', reply: "That's 3 × 17." });
+    expect(judge(round('fibonacci'), '1597').kind).toBe('fits');
+    expect(judge(round('fibonacci'), '100')).toEqual({ kind: 'wrong', reply: 'Not Fibonacci: it falls between 89 and 144.' });
+    expect(judge(round('hidden-cat'), 'catharsis').kind).toBe('fits');
+  });
+  it('keeps spelling exact in word-play rounds', () => {
+    expect(judge(round('palindromes'), 'kayaks').kind).toBe('near');
   });
   it('treats blank input as empty', () => {
-    expect(judge(byAnswer('Undo'), '   ').kind).toBe('empty');
-    expect(judge(byAnswer('Undo'), '!!!').kind).toBe('empty');
+    expect(judge(keys, '   ').kind).toBe('empty');
+  });
+});
+
+describe('keyFor', () => {
+  it('only folds plurals where the round allows it', () => {
+    const plain: Round = { ...keys, plurals: false };
+    expect(keyFor(keys, 'Keys')).toBe('key');
+    expect(keyFor(plain, 'Keys')).toBe('keys');
   });
 });
