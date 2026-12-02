@@ -1,25 +1,27 @@
 :root {
   --ink: #0c0c0c;
   --paper: #f4f1ea;
-  --red: #ff2d2d;
-  --red-ink: #ffffff;
+  --red: #e8231f;
+  --on-red: #ffffff;
+  --muted: color-mix(in srgb, var(--ink) 58%, var(--paper));
+  --faint: color-mix(in srgb, var(--ink) 14%, var(--paper));
   --display: 'Syne', 'Arial Black', sans-serif;
   --body: 'Space Grotesk', system-ui, sans-serif;
   --mono: 'Space Mono', ui-monospace, monospace;
   color-scheme: light;
 }
 
-/* Op-art inverts cleanly: paper stripes on ink. */
+/* Op-art inverts cleanly: cream on near-black. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --ink: #f4f1ea;
-    --paper: #0c0c0c;
+    --ink: #f1ede4;
+    --paper: #121212;
     color-scheme: dark;
   }
 }
 :root[data-theme='dark'] {
-  --ink: #f4f1ea;
-  --paper: #0c0c0c;
+  --ink: #f1ede4;
+  --paper: #121212;
   color-scheme: dark;
 }
 
@@ -39,29 +41,13 @@ body {
 }
 
 #app {
-  position: relative;
   min-height: 100vh;
   min-height: 100dvh;
   overflow-x: clip;
 }
 
-.opart {
-  position: absolute;
-  top: 0;
-  left: 0;
-  z-index: 0;
-  pointer-events: none;
-}
-.opart path {
-  fill: none;
-  stroke: var(--ink);
-  stroke-width: 5;
-}
-
 .wrap {
-  position: relative;
-  z-index: 1;
-  max-width: 460px;
+  max-width: 480px;
   margin: 0 auto;
   padding: 20px 16px 28px;
 }
@@ -75,82 +61,160 @@ body {
   white-space: nowrap;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 /* ---------------------------------------------------------------- header */
 
 .masthead {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 14px;
+  margin-bottom: 16px;
 }
 .title {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  min-width: 0;
 }
 h1 {
   margin: 0;
   background: var(--ink);
   color: var(--paper);
-  font: 800 clamp(32px, 10vw, 48px) / 0.92 var(--display);
+  font: 800 clamp(26px, 8.2vw, 46px) / 0.92 var(--display);
   letter-spacing: -0.04em;
   text-transform: uppercase;
   padding: 10px 14px 8px;
 }
 .sub {
   margin: 8px 0 0;
-  background: var(--paper);
-  font: 700 11px/1.3 var(--mono);
+  font: 700 11px/1.35 var(--mono);
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  padding: 4px 8px;
+  color: var(--muted);
 }
 
-.dot {
+/* The lens: the only place the stripes live. */
+.lens {
+  position: relative;
   flex: 0 0 auto;
-  width: 80px;
-  height: 80px;
-  margin-top: 6px;
+  width: clamp(92px, 27vw, 116px);
+  height: clamp(92px, 27vw, 116px);
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid var(--ink);
+  background: var(--paper);
+}
+.lens-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.lens-art path {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+.dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 54%;
+  height: 54%;
+  transform: translate(-50%, -50%);
   border-radius: 50%;
   background: var(--red);
-  color: var(--red-ink);
+  color: var(--on-red);
   display: grid;
   place-content: center;
   text-align: center;
-  font: 800 10px/1 var(--display);
-  letter-spacing: 0.06em;
+  font: 800 8px/1 var(--display);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 0 0 3px var(--paper);
   transition: transform 0.3s ease;
 }
 .dot b {
   display: block;
-  font-size: 34px;
+  font-size: 28px;
   line-height: 0.95;
+  letter-spacing: -0.02em;
 }
-.dot.won {
-  transform: scale(1.08) rotate(-6deg);
+.lens.done .dot {
+  transform: translate(-50%, -50%) scale(1.08) rotate(-6deg);
 }
-.dot.lost {
+
+/* ------------------------------------------------------------------ tray */
+
+.tray {
+  margin-bottom: 12px;
+}
+.slots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.slot {
+  min-height: 62px;
+  padding: 8px 9px;
+  border: 2px dashed var(--muted);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3px;
+}
+.slot.filled {
+  border: 3px solid var(--ink);
+  animation: slap 0.3s ease-out;
+}
+.slot.uncommon {
   background: var(--ink);
   color: var(--paper);
+}
+.slot.rare {
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--on-red);
+}
+.slot-label {
+  font: 700 15px/1.15 var(--body);
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+.slot-meta {
+  font: 700 10px/1.2 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.slot:not(.filled) .slot-meta {
+  color: var(--muted);
+}
+.scoreline {
+  margin: 8px 0 0;
+  font: 700 12px var(--mono);
+}
+.scoreline b {
+  font: 800 15px var(--display);
 }
 
 /* ----------------------------------------------------------------- rules */
 
 .rules {
-  display: inline-block;
-  background: var(--paper);
-  border: 3px solid var(--ink);
+  border: 2px solid var(--ink);
   margin-bottom: 14px;
   font-size: 14px;
-  line-height: 1.4;
+  line-height: 1.45;
 }
 .rules summary {
   cursor: pointer;
   font: 700 12px var(--mono);
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  padding: 6px 10px;
+  padding: 7px 10px;
 }
 .rules ul {
   margin: 0;
@@ -171,51 +235,49 @@ h1 {
   display: flex;
   align-items: center;
   gap: 12px;
-  min-height: 58px;
+  min-height: 56px;
   margin-bottom: 10px;
   padding: 10px 14px 10px 10px;
   background: var(--ink);
   color: var(--paper);
   font-size: 16px;
-  line-height: 1.3;
+  line-height: 1.35;
   animation: open 0.35s ease-out;
 }
 .clue p {
   margin: 0;
 }
 .n {
-  flex: 0 0 36px;
-  height: 36px;
+  flex: 0 0 34px;
+  height: 34px;
   border-radius: 50%;
   display: grid;
   place-items: center;
   background: var(--paper);
   color: var(--ink);
-  font: 800 17px var(--display);
+  font: 800 16px var(--display);
 }
 .clue.locked {
-  background-color: var(--paper);
+  background: var(--paper);
   color: var(--ink);
-  border: 3px solid var(--ink);
+  border: 2px solid var(--faint);
   justify-content: space-between;
-  background-image: repeating-linear-gradient(90deg, var(--ink) 0 3px, transparent 3px 9px);
   animation: none;
 }
 .clue.locked .n {
-  background: var(--ink);
-  color: var(--paper);
+  background: var(--faint);
+  color: var(--muted);
 }
 .lock {
-  background: var(--paper);
-  padding: 3px 7px;
   font: 700 11px var(--mono);
   letter-spacing: 0.2em;
   text-transform: uppercase;
+  color: var(--muted);
 }
 .clue.unused {
   background: var(--paper);
   color: var(--ink);
-  border: 3px dashed var(--ink);
+  border: 2px dashed var(--ink);
 }
 .clue.unused .n {
   background: var(--ink);
@@ -244,19 +306,34 @@ h1 {
 }
 .miss.near {
   background: var(--red);
-  color: var(--red-ink);
+  color: var(--on-red);
 }
 .miss.wrong {
-  background: var(--paper);
-  color: var(--ink);
-  border: 3px solid var(--ink);
+  border: 2px solid var(--ink);
+}
+.miss.fits {
+  border: 2px dashed var(--ink);
+}
+.miss.fits s {
+  text-decoration: none;
 }
 .hit {
+  border: 3px solid var(--ink);
+  transform: rotate(-1deg);
+}
+.hit.uncommon {
+  background: var(--ink);
+  color: var(--paper);
+}
+.hit.rare {
   background: var(--red);
-  color: var(--red-ink);
-  font-size: 16px;
-  padding: 10px 14px;
-  transform: rotate(-1.5deg);
+  border-color: var(--red);
+  color: var(--on-red);
+}
+.hit .note {
+  display: block;
+  margin-top: 3px;
+  font-weight: 500;
 }
 
 @keyframes open {
@@ -269,7 +346,7 @@ h1 {
 }
 @keyframes slap {
   from {
-    transform: scale(1.25) rotate(-4deg);
+    transform: scale(1.2) rotate(-4deg);
     opacity: 0;
   }
 }
@@ -279,22 +356,23 @@ h1 {
 .play {
   position: sticky;
   bottom: 0;
-  margin: 18px -16px -28px;
-  padding: 14px 16px calc(16px + env(safe-area-inset-bottom));
+  z-index: 2;
+  margin: 16px -16px 0;
+  padding: 14px 16px calc(14px + env(safe-area-inset-bottom));
   background: var(--paper);
   border-top: 3px solid var(--ink);
 }
 /* Once the round is over, let the result scroll so every clue can be reread. */
 .play.over {
   position: static;
-  margin-bottom: 0;
+  margin: 18px 0 0;
   border: 3px solid var(--ink);
 }
 
 .guess input {
   width: 100%;
   margin-bottom: 10px;
-  padding: 14px 16px;
+  padding: 13px 16px;
   border: 3px solid var(--ink);
   border-radius: 0;
   background: var(--paper);
@@ -302,7 +380,7 @@ h1 {
   font: 500 17px var(--body);
 }
 .guess input::placeholder {
-  color: color-mix(in srgb, var(--ink) 55%, transparent);
+  color: var(--muted);
 }
 .guess input:focus-visible,
 button:focus-visible,
@@ -312,25 +390,59 @@ summary:focus-visible {
   outline-offset: 2px;
 }
 
+.suggest {
+  margin: -2px 0 10px;
+  padding: 10px 12px;
+  border: 2px dashed var(--ink);
+  animation: slap 0.25s ease-out;
+}
+.suggest p {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
 .btns {
   display: flex;
-  gap: 10px;
+  gap: 8px;
+}
+.btns.three {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr;
+}
+.btns.three button {
+  white-space: nowrap;
 }
 button {
   flex: 1;
-  padding: 14px 6px;
+  min-height: 48px;
+  padding: 12px 4px;
   border: 3px solid var(--ink);
   border-radius: 0;
-  font: 800 15px var(--display);
-  letter-spacing: 0.02em;
+  font: 800 13px var(--display);
+  letter-spacing: 0;
   text-transform: uppercase;
   cursor: pointer;
 }
+button.small {
+  min-height: 40px;
+  padding: 8px 6px;
+  font-size: 12px;
+  text-transform: none;
+}
 .b1 {
   background: var(--red);
-  color: var(--red-ink);
+  border-color: var(--red);
+  color: var(--on-red);
 }
 .b2 {
+  background: var(--ink);
+  color: var(--paper);
+}
+.b3 {
+  background: var(--paper);
+  color: var(--ink);
+}
+.b3.armed {
   background: var(--ink);
   color: var(--paper);
 }
@@ -339,11 +451,10 @@ button:active:not(:disabled) {
 }
 button:disabled {
   cursor: default;
-  opacity: 0.45;
+  opacity: 0.4;
 }
 
 .flash {
-  min-height: 1em;
   margin: 8px 0 0;
   font: 700 12px var(--mono);
 }
@@ -357,52 +468,103 @@ button:disabled {
   margin: 0 0 6px;
 }
 .verdict {
-  font: 800 clamp(20px, 6vw, 26px)/1.05 var(--display);
+  font: 800 clamp(24px, 7vw, 30px) / 1.05 var(--display);
   text-transform: uppercase;
   letter-spacing: -0.02em;
-}
-.result.won .verdict {
   color: var(--red);
 }
-.answer {
+.category {
   font-size: 17px;
 }
-.note {
-  font: 700 12px var(--mono);
+.note,
+.record {
+  font: 700 12px/1.45 var(--mono);
 }
 .share {
   margin: 10px 0;
   padding: 10px 12px;
-  border: 3px solid var(--ink);
+  border: 2px solid var(--ink);
   font: 700 13px/1.5 var(--mono);
   white-space: pre-wrap;
+  overflow-wrap: anywhere;
   user-select: all;
 }
 .next {
   margin-top: 10px !important;
-  font: 700 12px var(--mono);
+  font: 700 12px/1.5 var(--mono);
 }
-.next a {
+.next a,
+.review-round a {
   color: inherit;
+}
+
+/* ------------------------------------------------------- all the answers */
+
+.answers {
+  margin-top: 22px;
+}
+.answers h2 {
+  margin: 0 0 4px;
+  font: 800 20px var(--display);
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+}
+.tally {
+  margin: 0 0 10px;
+  font: 700 12px/1.45 var(--mono);
+  color: var(--muted);
+}
+.tier-group h3 {
+  margin: 14px 0 6px;
+  font: 700 12px var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.tier-group h3 small {
+  font: inherit;
+  color: var(--muted);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chip {
+  padding: 4px 9px;
+  border: 2px solid var(--ink);
+  font: 500 14px/1.3 var(--body);
+}
+.chip.mine {
+  background: var(--red);
+  border-color: var(--red);
+  color: var(--on-red);
+  font-weight: 700;
+}
+.pct {
+  margin-left: 6px;
+  font: 700 11px var(--mono);
+  opacity: 0.75;
 }
 
 /* ---------------------------------------------------------------- review */
 
 .review {
-  max-width: 720px;
+  max-width: 760px;
 }
 .review-round {
   border: 3px solid var(--ink);
   padding: 14px 16px;
   margin-bottom: 14px;
-  background: var(--paper);
 }
 .review-round h2 {
   display: flex;
   gap: 10px;
   align-items: baseline;
   margin: 0 0 8px;
-  font: 800 22px var(--display);
+  font: 800 20px var(--display);
 }
 .review-round h2 span {
   font: 700 12px var(--mono);
@@ -416,18 +578,18 @@ button:disabled {
   display: flex;
   gap: 10px;
   padding: 5px 0;
-  border-top: 1px solid color-mix(in srgb, var(--ink) 25%, transparent);
+  border-top: 1px solid var(--faint);
 }
 .review-round li b {
   flex: 0 0 18px;
   font-family: var(--display);
 }
 .review-round p {
-  margin: 4px 0;
+  margin: 6px 0;
   font-size: 13px;
+  line-height: 1.5;
 }
 .review-round a {
-  color: inherit;
   font: 700 12px var(--mono);
 }
 

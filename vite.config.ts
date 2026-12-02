@@ -1,7 +1,36 @@
-import { defineConfig } from 'vite';
+import { defineConfig, type Plugin } from 'vite';
+import { handle, memoryStore } from './api/picks.ts';
+
+/**
+ * Serves /api/picks during `npm run dev` with an in-memory store, so the
+ * answer counts can be tried locally. On Vercel, api/picks.ts runs as a
+ * function backed by Upstash Redis instead.
+ */
+function devApi(): Plugin {
+  const store = memoryStore();
+  return {
+    name: 'how-early-dev-api',
+    configureServer(server) {
+      server.middlewares.use('/api/picks', async (req, res) => {
+        const chunks: Buffer[] = [];
+        for await (const chunk of req) chunks.push(chunk as Buffer);
+        const hasBody = req.method !== 'GET' && req.method !== 'HEAD';
+        const request = new Request(`http://localhost${req.originalUrl ?? req.url}`, {
+          method: req.method,
+          headers: { 'content-type': req.headers['content-type'] ?? 'application/json' },
+          body: hasBody ? Buffer.concat(chunks) : undefined,
+        });
+        const response = await handle(request, store);
+        res.statusCode = response.status;
+        response.headers.forEach((value, key) => res.setHeader(key, value));
+        res.end(Buffer.from(await response.arrayBuffer()));
+      });
+    },
+  };
+}
 
 export default defineConfig({
-  // Relative asset paths, so the build works at any URL path,
-  // including GitHub Pages' /daily-puzzle-lab/.
+  // Relative asset paths, so the build works at any URL path.
   base: './',
+  plugins: [devApi()],
 });
