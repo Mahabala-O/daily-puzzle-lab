@@ -1,0 +1,1502 @@
+{
+  "car-101": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.27,
+      0.44,
+      0.28
+    ],
+    "hint": [
+      0.3,
+      0.45,
+      0.4
+    ]
+  },
+  "car-102": {
+    "detail": "Dashboard trim",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.23,
+      0.51,
+      0.3
+    ],
+    "hint": [
+      0.44875,
+      0.55,
+      0.885416667
+    ]
+  },
+  "car-103": {
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.38,
+      0.37,
+      0.3
+    ],
+    "hint": [
+      0.38,
+      0.37,
+      0.45
+    ]
+  },
+  "car-104": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.49,
+      0.44,
+      0.28
+    ],
+    "hint": [
+      0.49,
+      0.44,
+      0.42
+    ]
+  },
+  "car-105": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.3,
+      0.4,
+      0.3
+    ],
+    "hint": [
+      0.31,
+      0.38,
+      0.42
+    ]
+  },
+  "car-106": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "hard",
+    "crop": [
+      0.63,
+      0.7,
+      0.28
+    ],
+    "hint": [
+      0.65,
+      0.72,
+      0.4
+    ]
+  },
+  "car-107": {
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.54,
+      0.77,
+      0.3
+    ],
+    "hint": [
+      0.5,
+      0.57,
+      0.84
+    ]
+  },
+  "car-108": {
+    "detail": "Climate controls",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.49,
+      0.4,
+      0.28
+    ],
+    "hint": [
+      0.49,
+      0.43,
+      0.66
+    ]
+  },
+  "car-109": {
+    "detail": "Rear light pillar",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.55,
+      0.2,
+      0.3
+    ],
+    "hint": [
+      0.55,
+      0.2,
+      0.44
+    ]
+  },
+  "car-110": {
+    "detail": "Dashboard vent",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.75,
+      0.45,
+      0.3
+    ],
+    "hint": [
+      0.78,
+      0.45,
+      0.66
+    ]
+  },
+  "car-111": {
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.32,
+      0.43,
+      0.3
+    ],
+    "hint": [
+      0.32,
+      0.43,
+      0.45
+    ]
+  },
+  "car-112": {
+    "detail": "Instrument cluster",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.55,
+      0.63,
+      0.5
+    ],
+    "hint": [
+      0.55,
+      0.62,
+      0.7
+    ]
+  },
+  "car-113": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.43,
+      0.57,
+      0.3
+    ],
+    "hint": [
+      0.43,
+      0.57,
+      0.38
+    ]
+  },
+  "car-114": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.39,
+      0.4,
+      0.35
+    ],
+    "hint": [
+      0.4,
+      0.4,
+      0.48
+    ]
+  },
+  "car-115": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.54,
+      0.37,
+      0.25
+    ],
+    "hint": [
+      0.52,
+      0.34,
+      0.34
+    ]
+  },
+  "car-116": {
+    "detail": "Dashboard radio",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.49,
+      0.53,
+      0.3
+    ],
+    "hint": [
+      0.49,
+      0.53,
+      0.66
+    ]
+  },
+  "car-117": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "hard",
+    "crop": [
+      0.19,
+      0.81,
+      0.32
+    ],
+    "hint": [
+      0.19,
+      0.81,
+      0.66
+    ]
+  },
+  "car-118": {
+    "detail": "Door card",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.85,
+      0.34,
+      0.28
+    ],
+    "hint": [
+      0.75,
+      0.45,
+      0.75
+    ]
+  },
+  "car-119": {
+    "detail": "Door handle",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.26,
+      0.42,
+      0.28
+    ],
+    "hint": [
+      0.26,
+      0.42,
+      0.42
+    ]
+  },
+  "car-120": {
+    "detail": "Climate controls",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.5,
+      0.78,
+      0.28
+    ],
+    "hint": [
+      0.5,
+      0.75,
+      0.66
+    ]
+  },
+  "car-121": {
+    "detail": "Circular air vent",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.07,
+      0.43,
+      0.35
+    ],
+    "hint": [
+      0.08,
+      0.43,
+      0.66
+    ]
+  },
+  "car-122": {
+    "detail": "Dashboard trim",
+    "category": "trim",
+    "difficulty": "medium",
+    "crop": [
+      0.48,
+      0.44,
+      0.35
+    ],
+    "hint": [
+      0.48,
+      0.46,
+      0.66
+    ]
+  },
+  "car-123": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.64,
+      0.6,
+      0.24
+    ],
+    "hint": [
+      0.6172655,
+      0.62,
+      0.331212606
+    ]
+  },
+  "car-124": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.37,
+      0.42,
+      0.3
+    ],
+    "hint": [
+      0.38,
+      0.42,
+      0.4
+    ]
+  },
+  "car-125": {
+    "detail": "Door handle",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.17,
+      0.44,
+      0.28
+    ],
+    "hint": [
+      0.18,
+      0.45,
+      0.6
+    ]
+  },
+  "car-126": {
+    "detail": "Instrument pod",
+    "category": "dashboard",
+    "difficulty": "easy",
+    "crop": [
+      0.47,
+      0.25,
+      0.35
+    ],
+    "hint": [
+      0.46,
+      0.27,
+      0.66
+    ]
+  },
+  "car-127": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.66,
+      0.52,
+      0.35
+    ],
+    "hint": [
+      0.66,
+      0.5,
+      0.44
+    ]
+  },
+  "car-128": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.52,
+      0.45,
+      0.27
+    ],
+    "hint": [
+      0.54,
+      0.42,
+      0.34
+    ]
+  },
+  "car-129": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.58,
+      0.43,
+      0.3
+    ],
+    "hint": [
+      0.5549845,
+      0.43,
+      0.403025273
+    ]
+  },
+  "car-130": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.46,
+      0.64,
+      0.32
+    ],
+    "hint": [
+      0.47,
+      0.64,
+      0.42
+    ]
+  },
+  "car-131": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.37,
+      0.61,
+      0.33
+    ],
+    "hint": [
+      0.37,
+      0.64,
+      0.42
+    ]
+  },
+  "car-132": {
+    "detail": "Fuel flap",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.65,
+      0.51,
+      0.32
+    ],
+    "hint": [
+      0.65,
+      0.51,
+      0.45
+    ]
+  },
+  "car-133": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.35,
+      0.38,
+      0.3
+    ],
+    "hint": [
+      0.3600005,
+      0.325,
+      0.413025719
+    ]
+  },
+  "car-134": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "hard",
+    "crop": [
+      0.49,
+      0.72,
+      0.28
+    ],
+    "hint": [
+      0.49,
+      0.68,
+      0.66
+    ]
+  },
+  "car-135": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.33,
+      0.57,
+      0.35
+    ],
+    "hint": [
+      0.33,
+      0.57,
+      0.48
+    ]
+  },
+  "car-136": {
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.3,
+      0.82,
+      0.32
+    ],
+    "hint": [
+      0.3,
+      0.65,
+      0.8
+    ]
+  },
+  "car-137": {
+    "detail": "Satellite controls",
+    "category": "dashboard",
+    "difficulty": "easy",
+    "crop": [
+      0.35,
+      0.4,
+      0.4
+    ],
+    "hint": [
+      0.34,
+      0.42,
+      0.62
+    ]
+  },
+  "car-138": {
+    "detail": "Instrument pod",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.53,
+      0.33,
+      0.36
+    ],
+    "hint": [
+      0.53,
+      0.4,
+      0.67
+    ]
+  },
+  "car-139": {
+    "detail": "Door card and window crank",
+    "category": "upholstery",
+    "difficulty": "medium",
+    "crop": [
+      0.23,
+      0.48,
+      0.35
+    ],
+    "hint": [
+      0.35,
+      0.51,
+      0.88
+    ]
+  },
+  "car-140": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.49,
+      0.83,
+      0.32
+    ],
+    "hint": [
+      0.49,
+      0.8,
+      0.66
+    ]
+  },
+  "car-141": {
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "medium",
+    "crop": [
+      0.4,
+      0.7,
+      0.36
+    ],
+    "hint": [
+      0.4,
+      0.55,
+      0.85
+    ]
+  },
+  "car-142": {
+    "detail": "Dashboard vent",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.15,
+      0.48,
+      0.32
+    ],
+    "hint": [
+      0.15,
+      0.48,
+      0.66
+    ]
+  },
+  "car-143": {
+    "detail": "Door handle and waistline",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.35,
+      0.51,
+      0.29
+    ],
+    "hint": [
+      0.33,
+      0.49,
+      0.65
+    ]
+  },
+  "car-144": {
+    "detail": "Gear selector",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.75,
+      0.79,
+      0.32
+    ],
+    "hint": [
+      0.75,
+      0.77,
+      0.66
+    ]
+  },
+  "car-145": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.77,
+      0.56,
+      0.34
+    ],
+    "hint": [
+      0.73,
+      0.54,
+      0.7
+    ]
+  },
+  "car-146": {
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "medium",
+    "crop": [
+      0.35,
+      0.61,
+      0.45
+    ],
+    "hint": [
+      0.5,
+      0.5,
+      1.0
+    ]
+  },
+  "car-147": {
+    "detail": "Climate controls",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.5,
+      0.66,
+      0.3
+    ],
+    "hint": [
+      0.5,
+      0.66,
+      0.66
+    ]
+  },
+  "car-148": {
+    "detail": "Climate controls",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.53,
+      0.61,
+      0.32
+    ],
+    "hint": [
+      0.53,
+      0.61,
+      0.66
+    ]
+  },
+  "car-149": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.49,
+      0.83,
+      0.3
+    ],
+    "hint": [
+      0.49,
+      0.8,
+      0.66
+    ]
+  },
+  "car-150": {
+    "detail": "Pixel tail lights",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.66,
+      0.45,
+      0.3
+    ],
+    "hint": [
+      0.64,
+      0.45,
+      0.4
+    ]
+  },
+  "car-151": {
+    "detail": "Exhaust tips",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.29,
+      0.8,
+      0.3
+    ],
+    "hint": [
+      0.31,
+      0.78,
+      0.45
+    ]
+  },
+  "car-152": {
+    "detail": "Dashboard vents",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.51,
+      0.39,
+      0.33
+    ],
+    "hint": [
+      0.51,
+      0.4,
+      0.66
+    ]
+  },
+  "car-153": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.25,
+      0.35,
+      0.32
+    ],
+    "hint": [
+      0.27,
+      0.34,
+      0.44
+    ]
+  },
+  "car-154": {
+    "detail": "Pedals",
+    "category": "gear controls",
+    "difficulty": "hard",
+    "crop": [
+      0.66,
+      0.58,
+      0.24
+    ],
+    "hint": [
+      0.62,
+      0.59,
+      0.64
+    ]
+  },
+  "car-155": {
+    "detail": "Tail lights",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.67,
+      0.73,
+      0.32
+    ],
+    "hint": [
+      0.67,
+      0.73,
+      0.44
+    ]
+  },
+  "car-156": {
+    "detail": "Gear selector",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.54,
+      0.8,
+      0.28
+    ],
+    "hint": [
+      0.54,
+      0.78,
+      0.66
+    ]
+  },
+  "car-157": {
+    "detail": "Climate controls",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.45,
+      0.61,
+      0.3
+    ],
+    "hint": [
+      0.45,
+      0.6,
+      0.66
+    ]
+  },
+  "car-158": {
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "medium",
+    "crop": [
+      0.88,
+      0.77,
+      0.3
+    ],
+    "hint": [
+      0.74,
+      0.66,
+      0.7
+    ]
+  },
+  "car-159": {
+    "detail": "Rear wheel arch",
+    "category": "wheels",
+    "difficulty": "medium",
+    "crop": [
+      0.5,
+      0.6,
+      0.36
+    ],
+    "hint": [
+      0.5,
+      0.59,
+      0.7
+    ]
+  },
+  "car-160": {
+    "detail": "Dashboard vents",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.43,
+      0.44,
+      0.3
+    ],
+    "hint": [
+      0.43,
+      0.43,
+      0.66
+    ]
+  },
+  "car-161": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.64,
+      0.36,
+      0.3
+    ],
+    "hint": [
+      0.64,
+      0.36,
+      0.42
+    ]
+  },
+  "car-162": {
+    "detail": "Climate controls",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.51,
+      0.52,
+      0.32
+    ],
+    "hint": [
+      0.51,
+      0.53,
+      0.66
+    ]
+  },
+  "car-163": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.47,
+      0.85,
+      0.3
+    ],
+    "hint": [
+      0.47,
+      0.81,
+      0.66
+    ]
+  },
+  "car-164": {
+    "detail": "Seat leather",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.61,
+      0.84,
+      0.34
+    ],
+    "hint": [
+      0.55,
+      0.64,
+      0.9
+    ]
+  },
+  "car-165": {
+    "detail": "Interior door handle",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.12,
+      0.5,
+      0.35
+    ],
+    "hint": [
+      0.13,
+      0.5,
+      0.48
+    ]
+  },
+  "car-166": {
+    "detail": "Rear spoiler",
+    "category": "bodywork",
+    "difficulty": "easy",
+    "crop": [
+      0.18,
+      0.14,
+      0.28
+    ],
+    "hint": [
+      0.22,
+      0.13,
+      0.4
+    ]
+  },
+  "car-167": {
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "medium",
+    "crop": [
+      0.3,
+      0.58,
+      0.25
+    ],
+    "hint": [
+      0.2,
+      0.54,
+      0.62
+    ]
+  },
+  "car-168": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.51,
+      0.81,
+      0.3
+    ],
+    "hint": [
+      0.51,
+      0.77,
+      0.66
+    ]
+  },
+  "car-169": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.39,
+      0.36,
+      0.26
+    ],
+    "hint": [
+      0.4,
+      0.33,
+      0.36
+    ]
+  },
+  "car-170": {
+    "detail": "Rear light pillar",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.37,
+      0.36,
+      0.4
+    ],
+    "hint": [
+      0.39,
+      0.32,
+      0.5
+    ]
+  },
+  "car-171": {
+    "detail": "Tail lights",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.45,
+      0.5,
+      0.34
+    ],
+    "hint": [
+      0.45,
+      0.49,
+      0.46
+    ]
+  },
+  "car-172": {
+    "detail": "Bonnet lamps",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.63,
+      0.45,
+      0.32
+    ],
+    "hint": [
+      0.63,
+      0.45,
+      0.46
+    ]
+  },
+  "car-173": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.43,
+      0.6,
+      0.32
+    ],
+    "hint": [
+      0.44,
+      0.62,
+      0.58
+    ]
+  },
+  "car-174": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.31,
+      0.6,
+      0.26
+    ],
+    "hint": [
+      0.32,
+      0.6,
+      0.35
+    ]
+  },
+  "car-175": {
+    "detail": "Instrument cluster",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.49,
+      0.35,
+      0.3
+    ],
+    "hint": [
+      0.49,
+      0.34,
+      0.44
+    ]
+  },
+  "car-176": {
+    "detail": "Quartic steering wheel",
+    "category": "gear controls",
+    "difficulty": "easy",
+    "crop": [
+      0.47,
+      0.25,
+      0.3
+    ],
+    "hint": [
+      0.62,
+      0.43,
+      0.9
+    ]
+  },
+  "car-177": {
+    "detail": "Door handle and window frame",
+    "category": "trim",
+    "difficulty": "medium",
+    "crop": [
+      0.38,
+      0.49,
+      0.32
+    ],
+    "hint": [
+      0.38,
+      0.49,
+      0.65
+    ]
+  },
+  "car-178": {
+    "detail": "Front window frame",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.42,
+      0.35,
+      0.3
+    ],
+    "hint": [
+      0.4,
+      0.4,
+      0.7
+    ]
+  },
+  "car-179": {
+    "detail": "Gear selector",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.53,
+      0.67,
+      0.36
+    ],
+    "hint": [
+      0.53,
+      0.66,
+      0.66
+    ]
+  },
+  "car-180": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.72,
+      0.6,
+      0.24
+    ],
+    "hint": [
+      0.7,
+      0.62,
+      0.34
+    ]
+  },
+  "car-181": {
+    "detail": "Exhaust outlet",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.23,
+      0.73,
+      0.25
+    ],
+    "hint": [
+      0.23,
+      0.78,
+      0.35
+    ]
+  },
+  "car-182": {
+    "detail": "Rear light strip",
+    "category": "lighting",
+    "difficulty": "easy",
+    "crop": [
+      0.65,
+      0.48,
+      0.32
+    ],
+    "hint": [
+      0.65,
+      0.5,
+      0.46
+    ]
+  },
+  "car-183": {
+    "detail": "Quad exhausts",
+    "category": "bodywork",
+    "difficulty": "easy",
+    "crop": [
+      0.16,
+      0.59,
+      0.28
+    ],
+    "hint": [
+      0.16,
+      0.645,
+      0.392339181
+    ]
+  },
+  "car-184": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.53,
+      0.59,
+      0.34
+    ],
+    "hint": [
+      0.53,
+      0.69,
+      0.56
+    ]
+  },
+  "car-185": {
+    "detail": "Rear suspension",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.68,
+      0.52,
+      0.32
+    ],
+    "hint": [
+      0.51,
+      0.52,
+      0.95
+    ]
+  },
+  "car-186": {
+    "detail": "Side intake",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.7,
+      0.52,
+      0.4
+    ],
+    "hint": [
+      0.7,
+      0.52,
+      0.54
+    ]
+  },
+  "car-187": {
+    "detail": "Door glass and mirror",
+    "category": "bodywork",
+    "difficulty": "easy",
+    "crop": [
+      0.4,
+      0.39,
+      0.38
+    ],
+    "hint": [
+      0.4,
+      0.39,
+      0.52
+    ]
+  },
+  "car-188": {
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.44,
+      0.55,
+      0.33
+    ],
+    "hint": [
+      0.42,
+      0.53,
+      0.83
+    ]
+  },
+  "car-189": {
+    "detail": "Exhaust tips",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.37,
+      0.8,
+      0.35
+    ],
+    "hint": [
+      0.38,
+      0.82,
+      0.48
+    ]
+  },
+  "car-190": {
+    "detail": "Engine cover",
+    "category": "bodywork",
+    "difficulty": "easy",
+    "crop": [
+      0.5,
+      0.67,
+      0.6
+    ],
+    "hint": [
+      0.5,
+      0.65,
+      0.78
+    ]
+  },
+  "car-191": {
+    "detail": "Engine cover vents",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.5,
+      0.22,
+      0.32
+    ],
+    "hint": [
+      0.5,
+      0.22,
+      0.44
+    ]
+  },
+  "car-192": {
+    "detail": "Dashboard vent",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.6,
+      0.59,
+      0.28
+    ],
+    "hint": [
+      0.6,
+      0.59,
+      0.66
+    ]
+  },
+  "car-193": {
+    "detail": "Seat stitching",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.75,
+      0.83,
+      0.34
+    ],
+    "hint": [
+      0.62,
+      0.588958333,
+      0.822083333
+    ]
+  },
+  "car-194": {
+    "detail": "Tail light",
+    "category": "lighting",
+    "difficulty": "medium",
+    "crop": [
+      0.34,
+      0.51,
+      0.28
+    ],
+    "hint": [
+      0.36,
+      0.5,
+      0.4
+    ]
+  },
+  "car-195": {
+    "detail": "Seat bolster",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.58,
+      0.72,
+      0.38
+    ],
+    "hint": [
+      0.53,
+      0.5,
+      0.9
+    ]
+  },
+  "car-196": {
+    "detail": "Wheel spokes",
+    "category": "wheels",
+    "difficulty": "medium",
+    "crop": [
+      0.51,
+      0.33,
+      0.3
+    ],
+    "hint": [
+      0.51,
+      0.28,
+      0.42
+    ]
+  },
+  "car-197": {
+    "detail": "Gear selector",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.5,
+      0.6,
+      0.32
+    ],
+    "hint": [
+      0.52,
+      0.68,
+      0.48
+    ]
+  },
+  "car-198": {
+    "detail": "Rear diffuser",
+    "category": "bodywork",
+    "difficulty": "easy",
+    "crop": [
+      0.72,
+      0.74,
+      0.4
+    ],
+    "hint": [
+      0.72,
+      0.76,
+      0.48
+    ]
+  },
+  "car-199": {
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.64,
+      0.83,
+      0.3
+    ],
+    "hint": [
+      0.58,
+      0.6,
+      0.85
+    ]
+  },
+  "car-200": {
+    "detail": "Climate controls",
+    "category": "dashboard",
+    "difficulty": "easy",
+    "crop": [
+      0.5,
+      0.35,
+      0.3
+    ],
+    "hint": [
+      0.5,
+      0.4,
+      0.66
+    ]
+  }
+}

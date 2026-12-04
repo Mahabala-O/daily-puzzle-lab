@@ -1,10 +1,10 @@
 import profiles from './clues.json';
 import type { Car } from './game.ts';
 
-export type Category = 'lighting' | 'bodywork' | 'gear controls' | 'dashboard' | 'upholstery';
+export type Category = 'lighting' | 'bodywork' | 'gear controls' | 'dashboard' | 'upholstery' | 'wheels' | 'trim';
 export type Difficulty = 'easy' | 'medium' | 'hard';
-export interface Clue { category: Category; difficulty: Difficulty; hintCrop?: number[] }
-export const CATEGORIES: Category[] = ['lighting', 'bodywork', 'gear controls', 'dashboard', 'upholstery'];
+export interface Clue { category: Category; difficulty: Difficulty; segment: 'everyday' | 'performance' | 'special'; era: 'classic' | 'modern'; hintCrop?: number[] }
+export const CATEGORIES: Category[] = ['lighting', 'bodywork', 'gear controls', 'dashboard', 'upholstery', 'wheels', 'trim'];
 /** Editorial ratings describe recognition of the crop, not the rarity of the car. */
 export const clueFor = (car: Car): Clue => (profiles as Record<string, Clue>)[car.id];
 

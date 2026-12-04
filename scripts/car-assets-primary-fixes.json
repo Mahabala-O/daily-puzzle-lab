@@ -1,0 +1,30 @@
+{
+  "car-023": {
+    "entry": {
+      "id": "car-023",
+      "make": "Subaru",
+      "model": "BRZ",
+      "aliases": [],
+      "detail": "Headlight",
+      "image": "/cars/023.webp",
+      "width": 1280,
+      "height": 715,
+      "crop": [
+        0.520625,
+        0.4,
+        0.17875,
+        0.32
+      ],
+      "author": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_(ZD8)_Auto_Zuerich_2023_1X7A1254.jpg"
+    },
+    "hintCrop": [
+      0.436387,
+      0.255,
+      0.307227,
+      0.55
+    ]
+  }
+}
