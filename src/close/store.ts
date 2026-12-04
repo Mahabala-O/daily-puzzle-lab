@@ -30,6 +30,8 @@ export interface Progress {
   results: (Result | null)[];
   /** Tokens drawn so far in the bag round, so a reload can't undo a bust. */
   bagDraws: number;
+  /** Courier round: stops visited so far. Moves are final, so a reload keeps them. */
+  routeSoFar: number[];
 }
 
 export interface Record {
@@ -66,9 +68,10 @@ const isResult = (r: unknown): r is Result =>
 export function loadProgress(n: number): Progress {
   const p = read<Progress>(`day-${n}`);
   if (p && Array.isArray(p.results) && p.results.length === 5 && p.results.every((r) => r === null || isResult(r))) {
-    return { results: p.results, bagDraws: Number.isInteger(p.bagDraws) ? p.bagDraws : 0 };
+    const route = Array.isArray(p.routeSoFar) && p.routeSoFar.every((i) => Number.isInteger(i)) ? p.routeSoFar : [];
+    return { results: p.results, bagDraws: Number.isInteger(p.bagDraws) ? p.bagDraws : 0, routeSoFar: route };
   }
-  return { results: [null, null, null, null, null], bagDraws: 0 };
+  return { results: [null, null, null, null, null], bagDraws: 0, routeSoFar: [] };
 }
 
 export const saveProgress = (n: number, p: Progress) => write(`day-${n}`, p);

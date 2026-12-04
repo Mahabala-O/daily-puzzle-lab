@@ -52,7 +52,7 @@ how close you get:
 2. **Unroll the string**: stretch a bar to the length of a curved string. (3 points off per percent)
 3. **Same drink, new glass**: where will the drink come up to in a different glass? (4 points off per percent of the glass)
 4. **Push your luck**: pull stones from a bag; gems add to your haul, and the second crack loses it. The rules and the odds of the next pull are on screen. (Your haul out of the best possible)
-5. **Courier run**: pick up five parcels and drop each at its house, with a van that holds two at a time. The best route is found exactly by dynamic programming, and days where the obvious nearest-stop route is close to the best are skipped. (3 points off per percent longer than the best)
+5. **Courier run**: pick up five parcels and drop each at its house, with a van that holds two at a time. Every move is final (no undo, and a reload keeps your moves). The best route is found exactly by dynamic programming, and days where the obvious nearest-stop route is close to the best are skipped. (3 points off per percent longer than the best)
 
 Every puzzle is generated from the date, so everyone gets the same set. Nº 1 is
 4 December 2026. `?day=3` replays an earlier day as practice; it doesn't count
