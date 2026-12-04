@@ -189,7 +189,9 @@ The shared brand reduces from 30px to 24px at the shell breakpoint; the round he
 
 The shared shell is centered with a maximum width of 1080px, padding `28px 24px 40px` and a 20px grid gap. At 820px it uses `16px 16px 28px` and 14px gaps. Shared game cards place the stage alongside a 270px control panel, with 32px column gaps, then stack at 820px. The hub uses an auto-filling grid with a 420px minimum that contracts to available width and 18px gaps.
 
-In Detail uses a local `1.2fr / .85fr` photo/control grid with 34px gaps and 24px padding. At 820px it becomes equal columns with 22px gaps and 18px padding; at 600px it stacks with 16px gaps and 14px padding. Its square photo is locally capped at 300px and 32vh on narrow screens, expanding to 36vh on reveal. Statistics change from six columns to three at 820px. These are local adaptations, not replacements for the shared shell.
+In Detail uses a local `1.2fr / .85fr` photo/control grid with 34px gaps and 24px padding. At 820px it becomes equal columns with 22px gaps and 18px padding; at 600px it stacks with 16px gaps and 14px padding. Its square photo is locally capped at 300px and 32vh on narrow screens, expanding to 36vh on reveal. In-game statistics change from six columns to three at 820px. These are local adaptations, not replacements for the shared shell.
+
+The central statistics page inherits the same shell, card, well and control tokens. Its history has four desktop columns (date plus three games), stacking at 820px; its tiles become two columns at that breakpoint. Calendar legends wrap. Statistics-specific rarity, calendar and trend colors remain local to `src/stats/style.css`; the shared palette is unchanged. Central statistics also use Inter Tight for tile values and history scores, a local exception to the game readout pairing.
 
 ## Elevation & Depth
 
@@ -242,4 +244,4 @@ In Detail animates the crop into the full photograph, shakes the field and photo
 
 Pre-existing drift not canonized or repaired: decorative uppercase kickers in hub/game markup and the hub’s glyph arrow remain in the implementation. They are omitted from the reusable component record because the current Impeccable craft floor excludes them; this documentation pass does not change app code.
 
-Source boundary: `src/lab.css`, `src/lab.ts`, `src/hub/style.css`, sampled hub markup and the game styles in `src/detail`, `src/close` and `src/how-early`. The parent review verified desktop, mobile, reveal and mobile summary renders. This record describes the current code; it does not claim every inherited contrast or theme state was re-audited.
+Source boundary: `src/lab.css`, `src/lab.ts`, `src/hub/style.css`, `src/stats/style.css`, sampled hub markup and the game styles in `src/detail`, `src/close` and `src/how-early`. The parent review verified desktop, mobile, reveal and mobile summary renders. This record describes the current code; it does not claim every inherited contrast or theme state was re-audited.

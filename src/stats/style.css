@@ -40,7 +40,7 @@
 .hub-top { grid-template-columns: 1fr auto; }
 
 .stats-card { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-areas: none; gap: 22px; }
-.stats-body { display: grid; gap: 20px; }
+.stats-body { display: grid; gap: 20px; min-width: 0; }
 .sec-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; }
 .sec-head h2 { font-size: 32px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; margin-top: 4px; }
 .play-link { font: 500 13px 'DM Mono', monospace; color: var(--ink); text-decoration: none; padding: 8px 12px; border-radius: 8px; box-shadow: inset 0 0 0 1px var(--line); white-space: nowrap; }
@@ -71,8 +71,8 @@
 
 /* ---------- column chart ---------- */
 
-.chart { position: relative; width: 100%; min-height: 200px; }
-.chart-svg { display: block; overflow: visible; }
+.chart { position: relative; width: 100%; min-width: 0; min-height: 200px; }
+.chart-svg { display: block; width: 100%; max-width: 100%; height: auto; overflow: visible; }
 .chart .grid line { stroke: var(--line); stroke-width: 1; }
 .chart .grid text, .chart .xlab { fill: var(--muted); font: 400 11px 'DM Mono', monospace; }
 .chart .bar { fill: var(--accent); transition: opacity 0.1s; }
@@ -138,7 +138,7 @@
 .cal-cell { display: block; width: 14px; height: 14px; border-radius: 3px; background: var(--cal-0); }
 .cal-cell.l1 { background: var(--cal-1); }
 .cal-cell.l2 { background: var(--cal-2); }
-.cal-cell.l3 { background: var(--accent); }
+.cal-cell.l3 { background: var(--ink); }
 .cal-cell.future { background: transparent; box-shadow: inset 0 0 0 1px var(--well-line); }
 .cal-cell.today { box-shadow: 0 0 0 2px var(--panel), 0 0 0 3.5px var(--ink); }
 .cal-legend .cal-cell { width: 12px; height: 12px; }
