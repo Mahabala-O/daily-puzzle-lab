@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   bagOutcome, bestHaul, bestRoute, bustIndex, CRACK, dayPuzzles, generateAngle, generateBag, generateGlass,
-  generateRoute, generateString, isFullRoute, levelFor, mulberry32, polylineLength, routeLength, sampleCurve,
+  generateRoute, generateString, isFullRoute, canVisit, greedyRoute, levelFor, mulberry32, polylineLength, routeLength, sampleCurve,
   scoreAngle, scoreBag, scoreGlass, scoreRoute, scoreString, seedFor, shareText, STOP_COUNT, STRING_MAX, volumeTo,
   dist,
 } from './puzzles.ts';
@@ -123,34 +123,64 @@ describe('bank or brave it', () => {
   });
 });
 
-describe('six-stop delivery', () => {
+describe('courier run', () => {
   it('spaces the stops out on the map', () => {
-    for (const d of DAYS.slice(0, 60)) {
+    for (const d of DAYS.slice(0, 40)) {
       const p = generateRoute(mulberry32(seedFor(d, 4)));
       expect(p.stops.length).toBe(STOP_COUNT);
       const all = [p.depot, ...p.stops];
-      for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) expect(dist(all[i], all[j])).toBeGreaterThanOrEqual(80);
+      for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) expect(dist(all[i], all[j])).toBeGreaterThanOrEqual(62);
     }
   });
-  it('finds a route no other order beats', () => {
-    const p = generateRoute(mulberry32(11));
-    const best = bestRoute(p);
-    const r = mulberry32(5);
-    for (let k = 0; k < 200; k++) {
-      const order = [0, 1, 2, 3, 4, 5].sort(() => r() - 0.5);
-      expect(routeLength(p, order)).toBeGreaterThanOrEqual(best.length - 1e-6);
+  it('enforces pickup first and a van of two', () => {
+    expect(canVisit([], 5)).toEqual({ ok: false, reason: 'not-picked-up' });
+    expect(canVisit([0, 1], 2)).toEqual({ ok: false, reason: 'van-full' });
+    expect(canVisit([0, 1, 5], 2)).toEqual({ ok: true });
+    expect(canVisit([0], 0)).toEqual({ ok: false, reason: 'visited' });
+    expect(isFullRoute([0, 5, 1, 6, 2, 7, 3, 8, 4, 9])).toBe(true);
+    expect(isFullRoute([0, 1, 2, 5, 6, 7, 3, 8, 4, 9])).toBe(false);
+    expect(isFullRoute([5, 0, 1, 6, 2, 7, 3, 8, 4, 9])).toBe(false);
+  });
+  it('finds a valid route that no other valid route beats', () => {
+    for (const seed of [11, 12, 13]) {
+      const p = generateRoute(mulberry32(seed));
+      const best = bestRoute(p);
+      expect(isFullRoute(best.order)).toBe(true);
+      expect(routeLength(p, best.order)).toBeCloseTo(best.length);
+      expect(scoreRoute(p, best.order)).toBe(100);
+      // Random valid routes never come out shorter.
+      const r = mulberry32(seed);
+      for (let k = 0; k < 400; k++) {
+        const order: number[] = [];
+        while (order.length < STOP_COUNT) {
+          const options = Array.from({ length: STOP_COUNT }, (_, i) => i).filter((i) => canVisit(order, i).ok);
+          order.push(options[Math.floor(r() * options.length)]);
+        }
+        expect(routeLength(p, order)).toBeGreaterThanOrEqual(best.length - 1e-6);
+      }
     }
-    expect(scoreRoute(p, best.order)).toBe(100);
   });
-  it('solves a square by hand', () => {
-    const p = { depot: [0, 0] as [number, number], stops: [[100, 0], [100, 100], [0, 100], [50, 0], [100, 50], [0, 50]] as [number, number][] };
-    expect(bestRoute(p).length).toBeCloseTo(400);
+  it('matches brute force on a small case', () => {
+    // Brute force over every valid order agrees with the solver.
+    const p = generateRoute(mulberry32(99));
+    let min = Infinity;
+    const walk = (order: number[]) => {
+      if (order.length === STOP_COUNT) return void (min = Math.min(min, routeLength(p, order)));
+      for (let i = 0; i < STOP_COUNT; i++) if (canVisit(order, i).ok) walk([...order, i]);
+    };
+    walk([]);
+    expect(bestRoute(p).length).toBeCloseTo(min);
   });
-  it('rejects routes that skip or repeat stops', () => {
+  it('makes the nearest-stop route clearly beatable', () => {
+    for (const d of DAYS.slice(0, 20)) {
+      const p = generateRoute(mulberry32(seedFor(d, 4)));
+      expect(routeLength(p, greedyRoute(p)) / bestRoute(p).length).toBeGreaterThanOrEqual(1.08);
+    }
+  });
+  it('scores 3 points per percent and rejects invalid routes', () => {
     const p = generateRoute(mulberry32(2));
-    expect(isFullRoute([0, 1, 2, 3, 4])).toBe(false);
-    expect(isFullRoute([0, 1, 2, 3, 4, 4])).toBe(false);
-    expect(scoreRoute(p, [0, 0, 0, 0, 0, 0])).toBe(0);
+    expect(scoreRoute(p, [0, 1, 2, 3, 4, 5, 6, 7, 8, 9])).toBe(0);
+    expect(scoreRoute(p, [0, 0, 0])).toBe(0);
   });
 });
 

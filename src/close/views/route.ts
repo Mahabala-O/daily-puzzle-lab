@@ -1,34 +1,61 @@
 import { h } from '../../dom.ts';
-import { bestRoute, routeLength, ROUTE_H, ROUTE_W, scoreRoute, STOP_COUNT, type Pt, type RoutePuzzle } from '../puzzles.ts';
+import {
+  bestRoute, canVisit, inVan, isPickup, PARCELS, partnerOf, routeLength, ROUTE_H, ROUTE_W, scoreRoute, STOP_COUNT,
+  VAN_CAPACITY, type Pt, type RoutePuzzle,
+} from '../puzzles.ts';
 import { fmt, s, tween, wait } from '../ui.ts';
 import type { RoundView } from '../view.ts';
 import { lockButton, readout } from './controls.ts';
 
-const NAMES = 'ABCDEF';
+const LETTERS = 'ABCDE';
+const letter = (i: number) => LETTERS[i % PARCELS];
+
+const house = (x: number, y: number) => `M${x - 13} ${y + 12} V${y - 2} L${x} ${y - 15} L${x + 13} ${y - 2} V${y + 12} Z`;
 
 export function routeView(p: RoutePuzzle): RoundView {
   return {
-    ask: 'Start at the depot, visit every stop, and come back. Tap the stops in order.',
-    scoring: '2.5 points off per percent longer than the best',
+    ask: 'Collect each parcel and drop it at the house with the same letter, then return to the depot. Your van holds two parcels at a time.',
+    scoring: '3 points off per percent longer than the best',
     mount(ctx) {
+      // On narrow screens, draw the map in portrait: swapping x and y keeps
+      // every distance the same, and the map gets much bigger.
+      const flip = matchMedia('(max-width: 600px)').matches;
+      const at = ([x, y]: Pt): Pt => (flip ? [y, x] : [x, y]);
+      const [VW, VH] = flip ? [ROUTE_H, ROUTE_W] : [ROUTE_W, ROUTE_H];
       const order: number[] = [];
+      let done = false;
       const pathFor = (o: number[], close: boolean) => {
         const pts: Pt[] = [p.depot, ...o.map((i) => p.stops[i])];
         if (close) pts.push(p.depot);
-        return 'M' + pts.map(([x, y]) => `${x} ${y}`).join(' L');
+        return 'M' + pts.map((q) => at(q).join(' ')).join(' L');
       };
 
       const yours = s('path', { class: 'route-guess' });
       const best = s('path', { class: 'route-best' });
-      const stopEls = p.stops.map(([x, y], i) => {
-        const num = s('text', { class: 'stop-num', x, y: y + 4.5, 'text-anchor': 'middle' }, NAMES[i]);
-        const g = s('g', { class: 'stop', tabindex: 0, role: 'button', 'aria-label': `Stop ${NAMES[i]}` },
-          s('circle', { class: 'stop-hit', cx: x, cy: y, r: 28 }),
-          s('circle', { class: 'stop-dot', cx: x, cy: y, r: 13 }),
-          num,
+      const pairs = s('g', { class: 'pairs', 'aria-hidden': 'true' },
+        ...Array.from({ length: PARCELS }, (_, i) => {
+          const [a, b] = [at(p.stops[i]), at(p.stops[i + PARCELS])];
+          return s('line', { class: 'pair-line', x1: a[0], y1: a[1], x2: b[0], y2: b[1] });
+        }));
+
+      const stopEls = p.stops.map((q, i) => {
+        const [x, y] = at(q);
+        const pick = isPickup(i);
+        const g = s('g', { class: `stop ${pick ? 'pickup' : 'dropoff'}`, tabindex: 0, role: 'button',
+          'aria-label': pick ? `Pick up parcel ${letter(i)}` : `Drop off parcel ${letter(i)}` },
+          s('circle', { class: 'stop-hit', cx: x, cy: y, r: 26 }),
+          pick ? s('circle', { class: 'stop-dot', cx: x, cy: y, r: 14 }) : s('path', { class: 'stop-dot', d: house(x, y) }),
+          s('text', { class: 'stop-num', x, y: y + (pick ? 4.5 : 7), 'text-anchor': 'middle' }, letter(i)),
         );
         const choose = () => {
-          if (done || order.includes(i)) return;
+          if (done) return;
+          const check = canVisit(order, i);
+          if (!check.ok) {
+            if (check.reason !== 'visited') refuse(g, check.reason === 'van-full'
+              ? `The van is full. Drop a parcel off before picking up ${letter(i)}.`
+              : `Pick up parcel ${letter(i)} before you can deliver it.`);
+            return;
+          }
           order.push(i);
           update();
         };
@@ -39,23 +66,28 @@ export function routeView(p: RoutePuzzle): RoundView {
             choose();
           }
         });
-        return { g, num };
+        return g;
       });
-      const [dx, dy] = p.depot;
-      const svg = s('svg', { class: 'stage-svg', viewBox: `0 0 ${ROUTE_W} ${ROUTE_H}`, role: 'group', 'aria-label': 'A map with a depot and six stops' },
-        s('rect', { class: 'well', x: 0, y: 0, width: ROUTE_W, height: ROUTE_H, rx: 14 }),
-        yours, best,
+
+      const [dx, dy] = at(p.depot);
+      const svg = s('svg', { class: 'stage-svg', viewBox: `0 0 ${VW} ${VH}`, role: 'group', 'aria-label': 'A map with a depot, five pickups and five houses' },
+        s('rect', { class: 'well', x: 0, y: 0, width: VW, height: VH, rx: 14 }),
+        pairs, yours, best,
         s('rect', { class: 'depot', x: dx - 14, y: dy - 14, width: 28, height: 28, rx: 4 }),
         s('text', { class: 'depot-label', x: dx, y: dy + 30, 'text-anchor': 'middle' }, 'DEPOT'),
-        ...stopEls.map((e) => e.g),
+        ...stopEls,
       );
-      ctx.stage.append(svg);
+      ctx.stage.append(svg, h('div', { class: 'route-legend', 'aria-hidden': 'true' },
+        h('span', {}, h('i', { class: 'lg-pick' }), 'pick up'),
+        h('span', {}, h('i', { class: 'lg-drop' }), 'drop off'),
+        h('span', {}, h('i', { class: 'lg-depot' }), 'start and finish')));
 
       const len = readout('Route length', '0');
-      const count = h('div', { class: 'readout small' }, h('span', { class: 'readout-label' }, 'Stops'), h('span', { class: 'mono' }, `0 / ${STOP_COUNT}`));
+      const van = h('div', { class: 'van', 'aria-live': 'polite' });
+      const message = h('p', { class: 'route-msg', role: 'status' });
       const undo = h('button', { type: 'button', class: 'secondary' }, 'Undo') as HTMLButtonElement;
       const clear = h('button', { type: 'button', class: 'secondary' }, 'Clear') as HTMLButtonElement;
-      const lock = lockButton(() => submit(), 'Deliver');
+      const lock = lockButton(() => submit(), 'Finish route');
       undo.addEventListener('click', () => {
         order.pop();
         update();
@@ -64,26 +96,33 @@ export function routeView(p: RoutePuzzle): RoundView {
         order.length = 0;
         update();
       });
-      ctx.controls.append(len.el, count, h('div', { class: 'two' }, undo, clear), lock);
+      ctx.controls.append(len.el,
+        h('div', { class: 'readout small' }, h('span', { class: 'readout-label' }, 'In the van'), van),
+        message, h('div', { class: 'two' }, undo, clear), lock);
 
-      let done = false;
+      function refuse(g: SVGGElement, text: string) {
+        message.textContent = text;
+        g.classList.remove('nope');
+        void g.getBoundingClientRect();
+        g.classList.add('nope');
+      }
+
       function update() {
         const full = order.length === STOP_COUNT;
         yours.setAttribute('d', order.length ? pathFor(order, full) : '');
-        len.value.textContent = fmt(routeLength(p, order) - (full ? 0 : order.length ? distBack() : 0));
-        count.lastChild!.textContent = `${order.length} / ${STOP_COUNT}`;
-        stopEls.forEach((e, i) => {
-          const at = order.indexOf(i);
-          e.g.classList.toggle('visited', at >= 0);
-          e.num.textContent = at >= 0 ? String(at + 1) : NAMES[i];
+        len.value.textContent = fmt(routeLength(p, order));
+        const load = inVan(order);
+        van.replaceChildren(...Array.from({ length: VAN_CAPACITY }, (_, k) =>
+          h('span', { class: `slot${load[k] !== undefined ? ' full' : ''}` }, load[k] !== undefined ? letter(load[k]) : '')));
+        van.setAttribute('aria-label', load.length ? `Carrying ${load.map(letter).join(' and ')}` : 'Empty');
+        const delivered = order.filter((i) => !isPickup(i)).length;
+        message.textContent = full ? 'All delivered. Back to the depot.' : `${delivered} of ${PARCELS} delivered.`;
+        stopEls.forEach((g, i) => {
+          g.classList.toggle('visited', order.includes(i));
+          g.classList.toggle('waiting', isPickup(i) === false && order.includes(partnerOf(i)) && !order.includes(i));
         });
         undo.disabled = clear.disabled = order.length === 0 || done;
         lock.disabled = !full || done;
-      }
-      /** While the route is open, don't count the trip home yet. */
-      function distBack() {
-        const last = p.stops[order[order.length - 1]];
-        return Math.hypot(last[0] - p.depot[0], last[1] - p.depot[1]);
       }
       update();
 
@@ -95,7 +134,7 @@ export function routeView(p: RoutePuzzle): RoundView {
         const score = scoreRoute(p, order);
         const pct = Math.round((mine / b.length - 1) * 100);
         ctx.finish([...order], score, mine <= b.length + 0.5
-          ? `Your route: ${fmt(mine)}. That's the shortest one there is.`
+          ? `Your route: ${fmt(mine)}. That’s the shortest one there is.`
           : `Your route: ${fmt(mine)}. The shortest: ${fmt(b.length)}. Yours is ${pct === 0 ? 'under 1' : pct}% longer.`);
 
         await wait(200);
@@ -103,7 +142,7 @@ export function routeView(p: RoutePuzzle): RoundView {
         best.setAttribute('d', pathFor(b.order, true));
         const total = best.getTotalLength();
         best.style.strokeDasharray = `${total}`;
-        await tween(1400, (t) => {
+        await tween(1800, (t) => {
           best.style.strokeDashoffset = String(total * (1 - t));
         });
         best.style.strokeDasharray = '';
