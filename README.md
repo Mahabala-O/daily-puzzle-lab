@@ -36,6 +36,13 @@ opens the next clue, and you can bank your points at any time.
   simply leaves the numbers out.
 - **Daily habit.** One round per day by local date, a streak counter, and a
   spoiler-free share text. Progress is saved in the browser.
+- **A schedule that runs itself.** `src/how-early/schedule.ts` picks each day's
+  round from the bank, seeded by the puzzle number, so nothing needs to be
+  deployed or chosen by hand. Unplayed rounds go first; after that each day is
+  drawn from the half of the bank that has rested longest, so a round never
+  returns within half a bank of days and the order never loops. To add a round,
+  append it to `ROUNDS` with `since` set to a future puzzle number: past days
+  never change. The bank has 24 rounds.
 - A meter in the side panel shows what the next pick is worth.
 
 URLs for authoring and testing:
@@ -57,6 +64,19 @@ how close you get:
 Every puzzle is generated from the date, so everyone gets the same set. Nº 1 is
 4 December 2026. `?day=3` replays an earlier day as practice; it doesn't count
 towards the streak.
+
+## Your stats
+
+At `/stats/`. Worked out from what each game already saves per day, so it goes
+back to the first game played in that browser:
+
+- a calendar of every day played (one game or both), days played, lab streak
+- per game: average, best day, last 7 against the 7 before, games played and streaks
+- a chart of daily scores with a 7-day average, filtered to 30 days, 90 days or all time
+- Close Enough: average per round, perfect rounds, bag busts, how close your courier routes get
+- How Early?: how rare your picks are, which clue you pick on, your best single pick
+- every previous day, with the category, your picks and each round's score
+- a backup file to download and restore, since everything lives in the browser
 
 ## Requirements
 
@@ -110,7 +130,7 @@ npm run preview
 - `src/how-early/rounds.ts` — the round bank: clues, answers, tiers, rules
 - `src/how-early/match.ts` — normalising guesses, plurals, near misses, spelling suggestions
 - `src/how-early/game.ts` — game state, scoring and share text
-- `src/how-early/daily.ts` — daily round selection, saved progress and streaks
+- `src/how-early/daily.ts` — day numbering, saved progress and streaks
 - `src/how-early/stats.ts` — client for the answer counts
 - `api/picks.ts` — Vercel function that stores anonymous answer counts
 - `close-enough/index.html` — Close Enough page shell and icons
@@ -118,6 +138,8 @@ npm run preview
 - `src/close/store.ts` — day numbering, saved progress and streaks
 - `src/close/main.ts` — the game shell: header, rounds, result panel, summary
 - `src/close/views/` — one view per round, with its reveal animation
+- `stats/index.html`, `src/stats/` — the stats page: reading saved days (`data.ts`), charts (`chart.ts`)
+- `src/how-early/schedule.ts` — which round is the daily on each day
 
 ## Deployment
 

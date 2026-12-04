@@ -68,6 +68,39 @@ describe('answers obey their category', () => {
     const primes = Array.from({ length: 98 }, (_, i) => i + 2).filter((n) => Array.from({ length: n - 2 }, (_, i) => i + 2).every((d) => n % d));
     expect(listed).toEqual(primes);
   });
+  it('double doubles: two separate doubled letters', () => {
+    for (const a of r('double-doubles').answers) {
+      const s = letters(a.label);
+      let n = 0;
+      for (let i = 0; i < s.length - 1; i++) if (s[i] === s[i + 1]) { n++; i++; }
+      expect(n, a.label).toBeGreaterThanOrEqual(2);
+    }
+  });
+  it('five vowels: every answer has all five', () => {
+    for (const a of r('five-vowels').answers) for (const v of 'aeiou') expect(letters(a.label), a.label).toContain(v);
+  });
+  it('only Y: no other vowel', () => {
+    for (const a of r('y-only').answers) {
+      expect(letters(a.label), a.label).toMatch(/y/);
+      expect(letters(a.label), a.label).not.toMatch(/[aeiou]/);
+    }
+  });
+  it('Q without U', () => {
+    for (const a of r('q-without-u').answers) expect(letters(a.label), a.label).toMatch(/q(?!u)/);
+  });
+  it('hidden numbers', () => {
+    const nums = ['one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+    for (const a of r('hidden-number').answers) expect(nums.some((n) => letters(a.label).includes(n)), a.label).toBe(true);
+  });
+  it('rules accept unlisted words that fit and explain ones that do not', () => {
+    expect(judge(r('double-doubles'), 'bookkeeping').kind).toBe('fits');
+    expect(judge(r('double-doubles'), 'apple')).toMatchObject({ kind: 'wrong', reply: expect.stringContaining('Only one') });
+    expect(judge(r('five-vowels'), 'housewife')).toMatchObject({ kind: 'wrong', reply: 'Missing A.' });
+    expect(judge(r('y-only'), 'glycyl').kind).toBe('fits');
+    expect(judge(r('q-without-u'), 'qabalah').kind).toBe('fits');
+    expect(judge(r('hidden-number'), 'abalone').kind).toBe('fits');
+    expect(judge(r('latin-symbols'), 'carbon')).toMatchObject({ kind: 'wrong', reply: 'Its symbol is C. That matches.' });
+  });
   it('fibonacci below 1000: all of them', () => {
     const listed = r('fibonacci').answers.map((a) => Number(a.label)).sort((a, b) => a - b);
     expect(listed).toEqual([0, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987]);
