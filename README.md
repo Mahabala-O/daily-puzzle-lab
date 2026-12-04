@@ -72,7 +72,11 @@ different makes. Type the **make only**; partial names and close spellings bring
 up suggestions. Click a suggestion or use the arrow keys and Enter to fill it
 in, then confirm your guess. Spelling help never costs a guess.
 
-Each round starts when you press Start, after its photograph has loaded. You
+Each round starts when you press Start, after its photograph has loaded.
+Everything works from the keyboard: **Space or Enter** starts a round and moves
+on to the next detail, typing anywhere mid-round goes into the answer field,
+and arrow keys plus Enter pick a suggestion. Touch screens don't show the key
+hints. You
 have **30 seconds and three guesses**. Start at 100 points; a wrong make costs
 30 and the optional wider crop costs 20. A correct answer is worth at least
 20 points; skips and timeouts score zero. The full photograph and model appear

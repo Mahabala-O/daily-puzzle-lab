@@ -158,3 +158,10 @@
   .detail-app *, .detail-app *::before, .detail-app *::after { animation: none !important; transition: none !important; }
   .confetti { display: none; }
 }
+
+/* Keyboard hint under Start and Next; touch screens don't need it. */
+.key-hint { display: none; font-size: 13px; color: var(--ink-2); text-align: center; }
+.key-hint kbd { font: 500 12px 'DM Mono', monospace; padding: 2px 7px; border-radius: 5px; background: var(--panel); border: 1px solid var(--faint); border-bottom-width: 2px; color: var(--ink); }
+@media (hover: hover) and (pointer: fine) { .key-hint { display: block; } }
+/* Headings take focus only so screen readers land on them; no ring needed. */
+.detail-game h2[tabindex='-1']:focus { outline: none; }

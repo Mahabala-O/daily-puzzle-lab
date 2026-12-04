@@ -136,11 +136,12 @@ function showRound(feedback = '', animate = '') {
       h('p', { class: 'earned' }, `+${round.score}`, h('span', {}, ' points')),
       h('p', { class: 'round-note' }, won ? `${round.guesses.length === 1 ? 'First' : round.guesses.length === 2 ? 'Second' : 'Third'} guess${round.wider ? ' · wider crop' : ''}` : 'The full photo gives it away.'),
     );
-    const next = h('button', { class: 'primary', type: 'button' }, i === 4 ? 'See your results' : 'Next detail');
+    const next = h('button', { class: 'primary next-button', type: 'button' }, i === 4 ? 'See your results' : 'Next detail');
     next.addEventListener('click', () => { progress.current++; lastSaid = -1; save(); renderStats(); showRound(); main.scrollIntoView({ block: 'start', behavior: 'instant' }); });
-    panel.append(next, h('p', { class: 'photo-credit' }, 'Photo: ', h('a', { href: car.sourceUrl, target: '_blank', rel: 'noopener noreferrer' }, car.author), ' · ',
+    panel.append(next, keyHint(i === 4 ? 'to see your results' : 'for the next detail'), h('p', { class: 'photo-credit' }, 'Photo: ', h('a', { href: car.sourceUrl, target: '_blank', rel: 'noopener noreferrer' }, car.author), ' · ',
       h('a', { href: car.licenseUrl, target: '_blank', rel: 'noopener noreferrer' }, car.license), '. Cropped for play.'));
-    if (animate) { announce(`${won ? 'Correct.' : 'Round over.'} ${car.make} ${car.model}. ${round.score} points.`); next.focus({ preventScroll: true }); }
+    if (animate) announce(`${won ? 'Correct.' : 'Round over.'} ${car.make} ${car.model}. ${round.score} points.`);
+    if (animate || !narrowScreen()) next.focus({ preventScroll: true });
     return;
   }
 
@@ -224,9 +225,14 @@ function showRound(feedback = '', animate = '') {
 
   if (!started) {
     const ready = h('button', { type: 'button', class: 'primary start-round', disabled: true }, 'Loading photo…') as HTMLButtonElement;
-    const overlay = h('div', { class: 'ready-layer' }, icon('clock'), h('p', {}, `Detail ${i + 1} of 5`), h('strong', {}, '30 seconds. Trust your eye.'), ready);
+    const overlay = h('div', { class: 'ready-layer' }, icon('clock'), h('p', {}, `Detail ${i + 1} of 5`), h('strong', {}, '30 seconds. Trust your eye.'), ready, keyHint('to start'));
     frame.append(overlay);
-    const loaded = () => { ready.disabled = false; ready.textContent = i === 0 ? 'Start the first detail' : 'Start this detail'; imageIssue.hidden = true; };
+    const loaded = () => {
+      ready.disabled = false; ready.textContent = i === 0 ? 'Start the first detail' : 'Start this detail'; imageIssue.hidden = true;
+      // A disabled button can't take focus, so focus it once the photo is ready.
+      const free = !document.activeElement || document.activeElement === document.body || document.activeElement.classList.contains('next-button');
+      if (!narrowScreen() && ready.isConnected && free) ready.focus({ preventScroll: true });
+    };
     image.addEventListener('load', loaded);
     if (image.complete && image.naturalWidth) loaded();
     ready.addEventListener('click', event => {
@@ -234,10 +240,33 @@ function showRound(feedback = '', animate = '') {
       if (narrowScreen()) main.scrollIntoView({ block: 'start', behavior: 'instant' });
       focusAnswer(event.detail === 0);
     });
-    if (!narrowScreen()) ready.focus({ preventScroll: true });
   }
   updateClock();
 }
+
+/** "Space or Enter" hint for keyboard players; hidden on touch screens. */
+function keyHint(what: string): HTMLElement {
+  return h('p', { class: 'key-hint', 'aria-hidden': 'true' }, 'or press ', h('kbd', {}, 'Space'), ' ', what);
+}
+
+/* Space or Enter anywhere on the page starts the round or moves on, so a
+   keyboard player never needs the mouse between rounds. Keys aimed at a
+   field, link or button keep their normal meaning. */
+document.addEventListener('keydown', e => {
+  // Mid-round with nothing focused (after a reload, or a click on the photo): just start typing.
+  const field = document.querySelector<HTMLInputElement>('#make-input:not(:disabled)');
+  if (field && e.key.length === 1 && e.key !== ' ' && !e.altKey && !e.ctrlKey && !e.metaKey &&
+      !(e.target as HTMLElement).closest('input, textarea, select, [contenteditable]')) {
+    field.focus({ preventScroll: true });
+    return;
+  }
+  if ((e.key !== ' ' && e.key !== 'Enter') || e.repeat || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  if ((e.target as HTMLElement).closest('input, textarea, select, button, a, summary, [contenteditable]')) return;
+  const action = main.querySelector<HTMLButtonElement>('.start-round:not(:disabled), .next-button');
+  if (!action) return;
+  e.preventDefault();
+  action.click();
+});
 
 function updateClock() {
   if (progress.current >= 5) return;
