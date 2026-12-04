@@ -2,7 +2,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import bank from './cars.json';
-import { availablePoints, exactMake, expireRound, freshRound, guessMake, remainingMs, selectCars, shareText, startRound, suggestMakes, type Car, type Round } from './game.ts';
+import { availablePoints, dailyCars, exactMake, expireRound, freshRound, guessMake, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, VARIETY_START_DAY, type Car, type Round } from './game.ts';
+import { CATEGORIES, clueFor, cropRect } from './clues.ts';
 import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 
 const cars = bank as Car[];
@@ -92,10 +93,58 @@ describe('bank and daily sets', () => {
       const set = selectCars(cars, day);
       expect(set).toHaveLength(5);
       expect(new Set(set.map(c => c.make)).size).toBe(5);
+      expect(new Set(set.map(c => clueFor(c).category)).size).toBe(5);
+      expect(set.filter(c => clueFor(c).difficulty === 'easy')).toHaveLength(2);
+      expect(set.filter(c => clueFor(c).difficulty === 'medium')).toHaveLength(2);
+      expect(set.filter(c => clueFor(c).difficulty === 'hard')).toHaveLength(1);
       expect(set).toEqual(selectCars(cars, day));
     }
     expect(dayNumber(new Date(2026, 11, 4, 0, 0))).toBe(1);
     expect(dayNumber(new Date(2026, 11, 5, 0, 0))).toBe(2);
+  });
+  it('keeps the already-playable daily unchanged and cuts over on 5 December', () => {
+    expect(dailyCars(cars, 1).map(c => c.id)).toEqual(['car-008', 'car-081', 'car-021', 'car-075', 'car-099']);
+    expect(dailyCars(cars, 1)).toEqual(legacyCars(cars, 1));
+    expect(VARIETY_START_DAY).toBe(dayNumber(new Date(2026, 11, 5)));
+    expect(dailyCars(cars, 2)).toEqual(selectCars(cars, 2));
+    expect(selectCars([...cars].reverse(), 2)).toEqual(selectCars(cars, 2));
+  });
+  it('relaxes difficulty before repeating a category in a limited bank', () => {
+    const small = cars.filter(c => ['car-005', 'car-007', 'car-025', 'car-053', 'car-057'].includes(c.id));
+    const set = selectCars(small, 12);
+    expect(set).toHaveLength(5);
+    expect(new Set(set.map(c => c.make)).size).toBe(5);
+    expect(new Set(set.map(c => clueFor(c).category)).size).toBe(5);
+    const onlyLights = selectCars(cars.filter(c => clueFor(c).category === 'lighting'), 12);
+    expect(onlyLights).toHaveLength(5);
+    expect(new Set(onlyLights.map(c => c.make)).size).toBe(5);
+  });
+  it('keeps every car eligible across seeds and authors a complete clue profile', () => {
+    const seen = new Set<string>();
+    for (let seed = 1; seed <= 2000; seed++) selectCars(cars, seed).forEach(c => seen.add(c.id));
+    expect(seen.size).toBe(100);
+    for (const car of cars) expect(CATEGORIES).toContain(clueFor(car).category);
+  });
+  it('keeps wider crops square, in bounds and inclusive of the original detail', () => {
+    for (const car of cars) {
+      const [x, y, w, h] = cropRect(car, true), [cx, cy, cw, ch] = car.crop;
+      expect(x).toBeGreaterThanOrEqual(0); expect(y).toBeGreaterThanOrEqual(0);
+      expect(x + w).toBeLessThanOrEqual(1.00001); expect(y + h).toBeLessThanOrEqual(1.00001);
+      expect(Math.abs(w * car.width - h * car.height)).toBeLessThan(2);
+      expect(x).toBeLessThanOrEqual(cx + 0.001); expect(y).toBeLessThanOrEqual(cy + 0.001);
+      expect(x + w).toBeGreaterThanOrEqual(cx + cw - 0.001); expect(y + h).toBeGreaterThanOrEqual(cy + ch - 0.001);
+    }
+    expect(cropRect(cars[98], true)[2]).toBeGreaterThan(cars[98].crop[2] * 2);
+  });
+  it('resumes a v1 practice set with its saved cars, attempts and deadline', () => {
+    const memory = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
+    const oldIds = legacyCars(cars, 10_000_123).map(c => c.id);
+    const saved = loadProgress('practice-123', oldIds);
+    startRound(saved.rounds[0], 1_000); saved.rounds[0].guesses = ['Ford'];
+    saveProgress('practice-123', saved);
+    const resumed = loadProgress('practice-123', selectCars(cars, 10_000_123).map(c => c.id), cars.map(c => c.id));
+    expect(resumed).toEqual(saved);
   });
 });
 

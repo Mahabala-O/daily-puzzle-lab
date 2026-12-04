@@ -131,6 +131,8 @@
   .detail-rounds li:not(.finished):not(.current) .round-caption { display: none; }
   .detail-game { grid-template-columns: 1fr; gap: 16px; padding: 14px; }
   .detail-photo { max-width: 300px; max-height: 32vh; margin-inline: auto; width: min(100%, 32vh); }
+  /* Leave room for a real software keyboard after the player taps the field. */
+  .detail-game.is-typing:not(.is-revealed) .detail-photo { width: min(100%, clamp(100px, calc(var(--detail-visible-height, 100svh) * .28), 180px)); max-height: none; }
   .ready-layer { padding: 14px; gap: 8px; }
   .ready-layer strong { font-size: 21px; }
   .ready-layer > .detail-icon { width: 25px; height: 25px; }

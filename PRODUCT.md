@@ -15,6 +15,11 @@ Small daily browser games, collected in a shared hub. In Detail adds five croppe
 - Existing games, routes, and progress must continue working.
 - Vite and TypeScript; GitHub repository Mahabala-O/daily-puzzle-lab, deployed on Vercel.
 - Existing daily games use local calendar dates and browser-local progress.
+- New sets balance five clue categories and editorial difficulty; preserve the
+  already-playable 4 December daily and previously saved car selections.
+- Weak generic details get authored second looks using the existing licensed
+  photographs. Keep the crop and timer visible on phone round starts while
+  preserving keyboard-first desktop entry.
 
 ## Evidence on Hand
 Existing game code and shared styles. Car photography and source attribution are recorded in src/detail/cars.json.

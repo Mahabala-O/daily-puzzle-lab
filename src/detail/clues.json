@@ -1,0 +1,450 @@
+{
+  "car-001": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-002": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-003": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-004": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-005": {
+    "category": "gear controls",
+    "difficulty": "hard",
+    "hintCrop": [
+      0.48125,
+      0.335,
+      0.3975,
+      0.53
+    ]
+  },
+  "car-006": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-007": {
+    "category": "upholstery",
+    "difficulty": "hard",
+    "hintCrop": [
+      0.395125,
+      0.45,
+      0.39975,
+      0.533
+    ]
+  },
+  "car-008": {
+    "category": "dashboard",
+    "difficulty": "medium"
+  },
+  "car-009": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-010": {
+    "category": "dashboard",
+    "difficulty": "hard",
+    "hintCrop": [
+      0.400111,
+      0.1,
+      0.569777,
+      0.855
+    ]
+  },
+  "car-011": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-012": {
+    "category": "gear controls",
+    "difficulty": "hard"
+  },
+  "car-013": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-014": {
+    "category": "bodywork",
+    "difficulty": "medium"
+  },
+  "car-015": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-016": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-017": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-018": {
+    "category": "upholstery",
+    "difficulty": "hard",
+    "hintCrop": [
+      0.360167,
+      0.595,
+      0.266666,
+      0.4
+    ]
+  },
+  "car-019": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-020": {
+    "category": "gear controls",
+    "difficulty": "medium"
+  },
+  "car-021": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-022": {
+    "category": "gear controls",
+    "difficulty": "hard"
+  },
+  "car-023": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-024": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-025": {
+    "category": "lighting",
+    "difficulty": "hard"
+  },
+  "car-026": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-027": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-028": {
+    "category": "gear controls",
+    "difficulty": "hard"
+  },
+  "car-029": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-030": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-031": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-032": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-033": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-034": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-035": {
+    "category": "dashboard",
+    "difficulty": "hard"
+  },
+  "car-036": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-037": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-038": {
+    "category": "gear controls",
+    "difficulty": "hard"
+  },
+  "car-039": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-040": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-041": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-042": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-043": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-044": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-045": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-046": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-047": {
+    "category": "gear controls",
+    "difficulty": "medium"
+  },
+  "car-048": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-049": {
+    "category": "dashboard",
+    "difficulty": "hard",
+    "hintCrop": [
+      0.275,
+      0.15,
+      0.45,
+      0.8
+    ]
+  },
+  "car-050": {
+    "category": "dashboard",
+    "difficulty": "hard",
+    "hintCrop": [
+      0.3775,
+      0.59,
+      0.225,
+      0.4
+    ]
+  },
+  "car-051": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-052": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-053": {
+    "category": "bodywork",
+    "difficulty": "hard"
+  },
+  "car-054": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-055": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-056": {
+    "category": "bodywork",
+    "difficulty": "medium"
+  },
+  "car-057": {
+    "category": "dashboard",
+    "difficulty": "hard"
+  },
+  "car-058": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-059": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-060": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-061": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-062": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-063": {
+    "category": "bodywork",
+    "difficulty": "easy"
+  },
+  "car-064": {
+    "category": "bodywork",
+    "difficulty": "easy"
+  },
+  "car-065": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-066": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-067": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-068": {
+    "category": "gear controls",
+    "difficulty": "medium"
+  },
+  "car-069": {
+    "category": "dashboard",
+    "difficulty": "easy"
+  },
+  "car-070": {
+    "category": "gear controls",
+    "difficulty": "hard"
+  },
+  "car-071": {
+    "category": "upholstery",
+    "difficulty": "easy"
+  },
+  "car-072": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-073": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-074": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-075": {
+    "category": "dashboard",
+    "difficulty": "medium"
+  },
+  "car-076": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-077": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-078": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-079": {
+    "category": "gear controls",
+    "difficulty": "medium"
+  },
+  "car-080": {
+    "category": "gear controls",
+    "difficulty": "medium"
+  },
+  "car-081": {
+    "category": "upholstery",
+    "difficulty": "hard",
+    "hintCrop": [
+      0.369875,
+      0.29,
+      0.50025,
+      0.667
+    ]
+  },
+  "car-082": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-083": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-084": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-085": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-086": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-087": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-088": {
+    "category": "gear controls",
+    "difficulty": "hard"
+  },
+  "car-089": {
+    "category": "gear controls",
+    "difficulty": "hard"
+  },
+  "car-090": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-091": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-092": {
+    "category": "dashboard",
+    "difficulty": "easy"
+  },
+  "car-093": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-094": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-095": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-096": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-097": {
+    "category": "lighting",
+    "difficulty": "easy"
+  },
+  "car-098": {
+    "category": "lighting",
+    "difficulty": "medium"
+  },
+  "car-099": {
+    "category": "dashboard",
+    "difficulty": "hard",
+    "hintCrop": [
+      0.320127,
+      0.23,
+      0.479746,
+      0.725
+    ]
+  },
+  "car-100": {
+    "category": "lighting",
+    "difficulty": "medium"
+  }
+}

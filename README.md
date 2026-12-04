@@ -83,6 +83,20 @@ score distribution are saved in this browser. Practice sets (`?practice=123`)
 have the same rules but don't affect statistics. Result sharing contains no
 answers. Everyone gets the same daily set by local calendar date.
 
+New practice sets, and daily sets from Nº 2 (5 December 2026), contain one
+lighting detail, one body detail, one gear control, one dashboard detail and
+one upholstery detail. Editorial difficulty ratings balance two easy, two
+medium and one hard clue. Selection is deterministic; today's original Nº 1
+and already-saved daily/practice sets retain their car IDs, attempts and timers.
+`src/detail/clues.json` records the ratings and individually framed wider hints.
+The photo generator keeps those authored profiles separate from the source bank.
+
+On narrow screens, tapping Start keeps the crop and timer in view without
+opening the keyboard. Keyboard-activated starts still focus the answer field.
+After a player taps the field, the clue becomes smaller to leave room for the
+keyboard and stays that size until the round ends, so blur cannot move Guess
+between pointer-down and click. The layout responds to the visual viewport.
+
 The bank contains 100 different car models across 38 makes, including 27
 interior details. WebP photographs are served locally; no image API or external
 image request is needed during play. Credits and licenses appear on each

@@ -1,3 +1,5 @@
+import { CATEGORIES, clueFor, type Category, type Difficulty } from './clues.ts';
+
 export interface Car {
   id: string;
   make: string;
@@ -85,14 +87,63 @@ function random(seed: number): () => number {
   let n = seed >>> 0;
   return () => { n += 0x6D2B79F5; let t = Math.imul(n ^ n >>> 15, 1 | n); t ^= t + Math.imul(t ^ t >>> 7, 61 | t); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 }
-/** Fixed bank order plus a seeded shuffle makes each day's set reproducible. */
-export function selectCars(bank: Car[], seed: number): Car[] {
+function shuffled(bank: Car[], seed: number): Car[] {
   const rand = random(seed);
   const pool = [...bank];
   for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
+  return pool;
+}
+
+/** Frozen v1 selection: never alter the already-playable 4 December daily. */
+export function legacyCars(bank: Car[], seed: number): Car[] {
+  const pool = shuffled(bank, seed);
   const picked: Car[] = [];
   const used = new Set<string>();
   for (const car of pool) if (!used.has(car.make)) { picked.push(car); used.add(car.make); if (picked.length === 5) break; }
+  return picked;
+}
+
+export const VARIETY_START_DAY = 2; // 5 December 2026, by the player's local date.
+export const dailyCars = (bank: Car[], day: number): Car[] => day < VARIETY_START_DAY ? legacyCars(bank, day) : selectCars(bank, day);
+
+/** v2: one of each clue family and 2 easy / 2 medium / 1 hard when feasible. */
+export function selectCars(bank: Car[], seed: number): Car[] {
+  const pool = shuffled([...bank].sort((a, b) => a.id.localeCompare(b.id)), seed);
+  // Start with the scarcest family. Candidate order is seeded, never a fixed favourite.
+  const groups = CATEGORIES.map(category => pool.filter(c => clueFor(c).category === category)).sort((a, b) => a.length - b.length);
+  const quota: Record<Difficulty, number> = { easy: 2, medium: 2, hard: 1 };
+  const picked: Car[] = [], makes = new Set<string>();
+  function solve(index: number, balanced = true): boolean {
+    if (index === groups.length) return picked.length === 5;
+    for (const car of groups[index]) {
+      const difficulty = clueFor(car).difficulty;
+      if (makes.has(car.make) || (balanced && quota[difficulty] === 0)) continue;
+      picked.push(car); makes.add(car.make); if (balanced) quota[difficulty]--;
+      if (solve(index + 1, balanced)) return true;
+      picked.pop(); makes.delete(car.make); if (balanced) quota[difficulty]++;
+    }
+    return false;
+  }
+  if (solve(0) || solve(0, false)) return shuffled(picked, seed ^ 0x5F3759DF);
+
+  // Smaller future banks can lack a family/tier. Prefer new families and less-used
+  // difficulties, relaxing only those constraints; makes remain unique.
+  const categories = new Map<Category, number>();
+  const difficulties = new Map<Difficulty, number>();
+  while (picked.length < 5) {
+    const available = pool.filter(c => !makes.has(c.make));
+    available.sort((a, b) => {
+      const x = clueFor(a), y = clueFor(b);
+      return (categories.get(x.category) ?? 0) - (categories.get(y.category) ?? 0) ||
+        (difficulties.get(x.difficulty) ?? 0) - (difficulties.get(y.difficulty) ?? 0);
+    });
+    const car = available[0];
+    if (!car) break;
+    picked.push(car); makes.add(car.make);
+    const clue = clueFor(car);
+    categories.set(clue.category, (categories.get(clue.category) ?? 0) + 1);
+    difficulties.set(clue.difficulty, (difficulties.get(clue.difficulty) ?? 0) + 1);
+  }
   return picked;
 }
 

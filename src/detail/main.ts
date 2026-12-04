@@ -3,7 +3,8 @@ import './style.css';
 import { h } from '../dom.ts';
 import { s } from '../close/ui.ts';
 import bank from './cars.json';
-import { availablePoints, exactMake, expireRound, guessMake, remainingMs, selectCars, shareText, startRound, suggestMakes, type Car } from './game.ts';
+import { availablePoints, dailyCars, exactMake, expireRound, guessMake, remainingMs, selectCars, shareText, startRound, suggestMakes, type Car } from './game.ts';
+import { cropRect } from './clues.ts';
 import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 
@@ -14,15 +15,34 @@ const query = new URLSearchParams(location.search);
 const seedText = query.get('practice');
 const practice = seedText !== null;
 const seed = practice ? Math.abs(Number(seedText) || 1) % 2_147_483_647 : today;
-const set = selectCars(cars, seed + (practice ? 10_000_000 : 0));
 const key = practice ? `practice-${seed}` : `day-${today}`;
-const progress = loadProgress(key, set.map(c => c.id));
+const proposed = practice ? selectCars(cars, seed + 10_000_000) : dailyCars(cars, today);
+// Saved games own their chosen cars, including v1 practice links and active timers.
+const progress = loadProgress(key, proposed.map(c => c.id), cars.map(c => c.id));
+const set = progress.ids.map(id => cars.find(c => c.id === id)!);
 const root = document.querySelector<HTMLDivElement>('#app')!;
 root.classList.add('detail-app');
 const announcer = h('div', { class: 'sr-only', 'aria-live': 'polite', 'aria-atomic': 'true' });
 const strip = h('ol', { class: 'detail-rounds', 'aria-label': 'Five rounds' });
 const total = h('span', {}, '0');
 const main = h('main', { class: 'detail-game' });
+const narrowScreen = () => matchMedia('(max-width: 600px)').matches;
+let typingHeight: number | null = null;
+function focusAnswer(keyboard = false) {
+  if (keyboard || !narrowScreen()) (document.querySelector('#make-input') as HTMLInputElement | null)?.focus({ preventScroll: true });
+}
+function keepClueVisible() {
+  const height = Math.round(window.visualViewport?.height ?? window.innerHeight);
+  // Keyboard dismissal must not move a button between pointer-down and click.
+  typingHeight = narrowScreen() && main.classList.contains('is-typing') ? Math.min(typingHeight ?? height, height) : null;
+  main.style.setProperty('--detail-visible-height', `${typingHeight ?? height}px`);
+  if (narrowScreen() && document.activeElement?.id === 'make-input') {
+    requestAnimationFrame(() => main.scrollIntoView({ block: 'start', behavior: 'instant' }));
+  }
+}
+window.visualViewport?.addEventListener('resize', keepClueVisible);
+window.addEventListener('resize', keepClueVisible);
+keepClueVisible();
 const statsHost = h('div', { class: 'stats-host' });
 const storageNote = h('p', { class: 'storage-note', hidden: true }, 'Browser storage is unavailable. You can play, but progress and stats won’t be saved.');
 const announce = (message: string) => { announcer.textContent = message; };
@@ -68,14 +88,7 @@ function renderStrip() {
 }
 
 function cropStyle(car: Car, wider: boolean): string {
-  let [x, y, w, ht] = car.crop;
-  if (wider) {
-    const scale = Math.min(1.8, 1 / w, 1 / ht);
-    const nw = w * scale, nh = ht * scale;
-    x = Math.max(0, Math.min(1 - nw, x + w / 2 - nw / 2));
-    y = Math.max(0, Math.min(1 - nh, y + ht / 2 - nh / 2));
-    w = nw; ht = nh;
-  }
+  const [x, y, w, ht] = cropRect(car, wider);
   return `width:${100 / w}%;height:${100 / ht}%;left:${-100 * x / w}%;top:${-100 * y / ht}%`;
 }
 
@@ -86,7 +99,10 @@ function showRound(feedback = '', animate = '') {
   clockFace = null; clockBar = null;
   const started = round.deadline !== null;
   const revealed = round.outcome !== null;
-  main.className = `detail-game ${revealed ? 'is-revealed' : ''} ${animate}`;
+  const typing = main.dataset.round === String(i) && main.classList.contains('is-typing');
+  if (!typing) typingHeight = null;
+  main.dataset.round = String(i);
+  main.className = `detail-game ${revealed ? 'is-revealed' : ''} ${typing ? 'is-typing' : ''} ${animate}`;
   const image = h('img', { src: car.image, alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. Guess the make.`, class: 'detail-image', style: revealed && !animate ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
   if (revealed && animate) requestAnimationFrame(() => requestAnimationFrame(() => image.removeAttribute('style')));
   const frame = h('div', { class: `detail-photo ${!started && !revealed ? 'is-covered' : ''}` }, image);
@@ -156,7 +172,11 @@ function showRound(feedback = '', animate = '') {
     input.setAttribute('aria-expanded', String(!options.hidden)); input.removeAttribute('aria-activedescendant');
   }
   input.addEventListener('input', () => { note.textContent = ''; drawOptions(); });
-  input.addEventListener('focus', () => { if (input.value) drawOptions(); });
+  input.addEventListener('focus', () => {
+    if (input.value) drawOptions();
+    if (narrowScreen()) main.classList.add('is-typing');
+    keepClueVisible();
+  });
   input.addEventListener('blur', closeOptions);
   input.addEventListener('keydown', e => {
     if (e.key === 'Escape') { closeOptions(); return; }
@@ -169,6 +189,7 @@ function showRound(feedback = '', animate = '') {
   });
   form.addEventListener('submit', e => {
     e.preventDefault();
+    const keepTyping = document.activeElement === input;
     if (expireRound(round)) { save(); showRound('', 'ran-out'); return; }
     const make = exactMake(input.value, makes);
     if (!make) {
@@ -184,18 +205,18 @@ function showRound(feedback = '', animate = '') {
     if (result === 'correct') return showRound('', 'celebrate');
     announce(`${make} isn’t the make. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`);
     showRound(`${make} isn’t the make. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`, 'wrong-guess');
-    (document.querySelector('#make-input') as HTMLInputElement | null)?.focus({ preventScroll: true });
+    focusAnswer(keepTyping);
   });
   form.append(label, h('div', { class: 'make-combobox' }, input, options),
     h('p', { id: 'make-help', class: 'input-help' }, 'Just the make. Pick a suggestion—typos are on us.'), note, submit);
   panel.append(form, h('div', { class: 'guess-history', 'aria-label': 'Makes already guessed' }, ...round.guesses.map(g => h('span', {}, icon('cross'), g))),
     h('p', { class: 'points-note' }, `${availablePoints(round)} points available · ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left`));
   const wider = h('button', { class: 'secondary wider-button', type: 'button', disabled: !started || round.wider }, round.wider ? 'Wider crop used' : 'Show a little more (−20 pts)');
-  wider.addEventListener('click', () => {
+  wider.addEventListener('click', event => {
     if (expireRound(round)) { save(); showRound('', 'ran-out'); return; }
     if (round.wider || round.outcome || round.deadline === null) return;
     round.wider = true; save(); showRound('A little more to go on. The timer is still running.');
-    (document.querySelector('#make-input') as HTMLInputElement | null)?.focus({ preventScroll: true });
+    focusAnswer(event.detail === 0);
   });
   const skip = h('button', { class: 'skip-button', type: 'button', disabled: !started }, 'Skip this detail');
   skip.addEventListener('click', () => { if (!expireRound(round)) round.outcome = 'skipped'; save(); showRound('', 'ran-out'); });
@@ -208,8 +229,12 @@ function showRound(feedback = '', animate = '') {
     const loaded = () => { ready.disabled = false; ready.textContent = i === 0 ? 'Start the first detail' : 'Start this detail'; imageIssue.hidden = true; };
     image.addEventListener('load', loaded);
     if (image.complete && image.naturalWidth) loaded();
-    ready.addEventListener('click', () => { startRound(round); save(); showRound(); announce('Thirty seconds. Name the make.'); (document.querySelector('#make-input') as HTMLInputElement)?.focus({ preventScroll: true }); });
-    ready.focus({ preventScroll: true });
+    ready.addEventListener('click', event => {
+      startRound(round); save(); showRound(); announce('Thirty seconds. Name the make.');
+      if (narrowScreen()) main.scrollIntoView({ block: 'start', behavior: 'instant' });
+      focusAnswer(event.detail === 0);
+    });
+    if (!narrowScreen()) ready.focus({ preventScroll: true });
   }
   updateClock();
 }

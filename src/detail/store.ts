@@ -15,9 +15,11 @@ function validRound(v: unknown): v is Round {
     [null, 'correct', 'missed', 'skipped', 'timeout'].includes(r.outcome) &&
     Number.isInteger(r.score) && r.score >= 0 && r.score <= 100 && (r.outcome === 'correct' || r.score === 0);
 }
-export function loadProgress(key: string, ids: string[]): Progress {
+export function loadProgress(key: string, ids: string[], bankIds?: string[]): Progress {
   const value = read(key) as Progress | null;
-  if (value && JSON.stringify(value.ids) === JSON.stringify(ids) && Array.isArray(value.rounds) && value.rounds.length === 5 &&
+  const savedIdsValid = value && Array.isArray(value.ids) && value.ids.length === 5 && new Set(value.ids).size === 5 &&
+    value.ids.every(id => typeof id === 'string' && (bankIds ? bankIds.includes(id) : ids.includes(id)));
+  if (value && savedIdsValid && (bankIds || JSON.stringify(value.ids) === JSON.stringify(ids)) && Array.isArray(value.rounds) && value.rounds.length === 5 &&
       value.rounds.every(validRound) && Number.isInteger(value.current) && value.current >= 0 && value.current <= 5 &&
       value.rounds.slice(0, value.current).every(r => r.outcome !== null)) return value;
   return { ids, rounds: Array.from({ length: 5 }, freshRound), current: 0 };
