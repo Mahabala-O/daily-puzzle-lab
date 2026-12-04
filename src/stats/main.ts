@@ -72,7 +72,7 @@ function chartFor(days: { date: Date }[], value: (d: never) => number, max: numb
 function section(id: string, kicker: string, title: string, href: string | null, ...body: Child[]): HTMLElement {
   return h('section', { class: 'card stats-card', id },
     h('header', { class: 'sec-head' },
-      h('div', {}, h('div', { class: 'kicker' }, kicker), h('h2', {}, title)),
+      h('div', {}, kicker ? h('div', { class: 'kicker' }, kicker) : null, h('h2', {}, title)),
       href ? h('a', { class: 'play-link', href }, 'Play today →') : null),
     ...body);
 }
@@ -113,12 +113,12 @@ function overview(): HTMLElement {
 function detailSection(): HTMLElement {
   const all = history.detail;
   const days = inRange(all);
-  if (!all.length) return section('detail', 'Cars', 'In Detail', '../in-detail/', empty('No finished sets yet.', '../in-detail/'));
-  if (!days.length) return section('detail', 'Cars', 'In Detail', '../in-detail/', h('p', { class: 'empty' }, 'Nothing in this range. Try “All time”.'));
+  if (!all.length) return section('detail', '', 'In Detail', '../in-detail/', empty('No finished sets yet.', '../in-detail/'));
+  if (!days.length) return section('detail', '', 'In Detail', '../in-detail/', h('p', { class: 'empty' }, 'Nothing in this range. Try “All time”.'));
   const sum = summarize(days, (d: DetailDay) => d.total, dayNumber());
   sum.streaks = streaks(all.map(d => d.n), dayNumber());
   const found = days.reduce((n, d) => n + d.correct, 0);
-  return section('detail', 'Cars', 'In Detail', '../in-detail/', tiles(sum, DETAIL_MAX),
+  return section('detail', '', 'In Detail', '../in-detail/', tiles(sum, DETAIL_MAX),
     h('div', { class: 'block' }, h('h3', {}, 'Daily totals'), chartFor(days, (d: DetailDay) => d.total, DETAIL_MAX, [0, 250, 500], '/ 500')),
     h('div', { class: 'block' }, h('h3', {}, 'An eye for detail'), h('dl', { class: 'facts' },
       h('dt', {}, 'Makes found'), h('dd', {}, String(found), h('small', {}, ` of ${days.length * 5} · ${pct(found / (days.length * 5))}`)),
