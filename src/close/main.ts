@@ -1,11 +1,8 @@
-import '@fontsource/inter-tight/500.css';
-import '@fontsource/inter-tight/700.css';
-import '@fontsource/dm-mono/400.css';
-import '@fontsource/dm-mono/500.css';
+import '../lab.ts';
 import './style.css';
 
 import { h } from '../dom.ts';
-import { formatCountdown, msUntilTomorrow } from '../daily.ts';
+import { formatCountdown, msUntilTomorrow } from '../time.ts';
 import { dayPuzzles, ROUNDS, shareText, type Day } from './puzzles.ts';
 import { dateOf, dayNumber, loadProgress, recordFinish, saveProgress, loadRecord, type Progress } from './store.ts';
 import { s, tween } from './ui.ts';
@@ -49,6 +46,7 @@ function renderStrip(current: number) {
 }
 
 root.append(
+  h('a', { class: 'crumb', href: '../' }, '← All puzzles'),
   h('header', { class: 'top' },
     h('div', { class: 'brand' },
       h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'Close Enough'),
@@ -61,7 +59,7 @@ const main = h('main', { class: 'card' });
 root.append(main, announcer,
   h('footer', { class: 'foot' },
     h('span', {}, 'Five rounds by eye, every day.'),
-    h('a', { href: '../' }, 'Also: How Early? →')));
+    h('a', { href: '../' }, '← All puzzles')));
 
 /* ---------- a round ---------- */
 

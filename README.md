@@ -8,7 +8,15 @@ Built with [Vite](https://vite.dev) and TypeScript.
 
 Deployed on [Vercel](https://vercel.com) from `main`.
 
+## The hub
+
+`/` is the Puzzle Lab page: one card per game, showing whether you've played
+today and your streak. Every game shares the same "lab instrument" look
+(`src/lab.css`) and links back to the hub.
+
 ## Puzzle 1: How Early?
+
+At `/how-early/`. Old links to the site root with `?r=` or `?all` are sent there.
 
 Five clues describe a hidden category, from cryptic to plain. Name anything
 that belongs to it. You get three picks, and each scores the current clue
@@ -28,8 +36,7 @@ opens the next clue, and you can bank your points at any time.
   simply leaves the numbers out.
 - **Daily habit.** One round per day by local date, a streak counter, and a
   spoiler-free share text. Progress is saved in the browser.
-- The look is op-art, kept to a small lens of stripes around the points dot
-  that straightens as clues open.
+- A meter in the side panel shows what the next pick is worth.
 
 URLs for authoring and testing:
 
@@ -44,8 +51,8 @@ how close you get:
 1. **Angle eye**: how many degrees is the marked angle? (4 points off per degree)
 2. **Unroll the string**: stretch a bar to the length of a curved string. (3 points off per percent)
 3. **Same drink, new glass**: where will the drink come up to in a different glass? (4 points off per percent of the glass)
-4. **Bank or brave it**: draw gems from a bag; the second crack empties your haul. (Your haul out of the best possible)
-5. **Six-stop delivery**: the shortest round trip through six stops. (2.5 points off per percent longer than the best)
+4. **Push your luck**: pull stones from a bag; gems add to your haul, and the second crack loses it. The rules and the odds of the next pull are on screen. (Your haul out of the best possible)
+5. **Courier run**: pick up five parcels and drop each at its house, with a van that holds two at a time. The best route is found exactly by dynamic programming, and days where the obvious nearest-stop route is close to the best are skipped. (3 points off per percent longer than the best)
 
 Every puzzle is generated from the date, so everyone gets the same set. Nº 1 is
 4 December 2026. `?day=3` replays an earlier day as practice; it doesn't count
@@ -93,18 +100,19 @@ npm run preview
 
 ## Layout
 
-- `index.html` — page shell
-- `src/main.ts` — entry point: picks the game or the `?all` page
-- `src/play.ts` — game screen, result panel and answer list
-- `src/review.ts` — the `?all` page
-- `src/rounds.ts` — the round bank: clues, answers, tiers, rules
-- `src/match.ts` — normalising guesses, plurals, near misses, spelling suggestions
-- `src/game.ts` — game state, scoring and share text
-- `src/daily.ts` — daily round selection, saved progress and streaks
-- `src/stats.ts` — client for the answer counts
-- `src/lens.ts` — the op-art lens
+- `index.html`, `src/hub/` — the Puzzle Lab hub
+- `src/lab.ts`, `src/lab.css` — fonts and the shared look: tokens, header, card, panel, buttons
+- `src/dom.ts`, `src/time.ts` — element builder and countdown helpers
+- `vite.config.ts` — one build entry per page; serves the counts API during `npm run dev`
+- `how-early/index.html` — How Early? page shell
+- `src/how-early/play.ts` — game screen, result panel and answer list
+- `src/how-early/review.ts` — the `?all` page
+- `src/how-early/rounds.ts` — the round bank: clues, answers, tiers, rules
+- `src/how-early/match.ts` — normalising guesses, plurals, near misses, spelling suggestions
+- `src/how-early/game.ts` — game state, scoring and share text
+- `src/how-early/daily.ts` — daily round selection, saved progress and streaks
+- `src/how-early/stats.ts` — client for the answer counts
 - `api/picks.ts` — Vercel function that stores anonymous answer counts
-- `vite.config.ts` — one build entry per game; serves the counts API during `npm run dev`
 - `close-enough/index.html` — Close Enough page shell and icons
 - `src/close/puzzles.ts` — Close Enough: generating and scoring all five rounds
 - `src/close/store.ts` — day numbering, saved progress and streaks

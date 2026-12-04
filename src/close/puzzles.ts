@@ -185,7 +185,7 @@ export const scoreGlass = (p: GlassPuzzle, guess: number) =>
   points(100 - 400 * (Math.abs(guess - p.answer) / p.to.height));
 
 /* ------------------------------------------------------------------ */
-/* 4 · Bank or brave it                                                */
+/* 4 · Push your luck                                                  */
 /* ------------------------------------------------------------------ */
 
 /** A gem's value, or 0 for a crack. */
@@ -249,66 +249,146 @@ export function scoreBag(p: BagPuzzle, draws: number): number {
 }
 
 /* ------------------------------------------------------------------ */
-/* 5 · Six-stop delivery                                               */
+/* 5 · Courier run                                                     */
 /* ------------------------------------------------------------------ */
 
+/**
+ * Pick up five parcels and drop each at its home, starting and ending at the
+ * depot. A parcel must be picked up before it is dropped off, and the van
+ * holds at most two at a time. Stops 0–4 are pickups; stop i + 5 is the
+ * drop-off for pickup i.
+ */
 export interface RoutePuzzle {
   depot: Pt;
   stops: Pt[];
 }
 
-export const STOP_COUNT = 6;
+export const PARCELS = 5;
+export const STOP_COUNT = PARCELS * 2;
+export const VAN_CAPACITY = 2;
 export const ROUTE_W = 640, ROUTE_H = 420;
 
-export function generateRoute(rng: Rng): RoutePuzzle {
-  const placed: Pt[] = [];
-  while (placed.length < STOP_COUNT + 1) {
-    const p: Pt = [Math.round(between(rng, 50, ROUTE_W - 50)), Math.round(between(rng, 45, ROUTE_H - 45))];
-    if (placed.every((q) => dist(p, q) >= 80)) placed.push(p);
-  }
-  return { depot: placed[0], stops: placed.slice(1) };
+export const isPickup = (i: number) => i < PARCELS;
+export const partnerOf = (i: number) => (isPickup(i) ? i + PARCELS : i - PARCELS);
+
+/** Parcels in the van after visiting the stops in `order`. */
+export function inVan(order: number[]): number[] {
+  return order.filter((i) => isPickup(i) && !order.includes(i + PARCELS));
 }
 
-/** Length of the round trip depot → stops in `order` → depot. */
+export type MoveCheck = { ok: true } | { ok: false; reason: 'visited' | 'not-picked-up' | 'van-full' };
+
+/** Whether stop `next` may come after the stops in `order`. */
+export function canVisit(order: number[], next: number): MoveCheck {
+  if (order.includes(next)) return { ok: false, reason: 'visited' };
+  if (!isPickup(next) && !order.includes(partnerOf(next))) return { ok: false, reason: 'not-picked-up' };
+  if (isPickup(next) && inVan(order).length >= VAN_CAPACITY) return { ok: false, reason: 'van-full' };
+  return { ok: true };
+}
+
+export function isFullRoute(order: unknown): order is number[] {
+  if (!Array.isArray(order) || order.length !== STOP_COUNT) return false;
+  const seen: number[] = [];
+  for (const i of order) {
+    if (!Number.isInteger(i) || i < 0 || i >= STOP_COUNT || !canVisit(seen, i).ok) return false;
+    seen.push(i);
+  }
+  return true;
+}
+
+/** Length of depot → stops in `order` → back to the depot once all are done. */
 export function routeLength(p: RoutePuzzle, order: number[]): number {
   let at = p.depot, total = 0;
   for (const i of order) {
     total += dist(at, p.stops[i]);
     at = p.stops[i];
   }
-  return total + (order.length ? dist(at, p.depot) : 0);
+  return total + (order.length === STOP_COUNT ? dist(at, p.depot) : 0);
 }
 
-function permutations(n: number): number[][] {
-  if (n === 0) return [[]];
-  const out: number[][] = [];
-  for (const rest of permutations(n - 1)) {
-    for (let i = 0; i <= rest.length; i++) out.push([...rest.slice(0, i), n - 1, ...rest.slice(i)]);
-  }
-  return out;
-}
-
-/** The shortest round trip, by trying all 720 orders. */
+/**
+ * The shortest valid route, exactly: dynamic programming over (stops done,
+ * last stop). The parcels in the van follow from the stops done, so the
+ * capacity and pickup-first rules can be checked on each step.
+ */
 export function bestRoute(p: RoutePuzzle): { order: number[]; length: number } {
-  let best = { order: [] as number[], length: Infinity };
-  for (const order of permutations(p.stops.length)) {
-    const length = routeLength(p, order);
-    if (length < best.length - 1e-9) best = { order, length };
+  const n = STOP_COUNT, full = (1 << n) - 1;
+  const cost = new Float64Array((1 << n) * n).fill(Infinity);
+  const prev = new Int16Array((1 << n) * n).fill(-1);
+  const carried = (mask: number) => {
+    let c = 0;
+    for (let i = 0; i < PARCELS; i++) if (mask & (1 << i) && !(mask & (1 << (i + PARCELS)))) c++;
+    return c;
+  };
+  for (let i = 0; i < PARCELS; i++) cost[(1 << i) * n + i] = dist(p.depot, p.stops[i]);
+  for (let mask = 1; mask <= full; mask++) {
+    const load = carried(mask);
+    for (let last = 0; last < n; last++) {
+      const here = cost[mask * n + last];
+      if (here === Infinity) continue;
+      for (let next = 0; next < n; next++) {
+        if (mask & (1 << next)) continue;
+        if (isPickup(next) ? load >= VAN_CAPACITY : !(mask & (1 << partnerOf(next)))) continue;
+        const m = mask | (1 << next), c = here + dist(p.stops[last], p.stops[next]);
+        if (c < cost[m * n + next]) {
+          cost[m * n + next] = c;
+          prev[m * n + next] = last;
+        }
+      }
+    }
   }
-  return best;
+  let best = Infinity, end = -1;
+  for (let last = 0; last < n; last++) {
+    const c = cost[full * n + last] + dist(p.stops[last], p.depot);
+    if (c < best) [best, end] = [c, last];
+  }
+  const order: number[] = [];
+  for (let mask = full, at = end; at >= 0; ) {
+    order.unshift(at);
+    const before = prev[mask * n + at];
+    mask &= ~(1 << at);
+    at = before;
+  }
+  return { order, length: best };
 }
 
-export const isFullRoute = (order: unknown): order is number[] =>
-  Array.isArray(order) &&
-  order.length === STOP_COUNT &&
-  new Set(order).size === STOP_COUNT &&
-  order.every((i) => Number.isInteger(i) && i >= 0 && i < STOP_COUNT);
+/** The obvious strategy: always go to the nearest stop you're allowed to. */
+export function greedyRoute(p: RoutePuzzle): number[] {
+  const order: number[] = [];
+  let at = p.depot;
+  while (order.length < STOP_COUNT) {
+    let pickIt = -1, d = Infinity;
+    for (let i = 0; i < STOP_COUNT; i++) {
+      if (canVisit(order, i).ok && dist(at, p.stops[i]) < d) [pickIt, d] = [i, dist(at, p.stops[i])];
+    }
+    order.push(pickIt);
+    at = p.stops[pickIt];
+  }
+  return order;
+}
 
-/** 2.5 points off per percent longer than the best route. */
+export function generateRoute(rng: Rng): RoutePuzzle {
+  let fallback: RoutePuzzle | null = null;
+  for (let attempt = 0; attempt < 60; attempt++) {
+    const placed: Pt[] = [];
+    for (let tries = 0; placed.length < STOP_COUNT + 1 && tries < 5000; tries++) {
+      const q: Pt = [Math.round(between(rng, 40, ROUTE_W - 40)), Math.round(between(rng, 40, ROUTE_H - 40))];
+      if (placed.every((o) => dist(q, o) >= 62)) placed.push(q);
+    }
+    if (placed.length < STOP_COUNT + 1) continue;
+    const p = { depot: placed[0], stops: placed.slice(1) };
+    fallback ??= p;
+    // Keep days where the obvious nearest-stop route is clearly beatable.
+    if (routeLength(p, greedyRoute(p)) / bestRoute(p).length >= 1.08) return p;
+  }
+  return fallback!;
+}
+
+/** 3 points off per percent longer than the best route. */
 export function scoreRoute(p: RoutePuzzle, order: number[]): number {
   if (!isFullRoute(order)) return 0;
   const ratio = routeLength(p, order) / bestRoute(p).length;
-  return points(100 - 250 * (ratio - 1));
+  return points(100 - 300 * (ratio - 1));
 }
 
 /* ------------------------------------------------------------------ */
@@ -340,8 +420,8 @@ export const ROUNDS = [
   { id: 'angle', name: 'Angle eye', short: 'Angle' },
   { id: 'string', name: 'Unroll the string', short: 'String' },
   { id: 'glass', name: 'Same drink, new glass', short: 'Glass' },
-  { id: 'bag', name: 'Bank or brave it', short: 'Bag' },
-  { id: 'route', name: 'Six-stop delivery', short: 'Route' },
+  { id: 'bag', name: 'Push your luck', short: 'Bag' },
+  { id: 'route', name: 'Courier run', short: 'Route' },
 ] as const;
 
 export type RoundId = (typeof ROUNDS)[number]['id'];

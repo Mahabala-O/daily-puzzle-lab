@@ -1,4 +1,4 @@
-import { h } from './dom.ts';
+import { h } from '../dom.ts';
 import { CLUE_COUNT } from './game.ts';
 import { ROUNDS, TIERS, TIER_MULTIPLIER } from './rounds.ts';
 
@@ -26,15 +26,10 @@ export function renderReview(root: HTMLElement): void {
     ),
   );
   root.append(
-    h(
-      'main',
-      { class: 'wrap review' },
-      h(
-        'header',
-        { class: 'masthead' },
-        h('div', { class: 'title' }, h('h1', {}, 'All', h('br'), 'Rounds'), h('p', { class: 'sub' }, `${ROUNDS.length} rounds · spoilers ahead`)),
-      ),
-      ...items,
-    ),
+    h('a', { class: 'crumb', href: './' }, '← Today’s round'),
+    h('header', { class: 'top' },
+      h('div', { class: 'brand' }, h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'How Early? · all rounds'),
+        h('span', { class: 'no' }, `${ROUNDS.length} rounds · spoilers ahead`))),
+    ...items,
   );
 }

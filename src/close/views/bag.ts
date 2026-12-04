@@ -12,34 +12,48 @@ function token(t: Token, extra = ''): HTMLElement {
     : h('span', { class: `tok gem v${t} ${extra}`, role: 'img', 'aria-label': `gem worth ${t}` }, t);
 }
 
+/** The four rules, shown as a strip so nobody has to guess what the round is. */
+function rules(): HTMLElement {
+  const rule = (icon: HTMLElement, text: string) => h('li', {}, icon, h('span', {}, text));
+  const pair = h('span', { class: 'tok-pair' }, token(CRACK, 'mini'), token(CRACK, 'mini'));
+  const gems = h('span', { class: 'tok-pair' }, token(2, 'mini'), token(5, 'mini'));
+  return h('ol', { class: 'bag-rules' },
+    rule(gems, 'Each gem adds its number to your haul.'),
+    rule(token(CRACK, 'mini'), 'The first crack is just a warning.'),
+    rule(pair, 'The second crack loses the whole haul.'),
+    rule(h('span', { class: 'tok mini keep', 'aria-hidden': 'true' }, '✓'), 'Stop whenever you like to keep it.'),
+  );
+}
+
 export function bagView(p: BagPuzzle): RoundView {
   return {
-    ask: 'Draw gems from the bag. The second crack empties your haul. Bank whenever you like.',
-    scoring: 'Score: your haul out of the best possible',
+    ask: 'Pull stones out of the bag one at a time. Stop before the second crack.',
+    scoring: 'Score: your haul out of the best haul possible today',
     mount(ctx) {
       let draws = ctx.bagDraws;
       const inBag = h('div', { class: 'bag-left' });
       const drawn = h('div', { class: 'bag-drawn', 'aria-live': 'polite' });
-      const note = h('p', { class: 'bag-note' });
+      const risk = h('p', { class: 'bag-risk' });
       ctx.stage.append(
         h('div', { class: 'bag-stage' },
+          rules(),
           h('div', { class: 'bag-section' }, h('div', { class: 'tick-label' }, 'STILL IN THE BAG'), inBag),
-          h('div', { class: 'bag-section' }, h('div', { class: 'tick-label' }, 'DRAWN'), drawn),
-          note,
+          h('div', { class: 'bag-section' }, h('div', { class: 'tick-label' }, 'PULLED OUT'), drawn),
+          risk,
         ),
       );
 
       const haul = readout('Your haul', '0');
       const pips = h('div', { class: 'pips', 'aria-label': 'Cracks drawn' });
-      const drawBtn = h('button', { type: 'button', class: 'primary' }, 'Draw') as HTMLButtonElement;
-      const bankBtn = h('button', { type: 'button', class: 'secondary' }, 'Bank') as HTMLButtonElement;
+      const drawBtn = h('button', { type: 'button', class: 'primary' }, 'Pull a stone') as HTMLButtonElement;
+      const bankBtn = h('button', { type: 'button', class: 'secondary wide' }, 'Stop and keep 0') as HTMLButtonElement;
       ctx.controls.append(haul.el, h('div', { class: 'readout small' }, h('span', { class: 'readout-label' }, 'Cracks'), pips),
-        h('div', { class: 'two' }, drawBtn, bankBtn));
+        drawBtn, bankBtn);
 
       function render(fresh: boolean) {
         const o = bagOutcome(p, draws);
         haul.value.textContent = String(o.haul);
-        bankBtn.textContent = `Bank ${o.haul}`;
+        bankBtn.textContent = `Stop and keep ${o.haul}`;
         bankBtn.disabled = draws === 0;
         pips.replaceChildren(h('i', { class: o.cracks >= 1 ? 'on' : '' }), h('i', { class: o.cracks >= 2 ? 'on' : '' }));
         pips.setAttribute('aria-label', `${o.cracks} of 2 cracks drawn`);
@@ -50,11 +64,13 @@ export function bagView(p: BagPuzzle): RoundView {
           return h('span', { class: `bag-count${n ? '' : ' none'}` }, token(k), `×${n}`);
         }));
         drawn.replaceChildren(...p.tokens.slice(0, draws).map((t, i) => token(t, fresh && i === draws - 1 ? 'pop' : '')));
+        if (!draws) drawn.append(h('span', { class: 'bag-empty' }, 'Nothing yet. Pull your first stone.'));
 
-        const gems = left.filter((t) => t !== CRACK).length, cracks = left.length - gems;
-        note.textContent = o.cracks === 0
-          ? `${gems} gems and ${cracks} cracks left. One crack is fine. Two and you lose it all.`
-          : `One crack drawn. ${cracks} of the ${left.length} left are cracks, and the next one ends it.`;
+        const cracks = left.filter((t) => t === CRACK).length;
+        const pct = Math.round((cracks / left.length) * 100);
+        risk.replaceChildren(o.cracks === 0
+          ? h('span', {}, 'Next pull is a crack: ', h('b', {}, `${cracks} in ${left.length} (${pct}%)`), '. That would only be a warning.')
+          : h('span', { class: 'hot' }, 'Careful: ', h('b', {}, `${cracks} in ${left.length} (${pct}%)`), ' chance the next pull loses everything.'));
       }
 
       drawBtn.addEventListener('click', () => {
@@ -71,19 +87,19 @@ export function bagView(p: BagPuzzle): RoundView {
         const o = bagOutcome(p, draws);
         const best = bestHaul(p), bust = bustIndex(p);
         const score = scoreBag(p, draws);
-        const stopAt = `The most you could bank was ${best}, by stopping after ${bust} draw${bust === 1 ? '' : 's'}.`;
+        const stopAt = `The best haul was ${best}: stopping after ${bust} pull${bust === 1 ? '' : 's'}, just before the second crack.`;
         ctx.finish(draws, score, o.busted
-          ? `Second crack! Your haul is gone. ${stopAt}`
+          ? `Second crack. The haul is lost. ${stopAt}`
           : o.haul === best
-            ? `You banked ${o.haul}, the most anyone could. ${draws === bust ? 'The next draw was the second crack.' : ''}`.trim()
-            : `You banked ${o.haul}. ${stopAt}`);
-        note.textContent = o.busted ? 'Bust.' : 'Here is what was coming next:';
+            ? `You kept ${o.haul}, the best haul possible today.`
+            : `You kept ${o.haul}. ${stopAt}`);
+        risk.textContent = o.busted ? 'Bust.' : 'Here’s what was coming next:';
 
         // Show what was still to come, up to the bust.
         if (!o.busted) {
           await wait(300);
           for (let i = draws; i <= bust && i < p.tokens.length; i++) {
-            if (i === bust) drawn.append(h('span', { class: 'best-mark', title: 'Best place to stop' }, 'best stop'));
+            if (i === bust) drawn.append(h('span', { class: 'best-mark' }, 'best stop'));
             drawn.append(token(p.tokens[i], 'ghost pop'));
             await wait(180);
           }

@@ -38,7 +38,8 @@ export default defineConfig({
     rollupOptions: {
       // One page per game.
       input: {
-        howEarly: resolve(import.meta.dirname, 'index.html'),
+        hub: resolve(import.meta.dirname, 'index.html'),
+        howEarly: resolve(import.meta.dirname, 'how-early/index.html'),
         closeEnough: resolve(import.meta.dirname, 'close-enough/index.html'),
       },
     },
