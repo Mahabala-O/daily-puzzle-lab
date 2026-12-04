@@ -1,3 +1,4 @@
+import { resolve } from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
 import { handle, memoryStore } from './api/picks.ts';
 
@@ -33,4 +34,13 @@ export default defineConfig({
   // Relative asset paths, so the build works at any URL path.
   base: './',
   plugins: [devApi()],
+  build: {
+    rollupOptions: {
+      // One page per game.
+      input: {
+        howEarly: resolve(import.meta.dirname, 'index.html'),
+        closeEnough: resolve(import.meta.dirname, 'close-enough/index.html'),
+      },
+    },
+  },
 });

@@ -36,6 +36,21 @@ URLs for authoring and testing:
 - `?all` shows every round with all clues and answers (spoilers).
 - `?r=3` plays round 3 as practice; it's not saved or counted.
 
+## Puzzle 2: Close Enough
+
+At `/close-enough/`. Five quick rounds of judging by eye, each scored 0–100 by
+how close you get:
+
+1. **Angle eye**: how many degrees is the marked angle? (4 points off per degree)
+2. **Unroll the string**: stretch a bar to the length of a curved string. (3 points off per percent)
+3. **Same drink, new glass**: where will the drink come up to in a different glass? (4 points off per percent of the glass)
+4. **Bank or brave it**: draw gems from a bag; the second crack empties your haul. (Your haul out of the best possible)
+5. **Six-stop delivery**: the shortest round trip through six stops. (2.5 points off per percent longer than the best)
+
+Every puzzle is generated from the date, so everyone gets the same set. Nº 1 is
+4 December 2026. `?day=3` replays an earlier day as practice; it doesn't count
+towards the streak.
+
 ## Requirements
 
 - Node.js 20.19+ or 22.12+ (required by Vite 8)
@@ -64,7 +79,7 @@ npm run build
 `npm run dev` also serves `/api/picks` with an in-memory store, so the answer
 counts work locally (they reset when the server restarts).
 
-Run the tests (answer matching, scoring, round bank, counts API):
+Run the tests (answer matching, scoring, round bank, counts API, Close Enough puzzles):
 
 ```bash
 npm test
@@ -89,7 +104,12 @@ npm run preview
 - `src/stats.ts` — client for the answer counts
 - `src/lens.ts` — the op-art lens
 - `api/picks.ts` — Vercel function that stores anonymous answer counts
-- `vite.config.ts` — serves the counts API during `npm run dev`
+- `vite.config.ts` — one build entry per game; serves the counts API during `npm run dev`
+- `close-enough/index.html` — Close Enough page shell and icons
+- `src/close/puzzles.ts` — Close Enough: generating and scoring all five rounds
+- `src/close/store.ts` — day numbering, saved progress and streaks
+- `src/close/main.ts` — the game shell: header, rounds, result panel, summary
+- `src/close/views/` — one view per round, with its reveal animation
 
 ## Deployment
 
