@@ -3,13 +3,14 @@ import './style.css';
 import { h } from '../dom.ts';
 import { s } from '../close/ui.ts';
 import bank from './cars.json';
-import { availablePoints, dailyCars, exactMake, expireRound, guessMake, remainingMs, selectCars, shareText, startRound, suggestMakes, type Car } from './game.ts';
+import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessMake, guessVehicle, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car } from './game.ts';
 import { cropRect } from './clues.ts';
 import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 
 const cars = bank as Car[];
 const makes = [...new Set(cars.map(c => c.make))].sort();
+const catalogue = vehicleCatalogue(cars);
 const today = dayNumber();
 const query = new URLSearchParams(location.search);
 const seedText = query.get('practice');
@@ -20,6 +21,8 @@ const proposed = practice ? selectCars(cars, seed + 10_000_000) : dailyCars(cars
 // Saved games own their chosen cars, including v1 practice links and active timers.
 const progress = loadProgress(key, proposed.map(c => c.id), cars.map(c => c.id));
 const set = progress.ids.map(id => cars.find(c => c.id === id)!);
+const modelGame = progress.answerMode !== 'make';
+const answerNoun = modelGame ? 'cars' : 'makes';
 const root = document.querySelector<HTMLDivElement>('#app')!;
 root.classList.add('detail-app');
 const announcer = h('div', { class: 'sr-only', 'aria-live': 'polite', 'aria-atomic': 'true' });
@@ -63,9 +66,11 @@ root.append(
     h('div', { class: 'total' }, total, h('small', {}, 'of 500 points'))),
   strip, main, storageNote,
   h('details', { class: 'detail-help' }, h('summary', {}, 'How to play'),
-    h('p', {}, 'Five photographs, five different makes. You have 30 seconds and three guesses for each. Type a make, then choose a suggestion to fill it in. Close spellings work too.'),
-    h('p', {}, 'Start at 100 points. Each wrong make costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
-    h('p', {}, `${cars.length} different cars in the bank, with details from the interior and exterior. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
+    h('p', {}, modelGame
+      ? 'Five details, five cars. Name the model, or type the make and model. A unique model name is enough; make-only answers don’t count. Choose a suggestion to complete the name. You have 30 seconds and three guesses per car.'
+      : 'This saved game keeps its original make-only rules. New games ask for the model as well. You have 30 seconds and three guesses per car.'),
+    h('p', {}, 'Start at 100 points. Each wrong answer costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
+    h('p', {}, `${catalogue.length} models and ${cars.length} photographed details, from everyday cars old and new to performance and special cars. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
   statsHost,
   h('footer', { class: 'foot' }, h('span', {}, 'Small details. Big giveaways.'), h('a', { href: '../' }, 'Puzzle Lab')),
   announcer,
@@ -103,7 +108,7 @@ function showRound(feedback = '', animate = '') {
   if (!typing) typingHeight = null;
   main.dataset.round = String(i);
   main.className = `detail-game ${revealed ? 'is-revealed' : ''} ${typing ? 'is-typing' : ''} ${animate}`;
-  const image = h('img', { src: car.image, alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. Guess the make.`, class: 'detail-image', style: revealed && !animate ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
+  const image = h('img', { src: car.image, alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. ${modelGame ? 'Identify the model.' : 'Guess the make.'}`, class: 'detail-image', style: revealed && !animate ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
   if (revealed && animate) requestAnimationFrame(() => requestAnimationFrame(() => image.removeAttribute('style')));
   const frame = h('div', { class: `detail-photo ${!started && !revealed ? 'is-covered' : ''}` }, image);
   if (revealed && animate === 'celebrate') {
@@ -131,8 +136,8 @@ function showRound(feedback = '', animate = '') {
     const won = round.outcome === 'correct';
     panel.append(h('div', { class: 'result-mark' }, icon(won ? 'check' : round.outcome === 'timeout' ? 'clock' : 'cross'),
       won ? 'Nice spot.' : round.outcome === 'timeout' ? 'Time’s up.' : round.outcome === 'skipped' ? 'One for next time.' : 'A tricky detail.'),
-      h('h2', { class: 'reveal-make', tabindex: '-1' }, car.make),
-      h('p', { class: 'reveal-model' }, car.model),
+      h('h2', { class: 'reveal-make', tabindex: '-1' }, modelGame ? car.model : car.make),
+      h('p', { class: 'reveal-model' }, modelGame ? car.make : car.model),
       h('p', { class: 'earned' }, `+${round.score}`, h('span', {}, ' points')),
       h('p', { class: 'round-note' }, won ? `${round.guesses.length === 1 ? 'First' : round.guesses.length === 2 ? 'Second' : 'Third'} guess${round.wider ? ' · wider crop' : ''}` : 'The full photo gives it away.'),
     );
@@ -148,19 +153,19 @@ function showRound(feedback = '', animate = '') {
   const fill = h('i'); clockBar = fill;
   const timer = h('div', { class: 'detail-timer', role: 'timer', 'aria-label': 'Seconds remaining', 'aria-live': 'off' }, icon('clock'), seconds, h('span', {}, 'seconds'));
   panel.append(timer, h('div', { class: 'timer-track', 'aria-hidden': 'true' }, fill),
-    h('h2', {}, 'Name the make.'), h('p', { class: 'answer-intro' }, 'A headlight. A stitch. A familiar shape. Which carmaker is hiding here?'));
+    h('h2', {}, modelGame ? 'Name the model.' : 'Name the make.'), h('p', { class: 'answer-intro' }, modelGame ? 'You know the details. Can you place the model?' : 'This saved game uses the original make-only rules.'));
 
   const form = h('form', { class: 'make-form', autocomplete: 'off' });
-  const label = h('label', { for: 'make-input' }, 'Car make');
-  const input = h('input', { id: 'make-input', type: 'text', role: 'combobox', 'aria-autocomplete': 'list', 'aria-expanded': 'false', 'aria-controls': 'make-options', 'aria-describedby': 'make-help make-feedback', placeholder: 'Start typing a make…', autocomplete: 'off', spellcheck: 'false', maxlength: '60', disabled: !started }) as HTMLInputElement;
-  const options = h('div', { id: 'make-options', class: 'make-options', role: 'listbox', 'aria-label': 'Matching car makes', hidden: true });
+  const label = h('label', { for: 'make-input' }, modelGame ? 'Make and model' : 'Car make');
+  const input = h('input', { id: 'make-input', type: 'text', role: 'combobox', 'aria-autocomplete': 'list', 'aria-expanded': 'false', 'aria-controls': 'make-options', 'aria-describedby': 'make-help make-feedback', placeholder: modelGame ? 'e.g. Golf, MX-5, Porsche 911…' : 'Start typing a make…', autocomplete: 'off', spellcheck: 'false', maxlength: '100', disabled: !started }) as HTMLInputElement;
+  const options = h('div', { id: 'make-options', class: 'make-options', role: 'listbox', 'aria-label': modelGame ? 'Matching cars' : 'Matching car makes', hidden: true });
   const note = h('p', { id: 'make-feedback', class: `make-feedback ${feedback ? 'has-feedback' : ''}`, 'aria-live': 'polite' }, feedback);
-  const submit = h('button', { type: 'submit', class: 'primary guess-button', disabled: !started }, 'Guess make') as HTMLButtonElement;
+  const submit = h('button', { type: 'submit', class: 'primary guess-button', disabled: !started }, modelGame ? 'Guess car' : 'Guess make') as HTMLButtonElement;
   let suggestions: string[] = [], active = -1;
   function closeOptions() { options.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1; }
-  function choose(make: string) { input.value = make; closeOptions(); input.focus(); note.textContent = `${make} filled in. Press Guess make to confirm.`; }
+  function choose(make: string) { input.value = make; input.focus(); closeOptions(); note.textContent = `${make} filled in. Confirm your guess.`; }
   function drawOptions() {
-    suggestions = suggestMakes(input.value, makes).filter(m => !round.guesses.includes(m));
+    suggestions = (modelGame ? suggestVehicles(input.value, catalogue).map(vehicleLabel) : suggestMakes(input.value, makes)).filter(m => !round.guesses.includes(m));
     active = -1;
     options.replaceChildren(...suggestions.map((make, index) => {
       const option = h('button', { id: `make-option-${index}`, type: 'button', role: 'option', 'aria-selected': 'false', tabindex: '-1' }, make);
@@ -191,25 +196,27 @@ function showRound(feedback = '', animate = '') {
     e.preventDefault();
     const keepTyping = document.activeElement === input;
     if (expireRound(round)) { save(); showRound('', 'ran-out'); return; }
-    const make = exactMake(input.value, makes);
+    const matchedCar = modelGame ? exactVehicle(input.value, catalogue) : undefined;
+    const make = modelGame ? matchedCar && vehicleLabel(matchedCar) : exactMake(input.value, makes);
     if (!make) {
-      const completion = suggestMakes(input.value, makes)[0];
-      if (completion) choose(completion);
-      else { note.textContent = 'Type a car make and choose a suggestion. Spelling help is free.'; input.focus(); }
+      const completions = modelGame ? suggestVehicles(input.value, catalogue).map(vehicleLabel) : suggestMakes(input.value, makes);
+      if (modelGame && exactMake(input.value, makes)) { note.textContent = 'Add the model, then choose the car from the suggestions. A make alone doesn’t use a guess.'; drawOptions(); input.focus(); }
+      else if (completions.length === 1 || (!modelGame && completions.length)) choose(completions[0]);
+      else { note.textContent = modelGame ? completions.length ? 'Choose the model you mean from the suggestions. Spelling help is free.' : 'Type a model, or the make and model. Spelling help is free.' : 'Type a make and choose a suggestion. Spelling help is free.'; input.focus(); drawOptions(); }
       return;
     }
-    const result = guessMake(round, make, car.make);
+    const result = modelGame && matchedCar ? guessVehicle(round, matchedCar, car) : guessMake(round, make, car.make);
     save();
-    if (result === 'duplicate') { note.textContent = `You already tried ${make}. Try another make.`; return; }
+    if (result === 'duplicate') { note.textContent = `You already tried ${make}. Try another ${modelGame ? 'model' : 'make'}.`; return; }
     if (result === 'closed') return showRound();
     if (result === 'correct') return showRound('', 'celebrate');
-    announce(`${make} isn’t the make. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`);
-    showRound(`${make} isn’t the make. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`, 'wrong-guess');
+    announce(`${make} isn’t ${modelGame ? 'the car' : 'the make'}. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`);
+    showRound(`${make} isn’t ${modelGame ? 'the car' : 'the make'}. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`, 'wrong-guess');
     focusAnswer(keepTyping);
   });
   form.append(label, h('div', { class: 'make-combobox' }, input, options),
-    h('p', { id: 'make-help', class: 'input-help' }, 'Just the make. Pick a suggestion—typos are on us.'), note, submit);
-  panel.append(form, h('div', { class: 'guess-history', 'aria-label': 'Makes already guessed' }, ...round.guesses.map(g => h('span', {}, icon('cross'), g))),
+    h('p', { id: 'make-help', class: 'input-help' }, modelGame ? 'Model required. Pick a suggestion—typos are on us.' : 'Just the make. Pick a suggestion—typos are on us.'), note, submit);
+  panel.append(form, h('div', { class: 'guess-history', 'aria-label': modelGame ? 'Cars already guessed' : 'Makes already guessed' }, ...round.guesses.map(g => h('span', {}, icon('cross'), g))),
     h('p', { class: 'points-note' }, `${availablePoints(round)} points available · ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left`));
   const wider = h('button', { class: 'secondary wider-button', type: 'button', disabled: !started || round.wider }, round.wider ? 'Wider crop used' : 'Show a little more (−20 pts)');
   wider.addEventListener('click', event => {
@@ -230,7 +237,7 @@ function showRound(feedback = '', animate = '') {
     image.addEventListener('load', loaded);
     if (image.complete && image.naturalWidth) loaded();
     ready.addEventListener('click', event => {
-      startRound(round); save(); showRound(); announce('Thirty seconds. Name the make.');
+      startRound(round); save(); showRound(); announce(modelGame ? 'Thirty seconds. Name the model.' : 'Thirty seconds. Name the make.');
       if (narrowScreen()) main.scrollIntoView({ block: 'start', behavior: 'instant' });
       focusAnswer(event.detail === 0);
     });
@@ -262,9 +269,9 @@ function renderStats() {
     h('dl', { class: 'stats-grid' }, ...[
       [stats.played, 'Played'], [stats.played ? Math.round(stats.totalScore / stats.played) : 0, 'Average / 500'],
       [stats.bestScore, 'Best / 500'], [streak, 'Day streak'], [stats.bestStreak, 'Best streak'],
-      [stats.played ? `${Math.round(stats.correct / (stats.played * 5) * 100)}%` : '—', 'Makes found'],
+      [stats.played ? `${Math.round(stats.correct / (stats.played * 5) * 100)}%` : '—', 'Cars identified'],
     ].map(([value, label]) => h('div', {}, h('dt', {}, label), h('dd', {}, value)))),
-    h('h3', {}, 'Makes found per game'),
+    h('h3', {}, 'Cars identified per game'),
     h('ol', { class: 'stats-distribution', start: '0' }, ...stats.distribution.map((count, found) => h('li', {}, h('span', {}, String(found)),
       h('span', { class: 'distribution-bar', style: `--bar:${count ? Math.max(5, count / Math.max(1, ...stats.distribution) * 100) : 0}%` }, h('span', {}, String(count)))))));
   statsHost.replaceChildren(details);
@@ -274,7 +281,7 @@ function showSummary() {
   save(); renderStats(); renderStrip(); clockFace = null; clockBar = null;
   const score = progress.rounds.reduce((sum, r) => sum + r.score, 0);
   const found = progress.rounds.filter(r => r.outcome === 'correct').length;
-  const text = shareText(today, progress.rounds, `${location.origin}/in-detail/`, practice);
+  const text = shareText(today, progress.rounds, `${location.origin}/in-detail/`, practice, modelGame ? 'model' : 'make');
   main.className = 'detail-game detail-summary';
   main.replaceChildren();
   const copy = h('button', { type: 'button', class: 'primary' }, 'Copy result');
@@ -286,9 +293,9 @@ function showSummary() {
   const countdown = h('span', { class: 'mono' }, formatCountdown(msUntilTomorrow()));
   const interval = setInterval(() => { if (!countdown.isConnected) return clearInterval(interval); countdown.textContent = formatCountdown(msUntilTomorrow()); }, 1000);
   main.append(h('section', { class: 'summary-content' }, h('h2', { tabindex: '-1' }, found === 5 ? 'An eye for every detail.' : found >= 3 ? 'You know your cars.' : 'It’s all in the details.'),
-    h('p', { class: 'summary-line' }, `${found} of 5 makes found · ${practice ? 'practice complete' : 'today’s set complete'}`),
+    h('p', { class: 'summary-line' }, `${found} of 5 ${answerNoun} found · ${practice ? 'practice complete' : 'today’s set complete'}`),
     h('ol', { class: 'detail-breakdown' }, ...set.map((car, i) => h('li', {}, h('img', { src: car.image, alt: '', loading: 'lazy' }),
-      h('div', {}, h('strong', {}, car.make), h('span', {}, car.model), h('small', {}, progress.rounds[i].outcome === 'correct' ? 'Found it' : progress.rounds[i].outcome === 'timeout' ? 'Time ran out' : progress.rounds[i].outcome === 'skipped' ? 'Skipped' : 'Three guesses used')),
+      h('div', {}, h('strong', {}, modelGame ? car.model : car.make), h('span', {}, modelGame ? car.make : car.model), h('small', {}, progress.rounds[i].outcome === 'correct' ? 'Found it' : progress.rounds[i].outcome === 'timeout' ? 'Time ran out' : progress.rounds[i].outcome === 'skipped' ? 'Skipped' : 'Three guesses used')),
       h('span', { class: 'breakdown-score' }, `${progress.rounds[i].score}`))))),
     h('aside', { class: 'summary-actions' }, h('p', { class: 'summary-score' }, String(score), h('span', {}, '/500')), copy, shared,
       h('a', { class: 'secondary link', href: `?practice=${Date.now() % 2_147_483_647}` }, 'Play a practice set'),

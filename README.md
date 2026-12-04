@@ -67,29 +67,34 @@ towards the streak.
 
 ## Puzzle 3: In Detail
 
-At `/in-detail/`. Five real cropped car photographs per daily set, with five
-different makes. Type the **make only**; partial names and close spellings bring
-up suggestions. Click a suggestion or use the arrow keys and Enter to fill it
-in, then confirm your guess. Spelling help never costs a guess.
+At `/in-detail/`. Five real car-detail photographs per daily set, aimed at car
+enthusiasts. **Name the model**, or type the make and model. A unique model name
+such as `MX-5` is enough; a maker by itself cannot score. Suggestions complete
+partial names and close spellings. Shared model names need the make to resolve
+them. The library contains **200 models across 57 makes and 260 photographed
+details**. Multiple photographs of one car appear as one answer in the catalogue.
 
 Each round starts when you press Start, after its photograph has loaded. You
-have **30 seconds and three guesses**. Start at 100 points; a wrong make costs
+have **30 seconds and three guesses**. Start at 100 points; a wrong car costs
 30 and the optional wider crop costs 20. A correct answer is worth at least
-20 points; skips and timeouts score zero. The full photograph and model appear
-on reveal. Refreshing or leaving the tab keeps the deadline and attempts.
+20 points; skips and timeouts score zero. Naming the maker but choosing the
+wrong model is a wrong guess. The full photograph, maker and model appear on
+reveal. Refreshing or leaving the tab keeps the deadline and attempts.
 
-Daily progress, games played, average/best score, makes found, streaks and
-score distribution are saved in this browser. Practice sets (`?practice=123`)
-have the same rules but don't affect statistics. Result sharing contains no
-answers. Everyone gets the same daily set by local calendar date.
+Daily progress, average/best score, cars identified, streaks and the result
+distribution are saved in this browser. Practice sets (`?practice=123`) use the
+same rules but don't affect statistics. Result sharing contains no answers.
+Previously saved make-only games keep their original answer rules and chosen
+cars; newly started games require the model. Today's selected daily cars also
+remain fixed when the catalogue grows.
 
-New practice sets, and daily sets from Nº 2 (5 December 2026), contain one
-lighting detail, one body detail, one gear control, one dashboard detail and
-one upholstery detail. Editorial difficulty ratings balance two easy, two
-medium and one hard clue. Selection is deterministic; today's original Nº 1
-and already-saved daily/practice sets retain their car IDs, attempts and timers.
-`src/detail/clues.json` records the ratings and individually framed wider hints.
-The photo generator keeps those authored profiles separate from the source bank.
+New sets vary exterior lighting, bodywork, wheels, trim, gear controls,
+dashboards and upholstery. They mix everyday, performance and special cars,
+and older and modern generations, with two easy, two medium and one hard
+editorial rating where feasible. Selection is deterministic and does not put
+two parts of the same model in a set. `src/detail/clues.json` records part groups,
+era/type ratings and authored wider hints, separately from the licensed source
+photographs in `src/detail/cars.json`.
 
 On narrow screens, tapping Start keeps the crop and timer in view without
 opening the keyboard. Keyboard-activated starts still focus the answer field.
@@ -97,11 +102,10 @@ After a player taps the field, the clue becomes smaller to leave room for the
 keyboard and stays that size until the round ends, so blur cannot move Guess
 between pointer-down and click. The layout responds to the visual viewport.
 
-The bank contains 100 different car models across 38 makes, including 27
-interior details. WebP photographs are served locally; no image API or external
-image request is needed during play. Credits and licenses appear on each
-reveal and in `public/cars/CREDITS.md`. Source manifests and the download script
-live in `scripts/car-assets*`; see the script for regeneration instructions.
+WebP photographs are served locally; no image API or external image request is
+needed during play. Credits and licenses appear on each reveal and in
+`public/cars/CREDITS.md`. Source manifests and rebuild scripts live in
+`scripts/car-assets*`; see their headers for regeneration instructions.
 
 Impeccable is installed as a local Codex skill at
 `~/.codex/skills/impeccable`. `PRODUCT.md` and `.impeccable/surfaces/` record the
@@ -118,7 +122,7 @@ back to the first game played in that browser:
 - a chart of daily scores with a 7-day average, filtered to 30 days, 90 days or all time
 - Close Enough: average per round, perfect rounds, bag busts, how close your courier routes get
 - How Early?: how rare your picks are, which clue you pick on, your best single pick
-- In Detail: daily scores, makes found, perfect sets, wider crops used and timeouts
+- In Detail: daily scores, cars identified, perfect sets, wider crops used and timeouts
 - every previous day, with the category, your picks and each round's score
 - a backup file to download and restore, since everything lives in the browser
 

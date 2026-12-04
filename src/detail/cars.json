@@ -481,17 +481,17 @@
     "detail": "Headlight",
     "image": "/cars/023.webp",
     "width": 1280,
-    "height": 852,
+    "height": 715,
     "crop": [
-      0.416812,
-      0.33,
-      0.186375,
-      0.28
+      0.520625,
+      0.4,
+      0.17875,
+      0.32
     ],
-    "author": "Elise240SX",
+    "author": "Alexander-93",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_GR86_Premium_in_Halo,_Front_Right,_04-10-2022.jpg"
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_(ZD8)_Auto_Zuerich_2023_1X7A1254.jpg"
   },
   {
     "id": "car-024",
@@ -2131,5 +2131,3406 @@
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Saab_900_SE_Turbo_2.0_Front.jpg"
+  },
+  {
+    "id": "car-101",
+    "make": "Toyota",
+    "model": "Corolla",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/101.webp",
+    "width": 1280,
+    "height": 623,
+    "crop": [
+      0.201859,
+      0.3,
+      0.136281,
+      0.28
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-2024_Toyota_Corolla_Hybrid_rear.jpg"
+  },
+  {
+    "id": "car-102",
+    "make": "Toyota",
+    "model": "Camry",
+    "aliases": [],
+    "detail": "Dashboard trim",
+    "image": "/cars/102.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.1175,
+      0.36,
+      0.225,
+      0.3
+    ],
+    "author": "Chanokchon",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Camry_HEV_Premium_Luxury_(Cockpit).jpg"
+  },
+  {
+    "id": "car-103",
+    "make": "Toyota",
+    "model": "Yaris",
+    "aliases": [
+      "Vitz"
+    ],
+    "detail": "Door mirror",
+    "image": "/cars/103.webp",
+    "width": 1280,
+    "height": 737,
+    "crop": [
+      0.293633,
+      0.22,
+      0.172734,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2000_Toyota_Yaris_GS_1.0_Front.jpg"
+  },
+  {
+    "id": "car-104",
+    "make": "Toyota",
+    "model": "RAV4",
+    "aliases": [
+      "RAV 4"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/104.webp",
+    "width": 1280,
+    "height": 939,
+    "crop": [
+      0.387297,
+      0.3,
+      0.205406,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1996_Toyota_RAV4_Max_2.0_Rear.jpg"
+  },
+  {
+    "id": "car-105",
+    "make": "Toyota",
+    "model": "C-HR",
+    "aliases": [
+      "CHR"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/105.webp",
+    "width": 1280,
+    "height": 659,
+    "crop": [
+      0.222773,
+      0.25,
+      0.154453,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Toyota_C-HR_Design_HEV_CVT_2.0_Rear.jpg"
+  },
+  {
+    "id": "car-106",
+    "make": "Toyota",
+    "model": "Hilux",
+    "aliases": [
+      "Toyota Pickup"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/106.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.525,
+      0.56,
+      0.21,
+      0.28
+    ],
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Toyota_Pickup_Interior,_01-16-2023.jpg"
+  },
+  {
+    "id": "car-107",
+    "make": "Honda",
+    "model": "Accord",
+    "aliases": [],
+    "detail": "Seat fabric",
+    "image": "/cars/107.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.4275,
+      0.62,
+      0.225,
+      0.3
+    ],
+    "author": "Taxiguy57",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:1994_Honda_Accord_Interior.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1994_Honda_Accord_Interior.JPG"
+  },
+  {
+    "id": "car-108",
+    "make": "Honda",
+    "model": "Fit",
+    "aliases": [
+      "Jazz"
+    ],
+    "detail": "Climate controls",
+    "image": "/cars/108.webp",
+    "width": 1280,
+    "height": 765,
+    "crop": [
+      0.406328,
+      0.26,
+      0.167344,
+      0.28
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_Fit_Basic_interior.jpg"
+  },
+  {
+    "id": "car-109",
+    "make": "Honda",
+    "model": "CR-V",
+    "aliases": [
+      "CRV"
+    ],
+    "detail": "Rear light pillar",
+    "image": "/cars/109.webp",
+    "width": 1280,
+    "height": 710,
+    "crop": [
+      0.466797,
+      0.05,
+      0.166406,
+      0.3
+    ],
+    "author": "Guyon from Richmond, VA, United States of America",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1996_Honda_CR-V_(RD1),_rear_left.jpg"
+  },
+  {
+    "id": "car-110",
+    "make": "Honda",
+    "model": "HR-V",
+    "aliases": [
+      "HRV"
+    ],
+    "detail": "Dashboard vent",
+    "image": "/cars/110.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.665625,
+      0.3,
+      0.16875,
+      0.3
+    ],
+    "author": "Gold Pony",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Honda_HR-V_Sport_(United_States)_interior.png"
+  },
+  {
+    "id": "car-111",
+    "make": "Ford",
+    "model": "Mondeo",
+    "aliases": [],
+    "detail": "Door mirror",
+    "image": "/cars/111.webp",
+    "width": 1280,
+    "height": 690,
+    "crop": [
+      0.239141,
+      0.28,
+      0.161719,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1994_Ford_Mondeo_LX_1.8_Front.jpg"
+  },
+  {
+    "id": "car-112",
+    "make": "Ford",
+    "model": "Escort",
+    "aliases": [],
+    "detail": "Instrument cluster",
+    "image": "/cars/112.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.3625,
+      0.38,
+      0.375,
+      0.5
+    ],
+    "author": "Alekszv37",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1992_Ford_Escort_Mk5_XR3i_1.8_16v_105_HP_Dashboard.jpg"
+  },
+  {
+    "id": "car-113",
+    "make": "Ford",
+    "model": "Ka",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/113.webp",
+    "width": 1280,
+    "height": 746,
+    "crop": [
+      0.342578,
+      0.42,
+      0.174844,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Ford_KA_Studio_1.3_Rear.jpg"
+  },
+  {
+    "id": "car-114",
+    "make": "Ford",
+    "model": "Puma",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/114.webp",
+    "width": 1280,
+    "height": 647,
+    "crop": [
+      0.301543,
+      0.225,
+      0.176914,
+      0.35
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2000_Ford_Racing_Puma_16V_1.7_Rear.jpg"
+  },
+  {
+    "id": "car-115",
+    "make": "Ford",
+    "model": "Kuga",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/115.webp",
+    "width": 1280,
+    "height": 869,
+    "crop": [
+      0.455137,
+      0.245,
+      0.169727,
+      0.25
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_Kuga_ST-Line_Rear_(1).jpg"
+  },
+  {
+    "id": "car-116",
+    "make": "Ford",
+    "model": "Capri",
+    "aliases": [],
+    "detail": "Dashboard radio",
+    "image": "/cars/116.webp",
+    "width": 1280,
+    "height": 740,
+    "crop": [
+      0.403281,
+      0.38,
+      0.173437,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1969_Ford_Capri_GT_2.0_Interior.jpg"
+  },
+  {
+    "id": "car-117",
+    "make": "Volkswagen",
+    "model": "Polo",
+    "aliases": [
+      "VW Polo"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/117.webp",
+    "width": 640,
+    "height": 480,
+    "crop": [
+      0.07,
+      0.65,
+      0.24,
+      0.32
+    ],
+    "author": "Matpat1",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_Polo_III_GTI_RHD.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cockpit_Polo_III_GTI_RHD.jpg"
+  },
+  {
+    "id": "car-118",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "aliases": [
+      "VW Passat"
+    ],
+    "detail": "Door card",
+    "image": "/cars/118.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.745,
+      0.2,
+      0.21,
+      0.28
+    ],
+    "author": "Acgskup",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_Variant_B6_(2010)_%E2%80%93_front_interior_from_driver_side.jpg"
+  },
+  {
+    "id": "car-119",
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "aliases": [
+      "VW Jetta"
+    ],
+    "detail": "Door handle",
+    "image": "/cars/119.webp",
+    "width": 1280,
+    "height": 718,
+    "crop": [
+      0.181469,
+      0.28,
+      0.157063,
+      0.28
+    ],
+    "author": "User Bcirker on en.wikipedia",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:JettaMkII.JPG"
+  },
+  {
+    "id": "car-120",
+    "make": "Volkswagen",
+    "model": "Tiguan",
+    "aliases": [
+      "VW Tiguan"
+    ],
+    "detail": "Climate controls",
+    "image": "/cars/120.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.42125,
+      0.64,
+      0.1575,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Tiguan_Allspace_SE_NAV_TDi_2.0_Interior.jpg"
+  },
+  {
+    "id": "car-121",
+    "make": "Volkswagen",
+    "model": "Up",
+    "aliases": [
+      "Up!"
+    ],
+    "detail": "Circular air vent",
+    "image": "/cars/121.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.0,
+      0.255,
+      0.196875,
+      0.35
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_up!_GTi_TSi_1.0_Interior.jpg"
+  },
+  {
+    "id": "car-122",
+    "make": "Vauxhall",
+    "model": "Corsa",
+    "aliases": [
+      "Opel Corsa"
+    ],
+    "detail": "Dashboard trim",
+    "image": "/cars/122.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.34875,
+      0.265,
+      0.2625,
+      0.35
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Vauxhall_Corsa_Limited_Editon_Interior.jpg"
+  },
+  {
+    "id": "car-123",
+    "make": "Vauxhall",
+    "model": "Astra",
+    "aliases": [
+      "Opel Astra",
+      "Kadett",
+      "Kadett D",
+      "Opel Kadett"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/123.webp",
+    "width": 1280,
+    "height": 660,
+    "crop": [
+      0.578125,
+      0.48,
+      0.12375,
+      0.24
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1983_Vauxhall_Astra_GL_Hatch_S_1.3_Rear.jpg"
+  },
+  {
+    "id": "car-124",
+    "make": "Vauxhall",
+    "model": "Insignia",
+    "aliases": [
+      "Opel Insignia"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/124.webp",
+    "width": 1280,
+    "height": 667,
+    "crop": [
+      0.291836,
+      0.27,
+      0.156328,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Vauxhall_Insignia_SE_NAV_CDTi_facelift_1.5_Rear.jpg"
+  },
+  {
+    "id": "car-125",
+    "make": "Vauxhall",
+    "model": "Cavalier",
+    "aliases": [
+      "Vectra",
+      "Opel Vectra"
+    ],
+    "detail": "Door handle",
+    "image": "/cars/125.webp",
+    "width": 1280,
+    "height": 876,
+    "crop": [
+      0.074188,
+      0.3,
+      0.191625,
+      0.28
+    ],
+    "author": "Adrian Pingstone (Arpingstone)",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:1994.vauxhall.cavalier.ls.arp.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1994.vauxhall.cavalier.ls.arp.jpg"
+  },
+  {
+    "id": "car-126",
+    "make": "Tata",
+    "model": "Nano",
+    "aliases": [],
+    "detail": "Instrument pod",
+    "image": "/cars/126.webp",
+    "width": 1280,
+    "height": 854,
+    "crop": [
+      0.353242,
+      0.075,
+      0.233516,
+      0.35
+    ],
+    "author": "Clayton Tang",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tata_Nano_dashboard.JPG"
+  },
+  {
+    "id": "car-127",
+    "make": "Peugeot",
+    "model": "106",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/127.webp",
+    "width": 1280,
+    "height": 709,
+    "crop": [
+      0.563066,
+      0.345,
+      0.193867,
+      0.35
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2001_Peugeot_106_XN_Zest_2_1.1_Rear.jpg"
+  },
+  {
+    "id": "car-128",
+    "make": "Peugeot",
+    "model": "206",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/128.webp",
+    "width": 1280,
+    "height": 733,
+    "crop": [
+      0.442691,
+      0.315,
+      0.154617,
+      0.27
+    ],
+    "author": "Aero777",
+    "license": "CC BY-SA 2.5 my",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/my/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008_Peugeot_206_5-door_in_Cyberjaya,_Malaysia_(02).jpg"
+  },
+  {
+    "id": "car-129",
+    "make": "Peugeot",
+    "model": "306",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/129.webp",
+    "width": 1280,
+    "height": 641,
+    "crop": [
+      0.504883,
+      0.28,
+      0.150234,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2000_Peugeot_306_L_Estate_1.4_Rear.jpg"
+  },
+  {
+    "id": "car-130",
+    "make": "Peugeot",
+    "model": "405",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/130.webp",
+    "width": 600,
+    "height": 379,
+    "crop": [
+      0.358933,
+      0.48,
+      0.202133,
+      0.32
+    ],
+    "author": "Original uploader was Kadams1970 at en.wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Peugeot_405-Mi16_Rear.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peugeot_405-Mi16_Rear.jpg"
+  },
+  {
+    "id": "car-131",
+    "make": "Peugeot",
+    "model": "504",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/131.webp",
+    "width": 1280,
+    "height": 661,
+    "crop": [
+      0.284793,
+      0.445,
+      0.170414,
+      0.33
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1978_Peugeot_504_Ti_Automatic_2.0_Rear.jpg"
+  },
+  {
+    "id": "car-132",
+    "make": "Renault",
+    "model": "Twingo",
+    "aliases": [],
+    "detail": "Fuel flap",
+    "image": "/cars/132.webp",
+    "width": 1280,
+    "height": 838,
+    "crop": [
+      0.54525,
+      0.35,
+      0.2095,
+      0.32
+    ],
+    "author": "M 93",
+    "license": "Attribution",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Renault_Twingo_I_rear_20090920.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Renault_Twingo_I_rear_20090920.jpg"
+  },
+  {
+    "id": "car-133",
+    "make": "Renault",
+    "model": "Mégane",
+    "aliases": [
+      "Megane"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/133.webp",
+    "width": 1280,
+    "height": 661,
+    "crop": [
+      0.272539,
+      0.23,
+      0.154922,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Renault_Megane_Dynamique_1.6_Rear.jpg"
+  },
+  {
+    "id": "car-134",
+    "make": "Renault",
+    "model": "Scénic",
+    "aliases": [
+      "Scenic"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/134.webp",
+    "width": 1280,
+    "height": 828,
+    "crop": [
+      0.399438,
+      0.58,
+      0.181125,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Renault_Scenic_Interior.jpg"
+  },
+  {
+    "id": "car-135",
+    "make": "Citroën",
+    "model": "AX",
+    "aliases": [
+      "Citroen AX"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/135.webp",
+    "width": 1280,
+    "height": 886,
+    "crop": [
+      0.208867,
+      0.395,
+      0.242266,
+      0.35
+    ],
+    "author": "Corvettec6r",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_AX_facelift_rear.JPG"
+  },
+  {
+    "id": "car-136",
+    "make": "Citroën",
+    "model": "BX",
+    "aliases": [
+      "Citroen BX"
+    ],
+    "detail": "Seat fabric",
+    "image": "/cars/136.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.18,
+      0.66,
+      0.24,
+      0.32
+    ],
+    "author": "IHenseke",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BX_19_GTi_Cockpit.JPG"
+  },
+  {
+    "id": "car-137",
+    "make": "Citroën",
+    "model": "CX",
+    "aliases": [
+      "Citroen CX"
+    ],
+    "detail": "Satellite controls",
+    "image": "/cars/137.webp",
+    "width": 569,
+    "height": 629,
+    "crop": [
+      0.15,
+      0.219078,
+      0.4,
+      0.361844
+    ],
+    "author": "Citroen_CX_dashboard.JPG: PLawrence99cx\nderivative work: Phrontis",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Citroen_CX_dashboard_satellite.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citroen_CX_dashboard_satellite.jpg"
+  },
+  {
+    "id": "car-138",
+    "make": "Citroën",
+    "model": "C3",
+    "aliases": [
+      "Citroen C3"
+    ],
+    "detail": "Instrument pod",
+    "image": "/cars/138.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.395,
+      0.15,
+      0.27,
+      0.36
+    ],
+    "author": "Mtaylor848",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2005_Citro%C3%ABn_C3_interior_(8th_July_2015)_001.JPG"
+  },
+  {
+    "id": "car-139",
+    "make": "Fiat",
+    "model": "Panda",
+    "aliases": [],
+    "detail": "Door card and window crank",
+    "image": "/cars/139.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.113379,
+      0.305,
+      0.233242,
+      0.35
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1991_Fiat_Panda_1000_Super_1.0_Interior.jpg"
+  },
+  {
+    "id": "car-140",
+    "make": "Fiat",
+    "model": "Punto",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/140.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.37,
+      0.67,
+      0.24,
+      0.32
+    ],
+    "author": "Corvettec6r",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Fiat_Punto_Evo_1.2_interior.JPG"
+  },
+  {
+    "id": "car-141",
+    "make": "Fiat",
+    "model": "Uno",
+    "aliases": [],
+    "detail": "Seat fabric",
+    "image": "/cars/141.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.265,
+      0.52,
+      0.27,
+      0.36
+    ],
+    "author": "Jas racing.\n\nThe original uploader was Jas racing at English Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:First_Series_Fiat_Uno_Turbo_i.e._Interior_(1988).jpg"
+  },
+  {
+    "id": "car-142",
+    "make": "Volvo",
+    "model": "850",
+    "aliases": [],
+    "detail": "Dashboard vent",
+    "image": "/cars/142.webp",
+    "width": 1024,
+    "height": 768,
+    "crop": [
+      0.03,
+      0.32,
+      0.24,
+      0.32
+    ],
+    "author": "Niels de Wit from Lunteren, The Netherlands",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Volvo_850_Estate_GLE_-_interior_(9067639564).jpg"
+  },
+  {
+    "id": "car-143",
+    "make": "Volvo",
+    "model": "740",
+    "aliases": [
+      "Volvo 700"
+    ],
+    "detail": "Door handle and waistline",
+    "image": "/cars/143.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.253371,
+      0.365,
+      0.193258,
+      0.29
+    ],
+    "author": "Terabass",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volvo_740_GL_Estate_VS740.jpg"
+  },
+  {
+    "id": "car-144",
+    "make": "Volvo",
+    "model": "V70",
+    "aliases": [],
+    "detail": "Gear selector",
+    "image": "/cars/144.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.63,
+      0.63,
+      0.24,
+      0.32
+    ],
+    "author": "Randy Stern from Minneapolis, MN, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008VolvoV70Interior.jpg"
+  },
+  {
+    "id": "car-145",
+    "make": "Saab",
+    "model": "96",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/145.webp",
+    "width": 1280,
+    "height": 562,
+    "crop": [
+      0.695359,
+      0.39,
+      0.149281,
+      0.34
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1961_Saab_96_rear.jpg"
+  },
+  {
+    "id": "car-146",
+    "make": "Saab",
+    "model": "99",
+    "aliases": [],
+    "detail": "Seat fabric",
+    "image": "/cars/146.webp",
+    "width": 1000,
+    "height": 750,
+    "crop": [
+      0.18125,
+      0.385,
+      0.3375,
+      0.45
+    ],
+    "author": "Mr.C",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saab99turbo-seats-green.jpg"
+  },
+  {
+    "id": "car-147",
+    "make": "Hyundai",
+    "model": "i10",
+    "aliases": [],
+    "detail": "Climate controls",
+    "image": "/cars/147.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.415625,
+      0.51,
+      0.16875,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_i10_SE_Connect_1.0_Interior.jpg"
+  },
+  {
+    "id": "car-148",
+    "make": "Hyundai",
+    "model": "i20",
+    "aliases": [],
+    "detail": "Climate controls",
+    "image": "/cars/148.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.44,
+      0.45,
+      0.18,
+      0.32
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_i20_facelift_Interior.jpg"
+  },
+  {
+    "id": "car-149",
+    "make": "Hyundai",
+    "model": "i30",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/149.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.405625,
+      0.68,
+      0.16875,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_i30_N_Interior.jpg"
+  },
+  {
+    "id": "car-150",
+    "make": "Hyundai",
+    "model": "Ioniq 5",
+    "aliases": [
+      "Ioniq5"
+    ],
+    "detail": "Pixel tail lights",
+    "image": "/cars/150.webp",
+    "width": 1280,
+    "height": 679,
+    "crop": [
+      0.58043,
+      0.3,
+      0.159141,
+      0.3
+    ],
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_AWD_Techniq-Paket_%E2%80%93_h_31122024.jpg"
+  },
+  {
+    "id": "car-151",
+    "make": "Kia",
+    "model": "Picanto",
+    "aliases": [
+      "Morning"
+    ],
+    "detail": "Exhaust tips",
+    "image": "/cars/151.webp",
+    "width": 1280,
+    "height": 722,
+    "crop": [
+      0.205391,
+      0.65,
+      0.169219,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Kia_Picanto_GT-Line_S_1.2_Rear.jpg"
+  },
+  {
+    "id": "car-152",
+    "make": "Kia",
+    "model": "Ceed",
+    "aliases": [
+      "Cee'd"
+    ],
+    "detail": "Dashboard vents",
+    "image": "/cars/152.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.400043,
+      0.225,
+      0.219914,
+      0.33
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Kia_Cee%27d_Interior.jpg"
+  },
+  {
+    "id": "car-153",
+    "make": "Kia",
+    "model": "Sportage",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/153.webp",
+    "width": 1280,
+    "height": 654,
+    "crop": [
+      0.16825,
+      0.19,
+      0.1635,
+      0.32
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Kia_Sportage_GT-Line_ISG_HEV_Automatic_1.6_Rear.jpg"
+  },
+  {
+    "id": "car-154",
+    "make": "Suzuki",
+    "model": "Swift",
+    "aliases": [],
+    "detail": "Pedals",
+    "image": "/cars/154.webp",
+    "width": 1280,
+    "height": 694,
+    "crop": [
+      0.594938,
+      0.46,
+      0.130125,
+      0.24
+    ],
+    "author": "TTTNIS",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_Sport_interior.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suzuki_Swift_Sport_interior.jpg"
+  },
+  {
+    "id": "car-155",
+    "make": "Suzuki",
+    "model": "Jimny",
+    "aliases": [
+      "Samurai"
+    ],
+    "detail": "Tail lights",
+    "image": "/cars/155.webp",
+    "width": 1280,
+    "height": 746,
+    "crop": [
+      0.57675,
+      0.57,
+      0.1865,
+      0.32
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018-2024_Suzuki_Jimny_Sierra_JC_rear.jpg"
+  },
+  {
+    "id": "car-156",
+    "make": "Škoda",
+    "model": "Fabia",
+    "aliases": [
+      "Skoda Fabia"
+    ],
+    "detail": "Gear selector",
+    "image": "/cars/156.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.435,
+      0.66,
+      0.21,
+      0.28
+    ],
+    "author": "Herranderssvensson",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Skoda_Fabia_2_dash.jpg"
+  },
+  {
+    "id": "car-157",
+    "make": "Škoda",
+    "model": "Octavia",
+    "aliases": [
+      "Skoda Octavia"
+    ],
+    "detail": "Climate controls",
+    "image": "/cars/157.webp",
+    "width": 1280,
+    "height": 788,
+    "crop": [
+      0.357656,
+      0.46,
+      0.184687,
+      0.3
+    ],
+    "author": "Kickaffe (Mario von Berg)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Skoda_Octavia_III_(Typ_5E)_1.8_TSI_Elegance_Interieur_Cockpit_Innenraum.JPG"
+  },
+  {
+    "id": "car-158",
+    "make": "SEAT",
+    "model": "Ibiza",
+    "aliases": [],
+    "detail": "Seat fabric",
+    "image": "/cars/158.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.7675,
+      0.62,
+      0.225,
+      0.3
+    ],
+    "author": "Dejvid lol",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:SEAT_Ibiza_Mk2_fl_interior.JPG"
+  },
+  {
+    "id": "car-159",
+    "make": "SEAT",
+    "model": "León",
+    "aliases": [
+      "Leon"
+    ],
+    "detail": "Rear wheel arch",
+    "image": "/cars/159.webp",
+    "width": 1280,
+    "height": 611,
+    "crop": [
+      0.414078,
+      0.42,
+      0.171844,
+      0.36
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_SEAT_Leon_FR_TSi_Evo_1.5_Rear.jpg"
+  },
+  {
+    "id": "car-160",
+    "make": "Dacia",
+    "model": "Duster",
+    "aliases": [],
+    "detail": "Dashboard vents",
+    "image": "/cars/160.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.3175,
+      0.29,
+      0.225,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Dacia_Duster_Techroad_TCe_130_4X2_Interior.jpg"
+  },
+  {
+    "id": "car-161",
+    "make": "Dacia",
+    "model": "Sandero",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/161.webp",
+    "width": 1280,
+    "height": 744,
+    "crop": [
+      0.552813,
+      0.21,
+      0.174375,
+      0.3
+    ],
+    "author": "Mihnea Lazăr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dacia_Sandero_2023_Rear_1_(cropped).jpg"
+  },
+  {
+    "id": "car-162",
+    "make": "Nissan",
+    "model": "Micra",
+    "aliases": [
+      "March"
+    ],
+    "detail": "Climate controls",
+    "image": "/cars/162.webp",
+    "width": 1280,
+    "height": 684,
+    "crop": [
+      0.4245,
+      0.36,
+      0.171,
+      0.32
+    ],
+    "author": "TTTNIS",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:NISSAN_MARCH_K12_interior.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NISSAN_MARCH_K12_interior.jpg"
+  },
+  {
+    "id": "car-163",
+    "make": "Nissan",
+    "model": "Qashqai",
+    "aliases": [
+      "Dualis"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/163.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.3575,
+      0.7,
+      0.225,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Qashqai_Tekna_DIG-T_1.3_Interior.jpg"
+  },
+  {
+    "id": "car-164",
+    "make": "Nissan",
+    "model": "Leaf",
+    "aliases": [],
+    "detail": "Seat leather",
+    "image": "/cars/164.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.4825,
+      0.66,
+      0.255,
+      0.34
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_LEAF_e%2B_G_(ZAA-ZE1)_interior.jpg"
+  },
+  {
+    "id": "car-165",
+    "make": "Mazda",
+    "model": "3",
+    "aliases": [
+      "Mazda 3",
+      "Axela"
+    ],
+    "detail": "Interior door handle",
+    "image": "/cars/165.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.003379,
+      0.325,
+      0.233242,
+      0.35
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazda3_SKYACTIV-G_interior.jpg"
+  },
+  {
+    "id": "car-166",
+    "make": "Mazda",
+    "model": "323",
+    "aliases": [
+      "Familia"
+    ],
+    "detail": "Rear spoiler",
+    "image": "/cars/166.webp",
+    "width": 1280,
+    "height": 834,
+    "crop": [
+      0.088781,
+      0.0,
+      0.182438,
+      0.28
+    ],
+    "author": "TKOIII",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1988_Mazda_323_GT-X_Hatchback_rear.jpg"
+  },
+  {
+    "id": "car-167",
+    "make": "Mitsubishi",
+    "model": "Pajero",
+    "aliases": [
+      "Montero",
+      "Shogun"
+    ],
+    "detail": "Seat fabric",
+    "image": "/cars/167.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.216699,
+      0.455,
+      0.166602,
+      0.25
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1982_Mitsubishi_Pajero_interior.jpg"
+  },
+  {
+    "id": "car-168",
+    "make": "Subaru",
+    "model": "Forester",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/168.webp",
+    "width": 1280,
+    "height": 953,
+    "crop": [
+      0.39832,
+      0.66,
+      0.223359,
+      0.3
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Subaru_FORESTER_Premium_(5BA-SK9)_interior.jpg"
+  },
+  {
+    "id": "car-169",
+    "make": "Subaru",
+    "model": "Legacy",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/169.webp",
+    "width": 1280,
+    "height": 643,
+    "crop": [
+      0.324695,
+      0.23,
+      0.130609,
+      0.26
+    ],
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Subaru_Legacy_Premium_AWD,_rear_2.14.20.jpg"
+  },
+  {
+    "id": "car-170",
+    "make": "Toyota",
+    "model": "Aygo",
+    "aliases": [],
+    "detail": "Rear light pillar",
+    "image": "/cars/170.webp",
+    "width": 1280,
+    "height": 749,
+    "crop": [
+      0.252969,
+      0.16,
+      0.234063,
+      0.4
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Aygo_x-play_VVT-i_CVT_1.0_Rear.jpg"
+  },
+  {
+    "id": "car-171",
+    "make": "Smart",
+    "model": "Fortwo",
+    "aliases": [
+      "City Coupé",
+      "City Coupe",
+      "Smart City Coupe"
+    ],
+    "detail": "Tail lights",
+    "image": "/cars/171.webp",
+    "width": 1218,
+    "height": 960,
+    "crop": [
+      0.31601,
+      0.33,
+      0.26798,
+      0.34
+    ],
+    "author": "M 93",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Smart_City-Coup%C3%A9_passion_rear.jpg"
+  },
+  {
+    "id": "car-172",
+    "make": "Fiat",
+    "model": "Multipla",
+    "aliases": [],
+    "detail": "Bonnet lamps",
+    "image": "/cars/172.webp",
+    "width": 1280,
+    "height": 920,
+    "crop": [
+      0.515,
+      0.29,
+      0.23,
+      0.32
+    ],
+    "author": "Rudolf Stricker",
+    "license": "Attribution",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Fiat_Multipla_front_20080825.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiat_Multipla_front_20080825.jpg"
+  },
+  {
+    "id": "car-173",
+    "make": "Chrysler",
+    "model": "PT Cruiser",
+    "aliases": [
+      "PTCruiser"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/173.webp",
+    "width": 1280,
+    "height": 856,
+    "crop": [
+      0.323,
+      0.44,
+      0.214,
+      0.32
+    ],
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:2006_Chrysler_PT_Cruiser_(PG_MY06)_Limited_hatchback_(2015-06-15)_02.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006_Chrysler_PT_Cruiser_(PG_MY06)_Limited_hatchback_(2015-06-15)_02.jpg"
+  },
+  {
+    "id": "car-174",
+    "make": "MG",
+    "model": "MGB",
+    "aliases": [
+      "MG B",
+      "MGB GT",
+      "B GT",
+      "MG B GT"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/174.webp",
+    "width": 1280,
+    "height": 589,
+    "crop": [
+      0.25018,
+      0.47,
+      0.119641,
+      0.26
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967_MG_MGB_GT_rear.jpg"
+  },
+  {
+    "id": "car-175",
+    "make": "Triumph",
+    "model": "Spitfire",
+    "aliases": [],
+    "detail": "Instrument cluster",
+    "image": "/cars/175.webp",
+    "width": 1280,
+    "height": 765,
+    "crop": [
+      0.400352,
+      0.2,
+      0.179297,
+      0.3
+    ],
+    "author": "Akela NDE (talk)",
+    "license": "CC BY-SA 2.0 fr",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Triumph_Spitfire_Mk3_interior_in_Morges_2012_-_2.jpg"
+  },
+  {
+    "id": "car-176",
+    "make": "Austin",
+    "model": "Allegro",
+    "aliases": [],
+    "detail": "Quartic steering wheel",
+    "image": "/cars/176.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.3575,
+      0.1,
+      0.225,
+      0.3
+    ],
+    "author": "John Robert Shepherd",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austin_Allegro_Interior_with_Quartic_steering_wheel.jpg"
+  },
+  {
+    "id": "car-177",
+    "make": "Morris",
+    "model": "Minor",
+    "aliases": [],
+    "detail": "Door handle and window frame",
+    "image": "/cars/177.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.29,
+      0.33,
+      0.18,
+      0.32
+    ],
+    "author": "Charles01",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morris_Minor_1000_in_New_Square_first_registered_February_1963_948cc_and_an_icon.jpg"
+  },
+  {
+    "id": "car-178",
+    "make": "Trabant",
+    "model": "601",
+    "aliases": [
+      "Trabi"
+    ],
+    "detail": "Front window frame",
+    "image": "/cars/178.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.3075,
+      0.2,
+      0.225,
+      0.3
+    ],
+    "author": "Damian B Oh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1988_VEB_Sachenring_Trabant_P601S_Beige_(1_bearb_Sp)_(cropped).jpg"
+  },
+  {
+    "id": "car-179",
+    "make": "Citroën",
+    "model": "SM",
+    "aliases": [
+      "Citroen SM"
+    ],
+    "detail": "Gear selector",
+    "image": "/cars/179.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.410047,
+      0.49,
+      0.239906,
+      0.36
+    ],
+    "author": "Magnus Bäck",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_SM_interior,_brown_(1).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_SM_interior,_brown_(1).jpg"
+  },
+  {
+    "id": "car-180",
+    "make": "Lancia",
+    "model": "Fulvia",
+    "aliases": [],
+    "detail": "Tail light",
+    "image": "/cars/180.webp",
+    "width": 1280,
+    "height": 749,
+    "crop": [
+      0.649781,
+      0.48,
+      0.140437,
+      0.24
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1976_Lancia_Fulvia_3_Coup%C3%A9_Verde_Dublino,_rear_left.jpg"
+  },
+  {
+    "id": "car-181",
+    "make": "Bugatti",
+    "model": "Veyron",
+    "aliases": [],
+    "detail": "Exhaust outlet",
+    "image": "/cars/181.webp",
+    "width": 1280,
+    "height": 640,
+    "crop": [
+      0.1675,
+      0.605,
+      0.125,
+      0.25
+    ],
+    "author": "M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Heckansicht_(4),_5._April_2012,_D%C3%BCsseldorf.jpg"
+  },
+  {
+    "id": "car-182",
+    "make": "Bugatti",
+    "model": "Chiron",
+    "aliases": [],
+    "detail": "Rear light strip",
+    "image": "/cars/182.webp",
+    "width": 1280,
+    "height": 599,
+    "crop": [
+      0.575125,
+      0.32,
+      0.14975,
+      0.32
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Bugatti_Chiron_Super_Sport_8.0_Rear.jpg"
+  },
+  {
+    "id": "car-183",
+    "make": "Pagani",
+    "model": "Zonda",
+    "aliases": [],
+    "detail": "Quad exhausts",
+    "image": "/cars/183.webp",
+    "width": 1280,
+    "height": 855,
+    "crop": [
+      0.066484,
+      0.45,
+      0.187031,
+      0.28
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2004_Pagani_Zonda_C12_S_7.3_Monza,_rear_right_(Miller).jpg"
+  },
+  {
+    "id": "car-184",
+    "make": "Pagani",
+    "model": "Huayra",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/184.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.4025,
+      0.42,
+      0.255,
+      0.34
+    ],
+    "author": "pelican-actor",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pagani_Huyara_interior.jpg"
+  },
+  {
+    "id": "car-185",
+    "make": "Koenigsegg",
+    "model": "Jesko",
+    "aliases": [],
+    "detail": "Rear suspension",
+    "image": "/cars/185.webp",
+    "width": 1280,
+    "height": 855,
+    "crop": [
+      0.573125,
+      0.36,
+      0.21375,
+      0.32
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Koenigsegg_Jesko_Genf_2019_1Y7A5543.jpg"
+  },
+  {
+    "id": "car-186",
+    "make": "Koenigsegg",
+    "model": "Agera",
+    "aliases": [],
+    "detail": "Side intake",
+    "image": "/cars/186.webp",
+    "width": 1280,
+    "height": 622,
+    "crop": [
+      0.602812,
+      0.32,
+      0.194375,
+      0.4
+    ],
+    "author": "MrWalkr",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agera_RST_Koenigsegg.jpg"
+  },
+  {
+    "id": "car-187",
+    "make": "McLaren",
+    "model": "Senna",
+    "aliases": [],
+    "detail": "Door glass and mirror",
+    "image": "/cars/187.webp",
+    "width": 1280,
+    "height": 645,
+    "crop": [
+      0.304258,
+      0.2,
+      0.191484,
+      0.38
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:McLaren_Senna_IMG_3279.jpg"
+  },
+  {
+    "id": "car-188",
+    "make": "Ferrari",
+    "model": "F50",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/188.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.31625,
+      0.385,
+      0.2475,
+      0.33
+    ],
+    "author": "Axion23",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_f50_interior_(3427688771).jpg"
+  },
+  {
+    "id": "car-189",
+    "make": "Ferrari",
+    "model": "LaFerrari",
+    "aliases": [
+      "La Ferrari"
+    ],
+    "detail": "Exhaust tips",
+    "image": "/cars/189.webp",
+    "width": 1280,
+    "height": 629,
+    "crop": [
+      0.284004,
+      0.625,
+      0.171992,
+      0.35
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_LaFerrari_rear.jpg"
+  },
+  {
+    "id": "car-190",
+    "make": "Porsche",
+    "model": "Carrera GT",
+    "aliases": [],
+    "detail": "Engine cover",
+    "image": "/cars/190.webp",
+    "width": 635,
+    "height": 960,
+    "crop": [
+      0.2,
+      0.471563,
+      0.6,
+      0.396875
+    ],
+    "author": "J.Smith831",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Carrera_GT_Top_View.jpg"
+  },
+  {
+    "id": "car-191",
+    "make": "Porsche",
+    "model": "918 Spyder",
+    "aliases": [
+      "918"
+    ],
+    "detail": "Engine cover vents",
+    "image": "/cars/191.webp",
+    "width": 1268,
+    "height": 960,
+    "crop": [
+      0.378864,
+      0.06,
+      0.242271,
+      0.32
+    ],
+    "author": "Porsche997SBS",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche918HighMuseumRV.jpg"
+  },
+  {
+    "id": "car-192",
+    "make": "Lamborghini",
+    "model": "Aventador",
+    "aliases": [],
+    "detail": "Dashboard vent",
+    "image": "/cars/192.webp",
+    "width": 1280,
+    "height": 752,
+    "crop": [
+      0.51775,
+      0.45,
+      0.1645,
+      0.28
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_S_Roadster_Cockpit_IMG_0711.jpg"
+  },
+  {
+    "id": "car-193",
+    "make": "Lamborghini",
+    "model": "Murciélago",
+    "aliases": [
+      "Murcielago"
+    ],
+    "detail": "Seat stitching",
+    "image": "/cars/193.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.6225,
+      0.66,
+      0.255,
+      0.34
+    ],
+    "author": "JaayJay",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Murci%C3%A9lago_LP640_innenraum.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Murci%C3%A9lago_LP640_innenraum.jpg"
+  },
+  {
+    "id": "car-194",
+    "make": "Maserati",
+    "model": "MC20",
+    "aliases": [
+      "MC 20"
+    ],
+    "detail": "Tail light",
+    "image": "/cars/194.webp",
+    "width": 1280,
+    "height": 743,
+    "crop": [
+      0.258734,
+      0.37,
+      0.162531,
+      0.28
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Maserati_MC20_in_Digital_Mint,_rear_right.jpg"
+  },
+  {
+    "id": "car-195",
+    "make": "Maserati",
+    "model": "GranTurismo",
+    "aliases": [
+      "Gran Turismo"
+    ],
+    "detail": "Seat bolster",
+    "image": "/cars/195.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.4375,
+      0.53,
+      0.285,
+      0.38
+    ],
+    "author": "Sameer1111",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:MC_Stradale_Carbon_fiber_seats.JPG"
+  },
+  {
+    "id": "car-196",
+    "make": "Alfa Romeo",
+    "model": "8C Competizione",
+    "aliases": [
+      "8C"
+    ],
+    "detail": "Wheel spokes",
+    "image": "/cars/196.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.3975,
+      0.18,
+      0.225,
+      0.3
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_tire_wheel_of_Alfa_Romeo_8C_Competizione.JPG"
+  },
+  {
+    "id": "car-197",
+    "make": "Mercedes-Benz",
+    "model": "SLR McLaren",
+    "aliases": [
+      "SLR"
+    ],
+    "detail": "Gear selector",
+    "image": "/cars/197.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.38,
+      0.44,
+      0.24,
+      0.32
+    ],
+    "author": "LSDSL",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLR_McLaren_722_Edition_cockpit.jpg"
+  },
+  {
+    "id": "car-198",
+    "make": "Aston Martin",
+    "model": "Valkyrie",
+    "aliases": [],
+    "detail": "Rear diffuser",
+    "image": "/cars/198.webp",
+    "width": 1280,
+    "height": 689,
+    "crop": [
+      0.612344,
+      0.54,
+      0.215313,
+      0.4
+    ],
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Aston_Martin_Valkyrie_11.jpg"
+  },
+  {
+    "id": "car-199",
+    "make": "Lexus",
+    "model": "RC",
+    "aliases": [
+      "RC F",
+      "RCF"
+    ],
+    "detail": "Seat fabric",
+    "image": "/cars/199.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.5275,
+      0.68,
+      0.225,
+      0.3
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_RC_F%22Performance_package%22_(5BA-USC10-FCZRH)_interior.jpg"
+  },
+  {
+    "id": "car-200",
+    "make": "Honda",
+    "model": "CR-X",
+    "aliases": [
+      "CRX"
+    ],
+    "detail": "Climate controls",
+    "image": "/cars/200.webp",
+    "width": 1280,
+    "height": 732,
+    "crop": [
+      0.414219,
+      0.2,
+      0.171563,
+      0.3
+    ],
+    "author": "Honda",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1988_Honda_CR-X_Si_-_interior.jpg"
+  },
+  {
+    "id": "car-001-arch",
+    "make": "Porsche",
+    "model": "911",
+    "aliases": [
+      "911"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/001.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.480047,
+      0.41,
+      0.239906,
+      0.36
+    ],
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg"
+  },
+  {
+    "id": "car-002-arch",
+    "make": "Porsche",
+    "model": "Cayman",
+    "aliases": [
+      "718 Cayman"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/002.webp",
+    "width": 1280,
+    "height": 568,
+    "crop": [
+      0.435125,
+      0.42,
+      0.15975,
+      0.36
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg"
+  },
+  {
+    "id": "car-004-arch",
+    "make": "Mazda",
+    "model": "MX-5",
+    "aliases": [
+      "Miata",
+      "Roadster",
+      "MX5"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/004.webp",
+    "width": 1280,
+    "height": 759,
+    "crop": [
+      0.253266,
+      0.43,
+      0.213469,
+      0.36
+    ],
+    "author": "根川大橋 (Negawa Ohashi)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg"
+  },
+  {
+    "id": "car-006-arch",
+    "make": "Mazda",
+    "model": "RX-8",
+    "aliases": [
+      "RX8"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/006.webp",
+    "width": 1280,
+    "height": 629,
+    "crop": [
+      0.341547,
+      0.47,
+      0.176906,
+      0.36
+    ],
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mazda_RX-8.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazda_RX-8.jpg"
+  },
+  {
+    "id": "car-009-arch",
+    "make": "Toyota",
+    "model": "GR86",
+    "aliases": [
+      "86",
+      "GT86",
+      "GT 86"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/009.webp",
+    "width": 1280,
+    "height": 852,
+    "crop": [
+      0.240187,
+      0.44,
+      0.239625,
+      0.36
+    ],
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_GR86_Premium_in_Halo,_Front_Right,_04-10-2022.jpg"
+  },
+  {
+    "id": "car-011-arch",
+    "make": "Toyota",
+    "model": "Prius",
+    "aliases": [],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/011.webp",
+    "width": 1280,
+    "height": 684,
+    "crop": [
+      0.343813,
+      0.42,
+      0.192375,
+      0.36
+    ],
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2.0_HEV_Limited_(V)_%E2%80%93_f_18112022.jpg"
+  },
+  {
+    "id": "car-013-arch",
+    "make": "Honda",
+    "model": "Civic",
+    "aliases": [],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/013.webp",
+    "width": 1280,
+    "height": 652,
+    "crop": [
+      0.418312,
+      0.42,
+      0.183375,
+      0.36
+    ],
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_Civic_e-HEV_Sport_(XI)_%E2%80%93_f_30062024.jpg"
+  },
+  {
+    "id": "car-014-arch",
+    "make": "Honda",
+    "model": "NSX",
+    "aliases": [
+      "Acura NSX",
+      "NSX"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/014.webp",
+    "width": 1280,
+    "height": 629,
+    "crop": [
+      0.391547,
+      0.39,
+      0.176906,
+      0.36
+    ],
+    "author": "ed g2s • talk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_NSX_red.jpg"
+  },
+  {
+    "id": "car-015-arch",
+    "make": "Honda",
+    "model": "S2000",
+    "aliases": [
+      "S2K"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/015.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.365,
+      0.41,
+      0.27,
+      0.36
+    ],
+    "author": "Rich Niewiroski Jr.",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HondaS2000-004.jpg"
+  },
+  {
+    "id": "car-016-arch",
+    "make": "Honda",
+    "model": "Prelude",
+    "aliases": [],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/016.webp",
+    "width": 1280,
+    "height": 614,
+    "crop": [
+      0.393656,
+      0.46,
+      0.172687,
+      0.36
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1998_Honda_Prelude_VTi_Automatic_2.2_Front.jpg"
+  },
+  {
+    "id": "car-017-arch",
+    "make": "Nissan",
+    "model": "GT-R",
+    "aliases": [
+      "GTR",
+      "R35"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/017.webp",
+    "width": 1280,
+    "height": 536,
+    "crop": [
+      0.394625,
+      0.43,
+      0.15075,
+      0.36
+    ],
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg"
+  },
+  {
+    "id": "car-019-arch",
+    "make": "Nissan",
+    "model": "370Z",
+    "aliases": [
+      "370 Z"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/019.webp",
+    "width": 1280,
+    "height": 580,
+    "crop": [
+      0.348438,
+      0.43,
+      0.163125,
+      0.36
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-2017_Nissan_Fairlady_Z.jpg"
+  },
+  {
+    "id": "car-021-arch",
+    "make": "Nissan",
+    "model": "Juke",
+    "aliases": [],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/021.webp",
+    "width": 1280,
+    "height": 676,
+    "crop": [
+      0.404938,
+      0.44,
+      0.190125,
+      0.36
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Juke_(F16)_IMG_4903.jpg"
+  },
+  {
+    "id": "car-023-arch",
+    "make": "Subaru",
+    "model": "BRZ",
+    "aliases": [],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/023.webp",
+    "width": 1280,
+    "height": 715,
+    "crop": [
+      0.349453,
+      0.46,
+      0.201094,
+      0.36
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_(ZD8)_Auto_Zuerich_2023_1X7A1254.jpg"
+  },
+  {
+    "id": "car-024-arch",
+    "make": "Mitsubishi",
+    "model": "Lancer Evolution",
+    "aliases": [
+      "Evo",
+      "Lancer Evo"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/024.webp",
+    "width": 1280,
+    "height": 743,
+    "crop": [
+      0.375516,
+      0.48,
+      0.208969,
+      0.36
+    ],
+    "author": "Klaus Nahr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-04-02_Mitsubishi_Lancer_Evolution_X_MR_SST_14_(2).jpg"
+  },
+  {
+    "id": "car-025-arch",
+    "make": "Mitsubishi",
+    "model": "GTO",
+    "aliases": [
+      "3000GT"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/025.webp",
+    "width": 1280,
+    "height": 788,
+    "crop": [
+      0.489187,
+      0.43,
+      0.221625,
+      0.36
+    ],
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi_3000GT_--_03-21-2012.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi_3000GT_--_03-21-2012.JPG"
+  },
+  {
+    "id": "car-026-arch",
+    "make": "Lexus",
+    "model": "LFA",
+    "aliases": [],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/026.webp",
+    "width": 1280,
+    "height": 600,
+    "crop": [
+      0.465625,
+      0.39,
+      0.16875,
+      0.36
+    ],
+    "author": "Tennen-Gas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_001.JPG"
+  },
+  {
+    "id": "car-027-arch",
+    "make": "Lexus",
+    "model": "LC",
+    "aliases": [
+      "LC500",
+      "LC 500"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/027.webp",
+    "width": 1280,
+    "height": 719,
+    "crop": [
+      0.398891,
+      0.4,
+      0.202219,
+      0.36
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Lexus_LC500_in_Atomic_Silver,_front_left.jpg"
+  },
+  {
+    "id": "car-029-arch",
+    "make": "BMW",
+    "model": "3 Series",
+    "aliases": [
+      "3-series",
+      "3 series"
+    ],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/029.webp",
+    "width": 1280,
+    "height": 655,
+    "crop": [
+      0.427891,
+      0.39,
+      0.184219,
+      0.36
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_IMG_7316_(2).jpg"
+  },
+  {
+    "id": "car-031-arch",
+    "make": "BMW",
+    "model": "i8",
+    "aliases": [],
+    "detail": "Wheel arch and spokes",
+    "image": "/cars/031.webp",
+    "width": 1280,
+    "height": 564,
+    "crop": [
+      0.430688,
+      0.44,
+      0.158625,
+      0.36
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_BMW_i8.jpg"
+  },
+  {
+    "id": "car-003-mirror",
+    "make": "Porsche",
+    "model": "Taycan",
+    "aliases": [],
+    "detail": "Door mirror",
+    "image": "/cars/003.webp",
+    "width": 1280,
+    "height": 552,
+    "crop": [
+      0.34825,
+      0.21,
+      0.1035,
+      0.24
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg"
+  },
+  {
+    "id": "car-006-handle",
+    "make": "Mazda",
+    "model": "RX-8",
+    "aliases": [
+      "RX8"
+    ],
+    "detail": "Front door crease",
+    "image": "/cars/006.webp",
+    "width": 1280,
+    "height": 629,
+    "crop": [
+      0.531203,
+      0.33,
+      0.137594,
+      0.28
+    ],
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mazda_RX-8.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazda_RX-8.jpg"
+  },
+  {
+    "id": "car-009-mirror",
+    "make": "Toyota",
+    "model": "GR86",
+    "aliases": [
+      "86",
+      "GT86",
+      "GT 86"
+    ],
+    "detail": "Door mirror",
+    "image": "/cars/009.webp",
+    "width": 1280,
+    "height": 852,
+    "crop": [
+      0.096797,
+      0.195,
+      0.166406,
+      0.25
+    ],
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_GR86_Premium_in_Halo,_Front_Right,_04-10-2022.jpg"
+  },
+  {
+    "id": "car-011-mirror",
+    "make": "Toyota",
+    "model": "Prius",
+    "aliases": [],
+    "detail": "Door mirror",
+    "image": "/cars/011.webp",
+    "width": 1280,
+    "height": 684,
+    "crop": [
+      0.263203,
+      0.225,
+      0.133594,
+      0.25
+    ],
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2.0_HEV_Limited_(V)_%E2%80%93_f_18112022.jpg"
+  },
+  {
+    "id": "car-013-mirror",
+    "make": "Honda",
+    "model": "Civic",
+    "aliases": [],
+    "detail": "Door mirror",
+    "image": "/cars/013.webp",
+    "width": 1280,
+    "height": 652,
+    "crop": [
+      0.578875,
+      0.2,
+      0.12225,
+      0.24
+    ],
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_Civic_e-HEV_Sport_(XI)_%E2%80%93_f_30062024.jpg"
+  },
+  {
+    "id": "car-015-mirror",
+    "make": "Honda",
+    "model": "S2000",
+    "aliases": [
+      "S2K"
+    ],
+    "detail": "Door mirror",
+    "image": "/cars/015.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.5875,
+      0.23,
+      0.165,
+      0.22
+    ],
+    "author": "Rich Niewiroski Jr.",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HondaS2000-004.jpg"
+  },
+  {
+    "id": "car-016-mirror",
+    "make": "Honda",
+    "model": "Prelude",
+    "aliases": [],
+    "detail": "Door mirror",
+    "image": "/cars/016.webp",
+    "width": 1280,
+    "height": 614,
+    "crop": [
+      0.260039,
+      0.305,
+      0.119922,
+      0.25
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1998_Honda_Prelude_VTi_Automatic_2.2_Front.jpg"
+  },
+  {
+    "id": "car-017-vent",
+    "make": "Nissan",
+    "model": "GT-R",
+    "aliases": [
+      "GTR",
+      "R35"
+    ],
+    "detail": "Front wing vent",
+    "image": "/cars/017.webp",
+    "width": 1280,
+    "height": 536,
+    "crop": [
+      0.351375,
+      0.39,
+      0.11725,
+      0.28
+    ],
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg"
+  },
+  {
+    "id": "car-019-handle",
+    "make": "Nissan",
+    "model": "370Z",
+    "aliases": [
+      "370 Z"
+    ],
+    "detail": "Door mirror",
+    "image": "/cars/019.webp",
+    "width": 1280,
+    "height": 580,
+    "crop": [
+      0.213359,
+      0.275,
+      0.113281,
+      0.25
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-2017_Nissan_Fairlady_Z.jpg"
+  },
+  {
+    "id": "car-021-handle",
+    "make": "Nissan",
+    "model": "Juke",
+    "aliases": [],
+    "detail": "Rear window surround",
+    "image": "/cars/021.webp",
+    "width": 1280,
+    "height": 676,
+    "crop": [
+      0.673984,
+      0.145,
+      0.132031,
+      0.25
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Juke_(F16)_IMG_4903.jpg"
+  },
+  {
+    "id": "car-025-handle",
+    "make": "Mitsubishi",
+    "model": "GTO",
+    "aliases": [
+      "3000GT"
+    ],
+    "detail": "Door mirror",
+    "image": "/cars/025.webp",
+    "width": 1280,
+    "height": 788,
+    "crop": [
+      0.653047,
+      0.325,
+      0.153906,
+      0.25
+    ],
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi_3000GT_--_03-21-2012.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi_3000GT_--_03-21-2012.JPG"
+  },
+  {
+    "id": "car-026-intake",
+    "make": "Lexus",
+    "model": "LFA",
+    "aliases": [],
+    "detail": "Side intake",
+    "image": "/cars/026.webp",
+    "width": 1280,
+    "height": 600,
+    "crop": [
+      0.717969,
+      0.385,
+      0.164062,
+      0.35
+    ],
+    "author": "Tennen-Gas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_001.JPG"
+  },
+  {
+    "id": "car-027-handle",
+    "make": "Lexus",
+    "model": "LC",
+    "aliases": [
+      "LC500",
+      "LC 500"
+    ],
+    "detail": "Door mirror",
+    "image": "/cars/027.webp",
+    "width": 1280,
+    "height": 719,
+    "crop": [
+      0.584168,
+      0.245,
+      0.151664,
+      0.27
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Lexus_LC500_in_Atomic_Silver,_front_left.jpg"
+  },
+  {
+    "id": "car-029-handle",
+    "make": "BMW",
+    "model": "3 Series",
+    "aliases": [
+      "3-series",
+      "3 series"
+    ],
+    "detail": "Door mirror",
+    "image": "/cars/029.webp",
+    "width": 1280,
+    "height": 655,
+    "crop": [
+      0.588594,
+      0.23,
+      0.122812,
+      0.24
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_IMG_7316_(2).jpg"
+  },
+  {
+    "id": "car-032-vent",
+    "make": "BMW",
+    "model": "Z4",
+    "aliases": [],
+    "detail": "Side vent",
+    "image": "/cars/032.webp",
+    "width": 1280,
+    "height": 631,
+    "crop": [
+      0.566055,
+      0.43,
+      0.147891,
+      0.3
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G29_Z4_M40i_(Facelift)_1X7A6946-with-less-seller-info.jpg"
+  },
+  {
+    "id": "car-033-handle",
+    "make": "BMW",
+    "model": "5 Series",
+    "aliases": [
+      "5-series"
+    ],
+    "detail": "Flush door handle",
+    "image": "/cars/033.webp",
+    "width": 1280,
+    "height": 655,
+    "crop": [
+      0.686035,
+      0.275,
+      0.12793,
+      0.25
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg"
+  },
+  {
+    "id": "car-034-mirror",
+    "make": "Mercedes-Benz",
+    "model": "SL",
+    "aliases": [
+      "Mercedes SL",
+      "SL-Class"
+    ],
+    "detail": "Front wing vent",
+    "image": "/cars/034.webp",
+    "width": 1280,
+    "height": 782,
+    "crop": [
+      0.144469,
+      0.4,
+      0.171063,
+      0.28
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_43_IMG_8050.jpg"
+  },
+  {
+    "id": "car-037-vent",
+    "make": "Mercedes-Benz",
+    "model": "AMG GT",
+    "aliases": [
+      "Mercedes AMG GT"
+    ],
+    "detail": "Side vent",
+    "image": "/cars/037.webp",
+    "width": 1280,
+    "height": 591,
+    "crop": [
+      0.575359,
+      0.29,
+      0.129281,
+      0.28
+    ],
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg"
+  },
+  {
+    "id": "car-039-sideblade",
+    "make": "Audi",
+    "model": "R8",
+    "aliases": [
+      "R8"
+    ],
+    "detail": "Side intake",
+    "image": "/cars/039.webp",
+    "width": 1280,
+    "height": 673,
+    "crop": [
+      0.685875,
+      0.35,
+      0.16825,
+      0.32
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Audi_R8_Spyder_Quattro_V10_5.2.jpg"
+  },
+  {
+    "id": "car-040-trim",
+    "make": "Audi",
+    "model": "Quattro",
+    "aliases": [
+      "Ur Quattro"
+    ],
+    "detail": "Front wheel arch trim",
+    "image": "/cars/040.webp",
+    "width": 1280,
+    "height": 757,
+    "crop": [
+      0.631289,
+      0.45,
+      0.177422,
+      0.3
+    ],
+    "author": "Calreyn88",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Audi_Quattro.jpg"
+  },
+  {
+    "id": "car-005-seat",
+    "make": "Mazda",
+    "model": "RX-7",
+    "aliases": [
+      "RX7"
+    ],
+    "detail": "Seat fabric",
+    "image": "/cars/005.webp",
+    "width": 1024,
+    "height": 768,
+    "crop": [
+      0.5275,
+      0.65,
+      0.225,
+      0.3
+    ],
+    "author": "dave_7 from Lethbridge, Canada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Mazda_Rx-7_GSL_interior_(400782891).jpg"
+  },
+  {
+    "id": "car-007-climate",
+    "make": "Toyota",
+    "model": "Supra",
+    "aliases": [],
+    "detail": "Glovebox and air vents",
+    "image": "/cars/007.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.2625,
+      0.15,
+      0.195,
+      0.26
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Toyota_Supra_RZ_mid-year_1995.jpg"
+  },
+  {
+    "id": "car-008-seat",
+    "make": "Toyota",
+    "model": "MR2",
+    "aliases": [
+      "MR-2"
+    ],
+    "detail": "Seat leather",
+    "image": "/cars/008.webp",
+    "width": 1280,
+    "height": 854,
+    "crop": [
+      0.616594,
+      0.72,
+      0.186813,
+      0.28
+    ],
+    "author": "4AGZE",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Toyota_MR2_Turbo_Interior.jpg"
+  },
+  {
+    "id": "car-010-seat",
+    "make": "Toyota",
+    "model": "Celica",
+    "aliases": [],
+    "detail": "Handbrake",
+    "image": "/cars/010.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.540047,
+      0.58,
+      0.239906,
+      0.36
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Toyota_Celica_GT_coup%C3%A9_dashboard.jpg"
+  },
+  {
+    "id": "car-012-seat",
+    "make": "Toyota",
+    "model": "Land Cruiser",
+    "aliases": [
+      "Landcruiser"
+    ],
+    "detail": "Seat leather",
+    "image": "/cars/012.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.615,
+      0.71,
+      0.21,
+      0.28
+    ],
+    "author": "tochichi",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_FZJ80_dashboard.jpg"
+  },
+  {
+    "id": "car-018-shifter",
+    "make": "Nissan",
+    "model": "Skyline",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/018.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.253367,
+      0.5,
+      0.173266,
+      0.26
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Nissan_Skyline_GTS25T_Type_M_Coup%C3%A9,_dashboard.jpg"
+  },
+  {
+    "id": "car-020-seat",
+    "make": "Nissan",
+    "model": "300ZX",
+    "aliases": [
+      "300 ZX"
+    ],
+    "detail": "Armrest fabric",
+    "image": "/cars/020.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.7375,
+      0.64,
+      0.225,
+      0.3
+    ],
+    "author": "TKOIII",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_300ZX_Z32_interior.jpg"
+  },
+  {
+    "id": "car-022-seat",
+    "make": "Subaru",
+    "model": "Impreza",
+    "aliases": [
+      "WRX"
+    ],
+    "detail": "Seat fabric",
+    "image": "/cars/022.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.6175,
+      0.7,
+      0.225,
+      0.3
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Subaru_IMPREZA_G4_1.6i-L_EyeSight_(DBA-GK3)_interior.jpg"
+  },
+  {
+    "id": "car-028-doorcard",
+    "make": "Lexus",
+    "model": "IS",
+    "aliases": [
+      "IS250",
+      "IS300"
+    ],
+    "detail": "Door card",
+    "image": "/cars/028.webp",
+    "width": 1280,
+    "height": 874,
+    "crop": [
+      0.0,
+      0.36,
+      0.177531,
+      0.26
+    ],
+    "author": "Jaye Whitmire from Cary, NC, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_IS_300_first_gen_interior.jpg"
+  },
+  {
+    "id": "car-035-seat",
+    "make": "Mercedes-Benz",
+    "model": "G-Class",
+    "aliases": [
+      "G Wagon",
+      "G-Wagen",
+      "G Class"
+    ],
+    "detail": "Passenger grab handle",
+    "image": "/cars/035.webp",
+    "width": 1280,
+    "height": 957,
+    "crop": [
+      0.091684,
+      0.325,
+      0.276633,
+      0.37
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_G63_(W464)_interior.jpg"
+  },
+  {
+    "id": "car-038-pedals",
+    "make": "Audi",
+    "model": "TT",
+    "aliases": [],
+    "detail": "Pedals",
+    "image": "/cars/038.webp",
+    "width": 1280,
+    "height": 757,
+    "crop": [
+      0.769031,
+      0.74,
+      0.141937,
+      0.24
+    ],
+    "author": "TTTNIS",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Audi_TT_RS_Coupe_interior.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_TT_RS_Coupe_interior.jpg"
+  },
+  {
+    "id": "car-047-switches",
+    "make": "Ford",
+    "model": "GT",
+    "aliases": [],
+    "detail": "Centre console",
+    "image": "/cars/047.webp",
+    "width": 1280,
+    "height": 851,
+    "crop": [
+      0.233652,
+      0.65,
+      0.232695,
+      0.35
+    ],
+    "author": "stephenhanafin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_GT_interior.jpg"
+  },
+  {
+    "id": "car-049-pedals",
+    "make": "Ford",
+    "model": "Fiesta",
+    "aliases": [],
+    "detail": "Steering wheel lower spoke",
+    "image": "/cars/049.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.694063,
+      0.565,
+      0.151875,
+      0.27
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_Fiesta_ST_1.5_Interior.jpg"
+  },
+  {
+    "id": "car-050-switches",
+    "make": "Ford",
+    "model": "Bronco",
+    "aliases": [],
+    "detail": "Dashboard vent",
+    "image": "/cars/050.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.519687,
+      0.305,
+      0.140625,
+      0.25
+    ],
+    "author": "deathpallie325",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Ford_Bronco_interior.jpg"
+  },
+  {
+    "id": "car-057-seat",
+    "make": "Pontiac",
+    "model": "Firebird",
+    "aliases": [
+      "Trans Am"
+    ],
+    "detail": "Seat fabric",
+    "image": "/cars/057.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.30125,
+      0.54,
+      0.1575,
+      0.28
+    ],
+    "author": "Eric Friedebach",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967_Pontiac_Firebird_Interior.jpg"
+  },
+  {
+    "id": "car-068-seat",
+    "make": "Lamborghini",
+    "model": "Diablo",
+    "aliases": [],
+    "detail": "Seat leather",
+    "image": "/cars/068.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.430039,
+      0.65,
+      0.199922,
+      0.3
+    ],
+    "author": "ColinMB",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_VT_interior.jpg"
+  },
+  {
+    "id": "car-069-doorcard",
+    "make": "Lamborghini",
+    "model": "Huracán",
+    "aliases": [
+      "Huracan"
+    ],
+    "detail": "Door card",
+    "image": "/cars/069.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.7075,
+      0.05,
+      0.225,
+      0.3
+    ],
+    "author": "Zlatko",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Interior.jpg"
+  },
+  {
+    "id": "car-070-instruments",
+    "make": "Lamborghini",
+    "model": "Miura",
+    "aliases": [],
+    "detail": "Instrument cluster",
+    "image": "/cars/070.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.486699,
+      0.155,
+      0.166602,
+      0.25
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Miura_P400_S_in_Red_over_Gold,_interior.jpg"
+  },
+  {
+    "id": "car-079-seat",
+    "make": "Jaguar",
+    "model": "XJ",
+    "aliases": [],
+    "detail": "Seat leather",
+    "image": "/cars/079.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.656703,
+      0.66,
+      0.186594,
+      0.28
+    ],
+    "author": "Magnus Bäck",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_X300_interior_(1995,_Warm_charcoal_%26_Cream).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_X300_interior_(1995,_Warm_charcoal_%26_Cream).jpg"
+  },
+  {
+    "id": "car-099-glovebox",
+    "make": "Volvo",
+    "model": "240",
+    "aliases": [
+      "Volvo 200",
+      "240"
+    ],
+    "detail": "Glovebox trim",
+    "image": "/cars/099.webp",
+    "width": 1280,
+    "height": 847,
+    "crop": [
+      0.640742,
+      0.33,
+      0.198516,
+      0.3
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Volvo_240_Classic_dashboard_(US).jpg"
   }
 ]

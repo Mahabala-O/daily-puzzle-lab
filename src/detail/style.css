@@ -51,7 +51,7 @@
 .guess-button { margin-top: 4px; }
 .guess-history { display: flex; flex-wrap: wrap; gap: 8px; }
 .guess-history:empty { display: none; }
-.guess-history span { display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--ink-2); }
+.guess-history span { display: flex; align-items: center; gap: 4px; font-size: 13px; color: var(--ink-2); max-width: 100%; overflow-wrap: anywhere; }
 .guess-history .detail-icon { width: 14px; height: 14px; }
 .points-note { color: var(--ink-2); font-size: 14px; text-align: center; }
 .wider-button { font-size: 14px; min-height: 44px; }

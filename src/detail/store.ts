@@ -21,8 +21,9 @@ export function loadProgress(key: string, ids: string[], bankIds?: string[]): Pr
     value.ids.every(id => typeof id === 'string' && (bankIds ? bankIds.includes(id) : ids.includes(id)));
   if (value && savedIdsValid && (bankIds || JSON.stringify(value.ids) === JSON.stringify(ids)) && Array.isArray(value.rounds) && value.rounds.length === 5 &&
       value.rounds.every(validRound) && Number.isInteger(value.current) && value.current >= 0 && value.current <= 5 &&
-      value.rounds.slice(0, value.current).every(r => r.outcome !== null)) return value;
-  return { ids, rounds: Array.from({ length: 5 }, freshRound), current: 0 };
+      value.rounds.slice(0, value.current).every(r => r.outcome !== null) &&
+      (value.answerMode === undefined || value.answerMode === 'make' || value.answerMode === 'model')) return { ...value, answerMode: value.answerMode ?? 'make' };
+  return { ids, rounds: Array.from({ length: 5 }, freshRound), current: 0, answerMode: 'model' };
 }
 export const saveProgress = (key: string, p: Progress): boolean => write(key, p);
 export function dailyProgress(n: number): Progress | null {

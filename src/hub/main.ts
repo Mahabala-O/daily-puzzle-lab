@@ -119,7 +119,7 @@ const GAMES: Game[] = [
     href: 'in-detail/',
     name: 'In Detail',
     kind: 'Cars',
-    blurb: 'A headlight, a stitch, a familiar shape. Name the car make from five tiny details, with 30 seconds for each.',
+    blurb: 'A headlight, a stitch, a familiar shape. Identify the make and model from five tiny details, with 30 seconds for each.',
     length: '3 min',
     art: inDetailArt,
     status: inDetailStatus,

@@ -25,6 +25,56 @@ const ALIASES: Record<string, string[]> = {
   'Alfa Romeo': ['Alfa'], 'Aston Martin': ['Aston'], 'Citroën': ['Citroen'],
 };
 const names = (make: string) => [make, ...(ALIASES[make] ?? [])].map(normalise);
+export const vehicleLabel = (car: Car): string => `${car.make} ${car.model}`;
+export const vehicleKey = (car: Car): string => `${normalise(car.make)}:${normalise(car.model)}`;
+
+/** Several photographed parts may belong to one answer in the catalogue. */
+export function vehicleCatalogue(bank: Car[]): Car[] {
+  const found = new Map<string, Car>();
+  for (const car of bank) {
+    const key = vehicleKey(car), existing = found.get(key);
+    found.set(key, existing ? { ...existing, aliases: [...new Set([...existing.aliases, ...car.aliases])] } : car);
+  }
+  return [...found.values()].sort((a, b) => vehicleLabel(a).localeCompare(vehicleLabel(b)));
+}
+function vehicleNames(car: Car): string[] {
+  const makes = [car.make, ...(ALIASES[car.make] ?? [])];
+  const models = [car.model, ...car.aliases];
+  return [...new Set(models.flatMap(model => [model, ...makes.flatMap(make => [`${make} ${model}`, `${model} ${make}`])]).map(normalise))];
+}
+export function exactVehicle(query: string, catalogue: Car[]): Car | undefined {
+  const q = normalise(query);
+  if (!q) return undefined;
+  // Canonical models outrank an alias for another car (e.g. Cinquecento vs 500).
+  const full = catalogue.filter(car => [car.make, ...(ALIASES[car.make] ?? [])].some(make =>
+    normalise(`${make} ${car.model}`) === q || normalise(`${car.model} ${make}`) === q));
+  if (full.length) return full.length === 1 ? full[0] : undefined;
+  const model = catalogue.filter(car => normalise(car.model) === q);
+  if (model.length) return model.length === 1 ? model[0] : undefined;
+  if (catalogue.some(car => names(car.make).includes(q))) return undefined;
+  const matches = catalogue.filter(car => vehicleNames(car).includes(q));
+  return matches.length === 1 ? matches[0] : undefined;
+}
+export function suggestVehicles(query: string, catalogue: Car[]): Car[] {
+  const q = normalise(query);
+  if (!q) return [];
+  const limit = q.length >= 7 ? 2 : 1;
+  return catalogue.map(car => {
+    const forms = vehicleNames(car);
+    const canonical = normalise(car.model) === q || normalise(vehicleLabel(car)) === q;
+    let rank = canonical ? 0 : Math.min(...forms.map(name => name === q ? .25 : name.startsWith(q) ? 1 + (name.length - q.length) / 1000 : q.length >= 2 && name.includes(q) ? 2 : Infinity));
+    const stem = normalise(car.model);
+    if (!Number.isFinite(rank) && stem.length >= 3 &&
+        (q.startsWith(stem) || [car.make, ...(ALIASES[car.make] ?? [])].some(make => q.startsWith(normalise(make) + stem)))) rank = 2.5;
+    if (!Number.isFinite(rank) && q.length >= 3) {
+      const diffs = forms.filter(name => Math.abs(name.length - q.length) <= limit).map(name => distance(q, name));
+      const typo = Math.min(...diffs);
+      if (typo <= limit) rank = 3 + typo;
+      else if (names(car.make).some(name => Math.abs(name.length - q.length) <= limit && distance(q, name) <= limit)) rank = 6;
+    }
+    return { car, rank };
+  }).filter(x => Number.isFinite(x.rank)).sort((a, b) => a.rank - b.rank || vehicleLabel(a.car).localeCompare(vehicleLabel(b.car))).slice(0, 6).map(x => x.car);
+}
 
 /** Damerau-Levenshtein includes adjacent swapped letters in the spelling help. */
 export function distance(a: string, b: string): number {
@@ -63,7 +113,8 @@ export interface Round {
   outcome: 'correct' | 'missed' | 'skipped' | 'timeout' | null;
   score: number;
 }
-export interface Progress { ids: string[]; rounds: Round[]; current: number }
+export type AnswerMode = 'make' | 'model';
+export interface Progress { ids: string[]; rounds: Round[]; current: number; answerMode?: AnswerMode }
 export const freshRound = (): Round => ({ guesses: [], wider: false, deadline: null, outcome: null, score: 0 });
 export const availablePoints = (r: Round): number => Math.max(20, 100 - r.guesses.length * 30 - Number(r.wider) * 20);
 export const remainingMs = (r: Round, now = Date.now()): number => r.deadline === null ? ROUND_MS : Math.max(0, r.deadline - now);
@@ -83,11 +134,14 @@ export function guessMake(r: Round, make: string, answer: string, now = Date.now
   return 'wrong';
 }
 
+export const guessVehicle = (round: Round, selected: Car, answer: Car, now = Date.now()) =>
+  guessMake(round, vehicleLabel(selected), vehicleLabel(answer), now);
+
 function random(seed: number): () => number {
   let n = seed >>> 0;
   return () => { n += 0x6D2B79F5; let t = Math.imul(n ^ n >>> 15, 1 | n); t ^= t + Math.imul(t ^ t >>> 7, 61 | t); return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 }
-function shuffled(bank: Car[], seed: number): Car[] {
+function shuffled<T>(bank: T[], seed: number): T[] {
   const rand = random(seed);
   const pool = [...bank];
   for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
@@ -104,50 +158,87 @@ export function legacyCars(bank: Car[], seed: number): Car[] {
 }
 
 export const VARIETY_START_DAY = 2; // 5 December 2026, by the player's local date.
-export const dailyCars = (bank: Car[], day: number): Car[] => day < VARIETY_START_DAY ? legacyCars(bank, day) : selectCars(bank, day);
+export const dailyCars = (bank: Car[], day: number): Car[] => day < VARIETY_START_DAY
+  ? legacyCars(bank.filter(car => /^car-\d{3}$/.test(car.id) && Number(car.id.slice(4)) <= 100), day)
+  : selectCars(bank, day);
 
-/** v2: one of each clue family and 2 easy / 2 medium / 1 hard when feasible. */
+/** Five varied parts, models and makes, spanning eras and car types when feasible. */
 export function selectCars(bank: Car[], seed: number): Car[] {
   const pool = shuffled([...bank].sort((a, b) => a.id.localeCompare(b.id)), seed);
-  // Start with the scarcest family. Candidate order is seeded, never a fixed favourite.
-  const groups = CATEGORIES.map(category => pool.filter(c => clueFor(c).category === category)).sort((a, b) => a.length - b.length);
-  const quota: Record<Difficulty, number> = { easy: 2, medium: 2, hard: 1 };
-  const picked: Car[] = [], makes = new Set<string>();
-  function solve(index: number, balanced = true): boolean {
-    if (index === groups.length) return picked.length === 5;
-    for (const car of groups[index]) {
-      const difficulty = clueFor(car).difficulty;
-      if (makes.has(car.make) || (balanced && quota[difficulty] === 0)) continue;
-      picked.push(car); makes.add(car.make); if (balanced) quota[difficulty]--;
-      if (solve(index + 1, balanced)) return true;
-      picked.pop(); makes.delete(car.make); if (balanced) quota[difficulty]++;
-    }
-    return false;
+  const categories = shuffled(CATEGORIES, seed ^ 0xA17C92).filter(category => pool.some(car => clueFor(car).category === category));
+  const combinations: Category[][] = [];
+  function combine(start: number, selected: Category[]) {
+    if (selected.length === 5) { combinations.push(selected); return; }
+    for (let i = start; i < categories.length; i++) combine(i + 1, [...selected, categories[i]]);
   }
-  if (solve(0) || solve(0, false)) return shuffled(picked, seed ^ 0x5F3759DF);
+  combine(0, []);
+  const segments = new Set(pool.map(c => clueFor(c).segment));
+  const eras = new Set(pool.map(c => clueFor(c).era));
+  for (const [balanced, mixed] of [[true, true], [false, true], [false, false]]) {
+    // Give each detail a seeded first chance. Without an anchor, solving scarce
+    // groups first can permanently crowd out another model from the same maker.
+    for (const anchor of [pool[0], undefined]) {
+      for (const combination of combinations) {
+        if (anchor && !combination.includes(clueFor(anchor).category)) continue;
+        const groups = combination.map(category => anchor && clueFor(anchor).category === category ? [anchor] :
+          pool.filter(c => clueFor(c).category === category && c.make !== anchor?.make)).sort((a, b) => a.length - b.length);
+        const suffix = groups.map((_, i) => {
+          const remaining = groups.slice(i), clues = remaining.flat().map(clueFor);
+          return { segments: new Set(clues.map(c => c.segment)), eras: new Set(clues.map(c => c.era)),
+            capacity: { easy: remaining.filter(g => g.some(c => clueFor(c).difficulty === 'easy')).length,
+              medium: remaining.filter(g => g.some(c => clueFor(c).difficulty === 'medium')).length,
+              hard: remaining.filter(g => g.some(c => clueFor(c).difficulty === 'hard')).length } };
+        });
+        const quota: Record<Difficulty, number> = { easy: 2, medium: 2, hard: 1 };
+        const picked: Car[] = [], makes = new Set<string>();
+        function solve(index: number): boolean {
+          if (index === groups.length) return !mixed ||
+            (new Set(picked.map(c => clueFor(c).segment)).size === segments.size && new Set(picked.map(c => clueFor(c).era)).size === eras.size);
+          const seenSegments = new Set(picked.map(c => clueFor(c).segment)), seenEras = new Set(picked.map(c => clueFor(c).era));
+          if (mixed && ([...segments].some(s => !seenSegments.has(s) && !suffix[index].segments.has(s)) ||
+              [...eras].some(era => !seenEras.has(era) && !suffix[index].eras.has(era)))) return false;
+          if (balanced && (['easy', 'medium', 'hard'] as const).some(tier => quota[tier] > suffix[index].capacity[tier])) return false;
+          const candidates = [...groups[index]].sort((a, b) => {
+            const need = (car: Car) => Number(!seenSegments.has(clueFor(car).segment)) + Number(!seenEras.has(clueFor(car).era));
+            return need(b) - need(a);
+          });
+          for (const car of candidates) {
+            const difficulty = clueFor(car).difficulty;
+            if (makes.has(car.make) || (balanced && quota[difficulty] === 0)) continue;
+            picked.push(car); makes.add(car.make); if (balanced) quota[difficulty]--;
+            if (solve(index + 1)) return true;
+            picked.pop(); makes.delete(car.make); if (balanced) quota[difficulty]++;
+          }
+          return false;
+        }
+        if (solve(0)) return shuffled(picked, seed ^ 0x5F3759DF);
+      }
+    }
+  }
 
   // Smaller future banks can lack a family/tier. Prefer new families and less-used
   // difficulties, relaxing only those constraints; makes remain unique.
-  const categories = new Map<Category, number>();
+  const categoryCounts = new Map<Category, number>();
   const difficulties = new Map<Difficulty, number>();
+  const picked: Car[] = [], makes = new Set<string>();
   while (picked.length < 5) {
     const available = pool.filter(c => !makes.has(c.make));
     available.sort((a, b) => {
       const x = clueFor(a), y = clueFor(b);
-      return (categories.get(x.category) ?? 0) - (categories.get(y.category) ?? 0) ||
+      return (categoryCounts.get(x.category) ?? 0) - (categoryCounts.get(y.category) ?? 0) ||
         (difficulties.get(x.difficulty) ?? 0) - (difficulties.get(y.difficulty) ?? 0);
     });
     const car = available[0];
     if (!car) break;
     picked.push(car); makes.add(car.make);
     const clue = clueFor(car);
-    categories.set(clue.category, (categories.get(clue.category) ?? 0) + 1);
+    categoryCounts.set(clue.category, (categoryCounts.get(clue.category) ?? 0) + 1);
     difficulties.set(clue.difficulty, (difficulties.get(clue.difficulty) ?? 0) + 1);
   }
   return picked;
 }
 
-export function shareText(day: number, rounds: Round[], url: string, practice = false): string {
+export function shareText(day: number, rounds: Round[], url: string, practice = false, answerMode: AnswerMode = 'model'): string {
   const squares = rounds.map(r => r.score >= 80 ? '🟧' : r.score > 0 ? '🟨' : '⬛').join('');
-  return `In Detail · ${practice ? 'Practice' : `Nº ${day}`}\n${squares} ${rounds.reduce((sum, r) => sum + r.score, 0)}/500\nFive car details. Thirty seconds each.\n${url}`;
+  return `In Detail · ${practice ? 'Practice' : `Nº ${day}`}\n${squares} ${rounds.reduce((sum, r) => sum + r.score, 0)}/500\n${answerMode === 'model' ? 'Name five models.' : 'Five car details. (Make-only)'} Thirty seconds each.\n${url}`;
 }
