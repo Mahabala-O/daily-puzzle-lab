@@ -9,6 +9,9 @@ export interface RoundCtx {
   /** Bag round only: tokens already drawn today, and a way to save more. */
   bagDraws: number;
   saveBagDraws(n: number): void;
+  /** Courier round only: stops already visited today, and a way to save more. */
+  routeSoFar: number[];
+  saveRouteSoFar(order: number[]): void;
 }
 
 export interface RoundView {

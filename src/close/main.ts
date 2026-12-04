@@ -86,6 +86,11 @@ function showRound(i: number) {
       progress.bagDraws = d;
       saveProgress(n, progress);
     },
+    routeSoFar: progress.routeSoFar,
+    saveRouteSoFar(order) {
+      progress.routeSoFar = [...order];
+      saveProgress(n, progress);
+    },
     finish(answer, score, detail) {
       progress.results[i] = { answer, score };
       saveProgress(n, progress);
