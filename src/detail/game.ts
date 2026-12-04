@@ -238,7 +238,7 @@ export function selectCars(bank: Car[], seed: number): Car[] {
   return picked;
 }
 
-export function shareText(day: number, rounds: Round[], url: string, practice = false, answerMode: AnswerMode = 'model'): string {
+export function shareText(day: number, rounds: Round[], url: string, practice = false): string {
   const squares = rounds.map(r => r.score >= 80 ? '🟧' : r.score > 0 ? '🟨' : '⬛').join('');
-  return `In Detail · ${practice ? 'Practice' : `Nº ${day}`}\n${squares} ${rounds.reduce((sum, r) => sum + r.score, 0)}/500\n${answerMode === 'model' ? 'Name five models.' : 'Five car details. (Make-only)'} Thirty seconds each.\n${url}`;
+  return `In Detail · ${practice ? 'Practice' : `Nº ${day}`}\n${squares} ${rounds.reduce((sum, r) => sum + r.score, 0)}/500\nName five models. Thirty seconds each.\n${url}`;
 }

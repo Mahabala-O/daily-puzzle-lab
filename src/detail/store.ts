@@ -22,7 +22,9 @@ export function loadProgress(key: string, ids: string[], bankIds?: string[]): Pr
   if (value && savedIdsValid && (bankIds || JSON.stringify(value.ids) === JSON.stringify(ids)) && Array.isArray(value.rounds) && value.rounds.length === 5 &&
       value.rounds.every(validRound) && Number.isInteger(value.current) && value.current >= 0 && value.current <= 5 &&
       value.rounds.slice(0, value.current).every(r => r.outcome !== null) &&
-      (value.answerMode === undefined || value.answerMode === 'make' || value.answerMode === 'model')) return { ...value, answerMode: value.answerMode ?? 'make' };
+      (value.answerMode === undefined || value.answerMode === 'make' || value.answerMode === 'model')) // Every game asks for the model. Saves from the short-lived make-only version keep
+      // their cars and finished rounds, and carry on under the model rules.
+      return { ...value, answerMode: 'model' };
   return { ids, rounds: Array.from({ length: 5 }, freshRound), current: 0, answerMode: 'model' };
 }
 export const saveProgress = (key: string, p: Progress): boolean => write(key, p);

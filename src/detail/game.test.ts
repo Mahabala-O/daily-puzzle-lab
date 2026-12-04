@@ -193,7 +193,7 @@ describe('bank and daily sets', () => {
     }
     expect(cropRect(cars[98], true)[2]).toBeGreaterThan(cars[98].crop[2] * 2);
   });
-  it('resumes a v1 practice set with its saved cars, attempts and deadline', () => {
+  it('resumes a v1 practice set with its saved cars, attempts and deadline, under the model rules', () => {
     const memory = new Map<string, string>();
     vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
     const oldIds = legacyCars(cars, 10_000_123).map(c => c.id);
@@ -202,7 +202,9 @@ describe('bank and daily sets', () => {
     startRound(saved.rounds[0], 1_000); saved.rounds[0].guesses = ['Ford'];
     saveProgress('practice-123', saved);
     const resumed = loadProgress('practice-123', selectCars(cars, 10_000_123).map(c => c.id), cars.map(c => c.id));
-    expect(resumed).toEqual({ ...saved, answerMode: 'make' });
+    expect(resumed).toEqual({ ...saved, answerMode: 'model' });
+    saveProgress('practice-123', { ...saved, answerMode: 'make' });
+    expect(loadProgress('practice-123', oldIds).answerMode).toBe('model');
     const fresh = loadProgress('practice-new', selectCars(cars, 999).map(c => c.id), cars.map(c => c.id));
     expect(fresh.answerMode).toBe('model');
   });
