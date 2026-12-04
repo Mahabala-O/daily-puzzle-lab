@@ -19,3 +19,7 @@ npm-debug.log*
 !.vscode/extensions.json
 .idea/
 .DS_Store
+
+# Local design review captures and Python bytecode
+.impeccable/review/
+__pycache__/

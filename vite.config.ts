@@ -41,6 +41,7 @@ export default defineConfig({
         hub: resolve(import.meta.dirname, 'index.html'),
         howEarly: resolve(import.meta.dirname, 'how-early/index.html'),
         closeEnough: resolve(import.meta.dirname, 'close-enough/index.html'),
+        inDetail: resolve(import.meta.dirname, 'in-detail/index.html'),
       },
     },
   },

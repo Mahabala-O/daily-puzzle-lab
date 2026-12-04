@@ -58,6 +58,35 @@ Every puzzle is generated from the date, so everyone gets the same set. Nº 1 is
 4 December 2026. `?day=3` replays an earlier day as practice; it doesn't count
 towards the streak.
 
+## Puzzle 3: In Detail
+
+At `/in-detail/`. Five real cropped car photographs per daily set, with five
+different makes. Type the **make only**; partial names and close spellings bring
+up suggestions. Click a suggestion or use the arrow keys and Enter to fill it
+in, then confirm your guess. Spelling help never costs a guess.
+
+Each round starts when you press Start, after its photograph has loaded. You
+have **30 seconds and three guesses**. Start at 100 points; a wrong make costs
+30 and the optional wider crop costs 20. A correct answer is worth at least
+20 points; skips and timeouts score zero. The full photograph and model appear
+on reveal. Refreshing or leaving the tab keeps the deadline and attempts.
+
+Daily progress, games played, average/best score, makes found, streaks and
+score distribution are saved in this browser. Practice sets (`?practice=123`)
+have the same rules but don't affect statistics. Result sharing contains no
+answers. Everyone gets the same daily set by local calendar date.
+
+The bank contains 100 different car models across 38 makes, including 27
+interior details. WebP photographs are served locally; no image API or external
+image request is needed during play. Credits and licenses appear on each
+reveal and in `public/cars/CREDITS.md`. Source manifests and the download script
+live in `scripts/car-assets*`; see the script for regeneration instructions.
+
+Impeccable is installed as a local Codex skill at
+`~/.codex/skills/impeccable`. `PRODUCT.md` and `.impeccable/surfaces/` record the
+confirmed game brief and design direction. Its engine is not a runtime
+dependency of the game.
+
 ## Requirements
 
 - Node.js 20.19+ or 22.12+ (required by Vite 8)

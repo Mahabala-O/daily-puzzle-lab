@@ -1,0 +1,754 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T09:24:26.810030+00:00",
+  "title": "Design System: Puzzle Lab",
+  "extensions": {
+    "colorMeta": {
+      "case": {
+        "role": "neutral",
+        "displayName": "Case",
+        "tonalRamp": [
+          "oklch(15% 0.0024 97.36)",
+          "oklch(27% 0.0041 97.36)",
+          "oklch(38% 0.0054 97.36)",
+          "oklch(49% 0.0068 97.36)",
+          "oklch(61% 0.0068 97.36)",
+          "oklch(73% 0.0054 97.36)",
+          "oklch(84% 0.0034 97.36)",
+          "oklch(95% 0.0010 97.36)"
+        ]
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "tonalRamp": [
+          "oklch(15% 0.0019 95.10)",
+          "oklch(27% 0.0032 95.10)",
+          "oklch(38% 0.0043 95.10)",
+          "oklch(49% 0.0054 95.10)",
+          "oklch(61% 0.0054 95.10)",
+          "oklch(73% 0.0043 95.10)",
+          "oklch(84% 0.0027 95.10)",
+          "oklch(95% 0.0008 95.10)"
+        ]
+      },
+      "well": {
+        "role": "neutral",
+        "displayName": "Well",
+        "tonalRamp": [
+          "oklch(15% 0.0024 97.35)",
+          "oklch(27% 0.0040 97.35)",
+          "oklch(38% 0.0054 97.35)",
+          "oklch(49% 0.0067 97.35)",
+          "oklch(61% 0.0067 97.35)",
+          "oklch(73% 0.0054 97.35)",
+          "oklch(84% 0.0034 97.35)",
+          "oklch(95% 0.0010 97.35)"
+        ]
+      },
+      "well-line": {
+        "role": "neutral",
+        "displayName": "Well line",
+        "tonalRamp": [
+          "oklch(15% 0.0034 93.58)",
+          "oklch(27% 0.0058 93.58)",
+          "oklch(38% 0.0078 93.58)",
+          "oklch(49% 0.0097 93.58)",
+          "oklch(61% 0.0097 93.58)",
+          "oklch(73% 0.0078 93.58)",
+          "oklch(84% 0.0049 93.58)",
+          "oklch(95% 0.0015 93.58)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(15% 0.0034 93.58)",
+          "oklch(27% 0.0059 93.58)",
+          "oklch(38% 0.0078 93.58)",
+          "oklch(49% 0.0098 93.58)",
+          "oklch(61% 0.0098 93.58)",
+          "oklch(73% 0.0078 93.58)",
+          "oklch(84% 0.0049 93.58)",
+          "oklch(95% 0.0015 93.58)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(27% 0.0000 89.88)",
+          "oklch(38% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(84% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Ink 2",
+        "tonalRamp": [
+          "oklch(15% 0.0035 91.59)",
+          "oklch(27% 0.0060 91.59)",
+          "oklch(38% 0.0080 91.59)",
+          "oklch(49% 0.0100 91.59)",
+          "oklch(61% 0.0100 91.59)",
+          "oklch(73% 0.0080 91.59)",
+          "oklch(84% 0.0050 91.59)",
+          "oklch(95% 0.0015 91.59)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(15% 0.0038 93.66)",
+          "oklch(27% 0.0065 93.66)",
+          "oklch(38% 0.0087 93.66)",
+          "oklch(49% 0.0109 93.66)",
+          "oklch(61% 0.0109 93.66)",
+          "oklch(73% 0.0087 93.66)",
+          "oklch(84% 0.0054 93.66)",
+          "oklch(95% 0.0016 93.66)"
+        ]
+      },
+      "faint": {
+        "role": "neutral",
+        "displayName": "Faint",
+        "tonalRamp": [
+          "oklch(15% 0.0051 97.54)",
+          "oklch(27% 0.0087 97.54)",
+          "oklch(38% 0.0117 97.54)",
+          "oklch(49% 0.0146 97.54)",
+          "oklch(61% 0.0146 97.54)",
+          "oklch(73% 0.0117 97.54)",
+          "oklch(84% 0.0073 97.54)",
+          "oklch(95% 0.0022 97.54)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Accent",
+        "tonalRamp": [
+          "oklch(15% 0.0738 37.70)",
+          "oklch(27% 0.1265 37.70)",
+          "oklch(38% 0.1686 37.70)",
+          "oklch(49% 0.2108 37.70)",
+          "oklch(61% 0.2108 37.70)",
+          "oklch(73% 0.1686 37.70)",
+          "oklch(84% 0.1054 37.70)",
+          "oklch(95% 0.0316 37.70)"
+        ]
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "Accent ink",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(27% 0.0000 89.88)",
+          "oklch(38% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(84% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Accent soft",
+        "tonalRamp": [
+          "oklch(15% 0.0738 37.70)",
+          "oklch(27% 0.1265 37.70)",
+          "oklch(38% 0.1686 37.70)",
+          "oklch(49% 0.2108 37.70)",
+          "oklch(61% 0.2108 37.70)",
+          "oklch(73% 0.1686 37.70)",
+          "oklch(84% 0.1054 37.70)",
+          "oklch(95% 0.0316 37.70)"
+        ]
+      },
+      "display": {
+        "role": "neutral",
+        "displayName": "Display",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(27% 0.0000 89.88)",
+          "oklch(38% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(84% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "display-ink": {
+        "role": "neutral",
+        "displayName": "Display ink",
+        "tonalRamp": [
+          "oklch(15% 0.0019 95.10)",
+          "oklch(27% 0.0032 95.10)",
+          "oklch(38% 0.0043 95.10)",
+          "oklch(49% 0.0054 95.10)",
+          "oklch(61% 0.0054 95.10)",
+          "oklch(73% 0.0043 95.10)",
+          "oklch(84% 0.0027 95.10)",
+          "oklch(95% 0.0008 95.10)"
+        ]
+      },
+      "display-muted": {
+        "role": "neutral",
+        "displayName": "Display muted",
+        "tonalRamp": [
+          "oklch(15% 0.0040 95.21)",
+          "oklch(27% 0.0069 95.21)",
+          "oklch(38% 0.0092 95.21)",
+          "oklch(49% 0.0114 95.21)",
+          "oklch(61% 0.0114 95.21)",
+          "oklch(73% 0.0092 95.21)",
+          "oklch(84% 0.0057 95.21)",
+          "oklch(95% 0.0017 95.21)"
+        ]
+      },
+      "drink": {
+        "role": "primary",
+        "displayName": "Drink",
+        "tonalRamp": [
+          "oklch(15% 0.0738 37.70)",
+          "oklch(27% 0.1265 37.70)",
+          "oklch(38% 0.1686 37.70)",
+          "oklch(49% 0.2108 37.70)",
+          "oklch(61% 0.2108 37.70)",
+          "oklch(73% 0.1686 37.70)",
+          "oklch(84% 0.1054 37.70)",
+          "oklch(95% 0.0316 37.70)"
+        ]
+      },
+      "drink-top": {
+        "role": "primary",
+        "displayName": "Drink top",
+        "tonalRamp": [
+          "oklch(15% 0.0541 41.64)",
+          "oklch(27% 0.0928 41.64)",
+          "oklch(38% 0.1237 41.64)",
+          "oklch(49% 0.1546 41.64)",
+          "oklch(61% 0.1546 41.64)",
+          "oklch(73% 0.1237 41.64)",
+          "oklch(84% 0.0773 41.64)",
+          "oklch(95% 0.0232 41.64)"
+        ]
+      },
+      "strip": {
+        "role": "neutral",
+        "displayName": "Strip",
+        "tonalRamp": [
+          "oklch(15% 0.0029 98.89)",
+          "oklch(27% 0.0049 98.89)",
+          "oklch(38% 0.0066 98.89)",
+          "oklch(49% 0.0082 98.89)",
+          "oklch(61% 0.0082 98.89)",
+          "oklch(73% 0.0066 98.89)",
+          "oklch(84% 0.0041 98.89)",
+          "oklch(95% 0.0012 98.89)"
+        ]
+      },
+      "chip": {
+        "role": "neutral",
+        "displayName": "Chip",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(27% 0.0000 89.88)",
+          "oklch(38% 0.0000 89.88)",
+          "oklch(49% 0.0000 89.88)",
+          "oklch(61% 0.0000 89.88)",
+          "oklch(73% 0.0000 89.88)",
+          "oklch(84% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "case-dark": {
+        "role": "neutral",
+        "displayName": "Case dark",
+        "tonalRamp": [
+          "oklch(15% 0.0007 106.60)",
+          "oklch(27% 0.0012 106.60)",
+          "oklch(38% 0.0016 106.60)",
+          "oklch(49% 0.0020 106.60)",
+          "oklch(61% 0.0020 106.60)",
+          "oklch(73% 0.0016 106.60)",
+          "oklch(84% 0.0010 106.60)",
+          "oklch(95% 0.0003 106.60)"
+        ]
+      },
+      "panel-dark": {
+        "role": "neutral",
+        "displayName": "Panel dark",
+        "tonalRamp": [
+          "oklch(15% 0.0013 106.70)",
+          "oklch(27% 0.0023 106.70)",
+          "oklch(38% 0.0030 106.70)",
+          "oklch(49% 0.0038 106.70)",
+          "oklch(61% 0.0038 106.70)",
+          "oklch(73% 0.0030 106.70)",
+          "oklch(84% 0.0019 106.70)",
+          "oklch(95% 0.0006 106.70)"
+        ]
+      },
+      "well-dark": {
+        "role": "neutral",
+        "displayName": "Well dark",
+        "tonalRamp": [
+          "oklch(15% 0.0019 106.78)",
+          "oklch(27% 0.0033 106.78)",
+          "oklch(38% 0.0044 106.78)",
+          "oklch(49% 0.0055 106.78)",
+          "oklch(61% 0.0055 106.78)",
+          "oklch(73% 0.0044 106.78)",
+          "oklch(84% 0.0028 106.78)",
+          "oklch(95% 0.0008 106.78)"
+        ]
+      },
+      "well-line-dark": {
+        "role": "neutral",
+        "displayName": "Well line dark",
+        "tonalRamp": [
+          "oklch(15% 0.0025 95.30)",
+          "oklch(27% 0.0043 95.30)",
+          "oklch(38% 0.0058 95.30)",
+          "oklch(49% 0.0072 95.30)",
+          "oklch(61% 0.0072 95.30)",
+          "oklch(73% 0.0058 95.30)",
+          "oklch(84% 0.0036 95.30)",
+          "oklch(95% 0.0011 95.30)"
+        ]
+      },
+      "line-dark": {
+        "role": "neutral",
+        "displayName": "Line dark",
+        "tonalRamp": [
+          "oklch(15% 0.0025 95.29)",
+          "oklch(27% 0.0043 95.29)",
+          "oklch(38% 0.0057 95.29)",
+          "oklch(49% 0.0071 95.29)",
+          "oklch(61% 0.0071 95.29)",
+          "oklch(73% 0.0057 95.29)",
+          "oklch(84% 0.0036 95.29)",
+          "oklch(95% 0.0011 95.29)"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink dark",
+        "tonalRamp": [
+          "oklch(15% 0.0024 97.35)",
+          "oklch(27% 0.0040 97.35)",
+          "oklch(38% 0.0054 97.35)",
+          "oklch(49% 0.0067 97.35)",
+          "oklch(61% 0.0067 97.35)",
+          "oklch(73% 0.0054 97.35)",
+          "oklch(84% 0.0034 97.35)",
+          "oklch(95% 0.0010 97.35)"
+        ]
+      },
+      "ink-2-dark": {
+        "role": "neutral",
+        "displayName": "Ink 2 dark",
+        "tonalRamp": [
+          "oklch(15% 0.0039 95.19)",
+          "oklch(27% 0.0068 95.19)",
+          "oklch(38% 0.0090 95.19)",
+          "oklch(49% 0.0113 95.19)",
+          "oklch(61% 0.0113 95.19)",
+          "oklch(73% 0.0090 95.19)",
+          "oklch(84% 0.0056 95.19)",
+          "oklch(95% 0.0017 95.19)"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Muted dark",
+        "tonalRamp": [
+          "oklch(15% 0.0037 93.63)",
+          "oklch(27% 0.0063 93.63)",
+          "oklch(38% 0.0084 93.63)",
+          "oklch(49% 0.0105 93.63)",
+          "oklch(61% 0.0105 93.63)",
+          "oklch(73% 0.0084 93.63)",
+          "oklch(84% 0.0053 93.63)",
+          "oklch(95% 0.0016 93.63)"
+        ]
+      },
+      "faint-dark": {
+        "role": "neutral",
+        "displayName": "Faint dark",
+        "tonalRamp": [
+          "oklch(15% 0.0034 91.56)",
+          "oklch(27% 0.0057 91.56)",
+          "oklch(38% 0.0077 91.56)",
+          "oklch(49% 0.0096 91.56)",
+          "oklch(61% 0.0096 91.56)",
+          "oklch(73% 0.0077 91.56)",
+          "oklch(84% 0.0048 91.56)",
+          "oklch(95% 0.0014 91.56)"
+        ]
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Accent dark",
+        "tonalRamp": [
+          "oklch(15% 0.0679 39.29)",
+          "oklch(27% 0.1163 39.29)",
+          "oklch(38% 0.1551 39.29)",
+          "oklch(49% 0.1939 39.29)",
+          "oklch(61% 0.1939 39.29)",
+          "oklch(73% 0.1551 39.29)",
+          "oklch(84% 0.0969 39.29)",
+          "oklch(95% 0.0291 39.29)"
+        ]
+      },
+      "accent-soft-dark": {
+        "role": "primary",
+        "displayName": "Accent soft dark",
+        "tonalRamp": [
+          "oklch(15% 0.0679 39.29)",
+          "oklch(27% 0.1163 39.29)",
+          "oklch(38% 0.1551 39.29)",
+          "oklch(49% 0.1939 39.29)",
+          "oklch(61% 0.1939 39.29)",
+          "oklch(73% 0.1551 39.29)",
+          "oklch(84% 0.0969 39.29)",
+          "oklch(95% 0.0291 39.29)"
+        ]
+      },
+      "display-dark": {
+        "role": "neutral",
+        "displayName": "Display dark",
+        "tonalRamp": [
+          "oklch(15% 0.0007 106.65)",
+          "oklch(27% 0.0013 106.65)",
+          "oklch(38% 0.0017 106.65)",
+          "oklch(49% 0.0021 106.65)",
+          "oklch(61% 0.0021 106.65)",
+          "oklch(73% 0.0017 106.65)",
+          "oklch(84% 0.0011 106.65)",
+          "oklch(95% 0.0003 106.65)"
+        ]
+      },
+      "display-ink-dark": {
+        "role": "neutral",
+        "displayName": "Display ink dark",
+        "tonalRamp": [
+          "oklch(15% 0.0024 97.35)",
+          "oklch(27% 0.0040 97.35)",
+          "oklch(38% 0.0054 97.35)",
+          "oklch(49% 0.0067 97.35)",
+          "oklch(61% 0.0067 97.35)",
+          "oklch(73% 0.0054 97.35)",
+          "oklch(84% 0.0034 97.35)",
+          "oklch(95% 0.0010 97.35)"
+        ]
+      },
+      "display-muted-dark": {
+        "role": "neutral",
+        "displayName": "Display muted dark",
+        "tonalRamp": [
+          "oklch(15% 0.0051 97.54)",
+          "oklch(27% 0.0087 97.54)",
+          "oklch(38% 0.0117 97.54)",
+          "oklch(49% 0.0146 97.54)",
+          "oklch(61% 0.0146 97.54)",
+          "oklch(73% 0.0117 97.54)",
+          "oklch(84% 0.0073 97.54)",
+          "oklch(95% 0.0022 97.54)"
+        ]
+      },
+      "drink-dark": {
+        "role": "primary",
+        "displayName": "Drink dark",
+        "tonalRamp": [
+          "oklch(15% 0.0679 39.29)",
+          "oklch(27% 0.1163 39.29)",
+          "oklch(38% 0.1551 39.29)",
+          "oklch(49% 0.1939 39.29)",
+          "oklch(61% 0.1939 39.29)",
+          "oklch(73% 0.1551 39.29)",
+          "oklch(84% 0.0969 39.29)",
+          "oklch(95% 0.0291 39.29)"
+        ]
+      },
+      "drink-top-dark": {
+        "role": "primary",
+        "displayName": "Drink top dark",
+        "tonalRamp": [
+          "oklch(15% 0.0523 40.65)",
+          "oklch(27% 0.0897 40.65)",
+          "oklch(38% 0.1196 40.65)",
+          "oklch(49% 0.1495 40.65)",
+          "oklch(61% 0.1495 40.65)",
+          "oklch(73% 0.1196 40.65)",
+          "oklch(84% 0.0747 40.65)",
+          "oklch(95% 0.0224 40.65)"
+        ]
+      },
+      "strip-dark": {
+        "role": "neutral",
+        "displayName": "Strip dark",
+        "tonalRamp": [
+          "oklch(15% 0.0019 106.77)",
+          "oklch(27% 0.0033 106.77)",
+          "oklch(38% 0.0044 106.77)",
+          "oklch(49% 0.0055 106.77)",
+          "oklch(61% 0.0055 106.77)",
+          "oklch(73% 0.0044 106.77)",
+          "oklch(84% 0.0027 106.77)",
+          "oklch(95% 0.0008 106.77)"
+        ]
+      },
+      "chip-dark": {
+        "role": "neutral",
+        "displayName": "Chip dark",
+        "tonalRamp": [
+          "oklch(15% 0.0025 95.29)",
+          "oklch(27% 0.0043 95.29)",
+          "oklch(38% 0.0057 95.29)",
+          "oklch(49% 0.0071 95.29)",
+          "oklch(61% 0.0071 95.29)",
+          "oklch(73% 0.0057 95.29)",
+          "oklch(84% 0.0036 95.29)",
+          "oklch(95% 0.0011 95.29)"
+        ]
+      },
+      "detail-accent": {
+        "role": "primary",
+        "displayName": "Detail accent",
+        "tonalRamp": [
+          "oklch(15% 0.0609 37.11)",
+          "oklch(27% 0.1044 37.11)",
+          "oklch(38% 0.1392 37.11)",
+          "oklch(49% 0.1740 37.11)",
+          "oklch(61% 0.1740 37.11)",
+          "oklch(73% 0.1392 37.11)",
+          "oklch(84% 0.0870 37.11)",
+          "oklch(95% 0.0261 37.11)"
+        ]
+      },
+      "detail-accent-dark": {
+        "role": "primary",
+        "displayName": "Detail accent dark",
+        "tonalRamp": [
+          "oklch(15% 0.0534 41.08)",
+          "oklch(27% 0.0916 41.08)",
+          "oklch(38% 0.1221 41.08)",
+          "oklch(49% 0.1527 41.08)",
+          "oklch(61% 0.1527 41.08)",
+          "oklch(73% 0.1221 41.08)",
+          "oklch(84% 0.0763 41.08)",
+          "oklch(95% 0.0229 41.08)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "body": {
+        "displayName": "Body",
+        "purpose": "Instructions and general language."
+      },
+      "brand": {
+        "displayName": "Brand",
+        "purpose": "Shared site and game identity."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Shared round heading."
+      },
+      "card-title": {
+        "displayName": "Card title",
+        "purpose": "Hub game title."
+      },
+      "readout": {
+        "displayName": "Readout",
+        "purpose": "Measured quantities."
+      },
+      "score": {
+        "displayName": "Score",
+        "purpose": "Shared result score."
+      },
+      "metadata": {
+        "displayName": "Metadata",
+        "purpose": "Compact dates and progress."
+      }
+    },
+    "shadows": [
+      {
+        "name": "current-round-light",
+        "value": "0 1px 3px rgba(0, 0, 0, 0.12)",
+        "purpose": "Active shared round chip in light theme."
+      },
+      {
+        "name": "current-round-dark",
+        "value": "0 1px 3px rgba(0, 0, 0, 0.5)",
+        "purpose": "Active shared round chip in dark theme."
+      },
+      {
+        "name": "inset-line",
+        "value": "inset 0 0 0 1px var(--line)",
+        "purpose": "Shared card and secondary control stroke."
+      },
+      {
+        "name": "hub-hover",
+        "value": "inset 0 0 0 1px var(--faint), 0 10px 30px rgba(0, 0, 0, 0.08)",
+        "purpose": "Hub game hover."
+      },
+      {
+        "name": "make-options",
+        "value": "0 8px 20px rgba(0,0,0,.15)",
+        "purpose": "Floating make suggestion list."
+      }
+    ],
+    "motion": [
+      {
+        "name": "hub-hover",
+        "value": "box-shadow 0.15s, transform 0.15s",
+        "purpose": "Hub game rises 2px on hover."
+      },
+      {
+        "name": "photo-expand",
+        "value": "650ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "In Detail crop dimensions and position transitions."
+      },
+      {
+        "name": "wrong-shake",
+        "value": "340ms ease-out",
+        "purpose": "One incorrect-answer shake."
+      },
+      {
+        "name": "score-pop",
+        "value": "500ms cubic-bezier(.16,1,.3,1)",
+        "purpose": "Correct-answer score feedback."
+      },
+      {
+        "name": "confetti-burst",
+        "value": "850ms cubic-bezier(.16,1,.3,1) forwards",
+        "purpose": "Bounded correct-answer particles."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "animation: none !important; transition: none !important",
+        "purpose": "In Detail reduced-motion override; particles hidden."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "shared-narrow",
+        "value": "820px"
+      },
+      {
+        "name": "detail-mobile",
+        "value": "600px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Shared orange game action.",
+      "html": "<button class=\"ds-primary\">Lock it in</button>",
+      "css": ".ds-primary{font:700 16px 'Inter Tight',sans-serif;border:0;cursor:pointer;border-radius:10px;padding:14px 16px;background:var(--accent);color:var(--accent-ink)}.ds-primary:hover:not(:disabled){filter:brightness(1.06)}.ds-primary:active:not(:disabled){transform:translateY(1px)}.ds-primary:disabled{opacity:.4;cursor:default}.ds-primary:focus-visible { outline:2px solid var(--accent);outline-offset:2px; }"
+    },
+    {
+      "name": "In Detail primary button",
+      "kind": "button",
+      "refersTo": "button-detail-primary",
+      "description": "Local ink-filled make submission.",
+      "html": "<button class=\"ds-detail-primary\">Guess make</button>",
+      "css": ".ds-detail-primary{font:700 16px 'Inter Tight',sans-serif;border:0;cursor:pointer;border-radius:10px;padding:14px 16px;background:var(--ink);color:var(--panel);min-height:48px}.ds-detail-primary:hover:not(:disabled){background:var(--detail-accent,#bd3b0b)}.ds-detail-primary:active:not(:disabled){transform:translateY(1px)}.ds-detail-primary:disabled{opacity:.48;cursor:default}.ds-detail-primary:focus-visible { outline:2px solid var(--accent);outline-offset:2px; }"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Inset well control.",
+      "html": "<button class=\"ds-secondary\">Wider crop</button>",
+      "css": ".ds-secondary{font:700 16px 'Inter Tight',sans-serif;background:var(--well);color:var(--ink);border:0;border-radius:9px;padding:12px 8px;box-shadow:inset 0 0 0 1px var(--line);cursor:pointer}.ds-secondary:hover:not(:disabled){box-shadow:inset 0 0 0 1px var(--faint)}.ds-secondary:active:not(:disabled){transform:translateY(1px)}.ds-secondary:disabled{opacity:.4;cursor:default}.ds-secondary:focus-visible { outline:2px solid var(--accent);outline-offset:2px; }"
+    },
+    {
+      "name": "Make field",
+      "kind": "input",
+      "refersTo": "make-input",
+      "description": "In Detail\u2019s make input and suggestion list.",
+      "html": "<div class=\"ds-make\"><label for=\"ds-make\">Car make</label><input id=\"ds-make\" placeholder=\"Search car makes\"/><div class=\"ds-options\"><button>Alfa Romeo</button><button>Audi</button></div></div>",
+      "css": ".ds-make{font:500 16px/1.45 'Inter Tight',sans-serif;color:var(--ink);position:relative;max-width:340px}.ds-make label{display:block;font-size:14px;font-weight:700;margin-bottom:8px}.ds-make input{box-sizing:border-box;width:100%;min-height:50px;padding:12px 14px;background:var(--panel);color:var(--ink);border:1px solid var(--faint);border-radius:8px;font:inherit;caret-color:var(--detail-accent,#bd3b0b)}.ds-make input::placeholder{color:var(--ink-2)}.ds-make input:disabled{opacity:.55}.ds-options{margin-top:4px;background:var(--panel);border:1px solid var(--faint);border-radius:8px;padding:4px;box-shadow:0 8px 20px rgba(0,0,0,.15);max-height:240px;overflow-y:auto}.ds-options button{display:block;width:100%;min-height:44px;text-align:left;background:transparent;color:var(--ink);padding:10px;border:0;border-radius:4px;font:inherit;cursor:pointer}.ds-options button:hover{background:var(--well)}.ds-make input:focus-visible { outline:2px solid var(--accent);outline-offset:2px; }.ds-options button:focus-visible { outline:2px solid var(--accent);outline-offset:2px; }"
+    },
+    {
+      "name": "Hub game card",
+      "kind": "card",
+      "refersTo": "hub-card",
+      "description": "A linked game preview with a raised hover.",
+      "html": "<a class=\"ds-game\" href=\"#\"><div class=\"ds-art\"><svg viewBox=\"0 0 280 70\" aria-hidden=\"true\"><path d=\"M20 50H180\" stroke=\"currentColor\" stroke-width=\"4\"/><circle cx=\"235\" cy=\"30\" r=\"12\" fill=\"var(--accent)\"/></svg></div><div class=\"ds-game-body\"><h2>Close Enough</h2><p>Five quick rounds, judged by eye.</p></div></a>",
+      "css": ".ds-game{display:grid;grid-template-rows:auto 1fr;max-width:420px;color:var(--ink);font:500 16px/1.45 'Inter Tight',sans-serif;text-decoration:none;background:var(--panel);border-radius:18px;box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;transition:box-shadow .15s,transform .15s}.ds-game:hover{box-shadow:inset 0 0 0 1px var(--faint),0 10px 30px rgba(0,0,0,.08);transform:translateY(-2px)}.ds-game:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.ds-art{background:var(--well);border-bottom:1px solid var(--well-line);padding:18px 22px}.ds-art svg{display:block;width:100%;height:auto}.ds-game-body{padding:18px 22px 20px;display:grid;gap:6px}.ds-game h2{margin:0;font-size:32px;font-weight:700;letter-spacing:-.035em;line-height:1.05}.ds-game p{margin:0;color:var(--ink-2);font-size:15px}"
+    },
+    {
+      "name": "Game status chip",
+      "kind": "chip",
+      "refersTo": "status-new",
+      "description": "Hub state changes fill with progress.",
+      "html": "<span class=\"ds-status\">Play N\u00ba 12</span> <span class=\"ds-status ds-playing\">In progress</span> <span class=\"ds-status ds-done\">Done \u00b7 420/500</span>",
+      "css": ".ds-status{display:inline-block;font:500 13px 'DM Mono',monospace;padding:7px 12px;border-radius:8px;background:var(--accent);color:var(--accent-ink)}.ds-playing{background:var(--ink);color:var(--panel)}.ds-done{background:var(--well);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}"
+    },
+    {
+      "name": "Answer chip",
+      "kind": "chip",
+      "refersTo": "answer-chip",
+      "description": "How Early\u2019s rounded answer markers.",
+      "html": "<span class=\"ds-chip\">A good guess</span> <span class=\"ds-chip ds-mine\">Your answer</span>",
+      "css": ".ds-chip{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:var(--well);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);font:500 14px/1.45 'Inter Tight',sans-serif}.ds-mine{background:var(--accent);color:var(--accent-ink);box-shadow:none}"
+    },
+    {
+      "name": "Breadcrumb navigation",
+      "kind": "nav",
+      "description": "Compact route back to the hub.",
+      "html": "<nav><a class=\"ds-crumb\" href=\"#\">Puzzle Lab</a></nav>",
+      "css": ".ds-crumb{font:500 12px 'DM Mono',monospace;color:var(--muted);text-decoration:none;letter-spacing:.04em}.ds-crumb:hover{color:var(--ink)}.ds-crumb:focus-visible { outline:2px solid var(--accent);outline-offset:2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Lab instrument",
+    "overview": "The existing implementation calls this a \u201clab instrument\u201d: a grey case, dark ink and one orange accent. Inter Tight carries instructions and headings; DM Mono carries measurements, scores and progress. This is a code-derived record of the established system, not a newly approved visual direction.\n\nThe hub and games share the same shell, panels, controls and ambient-light theme. Each game adds its own subject matter within that case. In Detail adds photography and a make combobox; its darker orange text accent and ink-filled primary button are local variants.",
+    "keyCharacteristics": [
+      "Grey case, lighter panels and inset wells.",
+      "Inter Tight for language; DM Mono for quantities.",
+      "Orange for identity, interaction and game state.",
+      "System light/dark themes and responsive game layouts."
+    ],
+    "rules": [
+      {
+        "name": "The Shared Case Rule",
+        "body": "Use the shared semantic surface and text variables across the hub and games; game-specific variants stay local.",
+        "section": "colors"
+      },
+      {
+        "name": "The Measurement Rule",
+        "body": "Use DM Mono for scores, timers and measured quantities; use Inter Tight for headings, instructions and controls.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do reuse the shared CSS variables so surfaces follow the active ambient-light theme.",
+      "Do use Inter Tight for headings and prose, and DM Mono for measurements, scores and progress.",
+      "Do retain the shared focus-visible outline and clear disabled states.",
+      "Do keep game-specific art, photography and layout variants local to their game.",
+      "Do remove In Detail\u2019s animation and transitions under reduced motion."
+    ],
+    "donts": [
+      "Don't replace the shared shell palette or font pairing when adding an ordinary game.",
+      "Don't infer a global ink-filled primary button from In Detail\u2019s local override.",
+      "Don't treat the 600px photo sizing rule as a constraint on every game.",
+      "Don't inherit the existing decorative kickers or glyph arrow as reusable system components."
+    ]
+  }
+}

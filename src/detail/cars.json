@@ -1,0 +1,2135 @@
+[
+  {
+    "id": "car-001",
+    "make": "Porsche",
+    "model": "911",
+    "aliases": [
+      "911"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/001.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.703363,
+      0.435,
+      0.153273,
+      0.23
+    ],
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_911_No_1000000,_70_Years_Porsche_Sports_Car,_Berlin_(1X7A3888).jpg"
+  },
+  {
+    "id": "car-002",
+    "make": "Porsche",
+    "model": "Cayman",
+    "aliases": [
+      "718 Cayman"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/002.webp",
+    "width": 1280,
+    "height": 568,
+    "crop": [
+      0.264531,
+      0.405,
+      0.110937,
+      0.25
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_718_Cayman_S_S-A_2.5_Front.jpg"
+  },
+  {
+    "id": "car-003",
+    "make": "Porsche",
+    "model": "Taycan",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/003.webp",
+    "width": 1280,
+    "height": 552,
+    "crop": [
+      0.569625,
+      0.36,
+      0.12075,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Porsche_Taycan_4S_79kWh_Front.jpg"
+  },
+  {
+    "id": "car-004",
+    "make": "Mazda",
+    "model": "MX-5",
+    "aliases": [
+      "Miata",
+      "Roadster",
+      "MX5"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/004.webp",
+    "width": 1280,
+    "height": 759,
+    "crop": [
+      0.381055,
+      0.39,
+      0.177891,
+      0.3
+    ],
+    "author": "根川大橋 (Negawa Ohashi)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg"
+  },
+  {
+    "id": "car-005",
+    "make": "Mazda",
+    "model": "RX-7",
+    "aliases": [
+      "RX7"
+    ],
+    "detail": "Handbrake",
+    "image": "/cars/005.webp",
+    "width": 1024,
+    "height": 768,
+    "crop": [
+      0.625,
+      0.51,
+      0.21,
+      0.28
+    ],
+    "author": "dave_7 from Lethbridge, Canada",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Mazda_Rx-7_GSL_interior_(400782891).jpg"
+  },
+  {
+    "id": "car-006",
+    "make": "Mazda",
+    "model": "RX-8",
+    "aliases": [
+      "RX8"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/006.webp",
+    "width": 1280,
+    "height": 629,
+    "crop": [
+      0.208574,
+      0.505,
+      0.122852,
+      0.25
+    ],
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mazda_RX-8.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazda_RX-8.jpg"
+  },
+  {
+    "id": "car-007",
+    "make": "Toyota",
+    "model": "Supra",
+    "aliases": [],
+    "detail": "Seat fabric",
+    "image": "/cars/007.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.565,
+      0.68,
+      0.21,
+      0.28
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Toyota_Supra_RZ_mid-year_1995.jpg"
+  },
+  {
+    "id": "car-008",
+    "make": "Toyota",
+    "model": "MR2",
+    "aliases": [
+      "MR-2"
+    ],
+    "detail": "Instrument cluster",
+    "image": "/cars/008.webp",
+    "width": 1280,
+    "height": 854,
+    "crop": [
+      0.436594,
+      0.13,
+      0.186813,
+      0.28
+    ],
+    "author": "4AGZE",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Toyota_MR2_Turbo_Interior.jpg"
+  },
+  {
+    "id": "car-009",
+    "make": "Toyota",
+    "model": "GR86",
+    "aliases": [
+      "86",
+      "GT86",
+      "GT 86"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/009.webp",
+    "width": 1280,
+    "height": 852,
+    "crop": [
+      0.466813,
+      0.35,
+      0.186375,
+      0.28
+    ],
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_GR86_Premium_in_Halo,_Front_Right,_04-10-2022.jpg"
+  },
+  {
+    "id": "car-010",
+    "make": "Toyota",
+    "model": "Celica",
+    "aliases": [],
+    "detail": "Dashboard vent",
+    "image": "/cars/010.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.770039,
+      0.2,
+      0.199922,
+      0.3
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1984_Toyota_Celica_GT_coup%C3%A9_dashboard.jpg"
+  },
+  {
+    "id": "car-011",
+    "make": "Toyota",
+    "model": "Prius",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/011.webp",
+    "width": 1280,
+    "height": 684,
+    "crop": [
+      0.575187,
+      0.39,
+      0.149625,
+      0.28
+    ],
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Prius_2.0_HEV_Limited_(V)_%E2%80%93_f_18112022.jpg"
+  },
+  {
+    "id": "car-012",
+    "make": "Toyota",
+    "model": "Land Cruiser",
+    "aliases": [
+      "Landcruiser"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/012.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.3675,
+      0.61,
+      0.225,
+      0.3
+    ],
+    "author": "tochichi",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_FZJ80_dashboard.jpg"
+  },
+  {
+    "id": "car-013",
+    "make": "Honda",
+    "model": "Civic",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/013.webp",
+    "width": 1280,
+    "height": 652,
+    "crop": [
+      0.308687,
+      0.34,
+      0.142625,
+      0.28
+    ],
+    "author": "© M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_Civic_e-HEV_Sport_(XI)_%E2%80%93_f_30062024.jpg"
+  },
+  {
+    "id": "car-014",
+    "make": "Honda",
+    "model": "NSX",
+    "aliases": [
+      "Acura NSX",
+      "NSX"
+    ],
+    "detail": "Front bumper",
+    "image": "/cars/014.webp",
+    "width": 1280,
+    "height": 629,
+    "crop": [
+      0.531375,
+      0.49,
+      0.15725,
+      0.32
+    ],
+    "author": "ed g2s • talk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Honda_NSX_red.jpg"
+  },
+  {
+    "id": "car-015",
+    "make": "Honda",
+    "model": "S2000",
+    "aliases": [
+      "S2K"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/015.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.31625,
+      0.365,
+      0.1875,
+      0.25
+    ],
+    "author": "Rich Niewiroski Jr.",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:HondaS2000-004.jpg"
+  },
+  {
+    "id": "car-016",
+    "make": "Honda",
+    "model": "Prelude",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/016.webp",
+    "width": 1280,
+    "height": 614,
+    "crop": [
+      0.602844,
+      0.44,
+      0.134313,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1998_Honda_Prelude_VTi_Automatic_2.2_Front.jpg"
+  },
+  {
+    "id": "car-017",
+    "make": "Nissan",
+    "model": "GT-R",
+    "aliases": [
+      "GTR",
+      "R35"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/017.webp",
+    "width": 1280,
+    "height": 536,
+    "crop": [
+      0.501375,
+      0.32,
+      0.11725,
+      0.28
+    ],
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-2010_Nissan_GT-R_(R35)_coupe_01.jpg"
+  },
+  {
+    "id": "car-018",
+    "make": "Nissan",
+    "model": "Skyline",
+    "aliases": [],
+    "detail": "Seat fabric",
+    "image": "/cars/018.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.473363,
+      0.765,
+      0.153273,
+      0.23
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1997_Nissan_Skyline_GTS25T_Type_M_Coup%C3%A9,_dashboard.jpg"
+  },
+  {
+    "id": "car-019",
+    "make": "Nissan",
+    "model": "370Z",
+    "aliases": [
+      "370 Z"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/019.webp",
+    "width": 1280,
+    "height": 580,
+    "crop": [
+      0.515625,
+      0.25,
+      0.10875,
+      0.24
+    ],
+    "author": "TTTNIS",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-2017_Nissan_Fairlady_Z.jpg"
+  },
+  {
+    "id": "car-020",
+    "make": "Nissan",
+    "model": "300ZX",
+    "aliases": [
+      "300 ZX"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/020.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.515,
+      0.32,
+      0.21,
+      0.28
+    ],
+    "author": "TKOIII",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_300ZX_Z32_interior.jpg"
+  },
+  {
+    "id": "car-021",
+    "make": "Nissan",
+    "model": "Juke",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/021.webp",
+    "width": 1280,
+    "height": 676,
+    "crop": [
+      0.236062,
+      0.34,
+      0.147875,
+      0.28
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Juke_(F16)_IMG_4903.jpg"
+  },
+  {
+    "id": "car-022",
+    "make": "Subaru",
+    "model": "Impreza",
+    "aliases": [
+      "WRX"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/022.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.335,
+      0.56,
+      0.21,
+      0.28
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Subaru_IMPREZA_G4_1.6i-L_EyeSight_(DBA-GK3)_interior.jpg"
+  },
+  {
+    "id": "car-023",
+    "make": "Subaru",
+    "model": "BRZ",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/023.webp",
+    "width": 1280,
+    "height": 852,
+    "crop": [
+      0.416812,
+      0.33,
+      0.186375,
+      0.28
+    ],
+    "author": "Elise240SX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Toyota_GR86_Premium_in_Halo,_Front_Right,_04-10-2022.jpg"
+  },
+  {
+    "id": "car-024",
+    "make": "Mitsubishi",
+    "model": "Lancer Evolution",
+    "aliases": [
+      "Evo",
+      "Lancer Evo"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/024.webp",
+    "width": 1280,
+    "height": 743,
+    "crop": [
+      0.178734,
+      0.39,
+      0.162531,
+      0.28
+    ],
+    "author": "Klaus Nahr",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017-04-02_Mitsubishi_Lancer_Evolution_X_MR_SST_14_(2).jpg"
+  },
+  {
+    "id": "car-025",
+    "make": "Mitsubishi",
+    "model": "GTO",
+    "aliases": [
+      "3000GT"
+    ],
+    "detail": "Front indicator",
+    "image": "/cars/025.webp",
+    "width": 1280,
+    "height": 788,
+    "crop": [
+      0.333813,
+      0.4,
+      0.172375,
+      0.28
+    ],
+    "author": "IFCAR",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi_3000GT_--_03-21-2012.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitsubishi_3000GT_--_03-21-2012.JPG"
+  },
+  {
+    "id": "car-026",
+    "make": "Lexus",
+    "model": "LFA",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/026.webp",
+    "width": 1280,
+    "height": 600,
+    "crop": [
+      0.284375,
+      0.38,
+      0.13125,
+      0.28
+    ],
+    "author": "Tennen-Gas",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LFA_001.JPG"
+  },
+  {
+    "id": "car-027",
+    "make": "Lexus",
+    "model": "LC",
+    "aliases": [
+      "LC500",
+      "LC 500"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/027.webp",
+    "width": 1280,
+    "height": 719,
+    "crop": [
+      0.261359,
+      0.41,
+      0.157281,
+      0.28
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Lexus_LC500_in_Atomic_Silver,_front_left.jpg"
+  },
+  {
+    "id": "car-028",
+    "make": "Lexus",
+    "model": "IS",
+    "aliases": [
+      "IS250",
+      "IS300"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/028.webp",
+    "width": 1280,
+    "height": 874,
+    "crop": [
+      0.35782,
+      0.585,
+      0.184359,
+      0.27
+    ],
+    "author": "Jaye Whitmire from Cary, NC, USA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_IS_300_first_gen_interior.jpg"
+  },
+  {
+    "id": "car-029",
+    "make": "BMW",
+    "model": "3 Series",
+    "aliases": [
+      "3-series",
+      "3 series"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/029.webp",
+    "width": 1280,
+    "height": 655,
+    "crop": [
+      0.328359,
+      0.4,
+      0.143281,
+      0.28
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_IMG_7316_(2).jpg"
+  },
+  {
+    "id": "car-030",
+    "make": "BMW",
+    "model": "M1",
+    "aliases": [],
+    "detail": "Headlight cover",
+    "image": "/cars/030.webp",
+    "width": 1280,
+    "height": 776,
+    "crop": [
+      0.515125,
+      0.41,
+      0.16975,
+      0.28
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_M1,_front_right_(Brooklyn).jpg"
+  },
+  {
+    "id": "car-031",
+    "make": "BMW",
+    "model": "i8",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/031.webp",
+    "width": 1280,
+    "height": 564,
+    "crop": [
+      0.234922,
+      0.465,
+      0.110156,
+      0.25
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2016_BMW_i8.jpg"
+  },
+  {
+    "id": "car-032",
+    "make": "BMW",
+    "model": "Z4",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/032.webp",
+    "width": 1280,
+    "height": 631,
+    "crop": [
+      0.338379,
+      0.405,
+      0.123242,
+      0.25
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G29_Z4_M40i_(Facelift)_1X7A6946-with-less-seller-info.jpg"
+  },
+  {
+    "id": "car-033",
+    "make": "BMW",
+    "model": "5 Series",
+    "aliases": [
+      "5-series"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/033.webp",
+    "width": 1280,
+    "height": 655,
+    "crop": [
+      0.308359,
+      0.35,
+      0.143281,
+      0.28
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_G60_520i_1X7A2443.jpg"
+  },
+  {
+    "id": "car-034",
+    "make": "Mercedes-Benz",
+    "model": "SL",
+    "aliases": [
+      "Mercedes SL",
+      "SL-Class"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/034.webp",
+    "width": 1280,
+    "height": 782,
+    "crop": [
+      0.404469,
+      0.4,
+      0.171063,
+      0.28
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_43_IMG_8050.jpg"
+  },
+  {
+    "id": "car-035",
+    "make": "Mercedes-Benz",
+    "model": "G-Class",
+    "aliases": [
+      "G Wagon",
+      "G-Wagen",
+      "G Class"
+    ],
+    "detail": "Climate controls",
+    "image": "/cars/035.webp",
+    "width": 1280,
+    "height": 957,
+    "crop": [
+      0.405328,
+      0.43,
+      0.209344,
+      0.28
+    ],
+    "author": "Tokumeigakarinoaoshima",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_G63_(W464)_interior.jpg"
+  },
+  {
+    "id": "car-036",
+    "make": "Mercedes-Benz",
+    "model": "SLS AMG",
+    "aliases": [
+      "SLS"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/036.webp",
+    "width": 1280,
+    "height": 827,
+    "crop": [
+      0.339547,
+      0.51,
+      0.180906,
+      0.28
+    ],
+    "author": "M 93",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg"
+  },
+  {
+    "id": "car-037",
+    "make": "Mercedes-Benz",
+    "model": "AMG GT",
+    "aliases": [
+      "Mercedes AMG GT"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/037.webp",
+    "width": 1280,
+    "height": 591,
+    "crop": [
+      0.275359,
+      0.43,
+      0.129281,
+      0.28
+    ],
+    "author": "Thesupermat",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Mercedes_AMG_GT_-_003.jpg"
+  },
+  {
+    "id": "car-038",
+    "make": "Audi",
+    "model": "TT",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/038.webp",
+    "width": 1280,
+    "height": 757,
+    "crop": [
+      0.321289,
+      0.4,
+      0.177422,
+      0.3
+    ],
+    "author": "TTTNIS",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Audi_TT_RS_Coupe_interior.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_TT_RS_Coupe_interior.jpg"
+  },
+  {
+    "id": "car-039",
+    "make": "Audi",
+    "model": "R8",
+    "aliases": [
+      "R8"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/039.webp",
+    "width": 1280,
+    "height": 673,
+    "crop": [
+      0.264277,
+      0.435,
+      0.131445,
+      0.25
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010_Audi_R8_Spyder_Quattro_V10_5.2.jpg"
+  },
+  {
+    "id": "car-040",
+    "make": "Audi",
+    "model": "Quattro",
+    "aliases": [
+      "Ur Quattro"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/040.webp",
+    "width": 1280,
+    "height": 757,
+    "crop": [
+      0.417203,
+      0.38,
+      0.165594,
+      0.28
+    ],
+    "author": "Calreyn88",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1985_Audi_Quattro.jpg"
+  },
+  {
+    "id": "car-041",
+    "make": "Audi",
+    "model": "A5",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/041.webp",
+    "width": 1280,
+    "height": 686,
+    "crop": [
+      0.224969,
+      0.42,
+      0.150063,
+      0.28
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_A5_B10_DSC_7314.jpg"
+  },
+  {
+    "id": "car-042",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "aliases": [
+      "VW Golf"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/042.webp",
+    "width": 1280,
+    "height": 653,
+    "crop": [
+      0.27623,
+      0.475,
+      0.127539,
+      0.25
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_Golf_Style_1.5_Front.jpg"
+  },
+  {
+    "id": "car-043",
+    "make": "Volkswagen",
+    "model": "Beetle",
+    "aliases": [
+      "VW Beetle",
+      "Bug"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/043.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.500039,
+      0.46,
+      0.199922,
+      0.3
+    ],
+    "author": "Vwexport1300",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:VW_K%C3%A4fer_Baujahr_1966.jpg"
+  },
+  {
+    "id": "car-044",
+    "make": "Volkswagen",
+    "model": "Scirocco",
+    "aliases": [
+      "VW Scirocco"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/044.webp",
+    "width": 1280,
+    "height": 645,
+    "crop": [
+      0.537012,
+      0.435,
+      0.125977,
+      0.25
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Scirocco_GT_BlueMotion_Tech_2.0.jpg"
+  },
+  {
+    "id": "car-045",
+    "make": "Volkswagen",
+    "model": "ID. Buzz",
+    "aliases": [
+      "ID Buzz",
+      "VW Buzz"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/045.webp",
+    "width": 1280,
+    "height": 693,
+    "crop": [
+      0.168789,
+      0.34,
+      0.162422,
+      0.3
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Buzz_1X7A6263.jpg"
+  },
+  {
+    "id": "car-046",
+    "make": "Ford",
+    "model": "Mustang",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/046.webp",
+    "width": 1280,
+    "height": 673,
+    "crop": [
+      0.504277,
+      0.455,
+      0.131445,
+      0.25
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_VII_GT_Rutesheimer_Autoschau_2025_DSC_9234.jpg"
+  },
+  {
+    "id": "car-047",
+    "make": "Ford",
+    "model": "GT",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/047.webp",
+    "width": 1280,
+    "height": 851,
+    "crop": [
+      0.586922,
+      0.32,
+      0.186156,
+      0.28
+    ],
+    "author": "stephenhanafin",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_GT_interior.jpg"
+  },
+  {
+    "id": "car-048",
+    "make": "Ford",
+    "model": "Focus",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/048.webp",
+    "width": 1280,
+    "height": 646,
+    "crop": [
+      0.276914,
+      0.405,
+      0.126172,
+      0.25
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_Focus_ST-Line_X_1.0.jpg"
+  },
+  {
+    "id": "car-049",
+    "make": "Ford",
+    "model": "Fiesta",
+    "aliases": [],
+    "detail": "Climate controls",
+    "image": "/cars/049.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.415625,
+      0.63,
+      0.16875,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_Fiesta_ST_1.5_Interior.jpg"
+  },
+  {
+    "id": "car-050",
+    "make": "Ford",
+    "model": "Bronco",
+    "aliases": [],
+    "detail": "Dashboard vent",
+    "image": "/cars/050.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.8425,
+      0.33,
+      0.1575,
+      0.28
+    ],
+    "author": "deathpallie325",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Ford_Bronco_interior.jpg"
+  },
+  {
+    "id": "car-051",
+    "make": "Chevrolet",
+    "model": "Corvette",
+    "aliases": [
+      "Chevy Corvette"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/051.webp",
+    "width": 1280,
+    "height": 639,
+    "crop": [
+      0.410109,
+      0.31,
+      0.139781,
+      0.28
+    ],
+    "author": "Calreyn88",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Corvette_C8.jpg"
+  },
+  {
+    "id": "car-052",
+    "make": "Chevrolet",
+    "model": "Camaro",
+    "aliases": [
+      "Chevy Camaro"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/052.webp",
+    "width": 1280,
+    "height": 683,
+    "crop": [
+      0.375297,
+      0.34,
+      0.149406,
+      0.28
+    ],
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Camaro_2SS_6.2L_front_3.16.19.jpg"
+  },
+  {
+    "id": "car-053",
+    "make": "Chevrolet",
+    "model": "Bel Air",
+    "aliases": [
+      "Bel-Air",
+      "Chevy Bel Air"
+    ],
+    "detail": "Front bumper",
+    "image": "/cars/053.webp",
+    "width": 1123,
+    "height": 600,
+    "crop": [
+      0.003215,
+      0.705,
+      0.133571,
+      0.25
+    ],
+    "author": "Chevrolet pre-1978",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:57_Chevy_BelAir.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:57_Chevy_BelAir.jpg"
+  },
+  {
+    "id": "car-054",
+    "make": "Dodge",
+    "model": "Challenger",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/054.webp",
+    "width": 1280,
+    "height": 791,
+    "crop": [
+      0.133484,
+      0.41,
+      0.173031,
+      0.28
+    ],
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT8_(2015)_Hirschaid-20220709-RM-120221_(cropped).jpg"
+  },
+  {
+    "id": "car-055",
+    "make": "Dodge",
+    "model": "Viper",
+    "aliases": [
+      "SRT Viper"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/055.webp",
+    "width": 1280,
+    "height": 663,
+    "crop": [
+      0.647484,
+      0.3,
+      0.145031,
+      0.28
+    ],
+    "author": "Patrick Corcoran",
+    "license": "CC BY 2.0 it",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/it/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%22_14_Fiat-Chrysler_SRT_Viper_GTS_(cropped).jpg"
+  },
+  {
+    "id": "car-056",
+    "make": "Dodge",
+    "model": "Charger",
+    "aliases": [],
+    "detail": "Grille",
+    "image": "/cars/056.webp",
+    "width": 1280,
+    "height": 687,
+    "crop": [
+      0.704859,
+      0.39,
+      0.150281,
+      0.28
+    ],
+    "author": "MercurySable99",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_R-T,_front_right_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg"
+  },
+  {
+    "id": "car-057",
+    "make": "Pontiac",
+    "model": "Firebird",
+    "aliases": [
+      "Trans Am"
+    ],
+    "detail": "Dashboard radio",
+    "image": "/cars/057.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.51125,
+      0.17,
+      0.1575,
+      0.28
+    ],
+    "author": "Eric Friedebach",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1967_Pontiac_Firebird_Interior.jpg"
+  },
+  {
+    "id": "car-058",
+    "make": "DeLorean",
+    "model": "DMC-12",
+    "aliases": [
+      "DeLorean",
+      "DMC12",
+      "DMC 12"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/058.webp",
+    "width": 800,
+    "height": 571,
+    "crop": [
+      0.630781,
+      0.495,
+      0.178437,
+      0.25
+    ],
+    "author": "Kevin Abato, www.grenexmedia.com",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delorean_DMC-12_side.jpg"
+  },
+  {
+    "id": "car-059",
+    "make": "Tesla",
+    "model": "Model S",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/059.webp",
+    "width": 1280,
+    "height": 634,
+    "crop": [
+      0.230656,
+      0.33,
+      0.138688,
+      0.28
+    ],
+    "author": "Peteratkins",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_(Facelift_ab_04-2016)_(cropped).jpg"
+  },
+  {
+    "id": "car-060",
+    "make": "Tesla",
+    "model": "Model 3",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/060.webp",
+    "width": 1280,
+    "height": 852,
+    "crop": [
+      0.516797,
+      0.405,
+      0.166406,
+      0.25
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg"
+  },
+  {
+    "id": "car-061",
+    "make": "Tesla",
+    "model": "Cybertruck",
+    "aliases": [],
+    "detail": "Light bar",
+    "image": "/cars/061.webp",
+    "width": 1280,
+    "height": 759,
+    "crop": [
+      0.016984,
+      0.3,
+      0.166031,
+      0.28
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series,_front_left_(Greenwich).jpg"
+  },
+  {
+    "id": "car-062",
+    "make": "Rivian",
+    "model": "R1T",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/062.webp",
+    "width": 1280,
+    "height": 687,
+    "crop": [
+      0.644859,
+      0.36,
+      0.150281,
+      0.28
+    ],
+    "author": "Kevauto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Rivian_R1T_(in_Glacier_White),_front_6.21.22.jpg"
+  },
+  {
+    "id": "car-063",
+    "make": "Ferrari",
+    "model": "F40",
+    "aliases": [],
+    "detail": "Side intake",
+    "image": "/cars/063.webp",
+    "width": 1280,
+    "height": 738,
+    "crop": [
+      0.199281,
+      0.4,
+      0.161438,
+      0.28
+    ],
+    "author": "Will ainsworth",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F40_Ferrari_20090509.jpg"
+  },
+  {
+    "id": "car-064",
+    "make": "Ferrari",
+    "model": "Testarossa",
+    "aliases": [],
+    "detail": "Side strakes",
+    "image": "/cars/064.webp",
+    "width": 1280,
+    "height": 698,
+    "crop": [
+      0.123656,
+      0.33,
+      0.152688,
+      0.28
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_IMG_3043.jpg"
+  },
+  {
+    "id": "car-065",
+    "make": "Ferrari",
+    "model": "458 Italia",
+    "aliases": [
+      "458"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/065.webp",
+    "width": 1280,
+    "height": 791,
+    "crop": [
+      0.263484,
+      0.34,
+      0.173031,
+      0.28
+    ],
+    "author": "Michael Barera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ferrari_458_Fort_Worth_June_2016_56_(Ferrari)_(cropped-2).jpg"
+  },
+  {
+    "id": "car-066",
+    "make": "Ferrari",
+    "model": "Enzo",
+    "aliases": [
+      "Enzo Ferrari"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/066.webp",
+    "width": 1280,
+    "height": 848,
+    "crop": [
+      0.35725,
+      0.5,
+      0.1855,
+      0.28
+    ],
+    "author": "Axion23",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orange_Enzo_Ferrari_(7191948164).jpg"
+  },
+  {
+    "id": "car-067",
+    "make": "Lamborghini",
+    "model": "Countach",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/067.webp",
+    "width": 1280,
+    "height": 791,
+    "crop": [
+      0.803484,
+      0.42,
+      0.173031,
+      0.28
+    ],
+    "author": "Brian Snelson from Hockley, Essex, England",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_-_Flickr_-_exfordy_(2)_(cropped-2).jpg"
+  },
+  {
+    "id": "car-068",
+    "make": "Lamborghini",
+    "model": "Diablo",
+    "aliases": [],
+    "detail": "Gated shifter",
+    "image": "/cars/068.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.626703,
+      0.39,
+      0.186594,
+      0.28
+    ],
+    "author": "ColinMB",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Diablo_VT_interior.jpg"
+  },
+  {
+    "id": "car-069",
+    "make": "Lamborghini",
+    "model": "Huracán",
+    "aliases": [
+      "Huracan"
+    ],
+    "detail": "Centre console",
+    "image": "/cars/069.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.515,
+      0.36,
+      0.21,
+      0.28
+    ],
+    "author": "Zlatko",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Huracan_Interior.jpg"
+  },
+  {
+    "id": "car-070",
+    "make": "Lamborghini",
+    "model": "Miura",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/070.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.526703,
+      0.57,
+      0.186594,
+      0.28
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamborghini_Miura_P400_S_in_Red_over_Gold,_interior.jpg"
+  },
+  {
+    "id": "car-071",
+    "make": "McLaren",
+    "model": "F1",
+    "aliases": [],
+    "detail": "Seat",
+    "image": "/cars/071.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.16875,
+      0.305,
+      0.2625,
+      0.35
+    ],
+    "author": "Eliot from Las Vegas",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orange_McLaren_F1_interior.jpg"
+  },
+  {
+    "id": "car-072",
+    "make": "McLaren",
+    "model": "P1",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/072.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.246699,
+      0.515,
+      0.166602,
+      0.25
+    ],
+    "author": "Axion23 (original)\nTony Patt (cropped)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:McLaren_P1.jpg"
+  },
+  {
+    "id": "car-073",
+    "make": "McLaren",
+    "model": "720S",
+    "aliases": [
+      "720 S"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/073.webp",
+    "width": 1280,
+    "height": 636,
+    "crop": [
+      0.560438,
+      0.43,
+      0.139125,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_McLaren_720S_V8_S-A_4.0.jpg"
+  },
+  {
+    "id": "car-074",
+    "make": "Aston Martin",
+    "model": "DB5",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/074.webp",
+    "width": 1280,
+    "height": 812,
+    "crop": [
+      0.431188,
+      0.47,
+      0.177625,
+      0.28
+    ],
+    "author": "DeFacto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DB5_(Skyfall).jpg"
+  },
+  {
+    "id": "car-075",
+    "make": "Aston Martin",
+    "model": "DB9",
+    "aliases": [],
+    "detail": "Centre console",
+    "image": "/cars/075.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.400039,
+      0.46,
+      0.199922,
+      0.3
+    ],
+    "author": "LukaCali",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2005-2009_Aston_Martin_DB9_Interior.png"
+  },
+  {
+    "id": "car-076",
+    "make": "Aston Martin",
+    "model": "Vantage",
+    "aliases": [
+      "V8 Vantage"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/076.webp",
+    "width": 1280,
+    "height": 723,
+    "crop": [
+      0.580922,
+      0.47,
+      0.158156,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2013_Aston_Martin_V12_Vantage_S_Automatic_5.9.jpg"
+  },
+  {
+    "id": "car-077",
+    "make": "Jaguar",
+    "model": "E-Type",
+    "aliases": [
+      "E Type",
+      "XKE"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/077.webp",
+    "width": 1280,
+    "height": 677,
+    "crop": [
+      0.325953,
+      0.44,
+      0.148094,
+      0.28
+    ],
+    "author": "DeFacto",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg"
+  },
+  {
+    "id": "car-078",
+    "make": "Jaguar",
+    "model": "F-Type",
+    "aliases": [
+      "F Type"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/078.webp",
+    "width": 1280,
+    "height": 604,
+    "crop": [
+      0.533938,
+      0.36,
+      0.132125,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Jaguar_F-Type_V6_R-Dynamic_Automatic_3.0_Front.jpg"
+  },
+  {
+    "id": "car-079",
+    "make": "Jaguar",
+    "model": "XJ",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/079.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.406703,
+      0.44,
+      0.186594,
+      0.28
+    ],
+    "author": "Magnus Bäck",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_X300_interior_(1995,_Warm_charcoal_%26_Cream).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jaguar_X300_interior_(1995,_Warm_charcoal_%26_Cream).jpg"
+  },
+  {
+    "id": "car-080",
+    "make": "Lotus",
+    "model": "Elise",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/080.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.555,
+      0.47,
+      0.21,
+      0.28
+    ],
+    "author": "KevinRachel2008",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elise_interior.JPG"
+  },
+  {
+    "id": "car-081",
+    "make": "Lotus",
+    "model": "Esprit",
+    "aliases": [],
+    "detail": "Seat stitching",
+    "image": "/cars/081.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.5875,
+      0.51,
+      0.225,
+      0.3
+    ],
+    "author": "Corvesprit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lotus_Esprit_Turbo_Interior_driver_side.jpg"
+  },
+  {
+    "id": "car-082",
+    "make": "Lotus",
+    "model": "Emira",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/082.webp",
+    "width": 1280,
+    "height": 751,
+    "crop": [
+      0.507859,
+      0.39,
+      0.164281,
+      0.28
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Lotus_Emira_V6_in_Vivid_Red,_front_right.jpg"
+  },
+  {
+    "id": "car-083",
+    "make": "Bentley",
+    "model": "Continental GT",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/083.webp",
+    "width": 1280,
+    "height": 521,
+    "crop": [
+      0.203016,
+      0.41,
+      0.113969,
+      0.28
+    ],
+    "author": "Alexandre Prevot from Nancy, France",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_First_Edition_(49919050697)_(cropped)_(cropped).jpg"
+  },
+  {
+    "id": "car-084",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "aliases": [
+      "Phantom"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/084.webp",
+    "width": 1280,
+    "height": 730,
+    "crop": [
+      0.260156,
+      0.36,
+      0.159688,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Phantom_V12_Automatic_6.75.jpg"
+  },
+  {
+    "id": "car-085",
+    "make": "Mini",
+    "model": "Cooper",
+    "aliases": [
+      "Mini",
+      "Mini Hatch"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/085.webp",
+    "width": 1280,
+    "height": 735,
+    "crop": [
+      0.529609,
+      0.38,
+      0.160781,
+      0.28
+    ],
+    "author": "Alexander-93",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mini_Hatch_(J01)_Ditzingen_Mobil_IMG_9772_(cropped).jpg"
+  },
+  {
+    "id": "car-086",
+    "make": "Land Rover",
+    "model": "Defender",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/086.webp",
+    "width": 1280,
+    "height": 856,
+    "crop": [
+      0.476375,
+      0.43,
+      0.18725,
+      0.28
+    ],
+    "author": "OSX",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Defender_(L316_MY15)_90_3-door_wagon_(2015-10-24)_01.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Defender_(L316_MY15)_90_3-door_wagon_(2015-10-24)_01.jpg"
+  },
+  {
+    "id": "car-087",
+    "make": "Land Rover",
+    "model": "Range Rover",
+    "aliases": [
+      "Range Rover"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/087.webp",
+    "width": 1280,
+    "height": 722,
+    "crop": [
+      0.611031,
+      0.32,
+      0.157938,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Land_Rover_Range_Rover_SE_P440e_AWD_Automatic_3.0_Front.jpg"
+  },
+  {
+    "id": "car-088",
+    "make": "Peugeot",
+    "model": "205",
+    "aliases": [
+      "205 GTI"
+    ],
+    "detail": "Gear lever",
+    "image": "/cars/088.webp",
+    "width": 1280,
+    "height": 960,
+    "crop": [
+      0.265,
+      0.5,
+      0.21,
+      0.28
+    ],
+    "author": "TKOIII",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peugeot_205_GTI_interior.jpg"
+  },
+  {
+    "id": "car-089",
+    "make": "Renault",
+    "model": "Clio",
+    "aliases": [],
+    "detail": "Gear lever",
+    "image": "/cars/089.webp",
+    "width": 896,
+    "height": 592,
+    "crop": [
+      0.397411,
+      0.535,
+      0.165179,
+      0.25
+    ],
+    "author": "Unknown, affiliated with Garage de l'Est.Cropped and lightly adjusted by uploader Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Renault_Clio_Baccara_interior.JPG"
+  },
+  {
+    "id": "car-090",
+    "make": "Renault",
+    "model": "5",
+    "aliases": [
+      "R5",
+      "Le Car"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/090.webp",
+    "width": 1280,
+    "height": 853,
+    "crop": [
+      0.546703,
+      0.47,
+      0.186594,
+      0.28
+    ],
+    "author": "Charlie from United Kingdom",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1990_Renault_5_1.4_Auto_(9743019740).jpg"
+  },
+  {
+    "id": "car-091",
+    "make": "Citroën",
+    "model": "DS",
+    "aliases": [
+      "Citroen DS"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/091.webp",
+    "width": 1280,
+    "height": 720,
+    "crop": [
+      0.655625,
+      0.46,
+      0.16875,
+      0.3
+    ],
+    "author": "Klugschnacker",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bornholm_Rundt_2012_(2012-07-08),_by_Klugschnacker_modified.jpg"
+  },
+  {
+    "id": "car-092",
+    "make": "Citroën",
+    "model": "2CV",
+    "aliases": [
+      "Citroen 2CV",
+      "Deux Chevaux"
+    ],
+    "detail": "Instrument cluster",
+    "image": "/cars/092.webp",
+    "width": 720,
+    "height": 960,
+    "crop": [
+      0.08,
+      0.3975,
+      0.3,
+      0.225
+    ],
+    "author": "Manuel Strehl",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2CV_Dolly_cockpit.jpg"
+  },
+  {
+    "id": "car-093",
+    "make": "Alpine",
+    "model": "A110",
+    "aliases": [
+      "A110"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/093.webp",
+    "width": 1280,
+    "height": 632,
+    "crop": [
+      0.270875,
+      0.39,
+      0.13825,
+      0.28
+    ],
+    "author": "Alexander Migl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alpine_A110_S_Automesse_Ludwigsburg_2022_1X7A5946.jpg"
+  },
+  {
+    "id": "car-094",
+    "make": "Fiat",
+    "model": "500",
+    "aliases": [
+      "Cinquecento"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/094.webp",
+    "width": 1280,
+    "height": 868,
+    "crop": [
+      0.165063,
+      0.38,
+      0.189875,
+      0.28
+    ],
+    "author": "Ad Meskens",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fiat_500_(2007)_02.JPG"
+  },
+  {
+    "id": "car-095",
+    "make": "Alfa Romeo",
+    "model": "Giulia",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/095.webp",
+    "width": 1280,
+    "height": 623,
+    "crop": [
+      0.566992,
+      0.43,
+      0.146016,
+      0.3
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Alfa_Romeo_Giulia_Veloce_TB_Automatic_2.0_Front.jpg"
+  },
+  {
+    "id": "car-096",
+    "make": "Alfa Romeo",
+    "model": "4C",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/096.webp",
+    "width": 1280,
+    "height": 800,
+    "crop": [
+      0.4425,
+      0.38,
+      0.175,
+      0.28
+    ],
+    "author": "Thesupermat",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2014_-_Alfa_Romeo_4C_-_009.jpg"
+  },
+  {
+    "id": "car-097",
+    "make": "Lancia",
+    "model": "Stratos",
+    "aliases": [
+      "Stratos HF"
+    ],
+    "detail": "Headlight cover",
+    "image": "/cars/097.webp",
+    "width": 1280,
+    "height": 785,
+    "crop": [
+      0.192676,
+      0.385,
+      0.214648,
+      0.35
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg"
+  },
+  {
+    "id": "car-098",
+    "make": "Lancia",
+    "model": "Delta",
+    "aliases": [
+      "Delta Integrale"
+    ],
+    "detail": "Headlight",
+    "image": "/cars/098.webp",
+    "width": 1280,
+    "height": 800,
+    "crop": [
+      0.4225,
+      0.5,
+      0.175,
+      0.28
+    ],
+    "author": "Tony Harrison from Farnborough, UK",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lancia_Delta_LX_2012_02.jpg"
+  },
+  {
+    "id": "car-099",
+    "make": "Volvo",
+    "model": "240",
+    "aliases": [
+      "Volvo 200",
+      "240"
+    ],
+    "detail": "Dashboard controls",
+    "image": "/cars/099.webp",
+    "width": 1280,
+    "height": 847,
+    "crop": [
+      0.420742,
+      0.36,
+      0.198516,
+      0.3
+    ],
+    "author": "Mr.choppers",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Volvo_240_Classic_dashboard_(US).jpg"
+  },
+  {
+    "id": "car-100",
+    "make": "Saab",
+    "model": "900",
+    "aliases": [],
+    "detail": "Headlight",
+    "image": "/cars/100.webp",
+    "width": 1280,
+    "height": 578,
+    "crop": [
+      0.656781,
+      0.44,
+      0.126438,
+      0.28
+    ],
+    "author": "Vauxford",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993_Saab_900_SE_Turbo_2.0_Front.jpg"
+  }
+]

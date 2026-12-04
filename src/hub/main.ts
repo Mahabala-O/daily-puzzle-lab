@@ -7,6 +7,7 @@ import { formatCountdown, msUntilTomorrow } from '../time.ts';
 import { loadGame, loadRecord as loadHowEarlyRecord, puzzleNumber } from '../how-early/daily.ts';
 import { picks, totalScore } from '../how-early/game.ts';
 import { dayNumber, loadProgress, loadRecord as loadCloseRecord } from '../close/store.ts';
+import { dailyProgress, dayNumber as detailDayNumber, loadStats as loadDetailStats } from '../detail/store.ts';
 
 interface Status {
   /** Short state for the chip: not started, in progress, done. */
@@ -36,6 +37,24 @@ function closeEnoughStatus(): Status {
   if (done < 5) return { state: 'playing', text: `In progress · ${done} of 5 rounds`, streak };
   const total = p.results.reduce((a, r) => a + (r?.score ?? 0), 0);
   return { state: 'done', text: `Done · ${total}/500`, streak };
+}
+
+function inDetailStatus(): Status {
+  const day = detailDayNumber();
+  const progress = dailyProgress(day);
+  const stats = loadDetailStats();
+  const streak = stats.lastDay >= day - 1 ? stats.streak : 0;
+  const done = progress?.rounds.filter(r => r.outcome).length ?? 0;
+  if (done === 5) return { state: 'done', text: `Done · ${progress!.rounds.reduce((sum, r) => sum + r.score, 0)}/500`, streak };
+  if (done || progress?.rounds.some(r => r.deadline !== null)) return { state: 'playing', text: `In progress · ${done} of 5 details`, streak };
+  return { state: 'new', text: `Play Nº ${day}`, streak };
+}
+
+function inDetailArt(): SVGSVGElement {
+  return s('svg', { class: 'art', viewBox: '0 0 280 150', 'aria-hidden': 'true' },
+    s('defs', {}, s('clipPath', { id: 'detail-preview-clip' }, s('rect', { x: 64, y: 13, width: 152, height: 124, rx: 6 }))),
+    s('image', { href: '/cars/001.webp', x: -460, y: -210, width: 900, height: 600, 'clip-path': 'url(#detail-preview-clip)' }),
+    s('path', { class: 'a-guess', d: 'M54 38V10h28 M198 10h28v28 M226 112v28h-28 M82 140H54v-28' }));
 }
 
 /* Small drawings for each card, in the same ink-and-orange style. */
@@ -95,6 +114,15 @@ const GAMES: Game[] = [
     length: '5–8 min',
     art: closeEnoughArt,
     status: closeEnoughStatus,
+  },
+  {
+    href: 'in-detail/',
+    name: 'In Detail',
+    kind: 'Cars',
+    blurb: 'A headlight, a stitch, a familiar shape. Name the car make from five tiny details, with 30 seconds for each.',
+    length: '3 min',
+    art: inDetailArt,
+    status: inDetailStatus,
   },
 ];
 

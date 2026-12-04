@@ -1,0 +1,502 @@
+[
+  {
+    "id": "car-001",
+    "file": "File:Porsche 911 No 1000000, 70 Years Porsche Sports Car, Berlin (1X7A3888).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-002",
+    "file": "File:2018 Porsche 718 Cayman S S-A 2.5 Front.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-003",
+    "file": "File:2020 Porsche Taycan 4S 79kWh Front.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-004",
+    "file": "File:Mazda Roadster (MX-5) by Negawa Bridge (cropped).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-005",
+    "file": "File:1985 Mazda Rx-7 GSL interior (400782891).jpg",
+    "interior": true
+  },
+  {
+    "id": "car-006",
+    "file": "File:Mazda RX-8.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-007",
+    "file": "File:The interior of Toyota Supra RZ mid-year 1995.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-008",
+    "file": "File:1993 Toyota MR2 Turbo Interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-009",
+    "file": "File:2022 Toyota GR86 Premium in Halo, Front Right, 04-10-2022.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-010",
+    "file": "File:1984 Toyota Celica GT coupé dashboard.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-011",
+    "file": "File:Toyota Prius 2.0 HEV Limited (V) – f 18112022.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-012",
+    "file": "File:Toyota Land Cruiser FZJ80 dashboard.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-013",
+    "file": "File:Honda Civic e-HEV Sport (XI) – f 30062024.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-014",
+    "file": "File:Honda NSX red.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-015",
+    "file": "File:HondaS2000-004.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-016",
+    "file": "File:1998 Honda Prelude VTi Automatic 2.2 Front.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-017",
+    "file": "File:2009-2010 Nissan GT-R (R35) coupe 01.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-018",
+    "file": "File:1997 Nissan Skyline GTS25T Type M Coupé, dashboard.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-019",
+    "file": "File:2012-2017 Nissan Fairlady Z.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-020",
+    "file": "File:Nissan 300ZX Z32 interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-021",
+    "file": "File:Nissan Juke (F16) IMG 4903.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-022",
+    "file": "File:Subaru IMPREZA G4 1.6i-L EyeSight (DBA-GK3) interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-023",
+    "file": "File:2022 Toyota GR86 Premium in Halo, Front Right, 04-10-2022.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-024",
+    "file": "File:2017-04-02 Mitsubishi Lancer Evolution X MR SST 14 (2).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-025",
+    "file": "File:Mitsubishi 3000GT -- 03-21-2012.JPG",
+    "interior": false
+  },
+  {
+    "id": "car-026",
+    "file": "File:Lexus LFA 001.JPG",
+    "interior": false
+  },
+  {
+    "id": "car-027",
+    "file": "File:2023 Lexus LC500 in Atomic Silver, front left.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-028",
+    "file": "File:Lexus IS 300 first gen interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-029",
+    "file": "File:BMW G20 (2022) IMG 7316 (2).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-030",
+    "file": "File:BMW M1, front right (Brooklyn).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-031",
+    "file": "File:2016 BMW i8.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-032",
+    "file": "File:BMW G29 Z4 M40i (Facelift) 1X7A6946-with-less-seller-info.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-033",
+    "file": "File:BMW G60 520i 1X7A2443.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-034",
+    "file": "File:Mercedes-AMG SL 43 IMG 8050.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-035",
+    "file": "File:Mercedes-AMG G63 (W464) interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-036",
+    "file": "File:Mercedes-Benz SLS AMG (C 197) – Frontansicht geöffnet, 10. August 2011, Düsseldorf.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-037",
+    "file": "File:Festival automobile international 2015 - Mercedes AMG GT - 003.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-038",
+    "file": "File:Audi TT RS Coupe interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-039",
+    "file": "File:2010 Audi R8 Spyder Quattro V10 5.2.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-040",
+    "file": "File:1985 Audi Quattro.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-041",
+    "file": "File:Audi A5 B10 DSC 7314.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-042",
+    "file": "File:2020 Volkswagen Golf Style 1.5 Front.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-043",
+    "file": "File:VW Käfer Baujahr 1966.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-044",
+    "file": "File:2015 Volkswagen Scirocco GT BlueMotion Tech 2.0.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-045",
+    "file": "File:Volkswagen ID. Buzz 1X7A6263.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-046",
+    "file": "File:Ford Mustang VII GT Rutesheimer Autoschau 2025 DSC 9234.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-047",
+    "file": "File:Ford GT interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-048",
+    "file": "File:2018 Ford Focus ST-Line X 1.0.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-049",
+    "file": "File:2018 Ford Fiesta ST 1.5 Interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-050",
+    "file": "File:2022 Ford Bronco interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-051",
+    "file": "File:2021 Chevrolet Corvette C8.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-052",
+    "file": "File:2019 Chevrolet Camaro 2SS 6.2L front 3.16.19.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-053",
+    "file": "File:57 Chevy BelAir.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-054",
+    "file": "File:Dodge Challenger SRT8 (2015) Hirschaid-20220709-RM-120221 (cropped).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-055",
+    "file": "File:\" 14 Fiat-Chrysler SRT Viper GTS (cropped).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-056",
+    "file": "File:1969 Dodge Charger R-T, front right (2022 Ellwood City Fall Fest & Car Cruise).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-057",
+    "file": "File:1967 Pontiac Firebird Interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-058",
+    "file": "File:Delorean DMC-12 side.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-059",
+    "file": "File:Tesla Model S (Facelift ab 04-2016) (cropped).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-060",
+    "file": "File:Tesla Model 3 (2023) Autofrühling Ulm IMG 9282.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-061",
+    "file": "File:2024 Tesla Cybertruck Foundation Series, front left (Greenwich).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-062",
+    "file": "File:2022 Rivian R1T (in Glacier White), front 6.21.22.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-063",
+    "file": "File:F40 Ferrari 20090509.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-064",
+    "file": "File:Ferrari Testarossa IMG 3043.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-065",
+    "file": "File:Ferrari 458 Fort Worth June 2016 56 (Ferrari) (cropped-2).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-066",
+    "file": "File:Orange Enzo Ferrari (7191948164).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-067",
+    "file": "File:Lamborghini Countach - Flickr - exfordy (2) (cropped-2).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-068",
+    "file": "File:Lamborghini Diablo VT interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-069",
+    "file": "File:Lamborghini Huracan Interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-070",
+    "file": "File:Lamborghini Miura P400 S in Red over Gold, interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-071",
+    "file": "File:Orange McLaren F1 interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-072",
+    "file": "File:McLaren P1.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-073",
+    "file": "File:2018 McLaren 720S V8 S-A 4.0.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-074",
+    "file": "File:Aston Martin DB5 (Skyfall).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-075",
+    "file": "File:2005-2009 Aston Martin DB9 Interior.png",
+    "interior": true
+  },
+  {
+    "id": "car-076",
+    "file": "File:2013 Aston Martin V12 Vantage S Automatic 5.9.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-077",
+    "file": "File:Jaguar E-Type Series 1 3.8 Litre 1961.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-078",
+    "file": "File:2017 Jaguar F-Type V6 R-Dynamic Automatic 3.0 Front.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-079",
+    "file": "File:Jaguar X300 interior (1995, Warm charcoal & Cream).jpg",
+    "interior": true
+  },
+  {
+    "id": "car-080",
+    "file": "File:Elise interior.JPG",
+    "interior": true
+  },
+  {
+    "id": "car-081",
+    "file": "File:Lotus Esprit Turbo Interior driver side.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-082",
+    "file": "File:2025 Lotus Emira V6 in Vivid Red, front right.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-083",
+    "file": "File:Bentley Continental GT First Edition (49919050697) (cropped) (cropped).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-084",
+    "file": "File:2019 Rolls-Royce Phantom V12 Automatic 6.75.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-085",
+    "file": "File:Mini Hatch (J01) Ditzingen Mobil IMG 9772 (cropped).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-086",
+    "file": "File:2015 Land Rover Defender (L316 MY15) 90 3-door wagon (2015-10-24) 01.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-087",
+    "file": "File:2022 Land Rover Range Rover SE P440e AWD Automatic 3.0 Front.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-088",
+    "file": "File:Peugeot 205 GTI interior.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-089",
+    "file": "File:1993 Renault Clio Baccara interior.JPG",
+    "interior": true
+  },
+  {
+    "id": "car-090",
+    "file": "File:1990 Renault 5 1.4 Auto (9743019740).jpg",
+    "interior": false
+  },
+  {
+    "id": "car-091",
+    "file": "File:Bornholm Rundt 2012 (2012-07-08), by Klugschnacker modified.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-092",
+    "file": "File:2CV Dolly cockpit.jpg",
+    "interior": true
+  },
+  {
+    "id": "car-093",
+    "file": "File:Alpine A110 S Automesse Ludwigsburg 2022 1X7A5946.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-094",
+    "file": "File:Fiat 500 (2007) 02.JPG",
+    "interior": false
+  },
+  {
+    "id": "car-095",
+    "file": "File:2017 Alfa Romeo Giulia Veloce TB Automatic 2.0 Front.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-096",
+    "file": "File:Festival automobile international 2014 - Alfa Romeo 4C - 009.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-097",
+    "file": "File:1974 Lancia Stratos Stradale at Greenwich 2021, front left.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-098",
+    "file": "File:Lancia Delta LX 2012 02.jpg",
+    "interior": false
+  },
+  {
+    "id": "car-099",
+    "file": "File:1993 Volvo 240 Classic dashboard (US).jpg",
+    "interior": true
+  },
+  {
+    "id": "car-100",
+    "file": "File:1993 Saab 900 SE Turbo 2.0 Front.jpg",
+    "interior": false
+  }
+]
