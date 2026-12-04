@@ -59,7 +59,7 @@ const main = h('main', { class: 'card' });
 root.append(main, announcer,
   h('footer', { class: 'foot' },
     h('span', {}, 'Five rounds by eye, every day.'),
-    h('a', { href: '../' }, '← All puzzles')));
+    h('a', { href: '../stats/' }, 'Your stats')));
 
 /* ---------- a round ---------- */
 
@@ -155,7 +155,8 @@ function showSummary() {
           : `Streak ${record.streak} · best ${record.bestStreak} · ${record.played} played · best day ${record.bestScore}`),
         copy,
         h('p', { class: 'detail' }, 'Next set in ', countdown),
-        n > 1 ? h('a', { class: 'secondary link', href: `?day=${n - 1}` }, 'Play yesterday’s set') : null)),
+        n > 1 ? h('a', { class: 'secondary link', href: `?day=${n - 1}` }, 'Play yesterday’s set') : null,
+        h('a', { class: 'secondary link', href: '../stats/' }, 'Your stats →'))),
   );
   (main.querySelector('h2') as HTMLElement).focus({ preventScroll: true });
 }

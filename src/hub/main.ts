@@ -127,5 +127,9 @@ root.append(
     h('div', { class: 'total', 'aria-label': 'Puzzles done today' }, `${done}/${GAMES.length}`, h('small', {}, 'done today'))),
   h('p', { class: 'intro' }, 'Small daily puzzles about words, logic and judging by eye. Everyone gets the same puzzles each day, and near misses still count.'),
   h('main', { class: 'games' }, ...cards),
-  h('footer', { class: 'foot' }, h('span', {}, 'New puzzles in ', countdown), h('span', {}, 'More puzzles are on the way.')),
+  h('a', { class: 'stats-link', href: 'stats/' },
+    h('span', { class: 'kicker' }, 'Your stats'),
+    h('span', { class: 'sl-text' }, 'Scores, streaks, averages and every day you’ve played'),
+    h('span', { class: 'go', 'aria-hidden': 'true' }, '→')),
+  h('footer', { class: 'foot' }, h('span', {}, 'New puzzles in ', countdown), h('a', { href: 'stats/' }, 'Your stats')),
 );
