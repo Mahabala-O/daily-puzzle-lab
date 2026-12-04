@@ -7,7 +7,6 @@ import {
   msUntilTomorrow,
   puzzleNumber,
   recordFinish,
-  roundIndexFor,
   saveGame,
   type PlayRecord,
 } from './daily.ts';
@@ -26,6 +25,7 @@ import {
   type Entry,
   type GameState,
 } from './game.ts';
+import { pastRounds as pastRoundsBefore, roundForDay } from './schedule.ts';
 import { ROUNDS, TIERS, TIER_MULTIPLIER, type Answer, type Tier } from './rounds.ts';
 import { loadTally, sendPicks, type Tally } from './stats.ts';
 
@@ -37,7 +37,7 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
   const isPractice = Number.isInteger(practiceIndex) && practiceIndex >= 0 && practiceIndex < ROUNDS.length;
 
   const puzzle = puzzleNumber();
-  const roundIndex = isPractice ? practiceIndex : roundIndexFor(puzzle, ROUNDS.length);
+  const roundIndex = isPractice ? practiceIndex : roundForDay(puzzle);
   const round = ROUNDS[roundIndex];
   const label = isPractice ? `Practice ${roundIndex + 1}/${ROUNDS.length}` : `Nº ${puzzle}`;
   const saveKey = `day-${puzzle}`;
@@ -91,7 +91,7 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       play),
     answersBox,
     announcer,
-    h('footer', { class: 'foot' }, h('span', {}, 'A hidden category, every day.'), h('a', { href: '../' }, '← All puzzles')),
+    h('footer', { class: 'foot' }, h('span', {}, 'A hidden category, every day.'), h('a', { href: '../stats/' }, 'Your stats')),
   );
 
   /* ----------------------------------------------------------- render */
@@ -309,7 +309,7 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       next.append(countdown);
       // Only past rounds are offered, so practice never spoils an upcoming day.
       if (puzzle > 1) {
-        const yesterday = roundIndexFor(puzzle - 1, ROUNDS.length) + 1;
+        const yesterday = roundForDay(puzzle - 1) + 1;
         next.append(' · ', h('a', { href: `?r=${yesterday}` }, "Play yesterday's round"));
       }
     }
@@ -326,6 +326,7 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       h('pre', { class: 'share' }, text),
       copyBtn,
       next,
+      isPractice ? null : h('a', { class: 'secondary link', href: '../stats/' }, 'Your stats →'),
     );
   }
 
@@ -372,10 +373,7 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
 
   /** Rounds that have already been a daily, so playing them spoils nothing. */
   function pastRounds(): number[] {
-    const out = new Set<number>();
-    for (let d = Math.max(1, puzzle - ROUNDS.length); d < puzzle; d++) out.add(roundIndexFor(d, ROUNDS.length));
-    out.delete(roundIndexFor(puzzle, ROUNDS.length));
-    return [...out].sort((a, b) => a - b);
+    return pastRoundsBefore(puzzle);
   }
 
   /* ------------------------------------------------------------ state */

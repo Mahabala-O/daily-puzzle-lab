@@ -233,6 +233,7 @@ function renderStats() {
   const streak = stats.lastDay >= today - 1 ? stats.streak : 0;
   const details = h('details', { id: 'your-stats', class: 'detail-stats', open: wasOpen }, h('summary', {}, 'Your stats'),
     h('p', { class: 'stats-explanation' }, 'Daily games, saved in this browser. Practice doesn’t count.'),
+    h('p', { class: 'stats-explanation' }, h('a', { class: 'daily-link', href: '../stats/#detail' }, 'View all Puzzle Lab stats')),
     h('dl', { class: 'stats-grid' }, ...[
       [stats.played, 'Played'], [stats.played ? Math.round(stats.totalScore / stats.played) : 0, 'Average / 500'],
       [stats.bestScore, 'Best / 500'], [streak, 'Day streak'], [stats.bestStreak, 'Best streak'],

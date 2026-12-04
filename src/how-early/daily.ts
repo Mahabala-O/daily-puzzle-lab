@@ -10,8 +10,10 @@ export function puzzleNumber(now: Date = new Date()): number {
   return Math.floor((today - EPOCH) / DAY_MS) + 1;
 }
 
-export function roundIndexFor(puzzle: number, bankSize: number): number {
-  return (((puzzle - 1) % bankSize) + bankSize) % bankSize;
+/** The local date a puzzle number falls on. */
+export function dateOfPuzzle(n: number): Date {
+  const d = new Date(EPOCH + (n - 1) * DAY_MS);
+  return new Date(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
 }
 
 export { formatCountdown, msUntilTomorrow } from '../time.ts';
