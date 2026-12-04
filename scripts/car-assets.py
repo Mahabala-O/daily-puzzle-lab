@@ -158,3 +158,8 @@ def embed_source_xmp(path, entry):
 
 for entry in bank:
     embed_source_xmp(DEST/entry['image'].rsplit('/',1)[1], entry)
+
+# Rebuild the locked 100-model extension and its alternative part clues after
+# refreshing the original primary bank. --base-only is available for authoring.
+if '--base-only' not in sys.argv and (ROOT/'scripts/car-assets-extension-crops.json').exists():
+    subprocess.run([sys.executable,str(ROOT/'scripts/car-assets-extension.py'),'--download','--publish'],check=True)

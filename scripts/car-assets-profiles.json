@@ -1,0 +1,402 @@
+{
+  "car-001": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-002": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-003": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-004": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-005": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-006": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-007": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-008": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-009": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-010": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-011": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-012": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-013": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-014": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-015": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-016": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-017": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-018": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-019": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-020": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-021": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-022": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-023": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-024": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-025": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-026": {
+    "segment": "special",
+    "era": "modern"
+  },
+  "car-027": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-028": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-029": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-030": {
+    "segment": "special",
+    "era": "classic"
+  },
+  "car-031": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-032": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-033": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-034": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-035": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-036": {
+    "segment": "special",
+    "era": "modern"
+  },
+  "car-037": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-038": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-039": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-040": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-041": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-042": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-043": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-044": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-045": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-046": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-047": {
+    "segment": "special",
+    "era": "modern"
+  },
+  "car-048": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-049": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-050": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-051": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-052": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-053": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-054": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-055": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-056": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-057": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-058": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-059": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-060": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-061": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-062": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-063": {
+    "segment": "special",
+    "era": "classic"
+  },
+  "car-064": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-065": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-066": {
+    "segment": "special",
+    "era": "modern"
+  },
+  "car-067": {
+    "segment": "special",
+    "era": "classic"
+  },
+  "car-068": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-069": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-070": {
+    "segment": "special",
+    "era": "classic"
+  },
+  "car-071": {
+    "segment": "special",
+    "era": "classic"
+  },
+  "car-072": {
+    "segment": "special",
+    "era": "modern"
+  },
+  "car-073": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-074": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-075": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-076": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-077": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-078": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-079": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-080": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-081": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-082": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-083": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-084": {
+    "segment": "special",
+    "era": "modern"
+  },
+  "car-085": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-086": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-087": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-088": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-089": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-090": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-091": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-092": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-093": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-094": {
+    "segment": "everyday",
+    "era": "modern"
+  },
+  "car-095": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-096": {
+    "segment": "performance",
+    "era": "modern"
+  },
+  "car-097": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-098": {
+    "segment": "performance",
+    "era": "classic"
+  },
+  "car-099": {
+    "segment": "everyday",
+    "era": "classic"
+  },
+  "car-100": {
+    "segment": "everyday",
+    "era": "classic"
+  }
+}

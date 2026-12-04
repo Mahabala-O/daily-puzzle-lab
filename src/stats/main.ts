@@ -121,7 +121,7 @@ function detailSection(): HTMLElement {
   return section('detail', '', 'In Detail', '../in-detail/', tiles(sum, DETAIL_MAX),
     h('div', { class: 'block' }, h('h3', {}, 'Daily totals'), chartFor(days, (d: DetailDay) => d.total, DETAIL_MAX, [0, 250, 500], '/ 500')),
     h('div', { class: 'block' }, h('h3', {}, 'An eye for detail'), h('dl', { class: 'facts' },
-      h('dt', {}, 'Makes found'), h('dd', {}, String(found), h('small', {}, ` of ${days.length * 5} · ${pct(found / (days.length * 5))}`)),
+      h('dt', {}, 'Cars identified'), h('dd', {}, String(found), h('small', {}, ` of ${days.length * 5} · ${pct(found / (days.length * 5))}`)),
       h('dt', {}, 'Perfect sets'), h('dd', {}, String(days.filter(d => d.correct === 5).length)),
       h('dt', {}, 'Wider crops used'), h('dd', {}, String(days.reduce((n, d) => n + d.hints, 0))),
       h('dt', {}, 'Time ran out'), h('dd', {}, String(days.reduce((n, d) => n + d.timeouts, 0))))));
@@ -230,7 +230,7 @@ function historySection(): HTMLElement {
           h('li', { title: `${rd.name}: ${c.scores[i]}` }, h('span', { class: 'mini-nm' }, rd.short), h('span', { class: 'mini-bar' }, h('i', { style: `width:${c.scores[i]}%` })), h('span', { class: 'mono' }, String(c.scores[i]))))) : null),
       h('div', { class: 'day-game' }, h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, 'In Detail'),
         detail ? h('span', { class: 'dg-score mono' }, String(detail.total), h('small', {}, ' / 500')) : h('span', { class: 'dg-none' }, 'not played')),
-        detail ? h('p', { class: 'dg-detail' }, `${detail.correct} of 5 makes found · ${detail.scores.join(' / ')}`) : null));
+        detail ? h('p', { class: 'dg-detail' }, `${detail.correct} of 5 ${detail.answerMode === 'make' ? 'makes' : 'models'} found · ${detail.scores.join(' / ')}`) : null));
   }
 
   function page() {

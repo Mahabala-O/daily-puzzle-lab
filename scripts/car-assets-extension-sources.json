@@ -1,0 +1,1114 @@
+[
+  {
+    "id": "car-101",
+    "make": "Toyota",
+    "model": "Corolla",
+    "page": "Toyota Corolla",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2019-2024 Toyota Corolla Hybrid rear.jpg"
+  },
+  {
+    "id": "car-102",
+    "make": "Toyota",
+    "model": "Camry",
+    "page": "Toyota Camry",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2024 Toyota Camry HEV Premium Luxury (Cockpit).jpg"
+  },
+  {
+    "id": "car-103",
+    "make": "Toyota",
+    "model": "Yaris",
+    "page": "Toyota Yaris",
+    "aliases": [
+      "Vitz"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:2000 Toyota Yaris GS 1.0 Front.jpg"
+  },
+  {
+    "id": "car-104",
+    "make": "Toyota",
+    "model": "RAV4",
+    "page": "Toyota RAV4",
+    "aliases": [
+      "RAV 4"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1996 Toyota RAV4 Max 2.0 Rear.jpg"
+  },
+  {
+    "id": "car-105",
+    "make": "Toyota",
+    "model": "C-HR",
+    "page": "Toyota C-HR",
+    "aliases": [
+      "CHR"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2020 Toyota C-HR Design HEV CVT 2.0 Rear.jpg"
+  },
+  {
+    "id": "car-106",
+    "make": "Toyota",
+    "model": "Hilux",
+    "page": "Toyota Hilux",
+    "aliases": [
+      "Toyota Pickup"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1984 Toyota Pickup Interior, 01-16-2023.jpg"
+  },
+  {
+    "id": "car-107",
+    "make": "Honda",
+    "model": "Accord",
+    "page": "Honda Accord",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1994 Honda Accord Interior.JPG"
+  },
+  {
+    "id": "car-108",
+    "make": "Honda",
+    "model": "Fit",
+    "page": "Honda Fit",
+    "aliases": [
+      "Jazz"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Honda Fit Basic interior.jpg"
+  },
+  {
+    "id": "car-109",
+    "make": "Honda",
+    "model": "CR-V",
+    "page": "Honda CR-V",
+    "aliases": [
+      "CRV"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1996 Honda CR-V (RD1), rear left.jpg"
+  },
+  {
+    "id": "car-110",
+    "make": "Honda",
+    "model": "HR-V",
+    "page": "Honda HR-V",
+    "aliases": [
+      "HRV"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2023 Honda HR-V Sport (United States) interior.png"
+  },
+  {
+    "id": "car-111",
+    "make": "Ford",
+    "model": "Mondeo",
+    "page": "Ford Mondeo",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1994 Ford Mondeo LX 1.8 Front.jpg"
+  },
+  {
+    "id": "car-112",
+    "make": "Ford",
+    "model": "Escort",
+    "page": "Ford Escort (Europe)",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1992 Ford Escort Mk5 XR3i 1.8 16v 105 HP Dashboard.jpg"
+  },
+  {
+    "id": "car-113",
+    "make": "Ford",
+    "model": "Ka",
+    "page": "Ford Ka",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:2007 Ford KA Studio 1.3 Rear.jpg"
+  },
+  {
+    "id": "car-114",
+    "make": "Ford",
+    "model": "Puma",
+    "page": "Ford Puma (sport compact)",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:2000 Ford Racing Puma 16V 1.7 Rear.jpg"
+  },
+  {
+    "id": "car-115",
+    "make": "Ford",
+    "model": "Kuga",
+    "page": "Ford Kuga",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2018 Ford Kuga ST-Line Rear (1).jpg"
+  },
+  {
+    "id": "car-116",
+    "make": "Ford",
+    "model": "Capri",
+    "page": "Ford Capri",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1969 Ford Capri GT 2.0 Interior.jpg"
+  },
+  {
+    "id": "car-117",
+    "make": "Volkswagen",
+    "model": "Polo",
+    "page": "Volkswagen Polo",
+    "aliases": [
+      "VW Polo"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Cockpit Polo III GTI RHD.jpg"
+  },
+  {
+    "id": "car-118",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "page": "Volkswagen Passat",
+    "aliases": [
+      "VW Passat"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Volkswagen Passat Variant B6 (2010) – front interior from driver side.jpg"
+  },
+  {
+    "id": "car-119",
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "page": "Volkswagen Jetta",
+    "aliases": [
+      "VW Jetta"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:JettaMkII.JPG"
+  },
+  {
+    "id": "car-120",
+    "make": "Volkswagen",
+    "model": "Tiguan",
+    "page": "Volkswagen Tiguan",
+    "aliases": [
+      "VW Tiguan"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2018 Volkswagen Tiguan Allspace SE NAV TDi 2.0 Interior.jpg"
+  },
+  {
+    "id": "car-121",
+    "make": "Volkswagen",
+    "model": "Up",
+    "page": "Volkswagen Up",
+    "aliases": [
+      "Up!"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2019 Volkswagen up! GTi TSi 1.0 Interior.jpg"
+  },
+  {
+    "id": "car-122",
+    "make": "Vauxhall",
+    "model": "Corsa",
+    "page": "Vauxhall Corsa",
+    "aliases": [
+      "Opel Corsa"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2018 Vauxhall Corsa Limited Editon Interior.jpg"
+  },
+  {
+    "id": "car-123",
+    "make": "Vauxhall",
+    "model": "Astra",
+    "page": "Vauxhall Astra",
+    "aliases": [
+      "Opel Astra",
+      "Kadett",
+      "Kadett D",
+      "Opel Kadett"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1983 Vauxhall Astra GL Hatch S 1.3 Rear.jpg"
+  },
+  {
+    "id": "car-124",
+    "make": "Vauxhall",
+    "model": "Insignia",
+    "page": "Vauxhall Insignia",
+    "aliases": [
+      "Opel Insignia"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2020 Vauxhall Insignia SE NAV CDTi facelift 1.5 Rear.jpg"
+  },
+  {
+    "id": "car-125",
+    "make": "Vauxhall",
+    "model": "Cavalier",
+    "page": "Vauxhall Cavalier",
+    "aliases": [
+      "Vectra",
+      "Opel Vectra"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1994.vauxhall.cavalier.ls.arp.jpg",
+    "author": "Adrian Pingstone (Arpingstone)",
+    "authorAttributionSourceUrl": "https://commons.wikimedia.org/wiki/File:1994.vauxhall.cavalier.ls.arp.jpg"
+  },
+  {
+    "id": "car-126",
+    "make": "Tata",
+    "model": "Nano",
+    "page": "Tata Nano",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Tata Nano dashboard.JPG"
+  },
+  {
+    "id": "car-127",
+    "make": "Peugeot",
+    "model": "106",
+    "page": "Peugeot 106",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:2001 Peugeot 106 XN Zest 2 1.1 Rear.jpg"
+  },
+  {
+    "id": "car-128",
+    "make": "Peugeot",
+    "model": "206",
+    "page": "Peugeot 206",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:2008 Peugeot 206 5-door in Cyberjaya, Malaysia (02).jpg"
+  },
+  {
+    "id": "car-129",
+    "make": "Peugeot",
+    "model": "306",
+    "page": "Peugeot 306",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:2000 Peugeot 306 L Estate 1.4 Rear.jpg"
+  },
+  {
+    "id": "car-130",
+    "make": "Peugeot",
+    "model": "405",
+    "page": "Peugeot 405",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Peugeot 405-Mi16 Rear.jpg"
+  },
+  {
+    "id": "car-131",
+    "make": "Peugeot",
+    "model": "504",
+    "page": "Peugeot 504",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1978 Peugeot 504 Ti Automatic 2.0 Rear.jpg"
+  },
+  {
+    "id": "car-132",
+    "make": "Renault",
+    "model": "Twingo",
+    "page": "Renault Twingo",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Renault Twingo I rear 20090920.jpg"
+  },
+  {
+    "id": "car-133",
+    "make": "Renault",
+    "model": "Mégane",
+    "page": "Renault Mégane",
+    "aliases": [
+      "Megane"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2007 Renault Megane Dynamique 1.6 Rear.jpg"
+  },
+  {
+    "id": "car-134",
+    "make": "Renault",
+    "model": "Scénic",
+    "page": "Renault Scénic",
+    "aliases": [
+      "Scenic"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2017 Renault Scenic Interior.jpg"
+  },
+  {
+    "id": "car-135",
+    "make": "Citroën",
+    "model": "AX",
+    "page": "Citroën AX",
+    "aliases": [
+      "Citroen AX"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Citroën AX facelift rear.JPG"
+  },
+  {
+    "id": "car-136",
+    "make": "Citroën",
+    "model": "BX",
+    "page": "Citroën BX",
+    "aliases": [
+      "Citroen BX"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:BX 19 GTi Cockpit.JPG"
+  },
+  {
+    "id": "car-137",
+    "make": "Citroën",
+    "model": "CX",
+    "page": "Citroën CX",
+    "aliases": [
+      "Citroen CX"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Citroen CX dashboard satellite.jpg"
+  },
+  {
+    "id": "car-138",
+    "make": "Citroën",
+    "model": "C3",
+    "page": "Citroën C3",
+    "aliases": [
+      "Citroen C3"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2005 Citroën C3 interior (8th July 2015) 001.JPG"
+  },
+  {
+    "id": "car-139",
+    "make": "Fiat",
+    "model": "Panda",
+    "page": "Fiat Panda",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1991 Fiat Panda 1000 Super 1.0 Interior.jpg"
+  },
+  {
+    "id": "car-140",
+    "make": "Fiat",
+    "model": "Punto",
+    "page": "Fiat Punto",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2012 Fiat Punto Evo 1.2 interior.JPG"
+  },
+  {
+    "id": "car-141",
+    "make": "Fiat",
+    "model": "Uno",
+    "page": "Fiat Uno",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:First Series Fiat Uno Turbo i.e. Interior (1988).jpg"
+  },
+  {
+    "id": "car-142",
+    "make": "Volvo",
+    "model": "850",
+    "page": "Volvo 850",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1993 Volvo 850 Estate GLE - interior (9067639564).jpg"
+  },
+  {
+    "id": "car-143",
+    "make": "Volvo",
+    "model": "740",
+    "page": "Volvo 700 Series",
+    "aliases": [
+      "Volvo 700"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Volvo 740 GL Estate VS740.jpg"
+  },
+  {
+    "id": "car-144",
+    "make": "Volvo",
+    "model": "V70",
+    "page": "Volvo V70",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2008VolvoV70Interior.jpg"
+  },
+  {
+    "id": "car-145",
+    "make": "Saab",
+    "model": "96",
+    "page": "Saab 96",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1961 Saab 96 rear.jpg"
+  },
+  {
+    "id": "car-146",
+    "make": "Saab",
+    "model": "99",
+    "page": "Saab 99",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Saab99turbo-seats-green.jpg"
+  },
+  {
+    "id": "car-147",
+    "make": "Hyundai",
+    "model": "i10",
+    "page": "Hyundai i10",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2020 Hyundai i10 SE Connect 1.0 Interior.jpg"
+  },
+  {
+    "id": "car-148",
+    "make": "Hyundai",
+    "model": "i20",
+    "page": "Hyundai i20",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2018 Hyundai i20 facelift Interior.jpg"
+  },
+  {
+    "id": "car-149",
+    "make": "Hyundai",
+    "model": "i30",
+    "page": "Hyundai i30",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2018 Hyundai i30 N Interior.jpg"
+  },
+  {
+    "id": "car-150",
+    "make": "Hyundai",
+    "model": "Ioniq 5",
+    "page": "Hyundai Ioniq 5",
+    "aliases": [
+      "Ioniq5"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Hyundai Ioniq 5 AWD Techniq-Paket – h 31122024.jpg"
+  },
+  {
+    "id": "car-151",
+    "make": "Kia",
+    "model": "Picanto",
+    "page": "Kia Picanto",
+    "aliases": [
+      "Morning"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2017 Kia Picanto GT-Line S 1.2 Rear.jpg"
+  },
+  {
+    "id": "car-152",
+    "make": "Kia",
+    "model": "Ceed",
+    "page": "Kia Ceed",
+    "aliases": [
+      "Cee'd"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2017 Kia Cee'd Interior.jpg"
+  },
+  {
+    "id": "car-153",
+    "make": "Kia",
+    "model": "Sportage",
+    "page": "Kia Sportage",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2022 Kia Sportage GT-Line ISG HEV Automatic 1.6 Rear.jpg"
+  },
+  {
+    "id": "car-154",
+    "make": "Suzuki",
+    "model": "Swift",
+    "page": "Suzuki Swift",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Suzuki Swift Sport interior.jpg"
+  },
+  {
+    "id": "car-155",
+    "make": "Suzuki",
+    "model": "Jimny",
+    "page": "Suzuki Jimny",
+    "aliases": [
+      "Samurai"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2018-2024 Suzuki Jimny Sierra JC rear.jpg"
+  },
+  {
+    "id": "car-156",
+    "make": "Škoda",
+    "model": "Fabia",
+    "page": "Škoda Fabia",
+    "aliases": [
+      "Skoda Fabia"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Skoda Fabia 2 dash.jpg"
+  },
+  {
+    "id": "car-157",
+    "make": "Škoda",
+    "model": "Octavia",
+    "page": "Škoda Octavia",
+    "aliases": [
+      "Skoda Octavia"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2013 Skoda Octavia III (Typ 5E) 1.8 TSI Elegance Interieur Cockpit Innenraum.JPG"
+  },
+  {
+    "id": "car-158",
+    "make": "SEAT",
+    "model": "Ibiza",
+    "page": "SEAT Ibiza",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:SEAT Ibiza Mk2 fl interior.JPG"
+  },
+  {
+    "id": "car-159",
+    "make": "SEAT",
+    "model": "León",
+    "page": "SEAT León",
+    "aliases": [
+      "Leon"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2020 SEAT Leon FR TSi Evo 1.5 Rear.jpg"
+  },
+  {
+    "id": "car-160",
+    "make": "Dacia",
+    "model": "Duster",
+    "page": "Dacia Duster",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2019 Dacia Duster Techroad TCe 130 4X2 Interior.jpg"
+  },
+  {
+    "id": "car-161",
+    "make": "Dacia",
+    "model": "Sandero",
+    "page": "Dacia Sandero",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Dacia Sandero 2023 Rear 1 (cropped).jpg"
+  },
+  {
+    "id": "car-162",
+    "make": "Nissan",
+    "model": "Micra",
+    "page": "Nissan Micra",
+    "aliases": [
+      "March"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:NISSAN MARCH K12 interior.jpg"
+  },
+  {
+    "id": "car-163",
+    "make": "Nissan",
+    "model": "Qashqai",
+    "page": "Nissan Qashqai",
+    "aliases": [
+      "Dualis"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2019 Nissan Qashqai Tekna DIG-T 1.3 Interior.jpg"
+  },
+  {
+    "id": "car-164",
+    "make": "Nissan",
+    "model": "Leaf",
+    "page": "Nissan Leaf",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Nissan LEAF e+ G (ZAA-ZE1) interior.jpg"
+  },
+  {
+    "id": "car-165",
+    "make": "Mazda",
+    "model": "3",
+    "page": "Mazda3",
+    "aliases": [
+      "Mazda 3",
+      "Axela"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Mazda3 SKYACTIV-G interior.jpg"
+  },
+  {
+    "id": "car-166",
+    "make": "Mazda",
+    "model": "323",
+    "page": "Mazda Familia",
+    "aliases": [
+      "Familia"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1988 Mazda 323 GT-X Hatchback rear.jpg"
+  },
+  {
+    "id": "car-167",
+    "make": "Mitsubishi",
+    "model": "Pajero",
+    "page": "Mitsubishi Pajero",
+    "aliases": [
+      "Montero",
+      "Shogun"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1982 Mitsubishi Pajero interior.jpg"
+  },
+  {
+    "id": "car-168",
+    "make": "Subaru",
+    "model": "Forester",
+    "page": "Subaru Forester",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:Subaru FORESTER Premium (5BA-SK9) interior.jpg"
+  },
+  {
+    "id": "car-169",
+    "make": "Subaru",
+    "model": "Legacy",
+    "page": "Subaru Legacy",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2020 Subaru Legacy Premium AWD, rear 2.14.20.jpg"
+  },
+  {
+    "id": "car-170",
+    "make": "Toyota",
+    "model": "Aygo",
+    "page": "Toyota Aygo",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2018 Toyota Aygo x-play VVT-i CVT 1.0 Rear.jpg"
+  },
+  {
+    "id": "car-171",
+    "make": "Smart",
+    "model": "Fortwo",
+    "page": "Smart Fortwo",
+    "aliases": [
+      "City Coupé",
+      "City Coupe",
+      "Smart City Coupe"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Smart City-Coupé passion rear.jpg"
+  },
+  {
+    "id": "car-172",
+    "make": "Fiat",
+    "model": "Multipla",
+    "page": "Fiat Multipla",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Fiat Multipla front 20080825.jpg"
+  },
+  {
+    "id": "car-173",
+    "make": "Chrysler",
+    "model": "PT Cruiser",
+    "page": "Chrysler PT Cruiser",
+    "aliases": [
+      "PTCruiser"
+    ],
+    "segment": "everyday",
+    "era": "modern",
+    "file": "File:2006 Chrysler PT Cruiser (PG MY06) Limited hatchback (2015-06-15) 02.jpg"
+  },
+  {
+    "id": "car-174",
+    "make": "MG",
+    "model": "MGB",
+    "page": "MG MGB",
+    "aliases": [
+      "MG B",
+      "MGB GT",
+      "B GT",
+      "MG B GT"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1967 MG MGB GT rear.jpg"
+  },
+  {
+    "id": "car-175",
+    "make": "Triumph",
+    "model": "Spitfire",
+    "page": "Triumph Spitfire",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Triumph Spitfire Mk3 interior in Morges 2012 - 2.jpg"
+  },
+  {
+    "id": "car-176",
+    "make": "Austin",
+    "model": "Allegro",
+    "page": "Austin Allegro",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Austin Allegro Interior with Quartic steering wheel.jpg"
+  },
+  {
+    "id": "car-177",
+    "make": "Morris",
+    "model": "Minor",
+    "page": "Morris Minor",
+    "aliases": [],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:Morris Minor 1000 in New Square first registered February 1963 948cc and an icon.jpg"
+  },
+  {
+    "id": "car-178",
+    "make": "Trabant",
+    "model": "601",
+    "page": "Trabant 601",
+    "aliases": [
+      "Trabi"
+    ],
+    "segment": "everyday",
+    "era": "classic",
+    "file": "File:1988 VEB Sachenring Trabant P601S Beige (1 bearb Sp) (cropped).jpg"
+  },
+  {
+    "id": "car-179",
+    "make": "Citroën",
+    "model": "SM",
+    "page": "Citroën SM",
+    "aliases": [
+      "Citroen SM"
+    ],
+    "segment": "performance",
+    "era": "classic",
+    "file": "File:Citroën SM interior, brown (1).jpg"
+  },
+  {
+    "id": "car-180",
+    "make": "Lancia",
+    "model": "Fulvia",
+    "page": "Lancia Fulvia",
+    "aliases": [],
+    "segment": "performance",
+    "era": "classic",
+    "file": "File:1976 Lancia Fulvia 3 Coupé Verde Dublino, rear left.jpg"
+  },
+  {
+    "id": "car-181",
+    "make": "Bugatti",
+    "model": "Veyron",
+    "page": "Bugatti Veyron",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:Bugatti Veyron 16.4 – Heckansicht (4), 5. April 2012, Düsseldorf.jpg"
+  },
+  {
+    "id": "car-182",
+    "make": "Bugatti",
+    "model": "Chiron",
+    "page": "Bugatti Chiron",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:2021 Bugatti Chiron Super Sport 8.0 Rear.jpg"
+  },
+  {
+    "id": "car-183",
+    "make": "Pagani",
+    "model": "Zonda",
+    "page": "Pagani Zonda",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:2004 Pagani Zonda C12 S 7.3 Monza, rear right (Miller).jpg"
+  },
+  {
+    "id": "car-184",
+    "make": "Pagani",
+    "model": "Huayra",
+    "page": "Pagani Huayra",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:Pagani Huyara interior.jpg"
+  },
+  {
+    "id": "car-185",
+    "make": "Koenigsegg",
+    "model": "Jesko",
+    "page": "Koenigsegg Jesko",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:Koenigsegg Jesko Genf 2019 1Y7A5543.jpg"
+  },
+  {
+    "id": "car-186",
+    "make": "Koenigsegg",
+    "model": "Agera",
+    "page": "Koenigsegg Agera",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:Agera RST Koenigsegg.jpg"
+  },
+  {
+    "id": "car-187",
+    "make": "McLaren",
+    "model": "Senna",
+    "page": "McLaren Senna",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:McLaren Senna IMG 3279.jpg"
+  },
+  {
+    "id": "car-188",
+    "make": "Ferrari",
+    "model": "F50",
+    "page": "Ferrari F50",
+    "aliases": [],
+    "segment": "special",
+    "era": "classic",
+    "file": "File:Ferrari f50 interior (3427688771).jpg"
+  },
+  {
+    "id": "car-189",
+    "make": "Ferrari",
+    "model": "LaFerrari",
+    "page": "LaFerrari",
+    "aliases": [
+      "La Ferrari"
+    ],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:Ferrari LaFerrari rear.jpg"
+  },
+  {
+    "id": "car-190",
+    "make": "Porsche",
+    "model": "Carrera GT",
+    "page": "Porsche Carrera GT",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:Porsche Carrera GT Top View.jpg"
+  },
+  {
+    "id": "car-191",
+    "make": "Porsche",
+    "model": "918 Spyder",
+    "page": "Porsche 918 Spyder",
+    "aliases": [
+      "918"
+    ],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:Porsche918HighMuseumRV.jpg"
+  },
+  {
+    "id": "car-192",
+    "make": "Lamborghini",
+    "model": "Aventador",
+    "page": "Lamborghini Aventador",
+    "aliases": [],
+    "segment": "performance",
+    "era": "modern",
+    "file": "File:Lamborghini Aventador S Roadster Cockpit IMG 0711.jpg"
+  },
+  {
+    "id": "car-193",
+    "make": "Lamborghini",
+    "model": "Murciélago",
+    "page": "Lamborghini Murciélago",
+    "aliases": [
+      "Murcielago"
+    ],
+    "segment": "performance",
+    "era": "modern",
+    "file": "File:Lamborghini Murciélago LP640 innenraum.jpg"
+  },
+  {
+    "id": "car-194",
+    "make": "Maserati",
+    "model": "MC20",
+    "page": "Maserati MC20",
+    "aliases": [
+      "MC 20"
+    ],
+    "segment": "performance",
+    "era": "modern",
+    "file": "File:2023 Maserati MC20 in Digital Mint, rear right.jpg"
+  },
+  {
+    "id": "car-195",
+    "make": "Maserati",
+    "model": "GranTurismo",
+    "page": "Maserati GranTurismo",
+    "aliases": [
+      "Gran Turismo"
+    ],
+    "segment": "performance",
+    "era": "modern",
+    "file": "File:MC Stradale Carbon fiber seats.JPG"
+  },
+  {
+    "id": "car-196",
+    "make": "Alfa Romeo",
+    "model": "8C Competizione",
+    "page": "Alfa Romeo 8C Competizione",
+    "aliases": [
+      "8C"
+    ],
+    "segment": "performance",
+    "era": "modern",
+    "file": "File:The tire wheel of Alfa Romeo 8C Competizione.JPG"
+  },
+  {
+    "id": "car-197",
+    "make": "Mercedes-Benz",
+    "model": "SLR McLaren",
+    "page": "Mercedes-Benz SLR McLaren",
+    "aliases": [
+      "SLR"
+    ],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:Mercedes-Benz SLR McLaren 722 Edition cockpit.jpg"
+  },
+  {
+    "id": "car-198",
+    "make": "Aston Martin",
+    "model": "Valkyrie",
+    "page": "Aston Martin Valkyrie",
+    "aliases": [],
+    "segment": "special",
+    "era": "modern",
+    "file": "File:2023 Aston Martin Valkyrie 11.jpg"
+  },
+  {
+    "id": "car-199",
+    "make": "Lexus",
+    "model": "RC",
+    "page": "Lexus RC",
+    "aliases": [
+      "RC F",
+      "RCF"
+    ],
+    "segment": "performance",
+    "era": "modern",
+    "file": "File:Lexus RC F\"Performance package\" (5BA-USC10-FCZRH) interior.jpg"
+  },
+  {
+    "id": "car-200",
+    "make": "Honda",
+    "model": "CR-X",
+    "page": "Honda CR-X",
+    "aliases": [
+      "CRX"
+    ],
+    "segment": "performance",
+    "era": "classic",
+    "file": "File:1988 Honda CR-X Si - interior.jpg"
+  }
+]

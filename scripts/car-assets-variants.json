@@ -1,0 +1,1022 @@
+[
+  {
+    "base": "car-001",
+    "id": "car-001-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.6,
+      0.59,
+      0.36
+    ],
+    "hint": [
+      0.6,
+      0.55,
+      0.68
+    ]
+  },
+  {
+    "base": "car-002",
+    "id": "car-002-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.515,
+      0.6,
+      0.36
+    ],
+    "hint": [
+      0.515,
+      0.55,
+      0.68
+    ]
+  },
+  {
+    "base": "car-004",
+    "id": "car-004-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.36,
+      0.61,
+      0.36
+    ],
+    "hint": [
+      0.36,
+      0.56,
+      0.68
+    ]
+  },
+  {
+    "base": "car-006",
+    "id": "car-006-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.43,
+      0.6499999999999999,
+      0.36
+    ],
+    "hint": [
+      0.43,
+      0.6000000000000001,
+      0.68
+    ]
+  },
+  {
+    "base": "car-009",
+    "id": "car-009-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.36,
+      0.62,
+      0.36
+    ],
+    "hint": [
+      0.36,
+      0.5700000000000001,
+      0.68
+    ]
+  },
+  {
+    "base": "car-011",
+    "id": "car-011-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.44,
+      0.6,
+      0.36
+    ],
+    "hint": [
+      0.44,
+      0.55,
+      0.68
+    ]
+  },
+  {
+    "base": "car-013",
+    "id": "car-013-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.51,
+      0.6,
+      0.36
+    ],
+    "hint": [
+      0.51,
+      0.55,
+      0.68
+    ]
+  },
+  {
+    "base": "car-014",
+    "id": "car-014-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.48,
+      0.57,
+      0.36
+    ],
+    "hint": [
+      0.48,
+      0.52,
+      0.68
+    ]
+  },
+  {
+    "base": "car-015",
+    "id": "car-015-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.5,
+      0.59,
+      0.36
+    ],
+    "hint": [
+      0.43,
+      0.54,
+      0.55
+    ]
+  },
+  {
+    "base": "car-016",
+    "id": "car-016-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.48,
+      0.64,
+      0.36
+    ],
+    "hint": [
+      0.48,
+      0.5900000000000001,
+      0.68
+    ]
+  },
+  {
+    "base": "car-017",
+    "id": "car-017-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.47,
+      0.61,
+      0.36
+    ],
+    "hint": [
+      0.47,
+      0.56,
+      0.68
+    ]
+  },
+  {
+    "base": "car-019",
+    "id": "car-019-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.43,
+      0.61,
+      0.36
+    ],
+    "hint": [
+      0.43,
+      0.56,
+      0.68
+    ]
+  },
+  {
+    "base": "car-021",
+    "id": "car-021-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.5,
+      0.62,
+      0.36
+    ],
+    "hint": [
+      0.5,
+      0.5700000000000001,
+      0.68
+    ]
+  },
+  {
+    "base": "car-023",
+    "id": "car-023-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.45,
+      0.64,
+      0.36
+    ],
+    "hint": [
+      0.44,
+      0.59,
+      0.75
+    ]
+  },
+  {
+    "base": "car-024",
+    "id": "car-024-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.48,
+      0.6599999999999999,
+      0.36
+    ],
+    "hint": [
+      0.48,
+      0.6100000000000001,
+      0.68
+    ]
+  },
+  {
+    "base": "car-025",
+    "id": "car-025-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.6,
+      0.61,
+      0.36
+    ],
+    "hint": [
+      0.6,
+      0.56,
+      0.68
+    ]
+  },
+  {
+    "base": "car-026",
+    "id": "car-026-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.55,
+      0.57,
+      0.36
+    ],
+    "hint": [
+      0.55,
+      0.52,
+      0.68
+    ]
+  },
+  {
+    "base": "car-027",
+    "id": "car-027-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.5,
+      0.58,
+      0.36
+    ],
+    "hint": [
+      0.5,
+      0.53,
+      0.68
+    ]
+  },
+  {
+    "base": "car-029",
+    "id": "car-029-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.52,
+      0.57,
+      0.36
+    ],
+    "hint": [
+      0.52,
+      0.52,
+      0.68
+    ]
+  },
+  {
+    "base": "car-031",
+    "id": "car-031-arch",
+    "detail": "Wheel arch and spokes",
+    "category": "wheels",
+    "difficulty": "hard",
+    "crop": [
+      0.51,
+      0.62,
+      0.36
+    ],
+    "hint": [
+      0.51,
+      0.5700000000000001,
+      0.68
+    ]
+  },
+  {
+    "base": "car-003",
+    "id": "car-003-mirror",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.4,
+      0.33,
+      0.24
+    ],
+    "hint": [
+      0.4,
+      0.33,
+      0.6
+    ]
+  },
+  {
+    "base": "car-006",
+    "id": "car-006-handle",
+    "detail": "Front door crease",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.6,
+      0.47,
+      0.28
+    ],
+    "hint": [
+      0.6,
+      0.47,
+      0.65
+    ]
+  },
+  {
+    "base": "car-009",
+    "id": "car-009-mirror",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.18,
+      0.32,
+      0.25
+    ],
+    "hint": [
+      0.18,
+      0.32,
+      0.6
+    ]
+  },
+  {
+    "base": "car-011",
+    "id": "car-011-mirror",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.33,
+      0.35,
+      0.25
+    ],
+    "hint": [
+      0.33,
+      0.35,
+      0.6
+    ]
+  },
+  {
+    "base": "car-013",
+    "id": "car-013-mirror",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.64,
+      0.32,
+      0.24
+    ],
+    "hint": [
+      0.64,
+      0.32,
+      0.6
+    ]
+  },
+  {
+    "base": "car-015",
+    "id": "car-015-mirror",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.67,
+      0.34,
+      0.22
+    ],
+    "hint": [
+      0.64,
+      0.28,
+      0.4
+    ]
+  },
+  {
+    "base": "car-016",
+    "id": "car-016-mirror",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.32,
+      0.43,
+      0.25
+    ],
+    "hint": [
+      0.32,
+      0.43,
+      0.6
+    ]
+  },
+  {
+    "base": "car-017",
+    "id": "car-017-vent",
+    "detail": "Front wing vent",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.41,
+      0.53,
+      0.28
+    ],
+    "hint": [
+      0.41,
+      0.53,
+      0.6
+    ]
+  },
+  {
+    "base": "car-019",
+    "id": "car-019-handle",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.27,
+      0.4,
+      0.25
+    ],
+    "hint": [
+      0.27,
+      0.4,
+      0.65
+    ]
+  },
+  {
+    "base": "car-021",
+    "id": "car-021-handle",
+    "detail": "Rear window surround",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.74,
+      0.27,
+      0.25
+    ],
+    "hint": [
+      0.74,
+      0.27,
+      0.65
+    ]
+  },
+  {
+    "base": "car-025",
+    "id": "car-025-handle",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.73,
+      0.45,
+      0.25
+    ],
+    "hint": [
+      0.73,
+      0.45,
+      0.65
+    ]
+  },
+  {
+    "base": "car-026",
+    "id": "car-026-intake",
+    "detail": "Side intake",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.8,
+      0.56,
+      0.35
+    ],
+    "hint": [
+      0.8,
+      0.54,
+      0.65
+    ]
+  },
+  {
+    "base": "car-027",
+    "id": "car-027-handle",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.66,
+      0.38,
+      0.27
+    ],
+    "hint": [
+      0.66,
+      0.38,
+      0.65
+    ]
+  },
+  {
+    "base": "car-029",
+    "id": "car-029-handle",
+    "detail": "Door mirror",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.65,
+      0.35,
+      0.24
+    ],
+    "hint": [
+      0.65,
+      0.35,
+      0.65
+    ]
+  },
+  {
+    "base": "car-032",
+    "id": "car-032-vent",
+    "detail": "Side vent",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.64,
+      0.58,
+      0.3
+    ],
+    "hint": [
+      0.64,
+      0.58,
+      0.6
+    ]
+  },
+  {
+    "base": "car-033",
+    "id": "car-033-handle",
+    "detail": "Flush door handle",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.75,
+      0.4,
+      0.25
+    ],
+    "hint": [
+      0.75,
+      0.4,
+      0.6
+    ]
+  },
+  {
+    "base": "car-034",
+    "id": "car-034-mirror",
+    "detail": "Front wing vent",
+    "category": "bodywork",
+    "difficulty": "hard",
+    "crop": [
+      0.23,
+      0.54,
+      0.28
+    ],
+    "hint": [
+      0.25,
+      0.52,
+      0.6
+    ]
+  },
+  {
+    "base": "car-037",
+    "id": "car-037-vent",
+    "detail": "Side vent",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.64,
+      0.43,
+      0.28
+    ],
+    "hint": [
+      0.64,
+      0.43,
+      0.6
+    ]
+  },
+  {
+    "base": "car-039",
+    "id": "car-039-sideblade",
+    "detail": "Side intake",
+    "category": "bodywork",
+    "difficulty": "medium",
+    "crop": [
+      0.77,
+      0.51,
+      0.32
+    ],
+    "hint": [
+      0.77,
+      0.51,
+      0.6
+    ]
+  },
+  {
+    "base": "car-040",
+    "id": "car-040-trim",
+    "detail": "Front wheel arch trim",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.72,
+      0.6,
+      0.3
+    ],
+    "hint": [
+      0.72,
+      0.6,
+      0.65
+    ]
+  },
+  {
+    "base": "car-005",
+    "id": "car-005-seat",
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.64,
+      0.8,
+      0.3
+    ],
+    "hint": [
+      0.64,
+      0.68,
+      0.8
+    ]
+  },
+  {
+    "base": "car-007",
+    "id": "car-007-climate",
+    "detail": "Glovebox and air vents",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.36,
+      0.28,
+      0.26
+    ],
+    "hint": [
+      0.36,
+      0.28,
+      0.6
+    ]
+  },
+  {
+    "base": "car-008",
+    "id": "car-008-seat",
+    "detail": "Seat leather",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.71,
+      0.87,
+      0.28
+    ],
+    "hint": [
+      0.71,
+      0.75,
+      0.8
+    ]
+  },
+  {
+    "base": "car-010",
+    "id": "car-010-seat",
+    "detail": "Handbrake",
+    "category": "gear controls",
+    "difficulty": "hard",
+    "crop": [
+      0.66,
+      0.76,
+      0.36
+    ],
+    "hint": [
+      0.62,
+      0.65,
+      0.75
+    ]
+  },
+  {
+    "base": "car-012",
+    "id": "car-012-seat",
+    "detail": "Seat leather",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.72,
+      0.85,
+      0.28
+    ],
+    "hint": [
+      0.72,
+      0.73,
+      0.8
+    ]
+  },
+  {
+    "base": "car-018",
+    "id": "car-018-shifter",
+    "detail": "Gear lever",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.34,
+      0.63,
+      0.26
+    ],
+    "hint": [
+      0.34,
+      0.63,
+      0.7
+    ]
+  },
+  {
+    "base": "car-020",
+    "id": "car-020-seat",
+    "detail": "Armrest fabric",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.85,
+      0.79,
+      0.3
+    ],
+    "hint": [
+      0.85,
+      0.67,
+      0.8
+    ]
+  },
+  {
+    "base": "car-022",
+    "id": "car-022-seat",
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.73,
+      0.87,
+      0.3
+    ],
+    "hint": [
+      0.73,
+      0.75,
+      0.8
+    ]
+  },
+  {
+    "base": "car-028",
+    "id": "car-028-doorcard",
+    "detail": "Door card",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.08,
+      0.49,
+      0.26
+    ],
+    "hint": [
+      0.08,
+      0.37,
+      0.8
+    ]
+  },
+  {
+    "base": "car-035",
+    "id": "car-035-seat",
+    "detail": "Passenger grab handle",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.23,
+      0.51,
+      0.37
+    ],
+    "hint": [
+      0.24,
+      0.51,
+      0.7
+    ]
+  },
+  {
+    "base": "car-038",
+    "id": "car-038-pedals",
+    "detail": "Pedals",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.84,
+      0.86,
+      0.24
+    ],
+    "hint": [
+      0.84,
+      0.86,
+      0.7
+    ]
+  },
+  {
+    "base": "car-047",
+    "id": "car-047-switches",
+    "detail": "Centre console",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.35,
+      0.92,
+      0.35
+    ],
+    "hint": [
+      0.4,
+      0.76,
+      0.75
+    ]
+  },
+  {
+    "base": "car-049",
+    "id": "car-049-pedals",
+    "detail": "Steering wheel lower spoke",
+    "category": "gear controls",
+    "difficulty": "medium",
+    "crop": [
+      0.77,
+      0.7,
+      0.27
+    ],
+    "hint": [
+      0.77,
+      0.66,
+      0.56
+    ]
+  },
+  {
+    "base": "car-050",
+    "id": "car-050-switches",
+    "detail": "Dashboard vent",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.59,
+      0.43,
+      0.25
+    ],
+    "hint": [
+      0.56,
+      0.43,
+      0.44
+    ]
+  },
+  {
+    "base": "car-057",
+    "id": "car-057-seat",
+    "detail": "Seat fabric",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.38,
+      0.68,
+      0.28
+    ],
+    "hint": [
+      0.38,
+      0.56,
+      0.8
+    ]
+  },
+  {
+    "base": "car-068",
+    "id": "car-068-seat",
+    "detail": "Seat leather",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.53,
+      0.8,
+      0.3
+    ],
+    "hint": [
+      0.53,
+      0.68,
+      0.8
+    ]
+  },
+  {
+    "base": "car-069",
+    "id": "car-069-doorcard",
+    "detail": "Door card",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.82,
+      0.2,
+      0.3
+    ],
+    "hint": [
+      0.82,
+      0.08000000000000002,
+      0.8
+    ]
+  },
+  {
+    "base": "car-070",
+    "id": "car-070-instruments",
+    "detail": "Instrument cluster",
+    "category": "dashboard",
+    "difficulty": "medium",
+    "crop": [
+      0.57,
+      0.28,
+      0.25
+    ],
+    "hint": [
+      0.57,
+      0.28,
+      0.6
+    ]
+  },
+  {
+    "base": "car-079",
+    "id": "car-079-seat",
+    "detail": "Seat leather",
+    "category": "upholstery",
+    "difficulty": "hard",
+    "crop": [
+      0.75,
+      0.8,
+      0.28
+    ],
+    "hint": [
+      0.75,
+      0.68,
+      0.8
+    ]
+  },
+  {
+    "base": "car-099",
+    "id": "car-099-glovebox",
+    "detail": "Glovebox trim",
+    "category": "trim",
+    "difficulty": "hard",
+    "crop": [
+      0.74,
+      0.48,
+      0.3
+    ],
+    "hint": [
+      0.74,
+      0.48,
+      0.65
+    ]
+  }
+]

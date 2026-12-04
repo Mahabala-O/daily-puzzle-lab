@@ -2,12 +2,13 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import bank from './cars.json';
-import { availablePoints, dailyCars, exactMake, expireRound, freshRound, guessMake, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, VARIETY_START_DAY, type Car, type Round } from './game.ts';
+import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round } from './game.ts';
 import { CATEGORIES, clueFor, cropRect } from './clues.ts';
 import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 
 const cars = bank as Car[];
 const makes = [...new Set(cars.map(c => c.make))];
+const catalogue = vehicleCatalogue(cars);
 afterEach(() => vi.unstubAllGlobals());
 
 describe('make completion', () => {
@@ -22,6 +23,54 @@ describe('make completion', () => {
     expect(exactMake('b.m.w.', makes)).toBe('BMW');
     expect(suggestMakes('xyzxyz', makes)).toEqual([]);
     expect(exactMake('Toy', makes)).toBeUndefined();
+  });
+});
+
+describe('model identification', () => {
+  it('can select every canonical make and model in the expanded catalogue', () => {
+    for (const car of catalogue) {
+      expect(exactVehicle(vehicleLabel(car), catalogue)?.id).toBe(car.id);
+      expect(suggestVehicles(vehicleLabel(car), catalogue)[0]?.id).toBe(car.id);
+    }
+  });
+  it('accepts a unique model, a full name, aliases and punctuation', () => {
+    expect(vehicleLabel(exactVehicle('911', catalogue)!)).toBe('Porsche 911');
+    expect(vehicleLabel(exactVehicle('VW Golf', catalogue)!)).toBe('Volkswagen Golf');
+    expect(vehicleLabel(exactVehicle('Mazda MX5', catalogue)!)).toBe('Mazda MX-5');
+    expect(vehicleLabel(exactVehicle('RX-7 Mazda', catalogue)!)).toBe('Mazda RX-7');
+    expect(exactVehicle('Porsche', catalogue)).toBeUndefined();
+    expect(exactVehicle('VW', catalogue)).toBeUndefined();
+    expect(exactVehicle('', catalogue)).toBeUndefined();
+    expect(vehicleLabel(suggestVehicles('Volkswagon Golf', catalogue)[0])).toBe('Volkswagen Golf');
+    expect(vehicleLabel(suggestVehicles('Testarosa', catalogue)[0])).toBe('Ferrari Testarossa');
+    expect(vehicleLabel(suggestVehicles('911 Carrera', catalogue)[0])).toBe('Porsche 911');
+    expect(vehicleLabel(suggestVehicles('Toyota Supra Mk4', catalogue)[0])).toBe('Toyota Supra');
+  });
+  it('keeps different photographs out of the answer list and disambiguates shared names', () => {
+    const one = { ...cars[0], model: 'Shared', aliases: ['First'] };
+    const same = { ...one, id: 'extra-part', aliases: ['Second'] };
+    const two = { ...cars[1], make: 'Other maker', model: 'Shared', aliases: [] };
+    const choices = vehicleCatalogue([one, same, two]);
+    expect(choices).toHaveLength(2);
+    expect(exactVehicle('Shared', choices)).toBeUndefined();
+    expect(exactVehicle(`${one.make} Shared`, choices)?.make).toBe(one.make);
+    expect(exactVehicle('Second', choices)?.make).toBe(one.make);
+    const canonical = { ...two, model: 'Second' };
+    const aliased = vehicleCatalogue([one, same, canonical]);
+    expect(exactVehicle('Second', aliased)?.make).toBe(canonical.make);
+    expect(exactVehicle(`${canonical.make} Second`, aliased)?.make).toBe(canonical.make);
+  });
+  it('requires the correct model, even when the maker is right', () => {
+    const porsche = cars.find(c => c.make === 'Porsche' && c.model === '911')!;
+    const cayman = cars.find(c => c.make === 'Porsche' && c.model === 'Cayman')!;
+    const round = freshRound(); startRound(round, 0);
+    expect(guessVehicle(round, cayman, porsche, 1)).toBe('wrong');
+    expect(round.guesses).toEqual(['Porsche Cayman']);
+    expect(guessVehicle(round, porsche, porsche, 2)).toBe('correct');
+    expect(round.score).toBe(70);
+    const variant = { ...porsche, id: '911-tail' };
+    const another = freshRound(); startRound(another, 0);
+    expect(guessVehicle(another, porsche, variant, 1)).toBe('correct');
   });
 });
 
@@ -71,16 +120,16 @@ describe('thirty-second rounds', () => {
 });
 
 describe('bank and daily sets', () => {
-  it('ships 100 distinct locally hosted, attributed photographs with valid square crops', () => {
-    expect(cars).toHaveLength(100);
-    expect(new Set(cars.map(c => c.id)).size).toBe(100);
-    expect(new Set(cars.map(c => c.make + c.model)).size).toBe(100);
+  it('ships an expanded model library with varied, attributed part photographs', () => {
+    expect(cars.length).toBeGreaterThanOrEqual(250);
+    expect(new Set(cars.map(c => c.id)).size).toBe(cars.length);
+    expect(catalogue.length).toBeGreaterThanOrEqual(200);
     for (const car of cars) {
       expect(existsSync(resolve('public', car.image.slice(1)))).toBe(true);
       expect(car.author.length).toBeGreaterThan(0);
       expect(car.sourceUrl).toMatch(/^https:\/\/commons.wikimedia.org\//);
       expect(car.licenseUrl).toMatch(/^https:\//);
-      expect(car.license).toMatch(/CC|Public domain/i);
+      expect(car.license).toMatch(/CC|Public domain|^Attribution$/i);
       const [x, y, w, h] = car.crop;
       expect(x).toBeGreaterThanOrEqual(0); expect(y).toBeGreaterThanOrEqual(0);
       expect(w).toBeGreaterThan(0); expect(h).toBeGreaterThan(0);
@@ -93,10 +142,13 @@ describe('bank and daily sets', () => {
       const set = selectCars(cars, day);
       expect(set).toHaveLength(5);
       expect(new Set(set.map(c => c.make)).size).toBe(5);
+      expect(new Set(set.map(vehicleKey)).size).toBe(5);
       expect(new Set(set.map(c => clueFor(c).category)).size).toBe(5);
       expect(set.filter(c => clueFor(c).difficulty === 'easy')).toHaveLength(2);
       expect(set.filter(c => clueFor(c).difficulty === 'medium')).toHaveLength(2);
       expect(set.filter(c => clueFor(c).difficulty === 'hard')).toHaveLength(1);
+      expect(new Set(set.map(c => clueFor(c).segment)).size).toBe(3);
+      expect(new Set(set.map(c => clueFor(c).era)).size).toBe(2);
       expect(set).toEqual(selectCars(cars, day));
     }
     expect(dayNumber(new Date(2026, 11, 4, 0, 0))).toBe(1);
@@ -104,7 +156,7 @@ describe('bank and daily sets', () => {
   });
   it('keeps the already-playable daily unchanged and cuts over on 5 December', () => {
     expect(dailyCars(cars, 1).map(c => c.id)).toEqual(['car-008', 'car-081', 'car-021', 'car-075', 'car-099']);
-    expect(dailyCars(cars, 1)).toEqual(legacyCars(cars, 1));
+    expect(dailyCars(cars, 1)).toEqual(legacyCars(cars.filter(c => /^car-\d{3}$/.test(c.id) && Number(c.id.slice(4)) <= 100), 1));
     expect(VARIETY_START_DAY).toBe(dayNumber(new Date(2026, 11, 5)));
     expect(dailyCars(cars, 2)).toEqual(selectCars(cars, 2));
     expect(selectCars([...cars].reverse(), 2)).toEqual(selectCars(cars, 2));
@@ -120,10 +172,15 @@ describe('bank and daily sets', () => {
     expect(new Set(onlyLights.map(c => c.make)).size).toBe(5);
   });
   it('keeps every car eligible across seeds and authors a complete clue profile', () => {
-    const seen = new Set<string>();
-    for (let seed = 1; seed <= 2000; seed++) selectCars(cars, seed).forEach(c => seen.add(c.id));
-    expect(seen.size).toBe(100);
-    for (const car of cars) expect(CATEGORIES).toContain(clueFor(car).category);
+    const seen = new Set<string>(), details = new Set<string>();
+    for (let seed = 1; seed <= 3000; seed++) selectCars(cars, seed).forEach(c => { seen.add(vehicleKey(c)); details.add(c.id); });
+    expect(seen.size).toBe(catalogue.length);
+    expect(details.size).toBe(cars.length);
+    for (const car of cars) {
+      expect(CATEGORIES).toContain(clueFor(car).category);
+      expect(['everyday', 'performance', 'special']).toContain(clueFor(car).segment);
+      expect(['classic', 'modern']).toContain(clueFor(car).era);
+    }
   });
   it('keeps wider crops square, in bounds and inclusive of the original detail', () => {
     for (const car of cars) {
@@ -141,10 +198,13 @@ describe('bank and daily sets', () => {
     vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
     const oldIds = legacyCars(cars, 10_000_123).map(c => c.id);
     const saved = loadProgress('practice-123', oldIds);
+    delete saved.answerMode; // A real v1 save predates the answer-mode field.
     startRound(saved.rounds[0], 1_000); saved.rounds[0].guesses = ['Ford'];
     saveProgress('practice-123', saved);
     const resumed = loadProgress('practice-123', selectCars(cars, 10_000_123).map(c => c.id), cars.map(c => c.id));
-    expect(resumed).toEqual(saved);
+    expect(resumed).toEqual({ ...saved, answerMode: 'make' });
+    const fresh = loadProgress('practice-new', selectCars(cars, 999).map(c => c.id), cars.map(c => c.id));
+    expect(fresh.answerMode).toBe('model');
   });
 });
 
