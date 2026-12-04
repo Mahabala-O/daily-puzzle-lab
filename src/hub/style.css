@@ -44,6 +44,11 @@
 .a-guess { stroke: var(--accent); stroke-width: 3; stroke-dasharray: 7 5; stroke-linecap: round; }
 .a-wedge { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 1.5; }
 .a-ink-fill { fill: var(--ink); }
+.a-car, .a-car-faint { fill: none; stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.a-car { stroke: var(--ink); }
+.a-car-faint { stroke: var(--line); }
+.a-road { stroke: var(--line); stroke-width: 1.5; stroke-dasharray: 3 3; }
+.a-frame { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
 .a-string { fill: none; stroke: var(--ink); stroke-width: 3.5; stroke-linecap: round; }
 
 @media (max-width: 820px) {
