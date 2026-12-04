@@ -1,0 +1,247 @@
+---
+name: Puzzle Lab
+description: Shared visual system for small daily browser games.
+colors:
+  case: "#e9e8e3"
+  panel: "#f7f6f2"
+  well: "#efeee9"
+  well-line: "#dedcd5"
+  line: "#d4d2cb"
+  ink: "#161616"
+  ink-2: "#55534d"
+  muted: "#77756e"
+  faint: "#9b998f"
+  accent: "#ff5a1f"
+  accent-ink: "#ffffff"
+  accent-soft: "rgba(255, 90, 31, 0.16)"
+  display: "#161616"
+  display-ink: "#f7f6f2"
+  display-muted: "#b4b2aa"
+  drink: "rgba(255, 90, 31, 0.78)"
+  drink-top: "#ff8a5c"
+  strip: "#d9d8d2"
+  chip: "#ffffff"
+  case-dark: "#121211"
+  panel-dark: "#1c1c1a"
+  well-dark: "#232320"
+  well-line-dark: "#2f2e2a"
+  line-dark: "#33322e"
+  ink-dark: "#efeee9"
+  ink-2-dark: "#c3c1b9"
+  muted-dark: "#8f8d86"
+  faint-dark: "#6b6963"
+  accent-dark: "#ff6a33"
+  accent-soft-dark: "rgba(255, 106, 51, 0.2)"
+  display-dark: "#0b0b0a"
+  display-ink-dark: "#efeee9"
+  display-muted-dark: "#9b998f"
+  drink-dark: "rgba(255, 106, 51, 0.75)"
+  drink-top-dark: "#ff8d63"
+  strip-dark: "#252522"
+  chip-dark: "#33322e"
+  detail-accent: "#bd3b0b"
+  detail-accent-dark: "#ff8b5f"
+typography:
+  body:
+    fontFamily: "Inter Tight, system-ui, sans-serif"
+    fontSize: "16px"
+    fontWeight: 500
+    lineHeight: 1.45
+  brand:
+    fontFamily: "Inter Tight, system-ui, sans-serif"
+    fontSize: "30px"
+    fontWeight: 700
+    lineHeight: 1
+    letterSpacing: "-0.03em"
+  headline:
+    fontFamily: "Inter Tight, system-ui, sans-serif"
+    fontSize: "38px"
+    fontWeight: 700
+    lineHeight: 1.05
+    letterSpacing: "-0.035em"
+  card-title:
+    fontFamily: "Inter Tight, system-ui, sans-serif"
+    fontSize: "32px"
+    fontWeight: 700
+    lineHeight: 1.05
+    letterSpacing: "-0.035em"
+  readout:
+    fontFamily: "DM Mono, ui-monospace, monospace"
+    fontSize: "44px"
+    fontWeight: 500
+    lineHeight: 1.05
+    letterSpacing: "-0.05em"
+  score:
+    fontFamily: "DM Mono, ui-monospace, monospace"
+    fontSize: "92px"
+    fontWeight: 500
+    lineHeight: 0.9
+    letterSpacing: "-0.06em"
+  metadata:
+    fontFamily: "DM Mono, ui-monospace, monospace"
+    fontSize: "12px"
+    fontWeight: 500
+rounded:
+  4: "4px"
+  8: "8px"
+  9: "9px"
+  10: "10px"
+  12: "12px"
+  14: "14px"
+  16: "16px"
+  18: "18px"
+  pill: "999px"
+spacing:
+  4: "4px"
+  8: "8px"
+  12: "12px"
+  14: "14px"
+  16: "16px"
+  18: "18px"
+  20: "20px"
+  24: "24px"
+  28: "28px"
+  30: "30px"
+  32: "32px"
+components:
+  button-primary:
+    backgroundColor: "{colors.accent}"
+    textColor: "{colors.accent-ink}"
+    rounded: "{rounded.10}"
+    padding: "14px 16px"
+  button-detail-primary:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.panel}"
+    rounded: "{rounded.10}"
+    padding: "14px 16px"
+  button-detail-primary-hover:
+    backgroundColor: "{colors.detail-accent}"
+    textColor: "{colors.panel}"
+  button-secondary:
+    backgroundColor: "{colors.well}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.9}"
+    padding: "12px 8px"
+  make-input:
+    backgroundColor: "{colors.panel}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.8}"
+    padding: "12px 14px"
+  hub-card:
+    backgroundColor: "{colors.panel}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.18}"
+  status-new:
+    backgroundColor: "{colors.accent}"
+    textColor: "{colors.accent-ink}"
+    rounded: "{rounded.8}"
+    padding: "7px 12px"
+  game-card:
+    backgroundColor: "{colors.panel}"
+    rounded: "{rounded.18}"
+    padding: "26px 30px 30px"
+  answer-chip:
+    backgroundColor: "{colors.well}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.pill}"
+    padding: "6px 12px"
+---
+
+# Design System: Puzzle Lab
+
+## Overview
+
+**Creative North Star: "Lab instrument"** (incumbent source comment; no new qualitative choice).
+
+The existing implementation calls this a “lab instrument”: a grey case, dark ink and one orange accent. Inter Tight carries instructions and headings; DM Mono carries measurements, scores and progress. This is a code-derived record of the established system, not a newly approved visual direction.
+
+The hub and games share the same shell, panels, controls and ambient-light theme. Each game adds its own subject matter within that case. In Detail adds photography and a make combobox; its darker orange text accent and ink-filled primary button are local variants.
+
+**Key Characteristics:**
+- Grey case, lighter panels and inset wells.
+- Inter Tight for language; DM Mono for quantities.
+- Orange for identity, interaction and game state.
+- System light/dark themes and responsive game layouts.
+
+## Colors
+
+### Primary
+
+`accent` is the orange identity, focus and game-state color. `accent-soft` supports selected pips and diagram fills; `accent-ink` is its button text. In Detail uses its local `detail-accent` for feedback, urgency and hover text treatments. It does not replace the shared orange.
+
+### Neutral
+
+`case` is the page; `panel` is the main card; `well` is an inset area. `line` and `well-line` separate surfaces. `ink`, `ink-2`, `muted` and `faint` form the content hierarchy. `display`, `display-ink` and `display-muted` form the dark result panel. `strip` and `chip` form round navigation. `drink` and `drink-top` are established illustration colors rather than general interface accents.
+
+Unsuffixed frontmatter colors are the light values; `-dark` records the exact dark overrides. Dark mode follows `prefers-color-scheme: dark` unless the root has `data-theme='light'`. Unchanged tokens, including `accent-ink`, retain their light declaration.
+
+**The Shared Case Rule.** Use the shared semantic surface and text variables across the hub and games; game-specific variants stay local.
+
+## Typography
+
+Inter Tight (500 and 700) is loaded locally for body and headings. DM Mono (400 and 500) is loaded locally for numerical and compact metadata roles. The frontmatter records the shared desktop hierarchy; these are observed roles, not a uniform mathematical scale.
+
+The shared brand reduces from 30px to 24px at the shell breakpoint; the round headline from 38px to 28px; readout from 44px to 34px; result score from 92px to 72px. Hub titles reduce from 32px to 26px. In Detail has a 38px brand and 34px control heading; at 600px those become 30px and 26px. Its reveal make uses `clamp(32px, 4vw, 48px)` and 34px on mobile. Its timer uses 32px DM Mono and 28px on mobile; tabular numerals keep the timer stable.
+
+**The Measurement Rule.** Use DM Mono for scores, timers and measured quantities; use Inter Tight for headings, instructions and controls.
+
+## Layout
+
+The shared shell is centered with a maximum width of 1080px, padding `28px 24px 40px` and a 20px grid gap. At 820px it uses `16px 16px 28px` and 14px gaps. Shared game cards place the stage alongside a 270px control panel, with 32px column gaps, then stack at 820px. The hub uses an auto-filling grid with a 420px minimum that contracts to available width and 18px gaps.
+
+In Detail uses a local `1.2fr / .85fr` photo/control grid with 34px gaps and 24px padding. At 820px it becomes equal columns with 22px gaps and 18px padding; at 600px it stacks with 16px gaps and 14px padding. Its square photo is locally capped at 300px and 32vh on narrow screens, expanding to 36vh on reveal. In-game statistics change from six columns to three at 820px. These are local adaptations, not replacements for the shared shell.
+
+The central statistics page inherits the same shell, card, well and control tokens. Its history has four desktop columns (date plus three games), stacking at 820px; its tiles become two columns at that breakpoint. Calendar legends wrap. Statistics-specific rarity, calendar and trend colors remain local to `src/stats/style.css`; the shared palette is unchanged. Central statistics also use Inter Tight for tile values and history scores, a local exception to the game readout pairing.
+
+## Elevation & Depth
+
+Surface color and thin inset strokes establish most depth. Shared cards use `inset 0 0 0 1px var(--line)`; the current round chip uses the theme’s small shadow. Hub cards add an ambient shadow and move up 2px on hover. In Detail’s floating options use a larger shadow to separate the list from the game. Exact shadow and motion values are in the sidecar.
+
+## Shapes
+
+Large cards have rounded corners (18px shared, 16px for In Detail and narrow shared cards). Wells and result containers commonly use 14px; primary buttons and photo frames use 10px; secondary buttons use 9px; the make field and status chip use 8px. Small markers use 4px. Answer chips use pill corners; identity dots and several game tokens are circular. Preserve these distinct roles rather than applying one radius everywhere.
+
+## Components
+
+### Buttons
+
+Shared primary buttons use orange with `accent-ink` text, bold body type, the frontmatter padding and a brightness hover. Secondary buttons use the well surface with an inset line, stronger border on hover and bold body type. Enabled buttons move down 1px on activation; disabled buttons use 0.4 opacity. In Detail’s primary uses ink with panel text, changes to its local text accent on hover, has a 48px minimum height and uses 0.48 disabled opacity. These variants coexist.
+
+### Inputs / Fields
+
+In Detail’s make field uses panel fill, a faint 1px border, 8px corners, inherited body type and a 50px minimum height. Its dropdown has the same surface and corners, a 240px maximum height, 4px padding and options at least 44px high. Hover and selected options use well fill. The shared `:focus-visible` treatment is a 2px accent outline with a 2px offset. How Early’s established text field instead uses chip fill, 10px corners and an accent border/soft ring on focus.
+
+### Cards / Containers
+
+The hub card combines an illustration well and a text region, clipped to its rounded silhouette. Its inner regions use 18px vertical and 22px horizontal padding, with a 20px bottom on the body. Shared game cards use the frontmatter padding and thin inset outline. In Detail’s bordered game container and square photograph are local extensions.
+
+### Chips
+
+Hub status chips use compact DM Mono. New games use accent fill, in-progress games ink fill and completed games well fill with an inset line. How Early’s answer chips use pill corners, a well background and inset border; the player’s own entries use accent fill.
+
+### Navigation
+
+Shared round navigation is a strip with small rounded items and an elevated active chip. At 820px it occupies the full next row and hides the round name. Breadcrumbs use compact DM Mono. In Detail instead uses five equal columns with a bottom rule: orange for current/solved, secondary ink for finished. Its text links stay underlined and its navigation captions compact at 600px.
+
+### Game feedback
+
+In Detail animates the crop into the full photograph, shakes the field and photograph once on an incorrect guess, and briefly pops the score with a bounded particle burst on success. Reduced motion removes those animations and transitions and hides the particles. These effects belong to the game’s answer lifecycle.
+
+## Do's and Don'ts
+
+### Do:
+- Do reuse the shared CSS variables so surfaces follow the active ambient-light theme.
+- Do use Inter Tight for headings and prose, and DM Mono for measurements, scores and progress.
+- Do retain the shared focus-visible outline and clear disabled states.
+- Do keep game-specific art, photography and layout variants local to their game.
+- Do remove In Detail’s animation and transitions under reduced motion.
+
+### Don't:
+- Don't replace the shared shell palette or font pairing when adding an ordinary game.
+- Don't infer a global ink-filled primary button from In Detail’s local override.
+- Don't treat the 600px photo sizing rule as a constraint on every game.
+- Don't inherit the existing decorative kickers or glyph arrow as reusable system components.
+
+Pre-existing drift not canonized or repaired: decorative uppercase kickers in hub/game markup and the hub’s glyph arrow remain in the implementation. They are omitted from the reusable component record because the current Impeccable craft floor excludes them; this documentation pass does not change app code.
+
+Source boundary: `src/lab.css`, `src/lab.ts`, `src/hub/style.css`, `src/stats/style.css`, sampled hub markup and the game styles in `src/detail`, `src/close` and `src/how-early`. The parent review verified desktop, mobile, reveal and mobile summary renders. This record describes the current code; it does not claim every inherited contrast or theme state was re-audited.

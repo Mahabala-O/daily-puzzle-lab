@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { closeDay, earlyDay, mean, streaks, summarize } from './data.ts';
+import { closeDay, detailDay, earlyDay, mean, streaks, summarize } from './data.ts';
+import { freshRound } from '../detail/game.ts';
 import { ROUNDS } from '../how-early/rounds.ts';
 import { roundForDay } from '../how-early/schedule.ts';
 
@@ -30,6 +31,13 @@ describe('summaries', () => {
 });
 
 describe('reading saved days', () => {
+  it('reads only completed In Detail games, including hint and timeout counts', () => {
+    const progress = { ids: ['1', '2', '3', '4', '5'], current: 0, rounds: Array.from({ length: 5 }, freshRound) };
+    expect(detailDay(1, progress)).toBeNull();
+    progress.rounds.forEach((r, i) => { r.outcome = i < 3 ? 'correct' : 'timeout'; r.score = i < 3 ? 100 : 0; });
+    progress.rounds[0].wider = true;
+    expect(detailDay(1, progress)).toMatchObject({ n: 1, total: 300, correct: 3, timeouts: 2, hints: 1, scores: [100, 100, 100, 0, 0] });
+  });
   it('skips a Close Enough day that is not finished', () => {
     expect(closeDay(3, { results: [{ answer: 30, score: 80 }, null, null, null, null], bagDraws: 0, routeSoFar: [] })).toBeNull();
   });

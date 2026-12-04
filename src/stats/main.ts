@@ -6,7 +6,7 @@ import { puzzleNumber } from '../how-early/daily.ts';
 import { ROUNDS as CLOSE_ROUNDS } from '../close/puzzles.ts';
 import { dayNumber } from '../close/store.ts';
 import { barList, calendar, columnChart, segmented } from './chart.ts';
-import { CLOSE_MAX, dateKey, EARLY_MAX, loadHistory, mean, streaks, summarize, type CloseDay, type EarlyDay, type Summary } from './data.ts';
+import { CLOSE_MAX, dateKey, EARLY_MAX, DETAIL_MAX, loadHistory, mean, streaks, summarize, type CloseDay, type EarlyDay, type DetailDay, type Summary } from './data.ts';
 
 const root = document.querySelector<HTMLDivElement>('#app')!;
 const DAY_MS = 86_400_000;
@@ -72,7 +72,7 @@ function chartFor(days: { date: Date }[], value: (d: never) => number, max: numb
 function section(id: string, kicker: string, title: string, href: string | null, ...body: Child[]): HTMLElement {
   return h('section', { class: 'card stats-card', id },
     h('header', { class: 'sec-head' },
-      h('div', {}, h('div', { class: 'kicker' }, kicker), h('h2', {}, title)),
+      h('div', {}, kicker ? h('div', { class: 'kicker' }, kicker) : null, h('h2', {}, title)),
       href ? h('a', { class: 'play-link', href }, 'Play today →') : null),
     ...body);
 }
@@ -85,28 +85,46 @@ function empty(text: string, href: string): HTMLElement {
 
 function overview(): HTMLElement {
   const done = new Map<string, number>();
-  for (const d of [...history.close, ...history.early]) done.set(dateKey(d.date), (done.get(dateKey(d.date)) ?? 0) + 1);
+  for (const d of [...history.close, ...history.early, ...history.detail]) done.set(dateKey(d.date), (done.get(dateKey(d.date)) ?? 0) + 1);
   const index = (d: Date) => Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY_MS);
   const days = [...done.keys()].map((k) => {
     const [y, m, d] = k.split('-').map(Number);
     return index(new Date(y, m - 1, d));
   });
   const lab = streaks(days, index(todayStart));
-  const both = [...done.values()].filter((n) => n === 2).length;
+  const allThree = [...done.values()].filter((n) => n === 3).length;
   const narrow = matchMedia('(max-width: 600px)').matches;
 
   return section('overview', 'Every game', 'Your days in the lab', null,
     h('div', { class: 'tiles' },
       tile('Days played', String(done.size), 'at least one game'),
-      tile('Both games', String(both), done.size ? `${pct(both / done.size)} of your days` : 'nothing yet'),
+      tile('All three games', String(allThree), done.size ? `${pct(allThree / done.size)} of your days` : 'nothing yet'),
       tile('Lab streak', String(lab.current), `best ${lab.best}`, lab.current > 0 ? 'hot' : ''),
-      tile('Games finished', String(history.close.length + history.early.length), 'all time')),
+      tile('Games finished', String(history.close.length + history.early.length + history.detail.length), 'all time')),
     h('div', { class: 'cal-wrap' },
-      calendar(done, todayStart, narrow ? 16 : 26, dateKey, 2),
+      calendar(done, todayStart, narrow ? 16 : 26, dateKey, 3),
       h('ul', { class: 'legend cal-legend' },
         h('li', {}, h('i', { class: 'cal-cell l0', 'aria-hidden': 'true' }), 'Nothing'),
         h('li', {}, h('i', { class: 'cal-cell l1', 'aria-hidden': 'true' }), 'One game'),
-        h('li', {}, h('i', { class: 'cal-cell l2', 'aria-hidden': 'true' }), 'Both games'))));
+        h('li', {}, h('i', { class: 'cal-cell l2', 'aria-hidden': 'true' }), 'Two games'),
+        h('li', {}, h('i', { class: 'cal-cell l3', 'aria-hidden': 'true' }), 'All three'))));
+}
+
+function detailSection(): HTMLElement {
+  const all = history.detail;
+  const days = inRange(all);
+  if (!all.length) return section('detail', '', 'In Detail', '../in-detail/', empty('No finished sets yet.', '../in-detail/'));
+  if (!days.length) return section('detail', '', 'In Detail', '../in-detail/', h('p', { class: 'empty' }, 'Nothing in this range. Try “All time”.'));
+  const sum = summarize(days, (d: DetailDay) => d.total, dayNumber());
+  sum.streaks = streaks(all.map(d => d.n), dayNumber());
+  const found = days.reduce((n, d) => n + d.correct, 0);
+  return section('detail', '', 'In Detail', '../in-detail/', tiles(sum, DETAIL_MAX),
+    h('div', { class: 'block' }, h('h3', {}, 'Daily totals'), chartFor(days, (d: DetailDay) => d.total, DETAIL_MAX, [0, 250, 500], '/ 500')),
+    h('div', { class: 'block' }, h('h3', {}, 'An eye for detail'), h('dl', { class: 'facts' },
+      h('dt', {}, 'Makes found'), h('dd', {}, String(found), h('small', {}, ` of ${days.length * 5} · ${pct(found / (days.length * 5))}`)),
+      h('dt', {}, 'Perfect sets'), h('dd', {}, String(days.filter(d => d.correct === 5).length)),
+      h('dt', {}, 'Wider crops used'), h('dd', {}, String(days.reduce((n, d) => n + d.hints, 0))),
+      h('dt', {}, 'Time ran out'), h('dd', {}, String(days.reduce((n, d) => n + d.timeouts, 0))))));
 }
 
 function closeSection(): HTMLElement {
@@ -185,9 +203,10 @@ function earlySection(): HTMLElement {
 }
 
 function historySection(): HTMLElement {
-  const rows = new Map<string, { date: Date; close?: CloseDay; early?: EarlyDay }>();
+  const rows = new Map<string, { date: Date; close?: CloseDay; early?: EarlyDay; detail?: DetailDay }>();
   for (const d of history.close) rows.set(dateKey(d.date), { ...(rows.get(dateKey(d.date)) ?? { date: d.date }), close: d });
   for (const d of history.early) rows.set(dateKey(d.date), { ...(rows.get(dateKey(d.date)) ?? { date: d.date }), early: d });
+  for (const d of history.detail) rows.set(dateKey(d.date), { ...(rows.get(dateKey(d.date)) ?? { date: d.date }), detail: d });
   const list = [...rows.values()].sort((a, b) => +b.date - +a.date);
   if (!list.length) return section('history', 'Every day', 'Previous days', null, h('p', { class: 'empty' }, 'Your finished days will show up here.'));
 
@@ -197,7 +216,7 @@ function historySection(): HTMLElement {
   const more = h('button', { type: 'button', class: 'secondary more' }, 'Show older days');
 
   function row(r: (typeof list)[number]): HTMLElement {
-    const c = r.close, e = r.early;
+    const c = r.close, e = r.early, detail = r.detail;
     return h('li', { class: 'day' },
       h('div', { class: 'day-date' }, h('b', {}, r.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })),
         h('span', {}, r.date.toLocaleDateString('en-GB', { weekday: 'long' }))),
@@ -208,7 +227,10 @@ function historySection(): HTMLElement {
       h('div', { class: 'day-game' },
         h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, 'Close Enough'), c ? h('span', { class: 'dg-score mono' }, `${c.total}`, h('small', {}, ' / 500')) : h('span', { class: 'dg-none' }, 'not played')),
         c ? h('ol', { class: 'mini', 'aria-label': 'Round scores' }, ...CLOSE_ROUNDS.map((rd, i) =>
-          h('li', { title: `${rd.name}: ${c.scores[i]}` }, h('span', { class: 'mini-nm' }, rd.short), h('span', { class: 'mini-bar' }, h('i', { style: `width:${c.scores[i]}%` })), h('span', { class: 'mono' }, String(c.scores[i]))))) : null));
+          h('li', { title: `${rd.name}: ${c.scores[i]}` }, h('span', { class: 'mini-nm' }, rd.short), h('span', { class: 'mini-bar' }, h('i', { style: `width:${c.scores[i]}%` })), h('span', { class: 'mono' }, String(c.scores[i]))))) : null),
+      h('div', { class: 'day-game' }, h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, 'In Detail'),
+        detail ? h('span', { class: 'dg-score mono' }, String(detail.total), h('small', {}, ' / 500')) : h('span', { class: 'dg-none' }, 'not played')),
+        detail ? h('p', { class: 'dg-detail' }, `${detail.correct} of 5 makes found · ${detail.scores.join(' / ')}`) : null));
   }
 
   function page() {
@@ -223,7 +245,7 @@ function historySection(): HTMLElement {
 
 /* ---------------------------------------------------------------- backup */
 
-const PREFIXES = ['how-early:', 'close-enough:'];
+const PREFIXES = ['how-early:', 'close-enough:', 'in-detail:'];
 
 function playedCount(raw: string): number {
   try {
@@ -269,7 +291,7 @@ function backupSection(): HTMLElement {
       let added = 0;
       for (const [k, v] of entries) {
         const current = localStorage.getItem(k);
-        if (current === null || (k.endsWith('record') ? playedCount(v as string) > playedCount(current) : (v as string).length > current.length)) {
+        if (current === null || (k.endsWith('record') || k.endsWith('stats') ? playedCount(v as string) > playedCount(current) : (v as string).length > current.length)) {
           localStorage.setItem(k, v as string);
           added++;
         }
@@ -304,10 +326,10 @@ function render() {
     });
     return b;
   }));
-  body.replaceChildren(earlySection(), closeSection());
+  body.replaceChildren(earlySection(), closeSection(), detailSection());
 }
 
-const totalGames = history.close.length + history.early.length;
+const totalGames = history.close.length + history.early.length + history.detail.length;
 root.append(
   h('a', { class: 'crumb', href: '../' }, '← All puzzles'),
   h('header', { class: 'top hub-top' },

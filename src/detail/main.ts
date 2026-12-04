@@ -1,0 +1,301 @@
+import '../lab.ts';
+import './style.css';
+import { h } from '../dom.ts';
+import { s } from '../close/ui.ts';
+import bank from './cars.json';
+import { availablePoints, dailyCars, exactMake, expireRound, guessMake, remainingMs, selectCars, shareText, startRound, suggestMakes, type Car } from './game.ts';
+import { cropRect } from './clues.ts';
+import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
+import { formatCountdown, msUntilTomorrow } from '../time.ts';
+
+const cars = bank as Car[];
+const makes = [...new Set(cars.map(c => c.make))].sort();
+const today = dayNumber();
+const query = new URLSearchParams(location.search);
+const seedText = query.get('practice');
+const practice = seedText !== null;
+const seed = practice ? Math.abs(Number(seedText) || 1) % 2_147_483_647 : today;
+const key = practice ? `practice-${seed}` : `day-${today}`;
+const proposed = practice ? selectCars(cars, seed + 10_000_000) : dailyCars(cars, today);
+// Saved games own their chosen cars, including v1 practice links and active timers.
+const progress = loadProgress(key, proposed.map(c => c.id), cars.map(c => c.id));
+const set = progress.ids.map(id => cars.find(c => c.id === id)!);
+const root = document.querySelector<HTMLDivElement>('#app')!;
+root.classList.add('detail-app');
+const announcer = h('div', { class: 'sr-only', 'aria-live': 'polite', 'aria-atomic': 'true' });
+const strip = h('ol', { class: 'detail-rounds', 'aria-label': 'Five rounds' });
+const total = h('span', {}, '0');
+const main = h('main', { class: 'detail-game' });
+const narrowScreen = () => matchMedia('(max-width: 600px)').matches;
+let typingHeight: number | null = null;
+function focusAnswer(keyboard = false) {
+  if (keyboard || !narrowScreen()) (document.querySelector('#make-input') as HTMLInputElement | null)?.focus({ preventScroll: true });
+}
+function keepClueVisible() {
+  const height = Math.round(window.visualViewport?.height ?? window.innerHeight);
+  // Keyboard dismissal must not move a button between pointer-down and click.
+  typingHeight = narrowScreen() && main.classList.contains('is-typing') ? Math.min(typingHeight ?? height, height) : null;
+  main.style.setProperty('--detail-visible-height', `${typingHeight ?? height}px`);
+  if (narrowScreen() && document.activeElement?.id === 'make-input') {
+    requestAnimationFrame(() => main.scrollIntoView({ block: 'start', behavior: 'instant' }));
+  }
+}
+window.visualViewport?.addEventListener('resize', keepClueVisible);
+window.addEventListener('resize', keepClueVisible);
+keepClueVisible();
+const statsHost = h('div', { class: 'stats-host' });
+const storageNote = h('p', { class: 'storage-note', hidden: true }, 'Browser storage is unavailable. You can play, but progress and stats won’t be saved.');
+const announce = (message: string) => { announcer.textContent = message; };
+function save() {
+  if (!saveProgress(key, progress)) storageNote.hidden = false;
+  if (!practice) recordFinish(today, progress.rounds);
+}
+const icon = (kind: 'check' | 'cross' | 'clock') => s('svg', { viewBox: '0 0 24 24', class: 'detail-icon', 'aria-hidden': 'true' },
+  kind === 'check' ? s('path', { d: 'm5 12 4 4 10-10' }) : kind === 'cross' ? s('path', { d: 'm6 6 12 12M18 6 6 18' }) : s('g', {}, s('circle', { cx: 12, cy: 12, r: 9 }), s('path', { d: 'M12 6v6l4 2' })));
+
+root.append(
+  h('nav', { class: 'detail-nav', 'aria-label': 'Puzzle navigation' },
+    h('a', { href: '../' }, 'All puzzles'),
+    h('a', { href: '#your-stats', id: 'stats-link' }, 'Your stats')),
+  h('header', { class: 'top detail-top' },
+    h('div', { class: 'brand' }, h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'In Detail'),
+      h('p', { class: 'detail-date' }, practice ? 'Practice · doesn’t affect your stats' : `Nº ${today} · ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}`)),
+    h('div', { class: 'total' }, total, h('small', {}, 'of 500 points'))),
+  strip, main, storageNote,
+  h('details', { class: 'detail-help' }, h('summary', {}, 'How to play'),
+    h('p', {}, 'Five photographs, five different makes. You have 30 seconds and three guesses for each. Type a make, then choose a suggestion to fill it in. Close spellings work too.'),
+    h('p', {}, 'Start at 100 points. Each wrong make costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
+    h('p', {}, `${cars.length} different cars in the bank, with details from the interior and exterior. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
+  statsHost,
+  h('footer', { class: 'foot' }, h('span', {}, 'Small details. Big giveaways.'), h('a', { href: '../' }, 'Puzzle Lab')),
+  announcer,
+);
+document.querySelector('#stats-link')!.addEventListener('click', () => {
+  const details = document.querySelector<HTMLDetailsElement>('#your-stats');
+  if (details) details.open = true;
+});
+
+let clockFace: HTMLElement | null = null;
+let clockBar: HTMLElement | null = null;
+let lastSaid = -1;
+function renderStrip() {
+  total.textContent = String(progress.rounds.reduce((sum, r) => sum + r.score, 0));
+  strip.replaceChildren(...progress.rounds.map((r, i) => h('li', {
+    class: `${i === progress.current ? 'current' : ''} ${r.outcome ? 'finished' : ''} ${r.outcome === 'correct' ? 'solved' : ''}`,
+    'aria-current': i === progress.current ? 'step' : false,
+    'aria-label': `Round ${i + 1}${r.outcome ? `, ${r.score} points` : i === progress.current ? ', current' : ', upcoming'}`,
+  }, h('span', { class: 'round-number' }, String(i + 1)), h('span', { class: 'round-caption' }, r.outcome ? `${r.score} pts` : i === progress.current ? 'In focus' : 'To come'))));
+}
+
+function cropStyle(car: Car, wider: boolean): string {
+  const [x, y, w, ht] = cropRect(car, wider);
+  return `width:${100 / w}%;height:${100 / ht}%;left:${-100 * x / w}%;top:${-100 * y / ht}%`;
+}
+
+function showRound(feedback = '', animate = '') {
+  if (progress.current >= 5) return showSummary();
+  const i = progress.current, car = set[i], round = progress.rounds[i];
+  expireRound(round); save(); renderStrip();
+  clockFace = null; clockBar = null;
+  const started = round.deadline !== null;
+  const revealed = round.outcome !== null;
+  const typing = main.dataset.round === String(i) && main.classList.contains('is-typing');
+  if (!typing) typingHeight = null;
+  main.dataset.round = String(i);
+  main.className = `detail-game ${revealed ? 'is-revealed' : ''} ${typing ? 'is-typing' : ''} ${animate}`;
+  const image = h('img', { src: car.image, alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. Guess the make.`, class: 'detail-image', style: revealed && !animate ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
+  if (revealed && animate) requestAnimationFrame(() => requestAnimationFrame(() => image.removeAttribute('style')));
+  const frame = h('div', { class: `detail-photo ${!started && !revealed ? 'is-covered' : ''}` }, image);
+  if (revealed && animate === 'celebrate') {
+    frame.append(h('div', { class: 'confetti', 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, n) => h('i', { style: `--n:${n};--dx:${Math.cos(n * 2.4) * 160}px;--dy:${Math.sin(n * 2.4) * 160}px;--rotation:${n * 67}deg` }))));
+  }
+  const imageIssue = h('div', { class: 'image-issue', hidden: true, role: 'alert' }, h('p', {}, 'The photo couldn’t load. Retry to see the detail.'));
+  const retry = h('button', { type: 'button', class: 'secondary' }, 'Retry photo');
+  retry.addEventListener('click', () => { imageIssue.hidden = true; image.src = `${car.image}?retry=${Date.now()}`; });
+  imageIssue.append(retry); frame.append(imageIssue);
+  image.addEventListener('error', () => {
+    imageIssue.hidden = false;
+    // A broken photo is not a playable round. Refund this round's deadline.
+    if (!round.outcome) { round.deadline = null; save(); }
+  });
+  image.addEventListener('load', () => {
+    if (started && !round.outcome && round.deadline === null) { startRound(round); save(); }
+  });
+  const stage = h('section', { class: 'detail-stage', 'aria-label': revealed ? 'The full photograph' : 'Car detail' }, frame,
+    h('div', { class: 'photo-caption' }, h('span', {}, revealed ? 'The bigger picture' : round.wider ? 'Wider crop' : 'A little piece of the puzzle'), h('span', {}, car.detail)));
+  const panel = h('section', { class: 'detail-controls', 'aria-label': revealed ? 'Round result' : 'Your answer' });
+  main.replaceChildren(stage, panel);
+
+  if (revealed) {
+    if (progress.rounds.every(r => r.outcome)) renderStats();
+    const won = round.outcome === 'correct';
+    panel.append(h('div', { class: 'result-mark' }, icon(won ? 'check' : round.outcome === 'timeout' ? 'clock' : 'cross'),
+      won ? 'Nice spot.' : round.outcome === 'timeout' ? 'Time’s up.' : round.outcome === 'skipped' ? 'One for next time.' : 'A tricky detail.'),
+      h('h2', { class: 'reveal-make', tabindex: '-1' }, car.make),
+      h('p', { class: 'reveal-model' }, car.model),
+      h('p', { class: 'earned' }, `+${round.score}`, h('span', {}, ' points')),
+      h('p', { class: 'round-note' }, won ? `${round.guesses.length === 1 ? 'First' : round.guesses.length === 2 ? 'Second' : 'Third'} guess${round.wider ? ' · wider crop' : ''}` : 'The full photo gives it away.'),
+    );
+    const next = h('button', { class: 'primary', type: 'button' }, i === 4 ? 'See your results' : 'Next detail');
+    next.addEventListener('click', () => { progress.current++; lastSaid = -1; save(); renderStats(); showRound(); main.scrollIntoView({ block: 'start', behavior: 'instant' }); });
+    panel.append(next, h('p', { class: 'photo-credit' }, 'Photo: ', h('a', { href: car.sourceUrl, target: '_blank', rel: 'noopener noreferrer' }, car.author), ' · ',
+      h('a', { href: car.licenseUrl, target: '_blank', rel: 'noopener noreferrer' }, car.license), '. Cropped for play.'));
+    if (animate) { announce(`${won ? 'Correct.' : 'Round over.'} ${car.make} ${car.model}. ${round.score} points.`); next.focus({ preventScroll: true }); }
+    return;
+  }
+
+  const seconds = h('span', {}, '30'); clockFace = seconds;
+  const fill = h('i'); clockBar = fill;
+  const timer = h('div', { class: 'detail-timer', role: 'timer', 'aria-label': 'Seconds remaining', 'aria-live': 'off' }, icon('clock'), seconds, h('span', {}, 'seconds'));
+  panel.append(timer, h('div', { class: 'timer-track', 'aria-hidden': 'true' }, fill),
+    h('h2', {}, 'Name the make.'), h('p', { class: 'answer-intro' }, 'A headlight. A stitch. A familiar shape. Which carmaker is hiding here?'));
+
+  const form = h('form', { class: 'make-form', autocomplete: 'off' });
+  const label = h('label', { for: 'make-input' }, 'Car make');
+  const input = h('input', { id: 'make-input', type: 'text', role: 'combobox', 'aria-autocomplete': 'list', 'aria-expanded': 'false', 'aria-controls': 'make-options', 'aria-describedby': 'make-help make-feedback', placeholder: 'Start typing a make…', autocomplete: 'off', spellcheck: 'false', maxlength: '60', disabled: !started }) as HTMLInputElement;
+  const options = h('div', { id: 'make-options', class: 'make-options', role: 'listbox', 'aria-label': 'Matching car makes', hidden: true });
+  const note = h('p', { id: 'make-feedback', class: `make-feedback ${feedback ? 'has-feedback' : ''}`, 'aria-live': 'polite' }, feedback);
+  const submit = h('button', { type: 'submit', class: 'primary guess-button', disabled: !started }, 'Guess make') as HTMLButtonElement;
+  let suggestions: string[] = [], active = -1;
+  function closeOptions() { options.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1; }
+  function choose(make: string) { input.value = make; closeOptions(); input.focus(); note.textContent = `${make} filled in. Press Guess make to confirm.`; }
+  function drawOptions() {
+    suggestions = suggestMakes(input.value, makes).filter(m => !round.guesses.includes(m));
+    active = -1;
+    options.replaceChildren(...suggestions.map((make, index) => {
+      const option = h('button', { id: `make-option-${index}`, type: 'button', role: 'option', 'aria-selected': 'false', tabindex: '-1' }, make);
+      option.addEventListener('pointerdown', e => e.preventDefault());
+      option.addEventListener('click', () => choose(make));
+      return option;
+    }));
+    options.hidden = suggestions.length === 0;
+    input.setAttribute('aria-expanded', String(!options.hidden)); input.removeAttribute('aria-activedescendant');
+  }
+  input.addEventListener('input', () => { note.textContent = ''; drawOptions(); });
+  input.addEventListener('focus', () => {
+    if (input.value) drawOptions();
+    if (narrowScreen()) main.classList.add('is-typing');
+    keepClueVisible();
+  });
+  input.addEventListener('blur', closeOptions);
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { closeOptions(); return; }
+    if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && suggestions.length) {
+      e.preventDefault(); options.hidden = false; input.setAttribute('aria-expanded', 'true');
+      active = (active + (e.key === 'ArrowDown' ? 1 : -1) + suggestions.length) % suggestions.length;
+      Array.from(options.children).forEach((el, j) => el.setAttribute('aria-selected', String(j === active)));
+      input.setAttribute('aria-activedescendant', `make-option-${active}`);
+    } else if (e.key === 'Enter' && !options.hidden && active >= 0) { e.preventDefault(); choose(suggestions[active]); }
+  });
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const keepTyping = document.activeElement === input;
+    if (expireRound(round)) { save(); showRound('', 'ran-out'); return; }
+    const make = exactMake(input.value, makes);
+    if (!make) {
+      const completion = suggestMakes(input.value, makes)[0];
+      if (completion) choose(completion);
+      else { note.textContent = 'Type a car make and choose a suggestion. Spelling help is free.'; input.focus(); }
+      return;
+    }
+    const result = guessMake(round, make, car.make);
+    save();
+    if (result === 'duplicate') { note.textContent = `You already tried ${make}. Try another make.`; return; }
+    if (result === 'closed') return showRound();
+    if (result === 'correct') return showRound('', 'celebrate');
+    announce(`${make} isn’t the make. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`);
+    showRound(`${make} isn’t the make. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`, 'wrong-guess');
+    focusAnswer(keepTyping);
+  });
+  form.append(label, h('div', { class: 'make-combobox' }, input, options),
+    h('p', { id: 'make-help', class: 'input-help' }, 'Just the make. Pick a suggestion—typos are on us.'), note, submit);
+  panel.append(form, h('div', { class: 'guess-history', 'aria-label': 'Makes already guessed' }, ...round.guesses.map(g => h('span', {}, icon('cross'), g))),
+    h('p', { class: 'points-note' }, `${availablePoints(round)} points available · ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left`));
+  const wider = h('button', { class: 'secondary wider-button', type: 'button', disabled: !started || round.wider }, round.wider ? 'Wider crop used' : 'Show a little more (−20 pts)');
+  wider.addEventListener('click', event => {
+    if (expireRound(round)) { save(); showRound('', 'ran-out'); return; }
+    if (round.wider || round.outcome || round.deadline === null) return;
+    round.wider = true; save(); showRound('A little more to go on. The timer is still running.');
+    focusAnswer(event.detail === 0);
+  });
+  const skip = h('button', { class: 'skip-button', type: 'button', disabled: !started }, 'Skip this detail');
+  skip.addEventListener('click', () => { if (!expireRound(round)) round.outcome = 'skipped'; save(); showRound('', 'ran-out'); });
+  panel.append(wider, skip);
+
+  if (!started) {
+    const ready = h('button', { type: 'button', class: 'primary start-round', disabled: true }, 'Loading photo…') as HTMLButtonElement;
+    const overlay = h('div', { class: 'ready-layer' }, icon('clock'), h('p', {}, `Detail ${i + 1} of 5`), h('strong', {}, '30 seconds. Trust your eye.'), ready);
+    frame.append(overlay);
+    const loaded = () => { ready.disabled = false; ready.textContent = i === 0 ? 'Start the first detail' : 'Start this detail'; imageIssue.hidden = true; };
+    image.addEventListener('load', loaded);
+    if (image.complete && image.naturalWidth) loaded();
+    ready.addEventListener('click', event => {
+      startRound(round); save(); showRound(); announce('Thirty seconds. Name the make.');
+      if (narrowScreen()) main.scrollIntoView({ block: 'start', behavior: 'instant' });
+      focusAnswer(event.detail === 0);
+    });
+    if (!narrowScreen()) ready.focus({ preventScroll: true });
+  }
+  updateClock();
+}
+
+function updateClock() {
+  if (progress.current >= 5) return;
+  const round = progress.rounds[progress.current];
+  if (round.outcome) return;
+  if (expireRound(round)) { save(); renderStats(); showRound('', 'ran-out'); return; }
+  const ms = remainingMs(round), seconds = Math.ceil(ms / 1000);
+  if (clockFace) { clockFace.textContent = String(seconds); clockFace.closest('.detail-timer')?.classList.toggle('urgent', seconds <= 10); }
+  if (clockBar) { clockBar.style.transform = `scaleX(${ms / 30_000})`; clockBar.classList.toggle('urgent', seconds <= 10); }
+  if (round.deadline !== null && (seconds === 10 || seconds === 5) && lastSaid !== seconds) { announce(`${seconds} seconds left.`); lastSaid = seconds; }
+}
+setInterval(updateClock, 100);
+document.addEventListener('visibilitychange', updateClock);
+
+function renderStats() {
+  const wasOpen = document.querySelector<HTMLDetailsElement>('#your-stats')?.open ?? false;
+  const stats = loadStats();
+  const streak = stats.lastDay >= today - 1 ? stats.streak : 0;
+  const details = h('details', { id: 'your-stats', class: 'detail-stats', open: wasOpen }, h('summary', {}, 'Your stats'),
+    h('p', { class: 'stats-explanation' }, 'Daily games, saved in this browser. Practice doesn’t count.'),
+    h('p', { class: 'stats-explanation' }, h('a', { class: 'daily-link', href: '../stats/#detail' }, 'View all Puzzle Lab stats')),
+    h('dl', { class: 'stats-grid' }, ...[
+      [stats.played, 'Played'], [stats.played ? Math.round(stats.totalScore / stats.played) : 0, 'Average / 500'],
+      [stats.bestScore, 'Best / 500'], [streak, 'Day streak'], [stats.bestStreak, 'Best streak'],
+      [stats.played ? `${Math.round(stats.correct / (stats.played * 5) * 100)}%` : '—', 'Makes found'],
+    ].map(([value, label]) => h('div', {}, h('dt', {}, label), h('dd', {}, value)))),
+    h('h3', {}, 'Makes found per game'),
+    h('ol', { class: 'stats-distribution', start: '0' }, ...stats.distribution.map((count, found) => h('li', {}, h('span', {}, String(found)),
+      h('span', { class: 'distribution-bar', style: `--bar:${count ? Math.max(5, count / Math.max(1, ...stats.distribution) * 100) : 0}%` }, h('span', {}, String(count)))))));
+  statsHost.replaceChildren(details);
+}
+
+function showSummary() {
+  save(); renderStats(); renderStrip(); clockFace = null; clockBar = null;
+  const score = progress.rounds.reduce((sum, r) => sum + r.score, 0);
+  const found = progress.rounds.filter(r => r.outcome === 'correct').length;
+  const text = shareText(today, progress.rounds, `${location.origin}/in-detail/`, practice);
+  main.className = 'detail-game detail-summary';
+  main.replaceChildren();
+  const copy = h('button', { type: 'button', class: 'primary' }, 'Copy result');
+  const shared = h('pre', { class: 'share', tabindex: '0' }, text);
+  copy.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(text); copy.textContent = 'Copied'; }
+    catch { copy.textContent = 'Select the result below to copy'; const selection = window.getSelection(); const range = document.createRange(); range.selectNodeContents(shared); selection?.removeAllRanges(); selection?.addRange(range); }
+  });
+  const countdown = h('span', { class: 'mono' }, formatCountdown(msUntilTomorrow()));
+  const interval = setInterval(() => { if (!countdown.isConnected) return clearInterval(interval); countdown.textContent = formatCountdown(msUntilTomorrow()); }, 1000);
+  main.append(h('section', { class: 'summary-content' }, h('h2', { tabindex: '-1' }, found === 5 ? 'An eye for every detail.' : found >= 3 ? 'You know your cars.' : 'It’s all in the details.'),
+    h('p', { class: 'summary-line' }, `${found} of 5 makes found · ${practice ? 'practice complete' : 'today’s set complete'}`),
+    h('ol', { class: 'detail-breakdown' }, ...set.map((car, i) => h('li', {}, h('img', { src: car.image, alt: '', loading: 'lazy' }),
+      h('div', {}, h('strong', {}, car.make), h('span', {}, car.model), h('small', {}, progress.rounds[i].outcome === 'correct' ? 'Found it' : progress.rounds[i].outcome === 'timeout' ? 'Time ran out' : progress.rounds[i].outcome === 'skipped' ? 'Skipped' : 'Three guesses used')),
+      h('span', { class: 'breakdown-score' }, `${progress.rounds[i].score}`))))),
+    h('aside', { class: 'summary-actions' }, h('p', { class: 'summary-score' }, String(score), h('span', {}, '/500')), copy, shared,
+      h('a', { class: 'secondary link', href: `?practice=${Date.now() % 2_147_483_647}` }, 'Play a practice set'),
+      practice ? h('a', { class: 'daily-link', href: './' }, 'Back to today’s game') : dayNumber() !== today
+        ? h('a', { class: 'daily-link', href: './' }, 'A new daily set is ready') : h('p', { class: 'next-set' }, 'Next daily set in ', countdown)));
+  (main.querySelector('h2') as HTMLElement).focus({ preventScroll: true });
+}
+
+renderStats();
+showRound();

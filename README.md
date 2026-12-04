@@ -65,16 +65,60 @@ Every puzzle is generated from the date, so everyone gets the same set. Nº 1 is
 4 December 2026. `?day=3` replays an earlier day as practice; it doesn't count
 towards the streak.
 
+## Puzzle 3: In Detail
+
+At `/in-detail/`. Five real cropped car photographs per daily set, with five
+different makes. Type the **make only**; partial names and close spellings bring
+up suggestions. Click a suggestion or use the arrow keys and Enter to fill it
+in, then confirm your guess. Spelling help never costs a guess.
+
+Each round starts when you press Start, after its photograph has loaded. You
+have **30 seconds and three guesses**. Start at 100 points; a wrong make costs
+30 and the optional wider crop costs 20. A correct answer is worth at least
+20 points; skips and timeouts score zero. The full photograph and model appear
+on reveal. Refreshing or leaving the tab keeps the deadline and attempts.
+
+Daily progress, games played, average/best score, makes found, streaks and
+score distribution are saved in this browser. Practice sets (`?practice=123`)
+have the same rules but don't affect statistics. Result sharing contains no
+answers. Everyone gets the same daily set by local calendar date.
+
+New practice sets, and daily sets from Nº 2 (5 December 2026), contain one
+lighting detail, one body detail, one gear control, one dashboard detail and
+one upholstery detail. Editorial difficulty ratings balance two easy, two
+medium and one hard clue. Selection is deterministic; today's original Nº 1
+and already-saved daily/practice sets retain their car IDs, attempts and timers.
+`src/detail/clues.json` records the ratings and individually framed wider hints.
+The photo generator keeps those authored profiles separate from the source bank.
+
+On narrow screens, tapping Start keeps the crop and timer in view without
+opening the keyboard. Keyboard-activated starts still focus the answer field.
+After a player taps the field, the clue becomes smaller to leave room for the
+keyboard and stays that size until the round ends, so blur cannot move Guess
+between pointer-down and click. The layout responds to the visual viewport.
+
+The bank contains 100 different car models across 38 makes, including 27
+interior details. WebP photographs are served locally; no image API or external
+image request is needed during play. Credits and licenses appear on each
+reveal and in `public/cars/CREDITS.md`. Source manifests and the download script
+live in `scripts/car-assets*`; see the script for regeneration instructions.
+
+Impeccable is installed as a local Codex skill at
+`~/.codex/skills/impeccable`. `PRODUCT.md` and `.impeccable/surfaces/` record the
+confirmed game brief and design direction. Its engine is not a runtime
+dependency of the game.
+
 ## Your stats
 
 At `/stats/`. Worked out from what each game already saves per day, so it goes
 back to the first game played in that browser:
 
-- a calendar of every day played (one game or both), days played, lab streak
+- a calendar of every day played (one, two or all three games), days played, lab streak
 - per game: average, best day, last 7 against the 7 before, games played and streaks
 - a chart of daily scores with a 7-day average, filtered to 30 days, 90 days or all time
 - Close Enough: average per round, perfect rounds, bag busts, how close your courier routes get
 - How Early?: how rare your picks are, which clue you pick on, your best single pick
+- In Detail: daily scores, makes found, perfect sets, wider crops used and timeouts
 - every previous day, with the category, your picks and each round's score
 - a backup file to download and restore, since everything lives in the browser
 

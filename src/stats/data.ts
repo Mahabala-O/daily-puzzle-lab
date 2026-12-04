@@ -9,9 +9,31 @@ import { ROUNDS as EARLY_ROUNDS, type Tier } from '../how-early/rounds.ts';
 import { roundForDay } from '../how-early/schedule.ts';
 import { bagOutcome, bestRoute, dayPuzzles, isFullRoute, routeLength } from '../close/puzzles.ts';
 import { dateOf, dayNumber, loadProgress, type Progress } from '../close/store.ts';
+import { dailyProgress } from '../detail/store.ts';
+import type { Progress as DetailProgress } from '../detail/game.ts';
 
 export const CLOSE_MAX = 500;
 export const EARLY_MAX = 45;
+export const DETAIL_MAX = 500;
+
+export interface DetailDay {
+  n: number;
+  date: Date;
+  total: number;
+  scores: number[];
+  correct: number;
+  timeouts: number;
+  hints: number;
+}
+
+export function detailDay(n: number, progress: DetailProgress): DetailDay | null {
+  if (progress.rounds.length !== 5 || progress.rounds.some(r => !r.outcome)) return null;
+  const scores = progress.rounds.map(r => r.score);
+  return { n, date: dateOf(n), total: scores.reduce((sum, s) => sum + s, 0), scores,
+    correct: progress.rounds.filter(r => r.outcome === 'correct').length,
+    timeouts: progress.rounds.filter(r => r.outcome === 'timeout').length,
+    hints: progress.rounds.filter(r => r.wider).length };
+}
 
 export interface CloseDay {
   n: number;
@@ -72,7 +94,7 @@ export function earlyDay(n: number, g: GameState): EarlyDay | null {
   };
 }
 
-export function loadHistory(): { close: CloseDay[]; early: EarlyDay[] } {
+export function loadHistory(): { close: CloseDay[]; early: EarlyDay[]; detail: DetailDay[] } {
   const close: CloseDay[] = [];
   for (let n = 1; n <= dayNumber(); n++) {
     const d = closeDay(n, loadProgress(n));
@@ -84,7 +106,13 @@ export function loadHistory(): { close: CloseDay[]; early: EarlyDay[] } {
     const d = g && earlyDay(n, g);
     if (d) early.push(d);
   }
-  return { close, early };
+  const detail: DetailDay[] = [];
+  for (let n = 1; n <= dayNumber(); n++) {
+    const progress = dailyProgress(n);
+    const day = progress && detailDay(n, progress);
+    if (day) detail.push(day);
+  }
+  return { close, early, detail };
 }
 
 /* ---------------------------------------------------------------- maths */
