@@ -230,7 +230,7 @@ function historySection(): HTMLElement {
           h('li', { title: `${rd.name}: ${c.scores[i]}` }, h('span', { class: 'mini-nm' }, rd.short), h('span', { class: 'mini-bar' }, h('i', { style: `width:${c.scores[i]}%` })), h('span', { class: 'mono' }, String(c.scores[i]))))) : null),
       h('div', { class: 'day-game' }, h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, 'In Detail'),
         detail ? h('span', { class: 'dg-score mono' }, String(detail.total), h('small', {}, ' / 500')) : h('span', { class: 'dg-none' }, 'not played')),
-        detail ? h('p', { class: 'dg-detail' }, `${detail.correct} of 5 ${detail.answerMode === 'make' ? 'makes' : 'models'} found · ${detail.scores.join(' / ')}`) : null));
+        detail ? h('p', { class: 'dg-detail' }, `${detail.correct} of 5 cars named · ${detail.scores.join(' / ')}`) : null));
   }
 
   function page() {
