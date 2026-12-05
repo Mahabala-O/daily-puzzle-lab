@@ -1,0 +1,596 @@
+{
+  "car-001": [
+    "911"
+  ],
+  "car-002": [
+    "718 Cayman"
+  ],
+  "car-003": [],
+  "car-004": [
+    "Miata",
+    "Roadster",
+    "MX5"
+  ],
+  "car-005": [
+    "RX7"
+  ],
+  "car-006": [
+    "RX8"
+  ],
+  "car-007": [],
+  "car-008": [
+    "MR-2"
+  ],
+  "car-009": [
+    "86",
+    "GT86",
+    "GT 86"
+  ],
+  "car-010": [],
+  "car-011": [],
+  "car-012": [
+    "Landcruiser"
+  ],
+  "car-013": [],
+  "car-014": [
+    "Acura NSX",
+    "NSX"
+  ],
+  "car-015": [
+    "S2K"
+  ],
+  "car-016": [],
+  "car-017": [
+    "GTR",
+    "R35"
+  ],
+  "car-018": [],
+  "car-019": [
+    "370 Z"
+  ],
+  "car-020": [
+    "300 ZX"
+  ],
+  "car-021": [],
+  "car-022": [
+    "WRX"
+  ],
+  "car-023": [],
+  "car-024": [
+    "Evo",
+    "Lancer Evo"
+  ],
+  "car-025": [
+    "3000GT"
+  ],
+  "car-026": [],
+  "car-027": [
+    "LC500",
+    "LC 500"
+  ],
+  "car-028": [
+    "IS250",
+    "IS300"
+  ],
+  "car-029": [
+    "3-series",
+    "3 series"
+  ],
+  "car-030": [],
+  "car-031": [],
+  "car-032": [],
+  "car-033": [
+    "5-series"
+  ],
+  "car-034": [
+    "Mercedes SL",
+    "SL-Class"
+  ],
+  "car-035": [
+    "G Wagon",
+    "G-Wagen",
+    "G Class"
+  ],
+  "car-036": [
+    "SLS"
+  ],
+  "car-037": [
+    "Mercedes AMG GT"
+  ],
+  "car-038": [],
+  "car-039": [
+    "R8"
+  ],
+  "car-040": [
+    "Ur Quattro"
+  ],
+  "car-041": [],
+  "car-042": [
+    "VW Golf"
+  ],
+  "car-043": [
+    "VW Beetle",
+    "Bug"
+  ],
+  "car-044": [
+    "VW Scirocco"
+  ],
+  "car-045": [
+    "ID Buzz",
+    "VW Buzz"
+  ],
+  "car-046": [],
+  "car-047": [],
+  "car-048": [],
+  "car-049": [],
+  "car-050": [],
+  "car-051": [
+    "Chevy Corvette"
+  ],
+  "car-052": [
+    "Chevy Camaro"
+  ],
+  "car-053": [
+    "Bel-Air",
+    "Chevy Bel Air"
+  ],
+  "car-054": [],
+  "car-055": [
+    "SRT Viper"
+  ],
+  "car-056": [],
+  "car-057": [
+    "Trans Am"
+  ],
+  "car-058": [
+    "DeLorean",
+    "DMC12",
+    "DMC 12"
+  ],
+  "car-059": [],
+  "car-060": [],
+  "car-061": [],
+  "car-062": [],
+  "car-063": [],
+  "car-064": [],
+  "car-065": [
+    "458"
+  ],
+  "car-066": [
+    "Enzo Ferrari"
+  ],
+  "car-067": [],
+  "car-068": [],
+  "car-069": [
+    "Huracan"
+  ],
+  "car-070": [],
+  "car-071": [],
+  "car-072": [],
+  "car-073": [
+    "720 S"
+  ],
+  "car-074": [],
+  "car-075": [],
+  "car-076": [
+    "V8 Vantage"
+  ],
+  "car-077": [
+    "E Type",
+    "XKE"
+  ],
+  "car-078": [
+    "F Type"
+  ],
+  "car-079": [],
+  "car-080": [],
+  "car-081": [],
+  "car-082": [],
+  "car-083": [],
+  "car-084": [
+    "Phantom"
+  ],
+  "car-085": [
+    "Mini",
+    "Mini Hatch"
+  ],
+  "car-086": [],
+  "car-087": [
+    "Range Rover"
+  ],
+  "car-088": [
+    "205 GTI"
+  ],
+  "car-089": [],
+  "car-090": [
+    "R5",
+    "Le Car"
+  ],
+  "car-091": [
+    "Citroen DS"
+  ],
+  "car-092": [
+    "Citroen 2CV",
+    "Deux Chevaux"
+  ],
+  "car-093": [
+    "A110"
+  ],
+  "car-094": [
+    "Cinquecento"
+  ],
+  "car-095": [],
+  "car-096": [],
+  "car-097": [
+    "Stratos HF"
+  ],
+  "car-098": [
+    "Delta Integrale"
+  ],
+  "car-099": [
+    "Volvo 200",
+    "240"
+  ],
+  "car-100": [],
+  "car-101": [],
+  "car-102": [],
+  "car-103": [
+    "Vitz"
+  ],
+  "car-104": [
+    "RAV 4"
+  ],
+  "car-105": [
+    "CHR"
+  ],
+  "car-106": [
+    "Toyota Pickup"
+  ],
+  "car-107": [],
+  "car-108": [
+    "Jazz"
+  ],
+  "car-109": [
+    "CRV"
+  ],
+  "car-110": [
+    "HRV"
+  ],
+  "car-111": [],
+  "car-112": [],
+  "car-113": [],
+  "car-114": [],
+  "car-115": [],
+  "car-116": [],
+  "car-117": [
+    "VW Polo"
+  ],
+  "car-118": [
+    "VW Passat"
+  ],
+  "car-119": [
+    "VW Jetta"
+  ],
+  "car-120": [
+    "VW Tiguan"
+  ],
+  "car-121": [
+    "Up!"
+  ],
+  "car-122": [
+    "Opel Corsa"
+  ],
+  "car-123": [
+    "Opel Astra",
+    "Kadett",
+    "Kadett D",
+    "Opel Kadett"
+  ],
+  "car-124": [
+    "Opel Insignia"
+  ],
+  "car-125": [
+    "Vectra",
+    "Opel Vectra"
+  ],
+  "car-126": [],
+  "car-127": [],
+  "car-128": [],
+  "car-129": [],
+  "car-130": [],
+  "car-131": [],
+  "car-132": [],
+  "car-133": [
+    "Megane"
+  ],
+  "car-134": [
+    "Scenic"
+  ],
+  "car-135": [
+    "Citroen AX"
+  ],
+  "car-136": [
+    "Citroen BX"
+  ],
+  "car-137": [
+    "Citroen CX"
+  ],
+  "car-138": [
+    "Citroen C3"
+  ],
+  "car-139": [],
+  "car-140": [],
+  "car-141": [],
+  "car-142": [],
+  "car-143": [
+    "Volvo 700"
+  ],
+  "car-144": [],
+  "car-145": [],
+  "car-146": [],
+  "car-147": [],
+  "car-148": [],
+  "car-149": [],
+  "car-150": [
+    "Ioniq5"
+  ],
+  "car-151": [
+    "Morning"
+  ],
+  "car-152": [
+    "Cee'd"
+  ],
+  "car-153": [],
+  "car-154": [],
+  "car-155": [
+    "Samurai"
+  ],
+  "car-156": [
+    "Skoda Fabia"
+  ],
+  "car-157": [
+    "Skoda Octavia"
+  ],
+  "car-158": [],
+  "car-159": [
+    "Leon"
+  ],
+  "car-160": [],
+  "car-161": [],
+  "car-162": [
+    "March"
+  ],
+  "car-163": [
+    "Dualis"
+  ],
+  "car-164": [],
+  "car-165": [
+    "Mazda 3",
+    "Axela"
+  ],
+  "car-166": [
+    "Familia"
+  ],
+  "car-167": [
+    "Montero",
+    "Shogun"
+  ],
+  "car-168": [],
+  "car-169": [],
+  "car-170": [],
+  "car-171": [
+    "City Coupé",
+    "City Coupe",
+    "Smart City Coupe"
+  ],
+  "car-172": [],
+  "car-173": [
+    "PTCruiser"
+  ],
+  "car-174": [
+    "MG B",
+    "MGB GT",
+    "B GT",
+    "MG B GT"
+  ],
+  "car-175": [],
+  "car-176": [],
+  "car-177": [],
+  "car-178": [
+    "Trabi"
+  ],
+  "car-179": [
+    "Citroen SM"
+  ],
+  "car-180": [],
+  "car-181": [],
+  "car-182": [],
+  "car-183": [],
+  "car-184": [],
+  "car-185": [],
+  "car-186": [],
+  "car-187": [],
+  "car-188": [],
+  "car-189": [
+    "La Ferrari"
+  ],
+  "car-190": [],
+  "car-191": [
+    "918"
+  ],
+  "car-192": [],
+  "car-193": [
+    "Murcielago"
+  ],
+  "car-194": [
+    "MC 20"
+  ],
+  "car-195": [
+    "Gran Turismo"
+  ],
+  "car-196": [
+    "8C"
+  ],
+  "car-197": [
+    "SLR"
+  ],
+  "car-198": [],
+  "car-199": [
+    "RC F",
+    "RCF"
+  ],
+  "car-200": [
+    "CRX"
+  ],
+  "car-001-arch": [
+    "911"
+  ],
+  "car-002-arch": [
+    "718 Cayman"
+  ],
+  "car-004-arch": [
+    "Miata",
+    "Roadster",
+    "MX5"
+  ],
+  "car-006-arch": [
+    "RX8"
+  ],
+  "car-009-arch": [
+    "86",
+    "GT86",
+    "GT 86"
+  ],
+  "car-011-arch": [],
+  "car-013-arch": [],
+  "car-014-arch": [
+    "Acura NSX",
+    "NSX"
+  ],
+  "car-015-arch": [
+    "S2K"
+  ],
+  "car-016-arch": [],
+  "car-017-arch": [
+    "GTR",
+    "R35"
+  ],
+  "car-019-arch": [
+    "370 Z"
+  ],
+  "car-021-arch": [],
+  "car-023-arch": [],
+  "car-024-arch": [
+    "Evo",
+    "Lancer Evo"
+  ],
+  "car-025-arch": [
+    "3000GT"
+  ],
+  "car-026-arch": [],
+  "car-027-arch": [
+    "LC500",
+    "LC 500"
+  ],
+  "car-029-arch": [
+    "3-series",
+    "3 series"
+  ],
+  "car-031-arch": [],
+  "car-003-mirror": [],
+  "car-006-handle": [
+    "RX8"
+  ],
+  "car-009-mirror": [
+    "86",
+    "GT86",
+    "GT 86"
+  ],
+  "car-011-mirror": [],
+  "car-013-mirror": [],
+  "car-015-mirror": [
+    "S2K"
+  ],
+  "car-016-mirror": [],
+  "car-017-vent": [
+    "GTR",
+    "R35"
+  ],
+  "car-019-handle": [
+    "370 Z"
+  ],
+  "car-021-handle": [],
+  "car-025-handle": [
+    "3000GT"
+  ],
+  "car-026-intake": [],
+  "car-027-handle": [
+    "LC500",
+    "LC 500"
+  ],
+  "car-029-handle": [
+    "3-series",
+    "3 series"
+  ],
+  "car-032-vent": [],
+  "car-033-handle": [
+    "5-series"
+  ],
+  "car-034-mirror": [
+    "Mercedes SL",
+    "SL-Class"
+  ],
+  "car-037-vent": [
+    "Mercedes AMG GT"
+  ],
+  "car-039-sideblade": [
+    "R8"
+  ],
+  "car-040-trim": [
+    "Ur Quattro"
+  ],
+  "car-005-seat": [
+    "RX7"
+  ],
+  "car-007-climate": [],
+  "car-008-seat": [
+    "MR-2"
+  ],
+  "car-010-seat": [],
+  "car-012-seat": [
+    "Landcruiser"
+  ],
+  "car-018-shifter": [],
+  "car-020-seat": [
+    "300 ZX"
+  ],
+  "car-022-seat": [
+    "WRX"
+  ],
+  "car-028-doorcard": [
+    "IS250",
+    "IS300"
+  ],
+  "car-035-seat": [
+    "G Wagon",
+    "G-Wagen",
+    "G Class"
+  ],
+  "car-038-pedals": [],
+  "car-047-switches": [],
+  "car-049-pedals": [],
+  "car-050-switches": [],
+  "car-057-seat": [
+    "Trans Am"
+  ],
+  "car-068-seat": [],
+  "car-069-doorcard": [
+    "Huracan"
+  ],
+  "car-070-instruments": [],
+  "car-079-seat": [],
+  "car-099-glovebox": [
+    "Volvo 200",
+    "240"
+  ]
+}

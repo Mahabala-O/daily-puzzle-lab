@@ -1,0 +1,51 @@
+{
+  "reviewedPhotos": 61,
+  "categories": {
+    "dashboard": 19,
+    "gear controls": 23,
+    "bodywork": 3,
+    "wheels": 2,
+    "trim": 3,
+    "upholstery": 3,
+    "lighting": 8
+  },
+  "difficulty": {
+    "medium": 27,
+    "hard": 32,
+    "easy": 2
+  },
+  "filesBytes": 13624688,
+  "skipped": [
+    {
+      "id": "us-import-003",
+      "reason": "Underexposed source and generic door-handle detail do not provide a sufficiently clear clue; seek a sharper Sienna photograph."
+    },
+    {
+      "id": "us-import-005",
+      "reason": "Press-style scene with uncertain original authorship/possible rendering despite the Commons own-work claim; seek an attributable real photograph."
+    },
+    {
+      "id": "us-import-058",
+      "reason": "Visibly modified expedition build; retain for a later stock-production photo replacement."
+    },
+    {
+      "id": "us-import-063",
+      "reason": "The useful dashboard area is heavily out of focus; focused steering badge alone is not a useful model clue."
+    }
+  ],
+  "additionalSourceExclusion": "Infiniti QX65 future-model/availability review; duplicate alternative sources omitted.",
+  "qaPath": "/tmp/us-market-import-photos/pairs-01.jpg through pairs-11.jpg",
+  "checks": [
+    "Every full photograph and initial/wider pair visually inspected; no readable model answer in accepted crops.",
+    "Square normalized crop geometry, in-bounds rectangles and wider containment validated.",
+    "Existing source XMP helper embedded creator, Commons source and license; RIFF chunks and XML verified.",
+    "Commons identity/description and source/license metadata saved in us-market-import-sources.json.",
+    "No live cars.json, clues.json or credits modified by this bounded task."
+  ],
+  "limitations": [
+    "Some interiors are shared across related model families; editorial difficulty is a judgment, not an automated recognition guarantee.",
+    "Worldwide photographs were used only for identified U.S.-sold families; selected parts were reviewed against the named production generation.",
+    "The older Outback/Tucson cabin sources are less sharp than recent photographs and should be prioritized for future replacement.",
+    "Browser gameplay validation belongs to registry integration; this manifest is staged for the parent task."
+  ]
+}

@@ -71,7 +71,7 @@ At `/in-detail/`. Five real car-detail photographs per daily set, aimed at car
 enthusiasts. **Name the model**, or type the make and model. A unique model name
 such as `MX-5` is enough; a maker by itself cannot score. Suggestions complete
 partial names and close spellings. Shared model names need the make to resolve
-them. The library contains **200 models across 57 makes and 260 photographed
+them. The library contains **316 models across 72 makes and 400 photographed
 details**. Multiple photographs of one car appear as one answer in the catalogue.
 
 Each round starts when you press Start, after its photograph has loaded. You
@@ -100,6 +100,44 @@ editorial rating where feasible. Selection is deterministic and does not put
 two parts of the same model in a set. `src/detail/clues.json` records part groups,
 era/type ratings and authored wider hints, separately from the licensed source
 photographs in `src/detail/cars.json`.
+
+The U.S. expansion target is every model family ever sold there, including
+discontinued makes, before expanding overseas coverage. This target is **not
+complete**. `scripts/us-market-coverage.json` tracks 2,178 researched nameplate
+groups, with retail evidence, EPA certification, uncertainty and photo status
+kept explicit. The official [EPA vehicle data](https://www.fueleconomy.gov/feg/ws/index.shtml)
+provides a 1984–2027 certification backbone; certification alone does not prove
+retail delivery. Early makes, coachbuilt cars and gray imports need further
+individual evidence. Sources and rejected/uncertain cases remain in the research
+manifests. Current-generation or U.S.-spec photo coverage is not implied by a
+family match.
+
+The separate answer catalogue (`src/detail/vehicles.json`) lets players try real
+models before their photo clues are ready. EPA importer/conversion applicants remain
+in the research register; they do not become duplicate makes in autocomplete. Only reviewed local photo rows enter
+daily/practice sets. Body/tonnage variants of Silverado, Sierra and Hummer EV
+are accepted within their named families; Silverado EV and Sierra EV remain
+distinct. Regional and body-style aliases map to the photographed answer, so
+an EPA name such as Yukon XL cannot become a false wrong answer against Yukon.
+The 4–5 December dailies are frozen; the U.S. photo bank enters dailies from Nº 3
+(6 December). Practice uses the expanded bank immediately.
+
+The menu uses a custom theme-aware headlight and crop-mark illustration in
+`public/art/in-detail.svg`, drawn to match the other puzzle cards.
+
+Regenerate the coverage, answer catalogue, reviewed photos and alternate clues:
+
+```bash
+python3 scripts/us-market-build.py --publish-clues
+python3 scripts/us-market-build.py --publish-clues --check
+# Optional refresh from the official source CSV (raw download is not committed):
+python3 scripts/us-market-build.py --epa-csv /path/to/vehicles.csv --publish-clues
+```
+
+`us-market-epa-source.json` records the imported snapshot checksum and year range.
+The domestic/import photo manifests retain credits and review outcomes; their
+asset scripts require Pillow. Held-back trial images stay outside the public
+bank. Older asset rebuilds preserve the U.S. additions.
 
 On narrow screens, tapping Start keeps the crop and timer in view without
 opening the keyboard. Keyboard-activated starts still focus the answer field.

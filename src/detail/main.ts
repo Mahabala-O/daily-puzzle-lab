@@ -3,14 +3,16 @@ import './style.css';
 import { h } from '../dom.ts';
 import { s } from '../close/ui.ts';
 import bank from './cars.json';
-import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessVehicle, remainingMs, selectCars, shareText, startRound, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car } from './game.ts';
+import modelNames from './vehicles.json';
+import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessVehicle, remainingMs, selectCars, shareText, startRound, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car, type Vehicle } from './game.ts';
 import { cropRect } from './clues.ts';
 import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 
 const cars = bank as Car[];
 const makes = [...new Set(cars.map(c => c.make))].sort();
-const catalogue = vehicleCatalogue(cars);
+const photographedModels = vehicleCatalogue(cars);
+const catalogue = vehicleCatalogue<Vehicle>([...cars, ...modelNames]);
 const today = dayNumber();
 const query = new URLSearchParams(location.search);
 const seedText = query.get('practice');
@@ -67,7 +69,7 @@ root.append(
   h('details', { class: 'detail-help' }, h('summary', {}, 'How to play'),
     h('p', {}, 'Five details, five cars. Name the model, or type the make and model. A unique model name is enough; make-only answers don’t count. Choose a suggestion to complete the name. You have 30 seconds and three guesses per car.'),
     h('p', {}, 'Start at 100 points. Each wrong answer costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
-    h('p', {}, `${catalogue.length} models and ${cars.length} photographed details, from everyday cars old and new to performance and special cars. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
+    h('p', {}, `${photographedModels.length} models and ${cars.length} photographed details, from everyday cars old and new to performance and special cars. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
   statsHost,
   h('footer', { class: 'foot' }, h('span', {}, 'Small details. Big giveaways.'), h('a', { href: '../' }, 'Squint')),
   announcer,

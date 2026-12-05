@@ -1,0 +1,1294 @@
+{
+  "us-domestic-001": {
+    "detail": "Horizontal passenger air vent and utility shelf",
+    "crop": [
+      0.771094,
+      0.209722,
+      0.157812,
+      0.280556
+    ],
+    "hintCrop": [
+      0.577344,
+      0.115278,
+      0.365625,
+      0.65
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-002": {
+    "detail": "Contrast stitching around the center-console switches",
+    "crop": [
+      0.658594,
+      0.655334,
+      0.153125,
+      0.229777
+    ],
+    "hintCrop": [
+      0.539844,
+      0.534584,
+      0.3,
+      0.450176
+    ],
+    "category": "trim",
+    "difficulty": "hard",
+    "segment": "performance",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-003": {
+    "detail": "Vertical grille bars and hood edge",
+    "crop": [
+      0.72082,
+      0.32,
+      0.138359,
+      0.22
+    ],
+    "hintCrop": [
+      0.635918,
+      0.195,
+      0.308164,
+      0.49
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  },
+  "us-domestic-004": {
+    "detail": "Front grille pattern",
+    "crop": [
+      0.4125,
+      0.44,
+      0.195,
+      0.26
+    ],
+    "hintCrop": [
+      0.2775,
+      0.23,
+      0.465,
+      0.62
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-005": {
+    "detail": "Headlamp above the split front bumper",
+    "crop": [
+      0.225,
+      0.31484,
+      0.129688,
+      0.230236
+    ],
+    "hintCrop": [
+      0.145313,
+      0.214979,
+      0.310156,
+      0.550624
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": false,
+    "reviewNotes": "Chile-market second-generation Colorado with non-U.S. front fascia; a U.S.-generation source is needed."
+  },
+  "us-domestic-006": {
+    "detail": "Passenger-side vent surround",
+    "crop": [
+      0.820938,
+      0.255,
+      0.118125,
+      0.21
+    ],
+    "hintCrop": [
+      0.619688,
+      0.135,
+      0.320625,
+      0.57
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-007": {
+    "detail": "Shifter below the curved climate panel",
+    "crop": [
+      0.419531,
+      0.575,
+      0.140625,
+      0.25
+    ],
+    "hintCrop": [
+      0.325781,
+      0.330556,
+      0.348438,
+      0.619444
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-008": {
+    "detail": "Vertical gear-selector buttons",
+    "crop": [
+      0.34375,
+      0.37,
+      0.1125,
+      0.2
+    ],
+    "hintCrop": [
+      0.24,
+      0.14,
+      0.36,
+      0.64
+    ],
+    "category": "gear controls",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": false,
+    "reviewNotes": "Tahoe and Suburban share this cabin; the crop and hint cannot establish which body is pictured."
+  },
+  "us-domestic-009": {
+    "detail": "Centre vent and screen surround",
+    "crop": [
+      0.478125,
+      0.29,
+      0.12375,
+      0.22
+    ],
+    "hintCrop": [
+      0.345625,
+      0.14,
+      0.34875,
+      0.62
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-010": {
+    "detail": "Centre-console control dial",
+    "crop": [
+      0.396563,
+      0.535,
+      0.106875,
+      0.19
+    ],
+    "hintCrop": [
+      0.287187,
+      0.175,
+      0.365625,
+      0.65
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-011": {
+    "detail": "Circular dashboard vent",
+    "crop": [
+      0.840414,
+      0.19,
+      0.099172,
+      0.22
+    ],
+    "hintCrop": [
+      0.572227,
+      0.072531,
+      0.367359,
+      0.814939
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  },
+  "us-domestic-012": {
+    "detail": "Dashboard centre vents",
+    "crop": [
+      0.625,
+      0.28,
+      0.15,
+      0.2
+    ],
+    "hintCrop": [
+      0.515,
+      0.25,
+      0.33,
+      0.44
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": false,
+    "reviewNotes": "The source is Commons-category Ford Ranger PJ/PK, an international generation not sold in the U.S.; hold for a U.S.-generation replacement."
+  },
+  "us-domestic-013": {
+    "detail": "Climate-control dials below a wide center display",
+    "crop": [
+      0.422656,
+      0.484722,
+      0.174219,
+      0.309722
+    ],
+    "hintCrop": [
+      0.324219,
+      0.230556,
+      0.371094,
+      0.659722
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-017": {
+    "detail": "Centre-stack climate panel",
+    "crop": [
+      0.40375,
+      0.555,
+      0.1725,
+      0.23
+    ],
+    "hintCrop": [
+      0.2575,
+      0.33,
+      0.465,
+      0.62
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-018": {
+    "detail": "Door handle and speaker grille",
+    "crop": [
+      0.360031,
+      0.4,
+      0.159938,
+      0.24
+    ],
+    "hintCrop": [
+      0.280086,
+      0.15,
+      0.439828,
+      0.66
+    ],
+    "category": "trim",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-019": {
+    "detail": "Radio controls and dashboard trim",
+    "crop": [
+      0.438125,
+      0.43,
+      0.12375,
+      0.22
+    ],
+    "hintCrop": [
+      0.213125,
+      0.13,
+      0.39375,
+      0.7
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-021": {
+    "detail": "Stacked front lamps beneath the frunk edge",
+    "crop": [
+      0.521217,
+      0.469792,
+      0.176942,
+      0.230208
+    ],
+    "hintCrop": [
+      0.522018,
+      0.335417,
+      0.376301,
+      0.489583
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-022": {
+    "detail": "Electronic shifter beside the open cupholders",
+    "crop": [
+      0.730469,
+      0.769444,
+      0.129688,
+      0.230556
+    ],
+    "hintCrop": [
+      0.595313,
+      0.45,
+      0.309375,
+      0.55
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-023": {
+    "detail": "Climate-control dials",
+    "crop": [
+      0.475313,
+      0.505,
+      0.129375,
+      0.23
+    ],
+    "hintCrop": [
+      0.324375,
+      0.2,
+      0.37125,
+      0.66
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-025": {
+    "detail": "Horizontal vents below the wide display",
+    "crop": [
+      0.553906,
+      0.365278,
+      0.151562,
+      0.269444
+    ],
+    "hintCrop": [
+      0.425781,
+      0.220833,
+      0.348438,
+      0.619444
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-026": {
+    "detail": "Circular climate-control vents",
+    "crop": [
+      0.4825,
+      0.48,
+      0.135,
+      0.24
+    ],
+    "hintCrop": [
+      0.37,
+      0.2,
+      0.36,
+      0.64
+    ],
+    "category": "dashboard",
+    "difficulty": "easy",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-027": {
+    "detail": "Curved charging-port surround and front arch",
+    "crop": [
+      0.351562,
+      0.430288,
+      0.15625,
+      0.240385
+    ],
+    "hintCrop": [
+      0.314844,
+      0.310096,
+      0.350781,
+      0.539663
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-030": {
+    "detail": "Centre climate-control panel",
+    "crop": [
+      0.458125,
+      0.51,
+      0.12375,
+      0.22
+    ],
+    "hintCrop": [
+      0.180625,
+      0.11,
+      0.43875,
+      0.78
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-032": {
+    "detail": "Headlamp and grille corner",
+    "crop": [
+      0.678031,
+      0.17,
+      0.203938,
+      0.48
+    ],
+    "hintCrop": [
+      0.588808,
+      0.02,
+      0.382383,
+      0.9
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-033": {
+    "detail": "Centre-console cupholder surround",
+    "crop": [
+      0.565,
+      0.51,
+      0.21,
+      0.28
+    ],
+    "hintCrop": [
+      0.37625,
+      0.205,
+      0.4875,
+      0.65
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-035": {
+    "detail": "Control dial in the portrait-screen frame",
+    "crop": [
+      0.432812,
+      0.559722,
+      0.135156,
+      0.240278
+    ],
+    "hintCrop": [
+      0.320312,
+      0.25,
+      0.360156,
+      0.640278
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-037": {
+    "detail": "Front wheel arch and fender",
+    "crop": [
+      0.620031,
+      0.41,
+      0.199938,
+      0.28
+    ],
+    "hintCrop": [
+      0.498641,
+      0.24,
+      0.442719,
+      0.62
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "special",
+    "era": "modern",
+    "visualReview": false,
+    "reviewNotes": "Modified expedition/off-road appearance and a front fender shared with Hummer EV SUV; seek a clear stock pickup-specific detail."
+  },
+  "us-domestic-040": {
+    "detail": "Gear-selector surround",
+    "crop": [
+      0.455313,
+      0.645,
+      0.129375,
+      0.23
+    ],
+    "hintCrop": [
+      0.230625,
+      0.22,
+      0.43875,
+      0.78
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-043": {
+    "detail": "Centre dashboard vent rail",
+    "crop": [
+      0.509687,
+      0.335,
+      0.140625,
+      0.25
+    ],
+    "hintCrop": [
+      0.325,
+      0.08,
+      0.45,
+      0.8
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-044": {
+    "detail": "Rotary controller beside the cupholders",
+    "crop": [
+      0.403125,
+      0.60514,
+      0.153906,
+      0.23014
+    ],
+    "hintCrop": [
+      0.272656,
+      0.33528,
+      0.394531,
+      0.589953
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-045": {
+    "detail": "Panoramic display above the long air-vent rail",
+    "crop": [
+      0.673438,
+      0.315358,
+      0.153125,
+      0.229777
+    ],
+    "hintCrop": [
+      0.583594,
+      0.154748,
+      0.353125,
+      0.529894
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-047": {
+    "detail": "Vertical rear lamp rising to the roof",
+    "crop": [
+      0.278125,
+      0.295238,
+      0.123438,
+      0.250794
+    ],
+    "hintCrop": [
+      0.252344,
+      0.074603,
+      0.235937,
+      0.479365
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-048": {
+    "detail": "Rear light and quarter panel",
+    "crop": [
+      0.167344,
+      0.305,
+      0.145313,
+      0.25
+    ],
+    "hintCrop": [
+      0.140156,
+      0.165,
+      0.319688,
+      0.550001
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-051": {
+    "detail": "Rotary gear selector",
+    "crop": [
+      0.348125,
+      0.46,
+      0.12375,
+      0.22
+    ],
+    "hintCrop": [
+      0.28125,
+      0.21,
+      0.3375,
+      0.6
+    ],
+    "category": "gear controls",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-054": {
+    "detail": "Centre air vents and radio surround",
+    "crop": [
+      0.5165,
+      0.21,
+      0.147,
+      0.24
+    ],
+    "hintCrop": [
+      0.387875,
+      0.1,
+      0.40425,
+      0.66
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": false,
+    "reviewNotes": "First-generation Compass and Patriot share the shown center dashboard; seek an exterior or otherwise differentiating clue."
+  },
+  "us-domestic-055": {
+    "detail": "Glovebox handle and dash panel",
+    "crop": [
+      0.42625,
+      0.355,
+      0.1875,
+      0.25
+    ],
+    "hintCrop": [
+      0.2,
+      0.09,
+      0.54,
+      0.72
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  },
+  "us-domestic-056": {
+    "detail": "Centre climate controls",
+    "crop": [
+      0.372969,
+      0.57,
+      0.134063,
+      0.22
+    ],
+    "hintCrop": [
+      0.242812,
+      0.18,
+      0.414375,
+      0.68
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-060": {
+    "detail": "Thin front lamp and seven grille slots",
+    "crop": [
+      0.351562,
+      0.309724,
+      0.15625,
+      0.240096
+    ],
+    "hintCrop": [
+      0.271094,
+      0.154862,
+      0.357812,
+      0.54982
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-065": {
+    "detail": "Rear quarter-window blanking panel",
+    "crop": [
+      0.592828,
+      0.31,
+      0.174344,
+      0.28
+    ],
+    "hintCrop": [
+      0.494523,
+      0.15,
+      0.410953,
+      0.66
+    ],
+    "category": "bodywork",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-066": {
+    "detail": "Passenger dashboard light strip",
+    "crop": [
+      0.736695,
+      0.27,
+      0.146609,
+      0.22
+    ],
+    "hintCrop": [
+      0.480094,
+      0.11,
+      0.479812,
+      0.72
+    ],
+    "category": "trim",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": false,
+    "reviewNotes": "The shown Model Y and contemporary Model 3 front-door/dashboard surfaces are too similar for a fair model-specific clue."
+  },
+  "us-domestic-068": {
+    "detail": "Rear light strip and boot lip",
+    "crop": [
+      0.5175,
+      0.42,
+      0.165,
+      0.22
+    ],
+    "hintCrop": [
+      0.43,
+      0.2,
+      0.42,
+      0.56
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "performance",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-069": {
+    "detail": "Headlamp and front air intake",
+    "crop": [
+      0.606699,
+      0.275,
+      0.166602,
+      0.25
+    ],
+    "hintCrop": [
+      0.45675,
+      0.14,
+      0.4265,
+      0.64
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-071": {
+    "detail": "Headlamp and sculpted bonnet",
+    "crop": [
+      0.400742,
+      0.355,
+      0.178516,
+      0.25
+    ],
+    "hintCrop": [
+      0.298641,
+      0.18,
+      0.442719,
+      0.62
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "special",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-073": {
+    "detail": "Carbon bucket-seat shell and triangular aperture",
+    "crop": [
+      0.510156,
+      0.509965,
+      0.160156,
+      0.240328
+    ],
+    "hintCrop": [
+      0.453125,
+      0.225088,
+      0.392969,
+      0.589683
+    ],
+    "category": "upholstery",
+    "difficulty": "hard",
+    "segment": "special",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-024": {
+    "detail": "Center climate dials and vertical vent frame",
+    "crop": [
+      0.464062,
+      0.425,
+      0.151562,
+      0.269444
+    ],
+    "hintCrop": [
+      0.365625,
+      0.230556,
+      0.348438,
+      0.619444
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-029": {
+    "detail": "Stacked rectangular front lamps",
+    "crop": [
+      0.731579,
+      0.490798,
+      0.136842,
+      0.239264
+    ],
+    "hintCrop": [
+      0.595614,
+      0.309816,
+      0.308772,
+      0.539877
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-034": {
+    "detail": "Portrait-screen control dial and lower frame",
+    "crop": [
+      0.435156,
+      0.544444,
+      0.129688,
+      0.230556
+    ],
+    "hintCrop": [
+      0.320312,
+      0.240278,
+      0.360156,
+      0.640278
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-036": {
+    "detail": "Vertical gear buttons beside the center screen",
+    "crop": [
+      0.352344,
+      0.309722,
+      0.135156,
+      0.240278
+    ],
+    "hintCrop": [
+      0.197656,
+      0.140278,
+      0.404687,
+      0.719444
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-038": {
+    "detail": "Vertical rear lamp beside the spare carrier",
+    "crop": [
+      0.489844,
+      0.420491,
+      0.160938,
+      0.219851
+    ],
+    "hintCrop": [
+      0.3875,
+      0.170758,
+      0.365625,
+      0.499466
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "special",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-039": {
+    "detail": "Rectangular headlamp beside the black grille",
+    "crop": [
+      0.285156,
+      0.434978,
+      0.160156,
+      0.229821
+    ],
+    "hintCrop": [
+      0.111719,
+      0.270179,
+      0.376563,
+      0.540359
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-041": {
+    "detail": "Arched center display and tan dashboard surround",
+    "crop": [
+      0.41875,
+      0.344444,
+      0.163281,
+      0.290278
+    ],
+    "hintCrop": [
+      0.320312,
+      0.2,
+      0.360156,
+      0.640278
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": false,
+    "reviewNotes": "Underexposed and closely shared subcompact-Buick cabin surfaces do not give a sufficiently clear model clue."
+  },
+  "us-domestic-042": {
+    "detail": "Ambient-light rail over the angled passenger vent",
+    "crop": [
+      0.724219,
+      0.284722,
+      0.151562,
+      0.269444
+    ],
+    "hintCrop": [
+      0.603906,
+      0.125,
+      0.332031,
+      0.590278
+    ],
+    "category": "trim",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-046": {
+    "detail": "Grille light slats beside the vertical front lamp",
+    "crop": [
+      0.70625,
+      0.410714,
+      0.147656,
+      0.259615
+    ],
+    "hintCrop": [
+      0.609375,
+      0.259615,
+      0.341406,
+      0.600275
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-049": {
+    "detail": "Slim headlamp above the vertical running light",
+    "crop": [
+      0.210156,
+      0.360234,
+      0.160156,
+      0.239766
+    ],
+    "hintCrop": [
+      0.116406,
+      0.224561,
+      0.367188,
+      0.549708
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-050": {
+    "detail": "Vertical running light under the headlamp brow",
+    "crop": [
+      0.4,
+      0.505208,
+      0.179688,
+      0.239583
+    ],
+    "hintCrop": [
+      0.219531,
+      0.339583,
+      0.420312,
+      0.560417
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-053": {
+    "detail": "Center-stack dials beneath the wide touchscreen",
+    "crop": [
+      0.476562,
+      0.469444,
+      0.146094,
+      0.259722
+    ],
+    "hintCrop": [
+      0.367188,
+      0.234722,
+      0.365625,
+      0.65
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-057": {
+    "detail": "Vertical vents beside the center touchscreen",
+    "crop": [
+      0.416406,
+      0.339335,
+      0.146875,
+      0.260388
+    ],
+    "hintCrop": [
+      0.309375,
+      0.180055,
+      0.360938,
+      0.639889
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-059": {
+    "detail": "Rotary gear selector below a second touchscreen",
+    "crop": [
+      0.454688,
+      0.699571,
+      0.13125,
+      0.240343
+    ],
+    "hintCrop": [
+      0.339844,
+      0.310443,
+      0.360156,
+      0.659514
+    ],
+    "category": "gear controls",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-061": {
+    "detail": "Rotary truck gear selector beside the radio",
+    "crop": [
+      0.325,
+      0.475,
+      0.129688,
+      0.230556
+    ],
+    "hintCrop": [
+      0.279687,
+      0.240278,
+      0.360156,
+      0.640278
+    ],
+    "category": "gear controls",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-067": {
+    "detail": "Cargo quarter-window beside the contrasting rear pillar",
+    "crop": [
+      0.54375,
+      0.380282,
+      0.132812,
+      0.199531
+    ],
+    "hintCrop": [
+      0.426563,
+      0.230047,
+      0.266406,
+      0.400235
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "special",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-070": {
+    "detail": "Thin rear lamp above the sculpted haunch",
+    "crop": [
+      0.60625,
+      0.37037,
+      0.146875,
+      0.240102
+    ],
+    "hintCrop": [
+      0.475781,
+      0.214559,
+      0.348438,
+      0.569604
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "performance",
+    "era": "modern",
+    "visualReview": false,
+    "reviewNotes": "Rear-quarter/fuel-door crop is not a fair differentiator from the closely related Fisker Karma body."
+  },
+  "us-domestic-072": {
+    "detail": "Tall upright touchscreen and center-tunnel trim",
+    "crop": [
+      0.539062,
+      0.49026,
+      0.202344,
+      0.280303
+    ],
+    "hintCrop": [
+      0.359375,
+      0.219697,
+      0.461719,
+      0.63961
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "special",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-074": {
+    "detail": "Angular side-door sculpting",
+    "crop": [
+      0.390149,
+      0.410317,
+      0.160281,
+      0.240328
+    ],
+    "hintCrop": [
+      0.178264,
+      0.200469,
+      0.413604,
+      0.620164
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "special",
+    "era": "modern",
+    "visualReview": true
+  },
+  "us-domestic-020": {
+    "visualReview": false,
+    "reviewNotes": "The selected Silverado HD cabin overlaps Silverado 1500 cabin hardware; an HD-specific exterior or clear differentiating feature is needed."
+  },
+  "us-domestic-028": {
+    "visualReview": false,
+    "reviewNotes": "The selected Suburban cabin is shared with Tahoe of the same generation; no body-specific context."
+  },
+  "us-domestic-031": {
+    "visualReview": false,
+    "reviewNotes": "The selected Sierra 1500 cabin/column-shift configuration cannot fairly distinguish Sierra HD across generations."
+  },
+  "us-domestic-052": {
+    "visualReview": false,
+    "reviewNotes": "Voyager RG body overlaps same-generation Town & Country and Caravan, with overseas-market trim; a clearer U.S.-badged/model-specific source is needed."
+  },
+  "us-domestic-064": {
+    "visualReview": false,
+    "reviewNotes": "Aftermarket conversion cabin: the visible trim is not a distinctive ProMaster production feature."
+  },
+  "us-domestic-075": {
+    "visualReview": false,
+    "reviewNotes": "Studio/press-style image with possible rendering and uncertain real-photograph status; hold for a verifiable production photograph."
+  }
+}

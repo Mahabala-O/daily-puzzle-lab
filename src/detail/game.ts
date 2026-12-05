@@ -1,10 +1,12 @@
 import { CATEGORIES, clueFor, type Category, type Difficulty } from './clues.ts';
 
-export interface Car {
+export interface Vehicle {
   id: string;
   make: string;
   model: string;
   aliases: string[];
+}
+export interface Car extends Vehicle {
   detail: string;
   image: string;
   width: number;
@@ -25,24 +27,29 @@ const ALIASES: Record<string, string[]> = {
   'Alfa Romeo': ['Alfa'], 'Aston Martin': ['Aston'], 'Citroën': ['Citroen'],
 };
 const names = (make: string) => [make, ...(ALIASES[make] ?? [])].map(normalise);
-export const vehicleLabel = (car: Car): string => `${car.make} ${car.model}`;
-export const vehicleKey = (car: Car): string => `${normalise(car.make)}:${normalise(car.model)}`;
+export const vehicleLabel = (car: Vehicle): string => `${car.make} ${car.model}`;
+export const vehicleKey = (car: Vehicle): string => `${normalise(car.make)}:${normalise(car.model)}`;
 
 /** Several photographed parts may belong to one answer in the catalogue. */
-export function vehicleCatalogue(bank: Car[]): Car[] {
-  const found = new Map<string, Car>();
+export function vehicleCatalogue<T extends Vehicle>(bank: T[]): T[] {
+  const found = new Map<string, T>();
   for (const car of bank) {
     const key = vehicleKey(car), existing = found.get(key);
     found.set(key, existing ? { ...existing, aliases: [...new Set([...existing.aliases, ...car.aliases])] } : car);
   }
   return [...found.values()].sort((a, b) => vehicleLabel(a).localeCompare(vehicleLabel(b)));
 }
-function vehicleNames(car: Car): string[] {
+const searchNames = new WeakMap<Vehicle, string[]>();
+function vehicleNames(car: Vehicle): string[] {
+  const cached = searchNames.get(car);
+  if (cached) return cached;
   const makes = [car.make, ...(ALIASES[car.make] ?? [])];
   const models = [car.model, ...car.aliases];
-  return [...new Set(models.flatMap(model => [model, ...makes.flatMap(make => [`${make} ${model}`, `${model} ${make}`])]).map(normalise))];
+  const forms = [...new Set(models.flatMap(model => [model, ...makes.flatMap(make => [`${make} ${model}`, `${model} ${make}`])]).map(normalise))];
+  searchNames.set(car, forms);
+  return forms;
 }
-export function exactVehicle(query: string, catalogue: Car[]): Car | undefined {
+export function exactVehicle<T extends Vehicle>(query: string, catalogue: T[]): T | undefined {
   const q = normalise(query);
   if (!q) return undefined;
   // Canonical models outrank an alias for another car (e.g. Cinquecento vs 500).
@@ -55,9 +62,12 @@ export function exactVehicle(query: string, catalogue: Car[]): Car | undefined {
   const matches = catalogue.filter(car => vehicleNames(car).includes(q));
   return matches.length === 1 ? matches[0] : undefined;
 }
-export function suggestVehicles(query: string, catalogue: Car[]): Car[] {
+export function suggestVehicles<T extends Vehicle>(query: string, catalogue: T[]): T[] {
   const q = normalise(query);
   if (!q) return [];
+  // A completed canonical name needs no spelling scan of thousands of aliases.
+  const canonicalMatches = catalogue.filter(car => normalise(car.model) === q || normalise(vehicleLabel(car)) === q);
+  if (canonicalMatches.length) return canonicalMatches.slice(0, 6);
   const limit = q.length >= 7 ? 2 : 1;
   return catalogue.map(car => {
     const forms = vehicleNames(car);
@@ -134,7 +144,7 @@ export function guessMake(r: Round, make: string, answer: string, now = Date.now
   return 'wrong';
 }
 
-export const guessVehicle = (round: Round, selected: Car, answer: Car, now = Date.now()) =>
+export const guessVehicle = (round: Round, selected: Vehicle, answer: Vehicle, now = Date.now()) =>
   guessMake(round, vehicleLabel(selected), vehicleLabel(answer), now);
 
 function random(seed: number): () => number {
@@ -158,9 +168,10 @@ export function legacyCars(bank: Car[], seed: number): Car[] {
 }
 
 export const VARIETY_START_DAY = 2; // 5 December 2026, by the player's local date.
+export const US_LIBRARY_START_DAY = 3; // Preserve the already-playable 5 December set.
 export const dailyCars = (bank: Car[], day: number): Car[] => day < VARIETY_START_DAY
   ? legacyCars(bank.filter(car => /^car-\d{3}$/.test(car.id) && Number(car.id.slice(4)) <= 100), day)
-  : selectCars(bank, day);
+  : selectCars(day < US_LIBRARY_START_DAY ? bank.filter(car => /^car-\d{3}(?:-|$)/.test(car.id)) : bank, day);
 
 /** Five varied parts, models and makes, spanning eras and car types when feasible. */
 export function selectCars(bank: Car[], seed: number): Car[] {

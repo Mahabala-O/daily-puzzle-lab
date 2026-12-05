@@ -1,0 +1,1183 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Official U.S. advertised passenger-vehicle model families; current new-model/build indexes take priority over archived product pages. Cars, SUVs, pickups and passenger minivans included; trims, hybrid variants and model years grouped. Does not claim all historically sold U.S. automobiles, private imports, or current-generation photo coverage.",
+  "availabilityDefinition": {
+    "current": "Advertised on a live U.S. lineup/build page or explicitly documented remaining new inventory.",
+    "upcoming": "Officially announced but retail timing not fully verified.",
+    "legacy": "Explicit legacy/CPO/retired material or no longer in the current new-model lists; retained separately."
+  },
+  "familyRules": [
+    "Hybrids/PHEVs/body-style derivatives share a family unless they have a distinct vehicle identity, e.g. Corolla Cross, bZ Woodland, Crown Signia.",
+    "GR Corolla and GR86 are different cases: GR Corolla is grouped with Corolla for family-level coverage; GR86 is its own model.",
+    "Regional aliases do not prove a photographed generation matches the U.S. car. Check source generation before importing a crop.",
+    "Rogue Sport/Qashqai must not be counted as Rogue. WRX must not silently reuse the Impreza answer alias.",
+    "Availability is a dated research snapshot, not a live inventory guarantee."
+  ],
+  "summary": {
+    "brands": 12,
+    "currentFamilies": 105,
+    "currentFamiliesWithExistingBankClues": 21,
+    "currentFamiliesMissingBankClues": 84,
+    "upcomingFamilies": 1,
+    "legacyFamiliesExplicitlyReviewed": 5
+  },
+  "brands": [
+    {
+      "make": "Toyota",
+      "sourceUrls": [
+        "https://www.toyota.com/all-vehicles/"
+      ],
+      "models": [
+        {
+          "model": "4Runner",
+          "aliases": [
+            "4 Runner",
+            "4Runner i-FORCE MAX"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "bZ",
+          "aliases": [
+            "bZ4X",
+            "BZ4X"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [],
+          "notes": "bZ is the current U.S. name for the bZ4X family; do not duplicate the older name as a separate model."
+        },
+        {
+          "model": "bZ Woodland",
+          "aliases": [
+            "BZ Woodland"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [],
+          "notes": "Distinct extended-body EV model; not merely a bZ trim."
+        },
+        {
+          "model": "Camry",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [
+            "car-102"
+          ]
+        },
+        {
+          "model": "C-HR",
+          "aliases": [
+            "CHR"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [
+            "car-105"
+          ],
+          "notes": "Current U.S. index advertises the returning battery-electric C-HR. Existing photo is an earlier non-EV generation; family coverage only."
+        },
+        {
+          "model": "Corolla",
+          "aliases": [
+            "Corolla Hybrid",
+            "Corolla Hatchback",
+            "GR Corolla"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [
+            "car-101"
+          ],
+          "notes": "Family-level inventory groups hybrid, hatchback and GR derivatives. A future generation/variant challenge may split the GR Corolla."
+        },
+        {
+          "model": "Corolla Cross",
+          "aliases": [
+            "Corolla Cross Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "GR86",
+          "aliases": [
+            "GR 86",
+            "86",
+            "GT86"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [
+            "car-009",
+            "car-009-arch",
+            "car-009-mirror"
+          ]
+        },
+        {
+          "model": "Grand Highlander",
+          "aliases": [
+            "Grand Highlander Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Highlander",
+          "aliases": [
+            "Highlander Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Land Cruiser",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [
+            "car-012",
+            "car-012-seat"
+          ]
+        },
+        {
+          "model": "Mirai",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Prius",
+          "aliases": [
+            "Prius Prime",
+            "Prius Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [
+            "car-011",
+            "car-011-arch",
+            "car-011-mirror"
+          ]
+        },
+        {
+          "model": "RAV4",
+          "aliases": [
+            "RAV4 Prime",
+            "RAV4 Plug-in Hybrid",
+            "RAV4 Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [
+            "car-104"
+          ]
+        },
+        {
+          "model": "Sequoia",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Sienna",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Tacoma",
+          "aliases": [
+            "Tacoma i-FORCE MAX"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Crown",
+          "aliases": [
+            "Toyota Crown"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Crown Signia",
+          "aliases": [
+            "Toyota Crown Signia"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": [],
+          "notes": "Separate crossover family from the Crown sedan."
+        },
+        {
+          "model": "Tundra",
+          "aliases": [
+            "Tundra i-FORCE MAX"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.toyota.com/all-vehicles/",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Lexus",
+      "sourceUrls": [
+        "https://pressroom.lexus.com/whats-new-for-2027/",
+        "https://pressroom.lexus.com/whats-new-for-2026/",
+        "https://www.lexus.com/models/TZ",
+        "https://www.lexus.com/models/LC",
+        "https://www.lexus.com/models/LS/?cid=LS12NBANNOUNCE"
+      ],
+      "models": [
+        {
+          "model": "ES",
+          "aliases": [
+            "ES Hybrid",
+            "ES Electric",
+            "ES 300h",
+            "ES 350h",
+            "ES 350e",
+            "ES 500e"
+          ],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": []
+        },
+        {
+          "model": "IS",
+          "aliases": [
+            "IS 350",
+            "IS F Sport"
+          ],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": [
+            "car-028",
+            "car-028-doorcard"
+          ]
+        },
+        {
+          "model": "GX",
+          "aliases": [
+            "GX Hybrid",
+            "GX Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": []
+        },
+        {
+          "model": "LX",
+          "aliases": [
+            "LX Hybrid",
+            "LX Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": []
+        },
+        {
+          "model": "NX",
+          "aliases": [
+            "NX Hybrid",
+            "NX Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": []
+        },
+        {
+          "model": "RX",
+          "aliases": [
+            "RX Hybrid",
+            "RX Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": []
+        },
+        {
+          "model": "RZ",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": []
+        },
+        {
+          "model": "TX",
+          "aliases": [
+            "TX Hybrid",
+            "TX Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": []
+        },
+        {
+          "model": "UX",
+          "aliases": [
+            "UX Hybrid",
+            "UX Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+          "existingBankIds": []
+        },
+        {
+          "model": "LS",
+          "aliases": [
+            "LS 500"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.lexus.com/models/LS/?cid=LS12NBANNOUNCE",
+          "existingBankIds": [],
+          "notes": "Final 2026 Heritage Edition. Official product page says the final few new cars remain at select U.S. dealers; limited remaining inventory, not an ongoing production line."
+        },
+        {
+          "model": "TZ",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.lexus.com/models/TZ",
+          "existingBankIds": [],
+          "notes": "Official page mixes Premium available late 2026 and Touring/Luxury arriving early 2027. Treat as announced target until current retail availability is verified; do not claim complete on-sale coverage from this timing alone."
+        },
+        {
+          "model": "LC",
+          "aliases": [
+            "LC 500",
+            "LC 500h"
+          ],
+          "availability": "legacy",
+          "officialUrl": "https://www.lexus.com/models/LC",
+          "existingBankIds": [
+            "car-027",
+            "car-027-arch",
+            "car-027-handle"
+          ],
+          "notes": "Live U.S. model page explicitly says the LC line has been retired, despite a retained 2026 newsroom page."
+        },
+        {
+          "model": "RC",
+          "aliases": [
+            "RC F"
+          ],
+          "availability": "legacy",
+          "officialUrl": "https://pressroom.lexus.com/vehicle/2025-lexus-rc/",
+          "existingBankIds": [
+            "car-199"
+          ],
+          "notes": "RC remains in historical product navigation but is absent from both 2026 and 2027 new-model lists. Retained for historical-library planning, not current coverage."
+        }
+      ]
+    },
+    {
+      "make": "Honda",
+      "sourceUrls": [
+        "https://automobiles.honda.com/vehicles"
+      ],
+      "models": [
+        {
+          "model": "Accord",
+          "aliases": [
+            "Accord Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": [
+            "car-107"
+          ]
+        },
+        {
+          "model": "Civic",
+          "aliases": [
+            "Civic Si",
+            "Civic Type R",
+            "Civic Hybrid",
+            "Civic Hatchback"
+          ],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": [
+            "car-013",
+            "car-013-arch",
+            "car-013-mirror"
+          ]
+        },
+        {
+          "model": "CR-V",
+          "aliases": [
+            "CRV",
+            "CR-V Hybrid",
+            "CR-V e:FCEV"
+          ],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": [
+            "car-109"
+          ]
+        },
+        {
+          "model": "HR-V",
+          "aliases": [
+            "HRV"
+          ],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": [
+            "car-110"
+          ]
+        },
+        {
+          "model": "Odyssey",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Passport",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Pilot",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Prelude",
+          "aliases": [
+            "Prelude Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": [
+            "car-016",
+            "car-016-arch",
+            "car-016-mirror"
+          ]
+        },
+        {
+          "model": "Prologue",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Ridgeline",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://automobiles.honda.com/vehicles",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Acura",
+      "sourceUrls": [
+        "https://www.acura.com/vehicles"
+      ],
+      "models": [
+        {
+          "model": "ADX",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.acura.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Integra",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.acura.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "MDX",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.acura.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "RDX",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.acura.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "ZDX",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.acura.com/vehicles",
+          "existingBankIds": [],
+          "notes": "Live model index explicitly promotes certified pre-owned ZDX rather than a new vehicle."
+        }
+      ]
+    },
+    {
+      "make": "Nissan",
+      "sourceUrls": [
+        "https://www.nissanusa.com/vehicles/new.html"
+      ],
+      "models": [
+        {
+          "model": "Altima",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Armada",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Frontier",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Kicks",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Leaf",
+          "aliases": [
+            "LEAF"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": [
+            "car-164"
+          ],
+          "notes": "Current 2026 U.S. Leaf is a crossover; existing photo is an earlier hatchback generation. Family coverage only."
+        },
+        {
+          "model": "Murano",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Pathfinder",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Rogue",
+          "aliases": [
+            "Rogue Hybrid",
+            "Rogue Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": [],
+          "notes": "Rogue Sport / Qashqai is a different smaller model; it cannot satisfy Rogue coverage."
+        },
+        {
+          "model": "Z",
+          "aliases": [
+            "Fairlady Z",
+            "400Z"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+          "existingBankIds": [],
+          "notes": "Current RZ34 marketed simply as Z; keep 300ZX and 370Z as historical distinct model names in the game."
+        }
+      ]
+    },
+    {
+      "make": "Infiniti",
+      "sourceUrls": [
+        "https://www.infinitiusa.com/vehicles/new-vehicles.html"
+      ],
+      "models": [
+        {
+          "model": "QX60",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.infinitiusa.com/vehicles/new-vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "QX65",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.infinitiusa.com/vehicles/crossovers/qx65.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "QX80",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.infinitiusa.com/vehicles/new-vehicles.html",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Mazda",
+      "sourceUrls": [
+        "https://www.mazdausa.com/vehicles"
+      ],
+      "models": [
+        {
+          "model": "3",
+          "aliases": [
+            "Mazda3",
+            "Mazda 3",
+            "Mazda3 Hatchback",
+            "Mazda3 Sedan"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mazdausa.com/vehicles",
+          "existingBankIds": [
+            "car-165"
+          ]
+        },
+        {
+          "model": "CX-30",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.mazdausa.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "CX-5",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.mazdausa.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "CX-50",
+          "aliases": [
+            "CX50",
+            "CX-50 Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mazdausa.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "CX-70",
+          "aliases": [
+            "CX70",
+            "CX-70 Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mazdausa.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "CX-90",
+          "aliases": [
+            "CX90",
+            "CX-90 Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mazdausa.com/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "MX-5",
+          "aliases": [
+            "Miata",
+            "MX5",
+            "MX-5 Miata",
+            "Roadster"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mazdausa.com/vehicles",
+          "existingBankIds": [
+            "car-004",
+            "car-004-arch"
+          ]
+        }
+      ]
+    },
+    {
+      "make": "Subaru",
+      "sourceUrls": [
+        "https://www.subaru.com/vehicles/all-vehicles.html",
+        "https://www.subaru.com/vehicle-info/all-vehicles.html"
+      ],
+      "models": [
+        {
+          "model": "Ascent",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "BRZ",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": [
+            "car-023",
+            "car-023-arch"
+          ]
+        },
+        {
+          "model": "Crosstrek",
+          "aliases": [
+            "XV",
+            "XV Crosstrek",
+            "Crosstrek Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Forester",
+          "aliases": [
+            "Forester Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": [
+            "car-168"
+          ]
+        },
+        {
+          "model": "Impreza",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": [
+            "car-022",
+            "car-022-seat"
+          ]
+        },
+        {
+          "model": "Outback",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Solterra",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Trailseeker",
+          "aliases": [
+            "E-Outback"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": [],
+          "notes": "U.S. name is Trailseeker. E-Outback is a regional alias; do not merge it with the gasoline Outback."
+        },
+        {
+          "model": "Uncharted",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "WRX",
+          "aliases": [
+            "WRX STI",
+            "WRX STi"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+          "existingBankIds": [],
+          "notes": "Current WRX is its own model family. Existing Impreza clue aliases may include WRX; resolve this answer collision before adding a distinct WRX answer."
+        }
+      ]
+    },
+    {
+      "make": "Mitsubishi",
+      "sourceUrls": [
+        "https://www.mitsubishicars.com/cars-and-suvs"
+      ],
+      "models": [
+        {
+          "model": "Eclipse Cross",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs",
+          "existingBankIds": []
+        },
+        {
+          "model": "Eclipse Sportback EV",
+          "aliases": [
+            "Eclipse Sportback"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs/eclipse-sportback-ev",
+          "existingBankIds": [],
+          "notes": "Official U.S. vehicle index now has a 2027 price and Build & Price link. Do not substitute the unrelated historic Eclipse coupe."
+        },
+        {
+          "model": "Outlander",
+          "aliases": [
+            "Outlander PHEV",
+            "Outlander Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs",
+          "existingBankIds": []
+        },
+        {
+          "model": "Outlander Sport",
+          "aliases": [
+            "RVR",
+            "ASX"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs",
+          "existingBankIds": [],
+          "notes": "Older-generation ASX/RVR corresponds to U.S. Outlander Sport; newer Renault-based European ASX is not the same photographed car."
+        },
+        {
+          "model": "Mirage",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs",
+          "existingBankIds": [],
+          "notes": "Official navigation labels Mirage and Mirage G4 as Legacy."
+        },
+        {
+          "model": "Mirage G4",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs",
+          "existingBankIds": [],
+          "notes": "Official navigation labels this sedan Legacy; distinct body/model name from Mirage hatchback."
+        }
+      ]
+    },
+    {
+      "make": "Hyundai",
+      "sourceUrls": [
+        "https://www.hyundaiusa.com/us/en/vehicles"
+      ],
+      "models": [
+        {
+          "model": "Elantra",
+          "aliases": [
+            "Elantra Hybrid",
+            "Elantra Plug-in Hybrid",
+            "Avante",
+            "Elantra N"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Ioniq 5",
+          "aliases": [
+            "IONIQ5",
+            "Ioniq 5 N"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": [
+            "car-150"
+          ]
+        },
+        {
+          "model": "Ioniq 6",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Ioniq 9",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Kona",
+          "aliases": [
+            "Kona Electric",
+            "Kona N"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Palisade",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Santa Cruz",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Santa Fe",
+          "aliases": [
+            "Santa Fe Hybrid",
+            "Santa Fe Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Sonata",
+          "aliases": [
+            "Sonata Hybrid",
+            "Sonata Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Tucson",
+          "aliases": [
+            "Tucson Hybrid",
+            "Tucson Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Venue",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Kia",
+      "sourceUrls": [
+        "https://www.kia.com/us/en/vehicles",
+        "https://www.kia.com/us/en/vehicles/build?ads_rl=9291568117",
+        "https://www.kia.com/us/en/inventory/landing?seriesId=GAE&year=2026",
+        "https://www.kia.com/content/dam/kia/us/brochures/KIA_Full-Line_Brochure.pdf"
+      ],
+      "models": [
+        {
+          "model": "Carnival",
+          "aliases": [
+            "Carnival Hybrid",
+            "Carnival Plug-in Hybrid",
+            "Carnival MPV",
+            "Sedona"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "EV3",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "EV6",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "EV9",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "K4",
+          "aliases": [
+            "K4 Hatchback",
+            "K4 Sedan"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "K5",
+          "aliases": [
+            "Optima"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": [],
+          "notes": "U.S. Optima is the older market name in this lineage. If historic Optima is a separate answer later, canonical-model priority must remain explicit."
+        },
+        {
+          "model": "Niro",
+          "aliases": [
+            "Niro EV",
+            "Niro Hybrid",
+            "Niro Plug-in Hybrid",
+            "e-Niro"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Seltos",
+          "aliases": [
+            "Seltos Hybrid",
+            "Seltos Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Sorento",
+          "aliases": [
+            "Sorento Hybrid",
+            "Sorento Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "Sportage",
+          "aliases": [
+            "Sportage Hybrid",
+            "Sportage Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": [
+            "car-153"
+          ]
+        },
+        {
+          "model": "Telluride",
+          "aliases": [
+            "Telluride Hybrid",
+            "Telluride Plug-in Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.kia.com/us/en/vehicles",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Genesis",
+      "sourceUrls": [
+        "https://www.genesis.com/us/en/home"
+      ],
+      "models": [
+        {
+          "model": "G70",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.genesis.com/us/en/home",
+          "existingBankIds": []
+        },
+        {
+          "model": "G80",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.genesis.com/us/en/home",
+          "existingBankIds": []
+        },
+        {
+          "model": "G90",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.genesis.com/us/en/home",
+          "existingBankIds": []
+        },
+        {
+          "model": "GV60",
+          "aliases": [
+            "GV60 Magma"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.genesis.com/us/en/home",
+          "existingBankIds": []
+        },
+        {
+          "model": "GV70",
+          "aliases": [
+            "Electrified GV70",
+            "GV70 Electric"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.genesis.com/us/en/home",
+          "existingBankIds": []
+        },
+        {
+          "model": "GV80",
+          "aliases": [
+            "GV80 Coupe"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.genesis.com/us/en/home",
+          "existingBankIds": []
+        }
+      ]
+    }
+  ],
+  "unresolved": [
+    "Lexus TZ retail handover timing varies by trim; currently marked upcoming until exact available inventory is verified.",
+    "Some Subaru/Kia pages render sparse text to the reader. Official indexed results and live inventory/build navigation were used; keep these source URLs for a later browser recheck.",
+    "Toyota C-HR, Nissan Leaf, Honda Prelude and other existing families may need new-generation photographs even where family-level coverage is already present.",
+    "Kia EV4 and Subaru Getaway are not counted as current in this manifest because they were not listed in the current U.S. model-family index observed; future official announcement audits may add upcoming rows."
+  ]
+}

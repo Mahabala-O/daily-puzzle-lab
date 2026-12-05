@@ -50,27 +50,8 @@ function inDetailStatus(): Status {
   return { state: 'new', text: `Play Nº ${day}`, streak };
 }
 
-function inDetailArt(): SVGSVGElement {
-  // A coupé in faint outline; only the cropped detail is drawn in ink, as in the game.
-  const body = 'M30 104V90Q30 78 44 76L86 70Q106 46 140 44Q170 44 194 66L238 75Q252 79 252 94V104H229A23 23 0 0 0 183 104H97A23 23 0 0 0 51 104Z';
-  const glass = 'M100 69Q114 53 138 51Q160 51 178 66Z';
-  const car = (cls: string) => [
-    s('path', { class: cls, d: body }),
-    s('path', { class: cls, d: glass }),
-    s('path', { class: cls, d: 'M140 52V67 M120 84H134' }),
-    ...[74, 206].map(cx => s('circle', { class: cls, cx, cy: 106, r: 16 })),
-    ...[74, 206].map(cx => s('circle', { class: cls, cx, cy: 106, r: 5 })),
-  ];
-  const [x, y, w, hgt] = [196, 58, 72, 58];
-  const c = 11;
-  return s('svg', { class: 'art', viewBox: '0 0 280 150', 'aria-hidden': 'true' },
-    s('defs', {}, s('clipPath', { id: 'detail-crop' }, s('rect', { x, y, width: w, height: hgt, rx: 4 }))),
-    s('line', { class: 'a-road', x1: 14, x2: 266, y1: 123, y2: 123 }),
-    ...car('a-car-faint'),
-    s('g', { 'clip-path': 'url(#detail-crop)' },
-      ...car('a-car'),
-      s('path', { class: 'a-accent', d: 'M232 80L247 83Q250 84 249 87L246 90L234 87Q230 85 232 80Z' })),
-    s('path', { class: 'a-frame', d: `M${x - 6} ${y + c}V${y - 6}H${x + c} M${x + w - c} ${y - 6}H${x + w + 6}V${y + c} M${x + w + 6} ${y + hgt - c}V${y + hgt + 6}H${x + w - c} M${x + c} ${y + hgt + 6}H${x - 6}V${y + hgt - c}` }));
+function inDetailArt(): HTMLImageElement {
+  return h('img', { class: 'art', src: '/art/in-detail.svg', alt: '', width: '280', height: '150', 'aria-hidden': 'true', decoding: 'async' }) as HTMLImageElement;
 }
 
 /* Small drawings for each card, in the same ink-and-orange style. */
@@ -108,7 +89,7 @@ interface Game {
   kind: string;
   blurb: string;
   length: string;
-  art: () => SVGSVGElement;
+  art: () => SVGSVGElement | HTMLImageElement;
   status: () => Status;
 }
 

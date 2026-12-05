@@ -1,0 +1,530 @@
+[
+  {
+    "id": "us-detail-001",
+    "baseId": "car-101",
+    "detail": "Rear quarter-window surround",
+    "crop": [
+      0.445312,
+      0.160514,
+      0.15,
+      0.308186
+    ],
+    "hintCrop": [
+      0.4,
+      0.081862,
+      0.310156,
+      0.637239
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-002",
+    "baseId": "car-102",
+    "detail": "Gear selector surround",
+    "crop": [
+      0.35625,
+      0.639583,
+      0.1875,
+      0.25
+    ],
+    "hintCrop": [
+      0.292187,
+      0.480208,
+      0.345313,
+      0.460417
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-003",
+    "baseId": "car-107",
+    "detail": "Centre vents and climate controls",
+    "crop": [
+      0.55,
+      0.105208,
+      0.15,
+      0.2
+    ],
+    "hintCrop": [
+      0.46875,
+      0.1,
+      0.323437,
+      0.43125
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-004",
+    "baseId": "car-013",
+    "detail": "Front fog-light recess",
+    "crop": [
+      0.270313,
+      0.607362,
+      0.15,
+      0.294479
+    ],
+    "hintCrop": [
+      0.229687,
+      0.489264,
+      0.239844,
+      0.470859
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-005",
+    "baseId": "car-109",
+    "detail": "Door protective moulding",
+    "crop": [
+      0.189844,
+      0.340845,
+      0.270313,
+      0.487324
+    ],
+    "hintCrop": [
+      0.079687,
+      0.242254,
+      0.420312,
+      0.757746
+    ],
+    "category": "trim",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-006",
+    "baseId": "car-168",
+    "detail": "Climate-control panel",
+    "crop": [
+      0.45,
+      0.56978,
+      0.15,
+      0.201469
+    ],
+    "hintCrop": [
+      0.317969,
+      0.339979,
+      0.394531,
+      0.529906
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-007",
+    "baseId": "car-022",
+    "detail": "Upper dashboard display pod",
+    "crop": [
+      0.429688,
+      0.091667,
+      0.2,
+      0.266667
+    ],
+    "hintCrop": [
+      0.339062,
+      0.091667,
+      0.38125,
+      0.508333
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-008",
+    "baseId": "car-060",
+    "detail": "Flush door handle",
+    "crop": [
+      0.185156,
+      0.376761,
+      0.070312,
+      0.105634
+    ],
+    "hintCrop": [
+      0.107031,
+      0.25,
+      0.266406,
+      0.400235
+    ],
+    "category": "trim",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-009",
+    "baseId": "car-059",
+    "detail": "Rear quarter-window arc",
+    "crop": [
+      0.680469,
+      0.078864,
+      0.179688,
+      0.362776
+    ],
+    "hintCrop": [
+      0.5875,
+      0.078864,
+      0.324219,
+      0.654574
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-010",
+    "baseId": "car-046",
+    "detail": "Bonnet heat extractor",
+    "crop": [
+      0.579688,
+      0.239227,
+      0.189844,
+      0.36107
+    ],
+    "hintCrop": [
+      0.489844,
+      0.105498,
+      0.310156,
+      0.589896
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "performance",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-011",
+    "baseId": "car-050",
+    "detail": "Gear-selector handle and gaiter",
+    "crop": [
+      0.439844,
+      0.738889,
+      0.079687,
+      0.141667
+    ],
+    "hintCrop": [
+      0.370312,
+      0.536111,
+      0.239844,
+      0.426389
+    ],
+    "category": "gear controls",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-012",
+    "baseId": "car-056",
+    "detail": "Rear roof buttress",
+    "crop": [
+      0.120313,
+      0.101892,
+      0.179688,
+      0.334789
+    ],
+    "hintCrop": [
+      0.05,
+      0.0,
+      0.360156,
+      0.671033
+    ],
+    "category": "bodywork",
+    "difficulty": "medium",
+    "segment": "performance",
+    "era": "classic",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-013",
+    "baseId": "car-054",
+    "detail": "Round fuel-filler door",
+    "crop": [
+      0.829688,
+      0.28445,
+      0.1,
+      0.16182
+    ],
+    "hintCrop": [
+      0.697656,
+      0.219975,
+      0.284375,
+      0.460177
+    ],
+    "category": "trim",
+    "difficulty": "medium",
+    "segment": "performance",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-014",
+    "baseId": "car-051",
+    "detail": "Sculpted side air intake",
+    "crop": [
+      0.789844,
+      0.280125,
+      0.15,
+      0.300469
+    ],
+    "hintCrop": [
+      0.675,
+      0.200313,
+      0.299219,
+      0.599374
+    ],
+    "category": "bodywork",
+    "difficulty": "easy",
+    "segment": "performance",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-015",
+    "baseId": "car-104",
+    "detail": "Rear wheel-arch flare and pinstripe",
+    "crop": [
+      0.170313,
+      0.379127,
+      0.279687,
+      0.381257
+    ],
+    "hintCrop": [
+      0.073438,
+      0.309904,
+      0.432812,
+      0.589989
+    ],
+    "category": "bodywork",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-016",
+    "baseId": "car-105",
+    "detail": "High-mounted rear door handle",
+    "crop": [
+      0.420312,
+      0.104704,
+      0.139844,
+      0.271624
+    ],
+    "hintCrop": [
+      0.353125,
+      0.080425,
+      0.334375,
+      0.649469
+    ],
+    "category": "trim",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-017",
+    "baseId": "car-110",
+    "detail": "Climate dials beneath honeycomb trim",
+    "crop": [
+      0.570312,
+      0.377778,
+      0.25,
+      0.444444
+    ],
+    "hintCrop": [
+      0.510156,
+      0.213889,
+      0.4,
+      0.711111
+    ],
+    "category": "dashboard",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-019",
+    "baseId": "car-164",
+    "detail": "Circular electronic gear selector",
+    "crop": [
+      0.404687,
+      0.6,
+      0.120313,
+      0.160417
+    ],
+    "hintCrop": [
+      0.33125,
+      0.479167,
+      0.278125,
+      0.370833
+    ],
+    "category": "gear controls",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-020",
+    "baseId": "car-106",
+    "detail": "Slider climate controls and centre vents",
+    "crop": [
+      0.470313,
+      0.202083,
+      0.2,
+      0.266667
+    ],
+    "hintCrop": [
+      0.432812,
+      0.15,
+      0.285156,
+      0.380208
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-021",
+    "baseId": "car-165",
+    "detail": "Gear selector and rotary controller",
+    "crop": [
+      0.466406,
+      0.600234,
+      0.186719,
+      0.280188
+    ],
+    "hintCrop": [
+      0.383594,
+      0.450176,
+      0.313281,
+      0.470106
+    ],
+    "category": "gear controls",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-022",
+    "baseId": "car-169",
+    "detail": "Rear quarter-window outline",
+    "crop": [
+      0.479687,
+      0.135303,
+      0.139844,
+      0.278383
+    ],
+    "hintCrop": [
+      0.4,
+      0.080871,
+      0.330469,
+      0.657854
+    ],
+    "category": "bodywork",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-023",
+    "baseId": "car-052",
+    "detail": "Lower running-light recess",
+    "crop": [
+      0.339844,
+      0.531479,
+      0.179688,
+      0.33675
+    ],
+    "hintCrop": [
+      0.25625,
+      0.219619,
+      0.346875,
+      0.650073
+    ],
+    "category": "lighting",
+    "difficulty": "medium",
+    "segment": "performance",
+    "era": "modern",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-024",
+    "baseId": "car-012",
+    "detail": "Dashboard clock and centre vent",
+    "crop": [
+      0.470313,
+      0.215625,
+      0.179688,
+      0.239583
+    ],
+    "hintCrop": [
+      0.360156,
+      0.196875,
+      0.320312,
+      0.427083
+    ],
+    "category": "dashboard",
+    "difficulty": "hard",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  },
+  {
+    "id": "us-detail-025",
+    "baseId": "car-053",
+    "detail": "Two-tone rear-quarter sweep",
+    "crop": [
+      0.550312,
+      0.498333,
+      0.210151,
+      0.393333
+    ],
+    "hintCrop": [
+      0.430098,
+      0.363333,
+      0.34016,
+      0.636667
+    ],
+    "category": "trim",
+    "difficulty": "medium",
+    "segment": "everyday",
+    "era": "classic",
+    "visualReview": true
+  }
+]
