@@ -69,7 +69,7 @@ root.append(
     h('p', {}, 'Start at 100 points. Each wrong answer costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
     h('p', {}, `${catalogue.length} models and ${cars.length} photographed details, from everyday cars old and new to performance and special cars. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
   statsHost,
-  h('footer', { class: 'foot' }, h('span', {}, 'Small details. Big giveaways.'), h('a', { href: '../' }, 'Puzzle Lab')),
+  h('footer', { class: 'foot' }, h('span', {}, 'Small details. Big giveaways.'), h('a', { href: '../' }, 'Squint')),
   announcer,
 );
 document.querySelector('#stats-link')!.addEventListener('click', () => {
@@ -291,7 +291,7 @@ function renderStats() {
   const streak = stats.lastDay >= today - 1 ? stats.streak : 0;
   const details = h('details', { id: 'your-stats', class: 'detail-stats', open: wasOpen }, h('summary', {}, 'Your stats'),
     h('p', { class: 'stats-explanation' }, 'Daily games, saved in this browser. Practice doesn’t count.'),
-    h('p', { class: 'stats-explanation' }, h('a', { class: 'daily-link', href: '../stats/#detail' }, 'View all Puzzle Lab stats')),
+    h('p', { class: 'stats-explanation' }, h('a', { class: 'daily-link', href: '../stats/#detail' }, 'View all your Squint stats')),
     h('dl', { class: 'stats-grid' }, ...[
       [stats.played, 'Played'], [stats.played ? Math.round(stats.totalScore / stats.played) : 0, 'Average / 500'],
       [stats.bestScore, 'Best / 500'], [streak, 'Day streak'], [stats.bestStreak, 'Best streak'],

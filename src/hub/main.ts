@@ -150,7 +150,7 @@ const done = GAMES.filter((g) => g.status().state === 'done').length;
 root.append(
   h('header', { class: 'top hub-top' },
     h('div', { class: 'brand' },
-      h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'Puzzle Lab'),
+      h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'Squint'),
       h('span', { class: 'no' }, today)),
     h('div', { class: 'total', 'aria-label': 'Puzzles done today' }, `${done}/${GAMES.length}`, h('small', {}, 'done today'))),
   h('p', { class: 'intro' }, 'Small daily puzzles about words, logic and judging by eye. Everyone gets the same puzzles each day, and near misses still count.'),
