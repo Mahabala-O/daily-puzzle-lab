@@ -22,7 +22,7 @@
     "researchedFamilies": 2178,
     "verifiedUSFamilies": 727,
     "currentlyAdvertised": 301,
-    "verifiedFamiliesWithPhoto": 204,
+    "verifiedFamiliesWithPhoto": 197,
     "verifiedFamiliesWithCandidate": 25,
     "playableModels": 316,
     "playableClues": 400,
@@ -8867,14 +8867,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-083"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": false,
       "currentlyAdvertised": false,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-fc10e29c2cce",
@@ -63064,14 +63062,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-087"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": true,
       "currentlyAdvertised": true,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-db9428b794ed",
@@ -63095,14 +63091,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-087"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": true,
       "currentlyAdvertised": true,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-6876bfa5a740",
@@ -63126,14 +63120,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-087"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": true,
       "currentlyAdvertised": true,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-15f7cfaa2f10",
@@ -75656,14 +75648,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-197"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": false,
       "currentlyAdvertised": false,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-f78728fd1fc2",
@@ -78432,15 +78422,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-024",
-        "car-024-arch"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": false,
       "currentlyAdvertised": false,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-fbebb08b3098",
@@ -88275,15 +88262,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-057",
-        "car-057-seat"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": false,
       "currentlyAdvertised": false,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-142d6e2ad571",
@@ -91144,14 +91128,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "us-import-059"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": true,
       "currentlyAdvertised": true,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-03ddd33cf786",
@@ -91344,14 +91326,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "us-import-053"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": true,
       "currentlyAdvertised": true,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-c7e9f5060b23",
@@ -100641,16 +100621,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-022",
-        "car-022-seat",
-        "us-detail-007"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": false,
       "currentlyAdvertised": false,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-5cad4890c69b",
@@ -100827,15 +100803,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-169",
-        "us-detail-022"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": false,
       "currentlyAdvertised": false,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-db16084e0e20",
@@ -101405,18 +101378,14 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-022",
-        "car-022-seat",
-        "us-detail-007"
-      ],
+      "existingBankIds": [],
       "notes": [
         "Current WRX is its own model family. Existing Impreza clue aliases may include WRX; resolve this answer collision before adding a distinct WRX answer."
       ],
       "verifiedUS": true,
       "currentlyAdvertised": true,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-77072c064001",
@@ -102354,16 +102323,14 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-155"
-      ],
+      "existingBankIds": [],
       "notes": [
         "Do not count modern Jimny bank image as this historical U.S. generation."
       ],
       "verifiedUS": true,
       "currentlyAdvertised": false,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-5f1d5c60002a",
@@ -110717,14 +110684,12 @@
           }
         }
       ],
-      "existingBankIds": [
-        "car-143"
-      ],
+      "existingBankIds": [],
       "notes": [],
       "verifiedUS": false,
       "currentlyAdvertised": false,
       "photoCandidates": [],
-      "photoStatus": "family-photo-present"
+      "photoStatus": "needs-source"
     },
     {
       "id": "us-7a1f3707d2ad",

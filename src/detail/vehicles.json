@@ -9,8 +9,7 @@
       "Bronco Black Diamond 4WD",
       "Bronco Outer Banks 4WD",
       "Bronco Raptor 4WD",
-      "Bronco Sasquatch 4WD",
-      "Bronco Sport Sasquatch 4WD"
+      "Bronco Sasquatch 4WD"
     ]
   },
   {
@@ -227,23 +226,7 @@
     "id": "car-115",
     "make": "Ford",
     "model": "Kuga",
-    "aliases": [
-      "Escape",
-      "Escape 2WD",
-      "Escape 4WD",
-      "Escape 4WD FFV",
-      "Escape AWD",
-      "Escape AWD FFV",
-      "Escape AWD HEV",
-      "Escape FWD",
-      "Escape FWD FFV",
-      "Escape FWD HEV",
-      "Escape FWD PHEV",
-      "Escape Hybrid 2WD",
-      "Escape Hybrid 4WD",
-      "Escape Hybrid AWD",
-      "Escape Hybrid FWD"
-    ]
+    "aliases": []
   },
   {
     "id": "us-c41e02155460",
@@ -397,10 +380,6 @@
     "model": "Equinox",
     "aliases": [
       "Equinox AWD",
-      "Equinox EV AWD",
-      "Equinox EV AWD (11 kW Charger)",
-      "Equinox EV AWD (19 kW Charger)",
-      "Equinox EV FWD",
       "Equinox FWD"
     ]
   },
@@ -419,11 +398,6 @@
       "Blazer 2WD",
       "Blazer 4WD",
       "Blazer AWD",
-      "Blazer EV AWD",
-      "Blazer EV AWD SS",
-      "Blazer EV FWD",
-      "Blazer EV FWD 22 inch tire",
-      "Blazer EV RWD",
       "Blazer FWD",
       "Blazer V1500 4WD",
       "K10 Blazer 4WD",
@@ -615,9 +589,11 @@
       "Yukon K1500 4WD",
       "Yukon K1500 XL 4WD",
       "Yukon XL",
+      "Yukon XL 1500",
       "Yukon XL 1500 2WD",
       "Yukon XL 1500 4WD",
       "Yukon XL 1500 AWD",
+      "Yukon XL 2500",
       "Yukon XL 2500 2WD",
       "Yukon XL 2500 4WD",
       "Yukon XL 2WD",
@@ -1460,8 +1436,6 @@
       "bZ LIMITED",
       "bZ LIMITED (energy capacity 191 Ah)",
       "bZ LIMITED (energy capacity 200 Ah)",
-      "bZ Woodland AWD 235/60R18",
-      "bZ Woodland AWD 235/65R18",
       "bZ4X"
     ]
   },
@@ -2454,11 +2428,7 @@
       "Impreza 4-Door",
       "Impreza 5-Door",
       "Impreza Sport 4-Door",
-      "Impreza Sport 5-Door",
-      "WRX",
-      "WRX STI",
-      "WRX STI Type RA",
-      "WRX STi"
+      "Impreza Sport 5-Door"
     ]
   },
   {
@@ -2500,15 +2470,10 @@
     ]
   },
   {
-    "id": "car-022",
+    "id": "us-5c207c59ba4e",
     "make": "Subaru",
-    "model": "Impreza",
+    "model": "WRX",
     "aliases": [
-      "Impreza 4-Door",
-      "Impreza 5-Door",
-      "Impreza Sport 4-Door",
-      "Impreza Sport 5-Door",
-      "WRX",
       "WRX STI",
       "WRX STI Type RA",
       "WRX STi"
@@ -2541,9 +2506,7 @@
       "Outlander 2WD",
       "Outlander 4WD",
       "Outlander PHEV",
-      "Outlander Plug-in Hybrid",
-      "Outlander Sport 2WD",
-      "Outlander Sport 4WD"
+      "Outlander Plug-in Hybrid"
     ]
   },
   {
@@ -2560,7 +2523,6 @@
     "make": "Mitsubishi",
     "model": "Mirage",
     "aliases": [
-      "Mirage G4",
       "Mirage Wagon"
     ]
   },
@@ -4145,14 +4107,6 @@
     "make": "Mini",
     "model": "Countryman",
     "aliases": [
-      "Cooper Countryman",
-      "Cooper Countryman All4",
-      "Cooper Countryman Coupe",
-      "Cooper S Countryman",
-      "Cooper S Countryman All4",
-      "Cooper S Countryman Coupe",
-      "Cooper S Countryman Coupe All4",
-      "Cooper SE Countryman All4",
       "Countryman S ALL4",
       "Countryman S ALL4 Untamed",
       "Countryman S All4",
@@ -4235,8 +4189,7 @@
     "make": "Volvo",
     "model": "EX40",
     "aliases": [
-      "EX40 Twin",
-      "XC40 Recharge"
+      "EX40 Twin"
     ]
   },
   {
@@ -4466,8 +4419,6 @@
       "Macan 4 Electric 20in Wheels",
       "Macan 4S Electric",
       "Macan EV",
-      "Macan Electric",
-      "Macan Electric 20in Wheels",
       "Macan GTS",
       "Macan GTS Electric",
       "Macan S",
@@ -4478,24 +4429,10 @@
     ]
   },
   {
-    "id": "us-import-053",
+    "id": "us-361778167c4b",
     "make": "Porsche",
-    "model": "Macan",
-    "aliases": [
-      "Macan 4 Electric",
-      "Macan 4 Electric 20in Wheels",
-      "Macan 4S Electric",
-      "Macan EV",
-      "Macan Electric",
-      "Macan Electric 20in Wheels",
-      "Macan GTS",
-      "Macan GTS Electric",
-      "Macan S",
-      "Macan T",
-      "Macan Turbo",
-      "Macan Turbo Electric",
-      "Macan Turbo Kit"
-    ]
+    "model": "Macan Electric",
+    "aliases": []
   },
   {
     "id": "us-import-059",
@@ -4508,8 +4445,6 @@
       "Cayenne Coupe Electric Range Setup",
       "Cayenne Diesel",
       "Cayenne EV",
-      "Cayenne Electric",
-      "Cayenne Electric Range Setup",
       "Cayenne GTS",
       "Cayenne GTS Coupe",
       "Cayenne Platinum",
@@ -4545,51 +4480,10 @@
     ]
   },
   {
-    "id": "us-import-059",
+    "id": "us-08d599f2c441",
     "make": "Porsche",
-    "model": "Cayenne",
-    "aliases": [
-      "Cayenne / Cayenne Coupe",
-      "Cayenne Coupe",
-      "Cayenne Coupe Electric",
-      "Cayenne Coupe Electric Range Setup",
-      "Cayenne Diesel",
-      "Cayenne EV",
-      "Cayenne Electric",
-      "Cayenne Electric Range Setup",
-      "Cayenne GTS",
-      "Cayenne GTS Coupe",
-      "Cayenne Platinum",
-      "Cayenne S",
-      "Cayenne S Coupe",
-      "Cayenne S Coupe Electric",
-      "Cayenne S Coupe Electric Range Setup",
-      "Cayenne S E-Hybrid",
-      "Cayenne S E-Hybrid Coupe",
-      "Cayenne S Electric",
-      "Cayenne S Electric Range Setup",
-      "Cayenne S Hybrid",
-      "Cayenne S e-Hybrid",
-      "Cayenne TransSiberia",
-      "Cayenne Turbo",
-      "Cayenne Turbo Coupe",
-      "Cayenne Turbo Coupe Electric",
-      "Cayenne Turbo Coupe Electric w/21in All-Season Tires",
-      "Cayenne Turbo E-Hybrid",
-      "Cayenne Turbo E-Hybrid Coupe",
-      "Cayenne Turbo Electric",
-      "Cayenne Turbo Electric w/21in All-Season Tires",
-      "Cayenne Turbo GT",
-      "Cayenne Turbo GT Coupe",
-      "Cayenne Turbo Kit",
-      "Cayenne Turbo S",
-      "Cayenne Turbo S e-Hybrid",
-      "Cayenne Turbo S e-Hybrid Coupe",
-      "Cayenne Turbo S/Coupe E-Hybrid",
-      "Cayenne e-Hybrid",
-      "Cayenne e-Hybrid Coupe",
-      "Cayenne/Coupe E-Hybrid"
-    ]
+    "model": "Cayenne Electric",
+    "aliases": []
   },
   {
     "id": "car-087",
@@ -4603,23 +4497,12 @@
       "New Range Rover P400 LWB MHEV",
       "New Range Rover P400 MHEV",
       "New Range Rover P440 PHEV",
-      "New Range Rover Sport",
-      "New Range Rover Sport P360 MHEV",
-      "New Range Rover Sport P400 MHEV",
-      "New Range Rover Sport P440 PHEV",
       "Range Rover 4.0",
       "Range Rover 4.6",
       "Range Rover County",
       "Range Rover County Classic",
       "Range Rover County LWB",
       "Range Rover Electric",
-      "Range Rover Evoque",
-      "Range Rover Evoque (286 Hp)",
-      "Range Rover Evoque 237HP",
-      "Range Rover Evoque 286HP",
-      "Range Rover Evoque Cabriolet",
-      "Range Rover Evoque Convertible",
-      "Range Rover Evoque MHEV",
       "Range Rover FFV",
       "Range Rover L FFV",
       "Range Rover LWB",
@@ -4636,212 +4519,26 @@
       "Range Rover SV LWB MHEV",
       "Range Rover SV MHEV",
       "Range Rover SVA",
-      "Range Rover Sport",
-      "Range Rover Sport FFV",
-      "Range Rover Sport MHEV",
-      "Range Rover Sport P360 MHEV",
-      "Range Rover Sport P400 MHEV",
-      "Range Rover Sport P460 PHEV",
-      "Range Rover Sport PHEV",
-      "Range Rover Sport SVR",
-      "Range Rover Sport SVR MHEV",
-      "Range Rover Sport TDV6",
-      "Range Rover TDV6",
-      "Range Rover Velar",
-      "Range Rover Velar P300",
-      "Range Rover Velar P340 MHEV",
-      "Range Rover Velar P380",
-      "Range Rover Velar P400 MHEV"
+      "Range Rover TDV6"
     ]
   },
   {
-    "id": "car-087",
+    "id": "us-db9428b794ed",
     "make": "Land Rover",
-    "model": "Range Rover",
-    "aliases": [
-      "New Range Rover",
-      "New Range Rover LWB",
-      "New Range Rover P360 LWB MHEV",
-      "New Range Rover P360 MHEV",
-      "New Range Rover P400 LWB MHEV",
-      "New Range Rover P400 MHEV",
-      "New Range Rover P440 PHEV",
-      "New Range Rover Sport",
-      "New Range Rover Sport P360 MHEV",
-      "New Range Rover Sport P400 MHEV",
-      "New Range Rover Sport P440 PHEV",
-      "Range Rover 4.0",
-      "Range Rover 4.6",
-      "Range Rover County",
-      "Range Rover County Classic",
-      "Range Rover County LWB",
-      "Range Rover Electric",
-      "Range Rover Evoque",
-      "Range Rover Evoque (286 Hp)",
-      "Range Rover Evoque 237HP",
-      "Range Rover Evoque 286HP",
-      "Range Rover Evoque Cabriolet",
-      "Range Rover Evoque Convertible",
-      "Range Rover Evoque MHEV",
-      "Range Rover FFV",
-      "Range Rover L FFV",
-      "Range Rover LWB",
-      "Range Rover LWB MHEV",
-      "Range Rover LWB SVA",
-      "Range Rover MHEV",
-      "Range Rover P360 LWB MHEV",
-      "Range Rover P360 MHEV",
-      "Range Rover P400 LWB MHEV",
-      "Range Rover P400 MHEV",
-      "Range Rover P550 PHEV",
-      "Range Rover PHEV",
-      "Range Rover SV Coupe",
-      "Range Rover SV LWB MHEV",
-      "Range Rover SV MHEV",
-      "Range Rover SVA",
-      "Range Rover Sport",
-      "Range Rover Sport FFV",
-      "Range Rover Sport MHEV",
-      "Range Rover Sport P360 MHEV",
-      "Range Rover Sport P400 MHEV",
-      "Range Rover Sport P460 PHEV",
-      "Range Rover Sport PHEV",
-      "Range Rover Sport SVR",
-      "Range Rover Sport SVR MHEV",
-      "Range Rover Sport TDV6",
-      "Range Rover TDV6",
-      "Range Rover Velar",
-      "Range Rover Velar P300",
-      "Range Rover Velar P340 MHEV",
-      "Range Rover Velar P380",
-      "Range Rover Velar P400 MHEV"
-    ]
+    "model": "Range Rover Sport",
+    "aliases": []
   },
   {
-    "id": "car-087",
+    "id": "us-6876bfa5a740",
     "make": "Land Rover",
-    "model": "Range Rover",
-    "aliases": [
-      "New Range Rover",
-      "New Range Rover LWB",
-      "New Range Rover P360 LWB MHEV",
-      "New Range Rover P360 MHEV",
-      "New Range Rover P400 LWB MHEV",
-      "New Range Rover P400 MHEV",
-      "New Range Rover P440 PHEV",
-      "New Range Rover Sport",
-      "New Range Rover Sport P360 MHEV",
-      "New Range Rover Sport P400 MHEV",
-      "New Range Rover Sport P440 PHEV",
-      "Range Rover 4.0",
-      "Range Rover 4.6",
-      "Range Rover County",
-      "Range Rover County Classic",
-      "Range Rover County LWB",
-      "Range Rover Electric",
-      "Range Rover Evoque",
-      "Range Rover Evoque (286 Hp)",
-      "Range Rover Evoque 237HP",
-      "Range Rover Evoque 286HP",
-      "Range Rover Evoque Cabriolet",
-      "Range Rover Evoque Convertible",
-      "Range Rover Evoque MHEV",
-      "Range Rover FFV",
-      "Range Rover L FFV",
-      "Range Rover LWB",
-      "Range Rover LWB MHEV",
-      "Range Rover LWB SVA",
-      "Range Rover MHEV",
-      "Range Rover P360 LWB MHEV",
-      "Range Rover P360 MHEV",
-      "Range Rover P400 LWB MHEV",
-      "Range Rover P400 MHEV",
-      "Range Rover P550 PHEV",
-      "Range Rover PHEV",
-      "Range Rover SV Coupe",
-      "Range Rover SV LWB MHEV",
-      "Range Rover SV MHEV",
-      "Range Rover SVA",
-      "Range Rover Sport",
-      "Range Rover Sport FFV",
-      "Range Rover Sport MHEV",
-      "Range Rover Sport P360 MHEV",
-      "Range Rover Sport P400 MHEV",
-      "Range Rover Sport P460 PHEV",
-      "Range Rover Sport PHEV",
-      "Range Rover Sport SVR",
-      "Range Rover Sport SVR MHEV",
-      "Range Rover Sport TDV6",
-      "Range Rover TDV6",
-      "Range Rover Velar",
-      "Range Rover Velar P300",
-      "Range Rover Velar P340 MHEV",
-      "Range Rover Velar P380",
-      "Range Rover Velar P400 MHEV"
-    ]
+    "model": "Range Rover Velar",
+    "aliases": []
   },
   {
-    "id": "car-087",
+    "id": "us-473c4d984251",
     "make": "Land Rover",
-    "model": "Range Rover",
-    "aliases": [
-      "New Range Rover",
-      "New Range Rover LWB",
-      "New Range Rover P360 LWB MHEV",
-      "New Range Rover P360 MHEV",
-      "New Range Rover P400 LWB MHEV",
-      "New Range Rover P400 MHEV",
-      "New Range Rover P440 PHEV",
-      "New Range Rover Sport",
-      "New Range Rover Sport P360 MHEV",
-      "New Range Rover Sport P400 MHEV",
-      "New Range Rover Sport P440 PHEV",
-      "Range Rover 4.0",
-      "Range Rover 4.6",
-      "Range Rover County",
-      "Range Rover County Classic",
-      "Range Rover County LWB",
-      "Range Rover Electric",
-      "Range Rover Evoque",
-      "Range Rover Evoque (286 Hp)",
-      "Range Rover Evoque 237HP",
-      "Range Rover Evoque 286HP",
-      "Range Rover Evoque Cabriolet",
-      "Range Rover Evoque Convertible",
-      "Range Rover Evoque MHEV",
-      "Range Rover FFV",
-      "Range Rover L FFV",
-      "Range Rover LWB",
-      "Range Rover LWB MHEV",
-      "Range Rover LWB SVA",
-      "Range Rover MHEV",
-      "Range Rover P360 LWB MHEV",
-      "Range Rover P360 MHEV",
-      "Range Rover P400 LWB MHEV",
-      "Range Rover P400 MHEV",
-      "Range Rover P550 PHEV",
-      "Range Rover PHEV",
-      "Range Rover SV Coupe",
-      "Range Rover SV LWB MHEV",
-      "Range Rover SV MHEV",
-      "Range Rover SVA",
-      "Range Rover Sport",
-      "Range Rover Sport FFV",
-      "Range Rover Sport MHEV",
-      "Range Rover Sport P360 MHEV",
-      "Range Rover Sport P400 MHEV",
-      "Range Rover Sport P460 PHEV",
-      "Range Rover Sport PHEV",
-      "Range Rover Sport SVR",
-      "Range Rover Sport SVR MHEV",
-      "Range Rover Sport TDV6",
-      "Range Rover TDV6",
-      "Range Rover Velar",
-      "Range Rover Velar P300",
-      "Range Rover Velar P340 MHEV",
-      "Range Rover Velar P380",
-      "Range Rover Velar P400 MHEV"
-    ]
+    "model": "Range Rover Evoque",
+    "aliases": []
   },
   {
     "id": "car-086",
@@ -4869,11 +4566,7 @@
     "model": "Discovery",
     "aliases": [
       "Discovery MHEV",
-      "Discovery Series II",
-      "Discovery Sport",
-      "Discovery Sport (286 Hp)",
-      "Discovery Sport MHEV",
-      "Discovery Sport Si4"
+      "Discovery Series II"
     ]
   },
   {
@@ -5181,9 +4874,6 @@
     "aliases": [
       "V12 Vantage",
       "V12 Vantage S",
-      "V8 Vantage",
-      "V8 Vantage ASM",
-      "V8 Vantage S",
       "Vantage GT",
       "Vantage Manual",
       "Vantage Roadster",
@@ -5826,9 +5516,7 @@
     "id": "us-67b21e9dcee3",
     "make": "Dodge",
     "model": "Monaco",
-    "aliases": [
-      "Royal Monaco"
-    ]
+    "aliases": []
   },
   {
     "id": "us-06a3c27a73c8",
@@ -6099,9 +5787,7 @@
       "Wagoneer 4WD",
       "Wagoneer L 2WD",
       "Wagoneer L 4WD",
-      "Wagoneer Limited 4WD",
-      "Wagoneer S AWD (Falken tire)",
-      "Wagoneer S AWD (Pirelli tire)"
+      "Wagoneer Limited 4WD"
     ]
   },
   {
@@ -6237,9 +5923,7 @@
     "id": "us-23001a3ea48e",
     "make": "Nash",
     "model": "600",
-    "aliases": [
-      "Ambassador 600"
-    ]
+    "aliases": []
   },
   {
     "id": "us-751c56c4d377",
@@ -6386,8 +6070,7 @@
     "make": "Packard",
     "model": "180",
     "aliases": [
-      "One-Eighty",
-      "Super Eight Custom One-Eighty"
+      "One-Eighty"
     ]
   },
   {
@@ -6922,8 +6605,6 @@
     "make": "Toyota",
     "model": "Corona Mark II",
     "aliases": [
-      "Corona MKII",
-      "Corona Mk II",
       "Mark II"
     ]
   },
@@ -6954,16 +6635,13 @@
     "id": "car-007",
     "make": "Toyota",
     "model": "Supra",
-    "aliases": [
-      "Celica Supra"
-    ]
+    "aliases": []
   },
   {
     "id": "us-079d4064a854",
     "make": "Toyota",
     "model": "Tercel",
     "aliases": [
-      "Corolla Tercel",
       "Tercel EZ",
       "Tercel Wagon",
       "Tercel Wagon 2WD",
@@ -7172,8 +6850,6 @@
     "make": "Datsun",
     "model": "Bluebird",
     "aliases": [
-      "1200 Sedan",
-      "310 Bluebird",
       "311",
       "312"
     ]
@@ -7318,8 +6994,6 @@
     "make": "Datsun",
     "model": "Truck",
     "aliases": [
-      "1000 Truck",
-      "1200 Truck",
       "320",
       "520",
       "521",
@@ -7413,8 +7087,6 @@
     "make": "Mitsubishi",
     "model": "Pajero",
     "aliases": [
-      "Montero",
-      "Montero 4WD",
       "Shogun"
     ]
   },
@@ -7473,8 +7145,7 @@
     "model": "Amigo",
     "aliases": [
       "Amigo 2WD",
-      "Amigo 4WD",
-      "Rodeo Sport"
+      "Amigo 4WD"
     ]
   },
   {
@@ -7543,12 +7214,11 @@
     ]
   },
   {
-    "id": "car-155",
+    "id": "us-5184805ba0d3",
     "make": "Suzuki",
-    "model": "Jimny",
+    "model": "Samurai",
     "aliases": [
       "SJ413",
-      "Samurai",
       "Samurai 2WD",
       "Samurai Convertible",
       "Samurai Hardtop",
@@ -8853,10 +8523,11 @@
     ]
   },
   {
-    "id": "car-169",
+    "id": "us-b808121a4558",
     "make": "Subaru",
-    "model": "Legacy",
+    "model": "Legacy/Outback",
     "aliases": [
+      "Legacy",
       "Legacy 4WD",
       "Legacy 4WD Turbo",
       "Legacy AWD",
@@ -8868,11 +8539,8 @@
       "Legacy Wagon AWD",
       "Legacy Wagon AWD (incl. Outback)",
       "Legacy Wagon AWD Turbo",
-      "Legacy/Outback",
       "Legacy/Outback AWD",
-      "Legacy/Outback Wagon AWD",
-      "Outback AWD",
-      "Outback Wagon AWD"
+      "Legacy/Outback Wagon AWD"
     ]
   },
   {
@@ -9419,9 +9087,6 @@
     "make": "GMC",
     "model": "Sierra",
     "aliases": [
-      "SIERRA EV Ext Range (11kW Charger)",
-      "SIERRA EV Ext Range (19kW Charger)",
-      "SIERRA EV Std Range (11kW Charger)",
       "Sierra 15 Hybrid 2WD",
       "Sierra 15 Hybrid 4WD",
       "Sierra 1500",
@@ -9459,8 +9124,6 @@
       "Sierra Classic 1500 4WD",
       "Sierra Classic 1500 AWD",
       "Sierra Denali 1500 AWD",
-      "Sierra EV",
-      "Sierra EV Ext Range (11kW Chgr)",
       "Sierra HD",
       "Sierra K10 4WD",
       "Sierra K10 4WD AT4",
@@ -9955,9 +9618,7 @@
     "id": "us-49461e5a88e3",
     "make": "Honda",
     "model": "Del Sol",
-    "aliases": [
-      "Civic Del Sol"
-    ]
+    "aliases": []
   },
   {
     "id": "car-004",
@@ -10195,15 +9856,11 @@
     "aliases": []
   },
   {
-    "id": "car-057",
+    "id": "us-e0eb08cc7738",
     "make": "Pontiac",
-    "model": "Firebird",
+    "model": "Firebird/Trans Am/Formula",
     "aliases": [
-      "20th Anniversary Trans Am",
-      "Firebird/Formula",
-      "Firebird/Trans Am",
-      "Firebird/Trans Am/Formula",
-      "Trans Am"
+      "20th Anniversary Trans Am"
     ]
   },
   {
@@ -10239,27 +9896,10 @@
     "aliases": []
   },
   {
-    "id": "car-022",
+    "id": "us-f8644750c785",
     "make": "Subaru",
-    "model": "Impreza",
-    "aliases": [
-      "Impreza 4-Door",
-      "Impreza 5-Door",
-      "Impreza AWD",
-      "Impreza Sport 4-Door",
-      "Impreza Sport 5-Door",
-      "Impreza Sport AWD",
-      "Impreza Wagon",
-      "Impreza Wagon AWD",
-      "Impreza Wagon/Outback SPT AWD",
-      "Impreza Wagon/Outback Sport",
-      "Impreza Wagon/Outback Sport AWD",
-      "Impreza/Outback Sport",
-      "WRX",
-      "WRX STI",
-      "WRX STI Type RA",
-      "WRX STi"
-    ]
+    "model": "Impreza/Outback Sport",
+    "aliases": []
   },
   {
     "id": "us-5cad4890c69b",
@@ -10468,10 +10108,7 @@
     "id": "us-b53889fd19b6",
     "make": "Chevrolet",
     "model": "Impala/Caprice",
-    "aliases": [
-      "Caprice/Impala",
-      "Caprice/Impala Wagon"
-    ]
+    "aliases": []
   },
   {
     "id": "us-814a2cde34f5",
@@ -10713,9 +10350,7 @@
       "M8 Gran Coupe",
       "M850i xDrive Convertible",
       "M850i xDrive Coupe",
-      "M850i xDrive Gran Coupe",
-      "X5 M",
-      "X6 M"
+      "M850i xDrive Gran Coupe"
     ]
   },
   {
@@ -11123,20 +10758,6 @@
     "model": "Savana Cargo",
     "aliases": [
       "Savana (cargo) (Bi-fuel)",
-      "Savana 15/25 2WD Conversion (cargo)",
-      "Savana 15/25 AWD Conversion (cargo)",
-      "Savana 1500  2WD Conversion (cargo)",
-      "Savana 1500  AWD (cargo)",
-      "Savana 1500  AWD Conversion (cargo)",
-      "Savana 1500 2WD (cargo)",
-      "Savana 1500 2WD Conversion (cargo)",
-      "Savana 1500 AWD (cargo)",
-      "Savana 1500 AWD Conversion (cargo)",
-      "Savana 1500/2500 2WD (cargo)",
-      "Savana 1500/2500 AWD (cargo)",
-      "Savana 2500 2WD (cargo)",
-      "Savana 2500 2WD Conversion (cargo)",
-      "Savana 3500 2WD (cargo)",
       "Savana Cargo (dedicated CNG)"
     ]
   },
@@ -11391,19 +11012,10 @@
     "aliases": []
   },
   {
-    "id": "car-083",
+    "id": "us-73d9274c217a",
     "make": "Bentley",
-    "model": "Continental GT",
+    "model": "Continental",
     "aliases": [
-      "Continental",
-      "Continental GT Convertible",
-      "Continental GT Convertible Speed",
-      "Continental GT Speed",
-      "Continental GT Speed Convertible",
-      "Continental GT V8 Convertible",
-      "Continental GT3-R",
-      "Continental GTC",
-      "Continental GTC Speed",
       "Continental R",
       "Continental SC",
       "Continental T"
@@ -11699,16 +11311,7 @@
     "make": "Mercedes-Benz",
     "model": "SLK-Class",
     "aliases": [
-      "AMG SLK55",
-      "SLK230",
-      "SLK230 Kompressor",
-      "SLK250",
-      "SLK280",
-      "SLK300",
-      "SLK32 AMG",
-      "SLK320",
-      "SLK350",
-      "SLK55 AMG"
+      "AMG SLK55"
     ]
   },
   {
@@ -11853,23 +11456,6 @@
       "Silverado Classic 15 Hybrid 4WD",
       "Silverado Classic 1500 2WD",
       "Silverado Classic 1500 4WD",
-      "Silverado EV",
-      "Silverado EV (11 kW Charger)",
-      "Silverado EV (19 kW Charger)",
-      "Silverado EV 2WT",
-      "Silverado EV 5WT (11 kW Charger)",
-      "Silverado EV 5WT (19 kW Charger)",
-      "Silverado EV 8WT",
-      "Silverado EV Ext Range (11kW Charger)",
-      "Silverado EV Ext Range (11kW Chgr)",
-      "Silverado EV Ext Range (19kW Charger)",
-      "Silverado EV Ext Range WT",
-      "Silverado EV Ext Range WT (19kW Chgr)",
-      "Silverado EV Max Range WT (19kW Charger)",
-      "Silverado EV Max Range WT (19kW Chgr)",
-      "Silverado EV Std Range (11kW Charger)",
-      "Silverado EV Std Range WT (11kW Charger)",
-      "Silverado EV Std Range WT (11kW Chgr)",
       "Silverado HD",
       "Silverado K10 4WD",
       "Silverado K10 4WD TrailBoss",
@@ -12386,15 +11972,13 @@
     "aliases": []
   },
   {
-    "id": "car-024",
+    "id": "us-09bfc550874a",
     "make": "Mitsubishi",
-    "model": "Lancer Evolution",
+    "model": "Lancer",
     "aliases": [
-      "Evo",
-      "Lancer",
       "Lancer 4WD",
       "Lancer AWD",
-      "Lancer Evo",
+      "Lancer Evolution",
       "Lancer Sportback"
     ]
   },
@@ -13067,13 +12651,6 @@
     "make": "Chevrolet",
     "model": "Express Cargo",
     "aliases": [
-      "Express 1500 2WD Cargo",
-      "Express 1500 2WD Conversion Cargo",
-      "Express 1500 AWD Cargo",
-      "Express 1500 AWD Conversion Cargo",
-      "Express 2500 2WD Cargo",
-      "Express 2500 2WD Conversion Cargo",
-      "Express 3500 2WD Cargo",
       "Express Cargo (Bi-fuel)",
       "Express Cargo (dedicated CNG)"
     ]
@@ -13101,12 +12678,10 @@
     ]
   },
   {
-    "id": "car-197",
+    "id": "us-06266b86725a",
     "make": "Mercedes-Benz",
-    "model": "SLR McLaren",
-    "aliases": [
-      "SLR"
-    ]
+    "model": "SLR",
+    "aliases": []
   },
   {
     "id": "car-075",
@@ -13218,8 +12793,7 @@
     "make": "Chrysler",
     "model": "300 SRT8",
     "aliases": [
-      "300/SRT-8",
-      "300C/SRT-8"
+      "300/SRT-8"
     ]
   },
   {
@@ -13429,19 +13003,18 @@
     ]
   },
   {
-    "id": "car-143",
+    "id": "us-f6d1b393b423",
     "make": "Volvo",
-    "model": "740",
+    "model": "740/760",
     "aliases": [
+      "740",
       "740 16-Valve",
       "740 16-Valve Wagon",
       "740 Wagon",
-      "740/760",
       "740/760 Wagon",
       "760",
       "760 GLE",
-      "760 Wagon",
-      "Volvo 700"
+      "760 Wagon"
     ]
   },
   {
@@ -13971,10 +13544,6 @@
     "model": "Clubman",
     "aliases": [
       "Clubman S",
-      "Cooper Clubman",
-      "Cooper Clubman All4",
-      "Cooper S Clubman",
-      "Cooper S Clubman All4",
       "John Cooper Works Clubman",
       "John Cooper Works Clubman All4"
     ]
@@ -14514,8 +14083,6 @@
     "make": "Honda",
     "model": "Crosstour",
     "aliases": [
-      "Accord Crosstour 2WD",
-      "Accord Crosstour 4WD",
       "Crosstour 2WD",
       "Crosstour 4WD"
     ]
@@ -14525,7 +14092,6 @@
     "make": "Mercedes-Benz",
     "model": "SLS AMG",
     "aliases": [
-      "SLS",
       "SLS AMG Black Series Coupe",
       "SLS AMG Coupe",
       "SLS AMG GT Coupe",
@@ -14792,8 +14358,6 @@
     "make": "Mini",
     "model": "Roadster",
     "aliases": [
-      "Cooper Roadster",
-      "Cooper S Roadster",
       "John Cooper Works Roadster"
     ]
   },
@@ -14883,11 +14447,7 @@
     "id": "us-c7e9f5060b23",
     "make": "Porsche",
     "model": "New 911 Carrera",
-    "aliases": [
-      "New 911 Carrera Cabriolet",
-      "New 911 Carrera S",
-      "New 911 Carrera S Cabriolet"
-    ]
+    "aliases": []
   },
   {
     "id": "us-04489062328e",
@@ -15021,10 +14581,7 @@
     "model": "Encore",
     "aliases": [
       "Encore AWD",
-      "Encore FWD",
-      "Encore GX AWD",
-      "Encore GX FWD",
-      "Encore GX FWD FFV"
+      "Encore FWD"
     ]
   },
   {
@@ -15077,9 +14634,7 @@
     "id": "us-4925b97e7ae2",
     "make": "Bentley",
     "model": "Continental GT Convertible",
-    "aliases": [
-      "Continental GT Speed Convertible"
-    ]
+    "aliases": []
   },
   {
     "id": "car-078",
@@ -15171,9 +14726,6 @@
     "make": "Mini",
     "model": "Paceman",
     "aliases": [
-      "Cooper Paceman",
-      "Cooper S Paceman",
-      "Cooper S Paceman All4",
       "JCW Paceman All4"
     ]
   },
@@ -15257,14 +14809,7 @@
     "aliases": [
       "AMG CLA35 4matic",
       "AMG CLA45 4matic",
-      "AMG CLA45 S 4matic",
-      "CLA 220",
-      "CLA250",
-      "CLA250 4matic",
-      "CLA250 Plus with EQ Tech",
-      "CLA250 Plus with EQ Tech (R22)",
-      "CLA350 4matic with EQ Tech",
-      "CLA45 AMG 4matic"
+      "AMG CLA45 S 4matic"
     ]
   },
   {
@@ -15479,10 +15024,7 @@
     "model": "GLA-Class",
     "aliases": [
       "AMG GLA35 4matic",
-      "AMG GLA45 4matic",
-      "GLA250",
-      "GLA250 4matic",
-      "GLA45 AMG 4matic"
+      "AMG GLA45 4matic"
     ]
   },
   {
@@ -15600,18 +15142,7 @@
       "AMG GLE63 S",
       "AMG GLE63 S 4matic Plus",
       "AMG GLE63 S 4matic Plus Coupe",
-      "AMG GLE63 S Coupe",
-      "GLE300 d 4matic",
-      "GLE350",
-      "GLE350 4matic",
-      "GLE350 d 4matic",
-      "GLE400 4matic",
-      "GLE450 4matic",
-      "GLE450 4matic (coupe)",
-      "GLE450 AMG Coupe",
-      "GLE450e 4matic",
-      "GLE550e 4matic",
-      "GLE580 4matic"
+      "AMG GLE63 S Coupe"
     ]
   },
   {
@@ -15684,15 +15215,7 @@
       "AMG GLC63 S 4matic Coupe",
       "AMG GLC63 S 4matic Plus Coupe",
       "AMG GLC63 S E Performance",
-      "AMG GLC63 S E Performance (coupe)",
-      "GLC300",
-      "GLC300 4matic",
-      "GLC300 4matic (coupe)",
-      "GLC300 4matic Coupe",
-      "GLC350e 4matic",
-      "GLC350e 4matic with EQ Hybrid Tech",
-      "GLC400 4matic electric",
-      "GLC400 4matic electric (ST)"
+      "AMG GLC63 S E Performance (coupe)"
     ]
   },
   {
@@ -15736,11 +15259,7 @@
     "model": "GLS-Class",
     "aliases": [
       "AMG GLS63",
-      "AMG GLS63 4matic Plus",
-      "GLS450 4matic",
-      "GLS550 4matic",
-      "GLS580 4matic",
-      "GLS600 4matic Maybach"
+      "AMG GLS63 4matic Plus"
     ]
   },
   {
@@ -15810,8 +15329,7 @@
     "make": "Mercedes-Benz",
     "model": "SLC-Class",
     "aliases": [
-      "AMG SLC43",
-      "SLC300"
+      "AMG SLC43"
     ]
   },
   {
@@ -16187,12 +15705,7 @@
     "make": "Mercedes-Benz",
     "model": "GLB-Class",
     "aliases": [
-      "AMG GLB35 4matic",
-      "GLB 250 Plus electric",
-      "GLB 250 Plus electric (83R)",
-      "GLB 350 4matic electric",
-      "GLB250",
-      "GLB250 4matic"
+      "AMG GLB35 4matic"
     ]
   },
   {
@@ -16389,9 +15902,6 @@
     "aliases": [
       "V12 Vantage",
       "V12 Vantage S",
-      "V8 Vantage",
-      "V8 Vantage ASM",
-      "V8 Vantage S",
       "Vantage GT",
       "Vantage Manual",
       "Vantage Roadster",
@@ -16633,8 +16143,6 @@
       "bZ LIMITED",
       "bZ LIMITED (energy capacity 191 Ah)",
       "bZ LIMITED (energy capacity 200 Ah)",
-      "bZ Woodland AWD 235/60R18",
-      "bZ Woodland AWD 235/65R18",
       "bZ4X",
       "bZ4X AWD",
       "bZ4X AWD (18inch Wheels)",
@@ -16703,10 +16211,6 @@
     "make": "Audi",
     "model": "Q8 e-tron",
     "aliases": [
-      "Q8 Sportback e-tron quattro",
-      "Q8 Sportback e-tron quattro (20 inch wheels)",
-      "Q8 Sportback e-tron quattro (21 inch wheels)",
-      "Q8 Sportback e-tron ultra quattro",
       "Q8 e-tron quattro",
       "Q8 e-tron quattro (20 inch wheels)",
       "Q8 e-tron quattro (21 inch wheels)"
@@ -16799,11 +16303,7 @@
     "model": "CLE-Class",
     "aliases": [
       "AMG CLE53 4matic Plus (convertible)",
-      "AMG CLE53 4matic Plus (coupe)",
-      "CLE300 4matic (Convertible)",
-      "CLE300 4matic (Coupe)",
-      "CLE450 4matic (Convertible)",
-      "CLE450 4matic (Coupe)"
+      "AMG CLE53 4matic Plus (coupe)"
     ]
   },
   {
@@ -17050,8 +16550,7 @@
     "make": "Mazda",
     "model": "323 Protege",
     "aliases": [
-      "323 Protege 4x4",
-      "323/323 Protege"
+      "323 Protege 4x4"
     ]
   },
   {

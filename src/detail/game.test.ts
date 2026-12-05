@@ -41,6 +41,9 @@ describe('model identification', () => {
     expect(vehicleLabel(exactVehicle('Testarossa', expandedCatalogue)!)).toBe('Ferrari Testarossa');
     expect(expandedCatalogue.some(c => c.make === 'J.K. Motors')).toBe(false);
     expect(expandedCatalogue.some(c => c.make === 'McLaren Automotive')).toBe(false);
+    for (const model of ['Range Rover Velar', 'Range Rover Sport', 'Range Rover Evoque', 'Discovery Sport']) {
+      expect(exactVehicle(`Land Rover ${model}`, expandedCatalogue)?.model).toBe(model);
+    }
     for (const car of expandedCatalogue) expect(exactVehicle(vehicleLabel(car), expandedCatalogue)?.id).toBe(car.id);
     const round = freshRound(); startRound(round, 0);
     expect(guessVehicle(round, exactVehicle('Ford F-150', expandedCatalogue)!, cars[0], 1)).toBe('wrong');

@@ -1,5 +1,57 @@
 [
-  {"make":"Chevrolet","models":["Silverado 1500","Silverado HD"],"answer":"Silverado","aliases":["Silverado 1500","Silverado HD","Silverado 2500","Silverado 2500 HD","Silverado 3500 HD"]},
-  {"make":"GMC","models":["Sierra 1500","Sierra HD"],"answer":"Sierra","aliases":["Sierra 1500","Sierra HD","Sierra 2500","Sierra 2500 HD","Sierra 3500 HD"]},
-  {"make":"GMC","models":["Hummer EV Pickup","Hummer EV SUV"],"answer":"Hummer EV","aliases":["Hummer EV Pickup","Hummer EV Truck","Hummer EV SUV"]}
+  {
+    "make": "Chevrolet",
+    "models": [
+      "Silverado 1500",
+      "Silverado HD"
+    ],
+    "answer": "Silverado",
+    "aliases": [
+      "Silverado 1500",
+      "Silverado HD",
+      "Silverado 2500",
+      "Silverado 2500 HD",
+      "Silverado 3500 HD"
+    ]
+  },
+  {
+    "make": "GMC",
+    "models": [
+      "Sierra 1500",
+      "Sierra HD"
+    ],
+    "answer": "Sierra",
+    "aliases": [
+      "Sierra 1500",
+      "Sierra HD",
+      "Sierra 2500",
+      "Sierra 2500 HD",
+      "Sierra 3500 HD"
+    ]
+  },
+  {
+    "make": "GMC",
+    "models": [
+      "Hummer EV Pickup",
+      "Hummer EV SUV"
+    ],
+    "answer": "Hummer EV",
+    "aliases": [
+      "Hummer EV Pickup",
+      "Hummer EV Truck",
+      "Hummer EV SUV"
+    ]
+  },
+  {
+    "make": "GMC",
+    "models": [
+      "Yukon XL"
+    ],
+    "answer": "Yukon",
+    "aliases": [
+      "Yukon XL",
+      "Yukon XL 1500",
+      "Yukon XL 2500"
+    ]
+  }
 ]

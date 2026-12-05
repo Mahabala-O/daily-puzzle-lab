@@ -37,6 +37,12 @@ def key(make, model):
 def read(path):
     return json.loads(path.read_text())
 
+def family_answer(make, model):
+    for rule in read(SCRIPTS / 'us-market-answer-families.json'):
+        if norm(make) == norm(rule['make']) and norm(model) in {norm(m) for m in [rule['answer'], *rule['models'], *rule['aliases']]}:
+            return rule['answer']
+    return model
+
 def answer_families(bank):
     for rule in read(SCRIPTS / 'us-market-answer-families.json'):
         for car in bank:
@@ -121,6 +127,10 @@ def main():
     bank = read(DETAIL / 'cars.json'); profiles = read(DETAIL / 'clues.json')
     if args.publish_clues:
         bank, profiles = publish_clues(bank, profiles)
+    # Reset generated aliases to the reviewed baseline on every rebuild.
+    original_aliases = read(SCRIPTS / 'us-market-original-aliases.json')
+    for car in bank:
+        if car['id'] in original_aliases: car['aliases'] = original_aliases[car['id']].copy()
     answer_families(bank)
     by_id = {c['id']: c for c in bank}
     photo_candidates = candidates()
@@ -184,16 +194,30 @@ def main():
         if not row['verifiedUS']: continue
         same_make = [c for c in bank if norm(c['make']) == norm(row['make'])]
         aliases = {norm(a) for a in [row['model'], *row['aliases']]}
-        direct = [c for c in same_make if norm(c['model']) == norm(row['model'])]
-        matched = direct or [c for c in same_make if norm(c['model']) in aliases or norm(row['model']) in {norm(a) for a in c['aliases']}]
+        direct = [c for c in same_make if norm(c['model']) == norm(family_answer(row['make'], row['model']))]
+        matched = direct or [c for c in same_make if norm(row['model']) in {norm(a) for a in c['aliases']}]
         if len({key(c['make'], c['model']) for c in matched}) == 1:
             for car in matched: car['aliases'] = sorted(set([*car['aliases'], row['model'], *row['aliases']]) - {car['model']})
+    def scoped_aliases(make, model, aliases):
+        family_names = {norm(family_answer(r['make'], r['model'])) for r in rows.values() if r['verifiedUS'] and norm(r['make']) == norm(make)}
+        family_names.add(norm(model))
+        result = []
+        for alias in aliases:
+            q = norm(alias).removeprefix('new')
+            owners = [name for name in family_names if q.startswith(name)]
+            owner = max(owners, key=len) if owners else None
+            if not owner or owner == norm(model): result.append(alias)
+        return result
+    # The prejoin can bring broad aliases along through another row. Scope those
+    # to the longest researched retail family, e.g. Velar is not Range Rover.
+    for car in bank:
+        car['aliases'] = scoped_aliases(car['make'], car['model'], car['aliases'])
     catalogue = []
     for k, row in rows.items():
         aliases = {norm(a) for a in [row['model'], *row['aliases']]}
         same_make = [c for c in bank if norm(c['make']) == norm(row['make'])]
-        canonical = [c for c in same_make if norm(c['model']) == norm(row['model'])]
-        matches = canonical or [c for c in same_make if norm(c['model']) in aliases]
+        canonical = [c for c in same_make if norm(c['model']) == norm(family_answer(row['make'], row['model']))]
+        matches = canonical
         if not matches:
             matches = [c for c in same_make if norm(row['model']) in {norm(a) for a in c.get('aliases', [])}]
         row['existingBankIds'].extend(c['id'] for c in matches)
@@ -209,7 +233,7 @@ def main():
             # synonyms of its answer, not a second, incorrectly scored answer.
             base = by_id[row['existingBankIds'][0]] if row['existingBankIds'] else row
             catalogue.append(dict(id=base['id'], make=canonical_make or base['make'], model=base['model'],
-                aliases=sorted(set([row['model'], *row['aliases'], *base.get('aliases', [])]) - {base['model']})))
+                aliases=sorted(set(scoped_aliases(canonical_make or base['make'], base['model'], [row['model'], *row['aliases'], *base.get('aliases', [])])) - {base['model']})))
     rows = sorted(rows.values(), key=lambda r: (r['make'].casefold(), r['model'].casefold()))
     verified = [r for r in rows if r['verifiedUS']]
     register = dict(schemaVersion=1, checkedAt=CHECKED, scope='Every model family ever sold in the United States, including discontinued makes; catalogue still in progress.',
