@@ -1,4 +1,4 @@
-/* Puzzle Lab hub: one card per game. */
+/* Squint hub: one card per game. */
 
 .hub-top { grid-template-columns: 1fr auto; }
 .intro { color: var(--ink-2); font-size: 17px; max-width: 40em; margin-top: -4px; }

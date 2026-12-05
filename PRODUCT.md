@@ -1,4 +1,4 @@
-# Puzzle Lab
+# Squint
 
 <!-- impeccable:product-schema 1 -->
 

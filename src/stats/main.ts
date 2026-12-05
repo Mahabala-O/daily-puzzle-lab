@@ -99,7 +99,7 @@ function overview(): HTMLElement {
     h('div', { class: 'tiles' },
       tile('Days played', String(done.size), 'at least one game'),
       tile('All three games', String(allThree), done.size ? `${pct(allThree / done.size)} of your days` : 'nothing yet'),
-      tile('Lab streak', String(lab.current), `best ${lab.best}`, lab.current > 0 ? 'hot' : ''),
+      tile('Squint streak', String(lab.current), `best ${lab.best}`, lab.current > 0 ? 'hot' : ''),
       tile('Games finished', String(history.close.length + history.early.length + history.detail.length), 'all time')),
     h('div', { class: 'cal-wrap' },
       calendar(done, todayStart, narrow ? 16 : 26, dateKey, 3),
@@ -273,7 +273,7 @@ function backupSection(): HTMLElement {
       return;
     }
     const blob = new Blob([JSON.stringify({ app: 'puzzle-lab', version: 1, saved: new Date().toISOString(), data }, null, 1)], { type: 'application/json' });
-    const a = h('a', { href: URL.createObjectURL(blob), download: `puzzle-lab-${dateKey(today)}.json` });
+    const a = h('a', { href: URL.createObjectURL(blob), download: `squint-stats-${dateKey(today)}.json` });
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.getAttribute('href')!), 1000);
     note.textContent = `Backup downloaded: ${Object.keys(data).length} saved items.`;
@@ -299,7 +299,7 @@ function backupSection(): HTMLElement {
       note.textContent = `Restored ${added} saved items. Reloading…`;
       setTimeout(() => location.reload(), 700);
     } catch {
-      note.textContent = 'That file isn’t a Puzzle Lab backup.';
+      note.textContent = 'That file isn’t a Squint backup.';
     }
     file.value = '';
   });

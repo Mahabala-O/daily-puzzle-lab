@@ -1,4 +1,4 @@
-# Daily Puzzle Lab
+# Squint
 
 A sandbox for experimenting with small daily browser puzzles — words, language,
 logic, or light math. The aim is puzzles where unusual guesses and near misses
@@ -10,7 +10,7 @@ Deployed on [Vercel](https://vercel.com) from `main`.
 
 ## The hub
 
-`/` is the Puzzle Lab page: one card per game, showing whether you've played
+`/` is the Squint hub page: one card per game, showing whether you've played
 today and your streak. Every game shares the same "lab instrument" look
 (`src/lab.css`) and links back to the hub.
 
@@ -173,7 +173,7 @@ npm run preview
 
 ## Layout
 
-- `index.html`, `src/hub/` — the Puzzle Lab hub
+- `index.html`, `src/hub/` — the Squint hub
 - `src/lab.ts`, `src/lab.css` — fonts and the shared look: tokens, header, card, panel, buttons
 - `src/dom.ts`, `src/time.ts` — element builder and countdown helpers
 - `vite.config.ts` — one build entry per page; serves the counts API during `npm run dev`
