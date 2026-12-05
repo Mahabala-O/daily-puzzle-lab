@@ -1,5 +1,5 @@
 ---
-name: Puzzle Lab
+name: Squint
 description: Shared visual system for small daily browser games.
 colors:
   case: "#e9e8e3"
@@ -147,7 +147,7 @@ components:
     padding: "6px 12px"
 ---
 
-# Design System: Puzzle Lab
+# Design System: Squint
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# Daily Puzzle Lab
+# Squint
 
 A sandbox for experimenting with small daily browser puzzles — words, language,
 logic, or light math. The aim is puzzles where unusual guesses and near misses
@@ -10,7 +10,7 @@ Deployed on [Vercel](https://vercel.com) from `main`.
 
 ## The hub
 
-`/` is the Puzzle Lab page: one card per game, showing whether you've played
+`/` is the Squint hub page: one card per game, showing whether you've played
 today and your streak. Every game shares the same "lab instrument" look
 (`src/lab.css`) and links back to the hub.
 
@@ -80,6 +80,11 @@ have **30 seconds and three guesses**. Start at 100 points; a wrong car costs
 20 points; skips and timeouts score zero. Naming the maker but choosing the
 wrong model is a wrong guess. The full photograph, maker and model appear on
 reveal. Refreshing or leaving the tab keeps the deadline and attempts.
+
+Everything works from the keyboard: **Space or Enter** starts a round and moves
+on to the next detail, typing anywhere mid-round goes into the answer field,
+and arrow keys plus Enter pick a suggestion. Touch screens don't show the key
+hints.
 
 Daily progress, average/best score, cars identified, streaks and the result
 distribution are saved in this browser. Practice sets (`?practice=123`) use the
@@ -206,7 +211,7 @@ npm run preview
 
 ## Layout
 
-- `index.html`, `src/hub/` — the Puzzle Lab hub
+- `index.html`, `src/hub/` — the Squint hub
 - `src/lab.ts`, `src/lab.css` — fonts and the shared look: tokens, header, card, panel, buttons
 - `src/dom.ts`, `src/time.ts` — element builder and countdown helpers
 - `vite.config.ts` — one build entry per page; serves the counts API during `npm run dev`

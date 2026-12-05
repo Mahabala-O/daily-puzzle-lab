@@ -24,7 +24,6 @@ export interface DetailDay {
   correct: number;
   timeouts: number;
   hints: number;
-  answerMode: 'make' | 'model';
 }
 
 export function detailDay(n: number, progress: DetailProgress): DetailDay | null {
@@ -33,7 +32,7 @@ export function detailDay(n: number, progress: DetailProgress): DetailDay | null
   return { n, date: dateOf(n), total: scores.reduce((sum, s) => sum + s, 0), scores,
     correct: progress.rounds.filter(r => r.outcome === 'correct').length,
     timeouts: progress.rounds.filter(r => r.outcome === 'timeout').length,
-    hints: progress.rounds.filter(r => r.wider).length, answerMode: progress.answerMode ?? 'make' };
+    hints: progress.rounds.filter(r => r.wider).length };
 }
 
 export interface CloseDay {
