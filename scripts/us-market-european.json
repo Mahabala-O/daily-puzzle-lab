@@ -1,0 +1,1572 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "U.S.-market European/luxury passenger-vehicle model families. Current means advertised U.S. model/configurator or remaining new inventory unless an explicit qualification is recorded. Trims, model years and most body styles are grouped. This is an audited expansion checklist, not proof that every historical U.S. car or every niche homologation is covered.",
+  "brands": [
+    {
+      "make": "Volkswagen",
+      "sourceUrls": [
+        "https://www.vw.com/en/models.html"
+      ],
+      "models": [
+        {
+          "model": "Atlas",
+          "aliases": [
+            "Atlas Cross Sport"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.vw.com/en/models.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Tiguan",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.vw.com/en/models.html",
+          "existingBankIds": [
+            "car-120"
+          ]
+        },
+        {
+          "model": "Taos",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.vw.com/en/models.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "ID.4",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.vw.com/en/models.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Jetta",
+          "aliases": [
+            "Jetta GLI"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.vw.com/en/models.html",
+          "existingBankIds": [
+            "car-119"
+          ]
+        },
+        {
+          "model": "Golf",
+          "aliases": [
+            "Golf GTI",
+            "Golf R"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.vw.com/en/models.html",
+          "existingBankIds": [
+            "car-042"
+          ]
+        },
+        {
+          "model": "ID. Buzz",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.vw.com/en/models.html",
+          "existingBankIds": [
+            "car-045"
+          ]
+        }
+      ],
+      "notes": "Family grouping includes Atlas Cross Sport under Atlas and GLI/GTI/R under their underlying models.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Audi",
+      "sourceUrls": [
+        "https://www.audiusa.com/en/models/"
+      ],
+      "models": [
+        {
+          "model": "Q3",
+          "aliases": [
+            "SQ3"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Q5",
+          "aliases": [
+            "SQ5"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Q7",
+          "aliases": [
+            "SQ7"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Q8",
+          "aliases": [
+            "SQ8",
+            "RS Q8"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "A3",
+          "aliases": [
+            "S3",
+            "RS3"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "A5",
+          "aliases": [
+            "S5",
+            "RS5"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": [
+            "car-041"
+          ]
+        },
+        {
+          "model": "A6",
+          "aliases": [
+            "S6",
+            "RS6"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "A8",
+          "aliases": [
+            "S8"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Q6 e-tron",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "A6 e-tron",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "e-tron GT",
+          "aliases": [
+            "RS e-tron GT"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Q9",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Nuvolari",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.audiusa.com/en/models/",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Q9 is labeled Introducing and Nuvolari has no confirmed U.S. delivery evidence in the parsed index; kept upcoming. Sport/S/RS derivatives grouped by family.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "BMW",
+      "sourceUrls": [
+        "https://www.bmwusa.com/vehicles.html"
+      ],
+      "models": [
+        {
+          "model": "X1",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "X2",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "X3",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "X5",
+          "aliases": [
+            "X5 M"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "X6",
+          "aliases": [
+            "X6 M"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "X7",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "2 Series",
+          "aliases": [
+            "2",
+            "M2",
+            "M235i",
+            "M240i"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "3 Series",
+          "aliases": [
+            "3",
+            "M3",
+            "330i",
+            "M340i",
+            "M350i"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": [
+            "car-029",
+            "car-029-arch",
+            "car-029-handle"
+          ]
+        },
+        {
+          "model": "4 Series",
+          "aliases": [
+            "4",
+            "M4",
+            "430i",
+            "M440i"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "5 Series",
+          "aliases": [
+            "5",
+            "M5",
+            "530i",
+            "540i",
+            "550e"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": [
+            "car-033",
+            "car-033-handle"
+          ]
+        },
+        {
+          "model": "7 Series",
+          "aliases": [
+            "7",
+            "740i",
+            "750e",
+            "760i"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "iX3",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles/x-series/ix3/bmw-ix3.html",
+          "existingBankIds": [],
+          "notes": "Official U.S. FAQ: arrivals/deliveries fall 2026."
+        },
+        {
+          "model": "i5",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "i7",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "XM",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bmwusa.com/vehicles.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "iX4",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix4.html",
+          "existingBankIds": [],
+          "notes": "Official page says M60 available to order early 2027; U.S. deliveries not verified."
+        },
+        {
+          "model": "iX5",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.bmwusa.com/vehicles/x-series/suv/bmw-ix5.html",
+          "existingBankIds": [],
+          "notes": "FAQ expects availability early 2027."
+        },
+        {
+          "model": "i3 Sedan",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.bmwusa.com/vehicles/3-series/sedan/bmw-i3-sedan.html",
+          "existingBankIds": [],
+          "notes": "Reservation FAQ: first deliveries early 2027."
+        }
+      ],
+      "notes": "Future model links excluded from current totals. iX3 official FAQ says deliveries fall 2026. iX5 and i3 Sedan say early 2027. Older i3 hatchback is not the new i3 Sedan.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Mercedes-Benz",
+      "sourceUrls": [
+        "https://www.mbusa.com/en/all-vehicles"
+      ],
+      "models": [
+        {
+          "model": "GLA",
+          "aliases": [
+            "GLA-Class"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "GLB",
+          "aliases": [
+            "GLB-Class"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "GLC",
+          "aliases": [
+            "GLC SUV",
+            "GLC Coupe"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "GLC Electric",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "GLE",
+          "aliases": [
+            "GLE SUV",
+            "GLE Coupe"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "GLS",
+          "aliases": [
+            "GLS-Class",
+            "Mercedes-Maybach GLS"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "G-Class",
+          "aliases": [
+            "G Wagon",
+            "G-Wagen",
+            "G 550",
+            "G 580",
+            "G63"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": [
+            "car-035",
+            "car-035-seat"
+          ]
+        },
+        {
+          "model": "CLA",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "C-Class",
+          "aliases": [
+            "C300",
+            "C43",
+            "C63"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "E-Class",
+          "aliases": [
+            "E350",
+            "E450",
+            "E53",
+            "E-Class Wagon"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "S-Class",
+          "aliases": [
+            "S500",
+            "S580",
+            "Mercedes-Maybach S-Class"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "CLE",
+          "aliases": [
+            "CLE Coupe",
+            "CLE Cabriolet"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "SL",
+          "aliases": [
+            "SL Roadster",
+            "Mercedes-Maybach SL"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": [
+            "car-034",
+            "car-034-mirror"
+          ]
+        },
+        {
+          "model": "AMG GT",
+          "aliases": [
+            "AMG GT Coupe",
+            "AMG GT 4-door"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": [
+            "car-037",
+            "car-037-vent"
+          ]
+        },
+        {
+          "model": "EQB",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "EQE",
+          "aliases": [
+            "EQE Sedan",
+            "EQE SUV"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        },
+        {
+          "model": "EQS",
+          "aliases": [
+            "EQS Sedan",
+            "EQS SUV",
+            "Mercedes-Maybach EQS"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mbusa.com/en/all-vehicles",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Sedan/SUV/coupe/wagon body variants grouped under the marketed family, with all model trims and Maybach derivatives folded in. GLC Electric kept distinct because official lineup gives it a separate model-family name. GLA is listed with Build but Price Coming Soon.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Mini",
+      "sourceUrls": [
+        "https://www.miniusa.com/model.html"
+      ],
+      "models": [
+        {
+          "model": "Cooper",
+          "aliases": [
+            "Cooper 2 Door",
+            "Cooper 4 Door",
+            "Cooper Convertible",
+            "John Cooper Works"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.miniusa.com/model.html",
+          "existingBankIds": [
+            "car-085"
+          ]
+        },
+        {
+          "model": "Countryman",
+          "aliases": [
+            "Countryman S ALL4",
+            "Countryman SE ALL4",
+            "JCW Countryman"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.miniusa.com/model.html",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Cooper body styles and S/JCW trims grouped; Countryman electric SE is a powertrain variant within Countryman.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Volvo",
+      "sourceUrls": [
+        "https://www.volvocars.com/us/build/"
+      ],
+      "models": [
+        {
+          "model": "XC40",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.volvocars.com/us/build/",
+          "existingBankIds": []
+        },
+        {
+          "model": "XC60",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.volvocars.com/us/build/",
+          "existingBankIds": []
+        },
+        {
+          "model": "XC90",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.volvocars.com/us/build/",
+          "existingBankIds": []
+        },
+        {
+          "model": "EX30",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.volvocars.com/us/build/",
+          "existingBankIds": []
+        },
+        {
+          "model": "EX40",
+          "aliases": [
+            "XC40 Recharge"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.volvocars.com/us/build/",
+          "existingBankIds": []
+        },
+        {
+          "model": "EX60",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.volvocars.com/us/build/",
+          "existingBankIds": []
+        },
+        {
+          "model": "EX90",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.volvocars.com/us/build/",
+          "existingBankIds": []
+        },
+        {
+          "model": "V60",
+          "aliases": [
+            "V60 Cross Country"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.volvocars.com/us/build/",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "U.S. configurator supplies these families. EX30 also has Available now inventory on official U.S. inventory page; live inventory evidence takes precedence over third-party discontinuation articles.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Polestar",
+      "sourceUrls": [
+        "https://www.polestar.com/us/"
+      ],
+      "models": [
+        {
+          "model": "3",
+          "aliases": [
+            "Polestar 3"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.polestar.com/us/",
+          "existingBankIds": []
+        },
+        {
+          "model": "4",
+          "aliases": [
+            "Polestar 4"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.polestar.com/us/",
+          "existingBankIds": []
+        },
+        {
+          "model": "5",
+          "aliases": [
+            "Polestar 5"
+          ],
+          "availability": "upcoming",
+          "officialUrl": "https://www.polestar.com/us/",
+          "existingBankIds": []
+        },
+        {
+          "model": "2",
+          "aliases": [
+            "Polestar 2"
+          ],
+          "availability": "legacy",
+          "officialUrl": "https://www.polestar.com/us/",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "2 links to pre-owned only. 3 and 4 expose Shop available cars / Configure; banner says no restocks or next model years, so current means remaining new inventory. 5 appears in footer but U.S. sale/delivery not confirmed.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Porsche",
+      "sourceUrls": [
+        "https://www.porsche.com/usa/models/"
+      ],
+      "models": [
+        {
+          "model": "911",
+          "aliases": [
+            "911 Carrera",
+            "911 Turbo",
+            "911 GT3"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.porsche.com/usa/models/",
+          "existingBankIds": [
+            "car-001",
+            "car-001-arch"
+          ]
+        },
+        {
+          "model": "Taycan",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.porsche.com/usa/models/",
+          "existingBankIds": [
+            "car-003",
+            "car-003-mirror"
+          ]
+        },
+        {
+          "model": "Panamera",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.porsche.com/usa/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Macan",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.porsche.com/usa/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Macan Electric",
+          "aliases": [
+            "Macan EV"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.porsche.com/usa/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Cayenne",
+          "aliases": [
+            "Cayenne Coupe"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.porsche.com/usa/models/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Cayenne Electric",
+          "aliases": [
+            "Cayenne EV",
+            "Cayenne Coupe Electric"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.porsche.com/usa/models/",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Current U.S. configurator lists separate gas/electric Macan and Cayenne ranges with U.S. pricing. 718 is absent from this current index, so it is not counted as currently offered in this audit.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Land Rover",
+      "sourceUrls": [
+        "https://www.landroverusa.com/index.html",
+        "https://www.rangerover.com/en-us/range-rover/index.html",
+        "https://www.landroverusa.com/discovery/index.html"
+      ],
+      "models": [
+        {
+          "model": "Range Rover",
+          "aliases": [
+            "Range Rover Electric"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.landroverusa.com/index.html",
+          "existingBankIds": [
+            "car-087"
+          ]
+        },
+        {
+          "model": "Range Rover Sport",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.landroverusa.com/index.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Range Rover Velar",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.landroverusa.com/index.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Range Rover Evoque",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.landroverusa.com/index.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Defender",
+          "aliases": [
+            "Defender 90",
+            "Defender 110",
+            "Defender 130",
+            "Defender OCTA"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.landroverusa.com/index.html",
+          "existingBankIds": [
+            "car-086"
+          ]
+        },
+        {
+          "model": "Discovery",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.landroverusa.com/index.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Discovery Sport",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.landroverusa.com/index.html",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Retains existing bank make Land Rover despite current JLR house-of-brands navigation. Range Rover Electric is grouped as powertrain under Range Rover. All seven families have official U.S. build/reserve or pricing links.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Jaguar",
+      "sourceUrls": [
+        "https://www.jaguar.com/en-us/index.html"
+      ],
+      "models": [
+        {
+          "model": "F-PACE",
+          "aliases": [
+            "F Pace"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.jaguar.com/en-us/jdx/all-models/f-pace/index.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Type 01",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.jaguar.com/en-us/index.html",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "F-PACE page retains Build and Reserve / local inventory. Type 01 is register-interest only, not verified delivered U.S. product.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Alfa Romeo",
+      "sourceUrls": [
+        "https://www.alfaromeousa.com/"
+      ],
+      "models": [
+        {
+          "model": "Tonale",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.alfaromeousa.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Giulia",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.alfaromeousa.com/",
+          "existingBankIds": [
+            "car-095"
+          ]
+        },
+        {
+          "model": "Stelvio",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.alfaromeousa.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "33 Stradale",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.alfaromeousa.com/",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Official U.S. page says lineup has three distinct experiences. 33 Stradale is featured separately with Contact Dealer for availability; U.S. road-delivery eligibility not independently confirmed, so excluded from current total.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Fiat",
+      "sourceUrls": [
+        "https://www.fiatusa.com/"
+      ],
+      "models": [
+        {
+          "model": "500e",
+          "aliases": [
+            "500 Electric"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.fiatusa.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Topolino",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.fiatusa.com/",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "500e exposes U.S. bonus-cash/new-vehicle sales. Topolino is marketed for U.S. low-speed micromobility and 2027 preproduction is shown; separate scope exclusion pending whether low-speed vehicles belong in game.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Maserati",
+      "sourceUrls": [
+        "https://www.maserati.com/us/en/models"
+      ],
+      "models": [
+        {
+          "model": "Grecale",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "GranTurismo",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": [
+            "car-195"
+          ]
+        },
+        {
+          "model": "GranCabrio",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "MCPura",
+          "aliases": [
+            "MCPura Cielo"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "GT2 Stradale",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "Levante",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "Ghibli",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "Quattroporte",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "MC20",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.maserati.com/us/en/models",
+          "existingBankIds": [
+            "car-194"
+          ]
+        }
+      ],
+      "notes": "Current top navigation contains five families with Build links. Older rows (Levante/Ghibli/Quattroporte/MC20) remain with Explore Inventory rather than current-range navigation; classified legacy/inventory carryover, not new-production current coverage.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Ferrari",
+      "sourceUrls": [
+        "https://www.ferrari.com/en-US/auto/car-range",
+        "https://ferrari.scene7.com/is/content/ferrari/Ferrari_Annual_Report_2025_20F%20Form",
+        "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000024/race-20251231.htm"
+      ],
+      "models": [
+        {
+          "model": "296",
+          "aliases": [
+            "296 GTB",
+            "296 GTS",
+            "296 Speciale",
+            "296 Speciale A"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Roma",
+          "aliases": [
+            "Roma Spider"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Amalfi",
+          "aliases": [
+            "Amalfi Spider"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "849 Testarossa",
+          "aliases": [
+            "849 Testarossa Spider"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "12Cilindri",
+          "aliases": [
+            "12Cilindri Spider"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Purosangue",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "F80",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Daytona SP3",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Luce",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.ferrari.com/en-US/auto/car-range",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        }
+      ],
+      "notes": "U.S. range page is blocked by anti-bot. Names verified against Ferrari 2025 annual report/20-F (published 2026), including road-car portfolio and special/limited cars. U.S.-specific delivery evidence is not individually confirmed; requires further audit before claiming complete current U.S. coverage.",
+      "availabilityEvidence": "manufacturer-global-range-plus-us-presence; individual-us-deliveries-unverified"
+    },
+    {
+      "make": "Lamborghini",
+      "sourceUrls": [
+        "https://www.lamborghini.com/en-en/models",
+        "https://www.lamborghini.com/original/DAM/lamborghini/sustainability/download/Lamborghini_Sustainability%20Report%202024.pdf"
+      ],
+      "models": [
+        {
+          "model": "Revuelto",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.lamborghini.com/en-en/models",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Temerario",
+          "aliases": [
+            "Temerario Spyder"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.lamborghini.com/en-en/models",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Urus",
+          "aliases": [
+            "Urus SE",
+            "Urus Performante"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.lamborghini.com/en-en/models",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        }
+      ],
+      "notes": "Global official model index has script-only model cards. Three range families verified from official sustainability report and current official site search results; U.S. dealer-sale specificity needs follow-up before exhaustive claim.",
+      "availabilityEvidence": "manufacturer-global-range-plus-us-presence; individual-us-deliveries-unverified"
+    },
+    {
+      "make": "McLaren",
+      "sourceUrls": [
+        "https://www.mclaren.com/cars/us_en",
+        "https://investors.mclaren.com/~/media/Files/M/McLaren-Services/results-centre/2024/q3-ytd-2024-results-presentations.pdf"
+      ],
+      "models": [
+        {
+          "model": "Artura",
+          "aliases": [
+            "Artura Spider"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mclaren.com/cars/us_en/artura",
+          "existingBankIds": []
+        },
+        {
+          "model": "750S",
+          "aliases": [
+            "750S Spider"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mclaren.com/cars/us_en/750s-cars",
+          "existingBankIds": []
+        },
+        {
+          "model": "GTS",
+          "aliases": [
+            "GT"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.mclaren.com/cars/us_en",
+          "existingBankIds": []
+        },
+        {
+          "model": "W1",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.mclaren.com/cars/us_en",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Official U.S. Artura/750S pages and official investor product portfolio establish families. W1 is limited and sold out in advance; current here means production/commission model, not ordinary order availability. GTS and W1 U.S. pages return script shells, requiring delivery follow-up.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Aston Martin",
+      "sourceUrls": [
+        "https://www.astonmartin.com/en-us/models"
+      ],
+      "models": [
+        {
+          "model": "Valhalla",
+          "aliases": [
+            "Valhalla Spider"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.astonmartin.com/en-us/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "DBX",
+          "aliases": [
+            "DBX707",
+            "DBX S",
+            "DBX GT"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.astonmartin.com/en-us/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "DB12",
+          "aliases": [
+            "DB12 Volante",
+            "DB12 S"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.astonmartin.com/en-us/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "Vantage",
+          "aliases": [
+            "Vantage Roadster"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.astonmartin.com/en-us/models",
+          "existingBankIds": [
+            "car-076"
+          ]
+        },
+        {
+          "model": "Vanquish",
+          "aliases": [
+            "Vanquish Volante"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.astonmartin.com/en-us/models",
+          "existingBankIds": []
+        },
+        {
+          "model": "Valen",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.astonmartin.com/en-us/models",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Official U.S. models page advertises these road-car families. Valen is a 150-car worldwide limited run, U.S. allocation not separately established. AMR26 is a racing/F1 car and excluded.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Bentley",
+      "sourceUrls": [
+        "https://www.bentleymotors.com/en/models.html"
+      ],
+      "models": [
+        {
+          "model": "Bentayga",
+          "aliases": [
+            "Bentayga EWB",
+            "Bentayga Extended Wheelbase"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bentleymotors.com/en/models.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Flying Spur",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.bentleymotors.com/en/models.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Continental GT",
+          "aliases": [
+            "Continental GTC"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.bentleymotors.com/en/models.html",
+          "existingBankIds": [
+            "car-083"
+          ]
+        },
+        {
+          "model": "Torcal",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.bentleymotors.com/en/models.html",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Core named families have configurators. Torcal is introduced with type-approval pending language, no U.S. delivery confirmation; retained upcoming.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Rolls-Royce",
+      "sourceUrls": [
+        "https://www.rolls-roycemotorcars.com/en_US/home.html"
+      ],
+      "models": [
+        {
+          "model": "Phantom",
+          "aliases": [
+            "Phantom Extended"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.rolls-roycemotorcars.com/en_US/home.html",
+          "existingBankIds": [
+            "car-084"
+          ]
+        },
+        {
+          "model": "Ghost",
+          "aliases": [
+            "Ghost Extended"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.rolls-roycemotorcars.com/en_US/home.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Cullinan",
+          "aliases": [
+            "Cullinan Series II",
+            "Black Badge Cullinan"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.rolls-roycemotorcars.com/en_US/home.html",
+          "existingBankIds": []
+        },
+        {
+          "model": "Spectre",
+          "aliases": [
+            "Spectre Series II",
+            "Black Badge Spectre"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.rolls-roycemotorcars.com/en_US/home.html",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Extended/Black Badge derivatives grouped with each base model.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Lotus",
+      "sourceUrls": [
+        "https://www.lotuscars.com/en-US"
+      ],
+      "models": [
+        {
+          "model": "Emira",
+          "aliases": [
+            "Emira 420 Sport"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.lotuscars.com/en-US",
+          "existingBankIds": [
+            "car-082"
+          ]
+        },
+        {
+          "model": "Eletre",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.lotuscars.com/en-US",
+          "existingBankIds": []
+        },
+        {
+          "model": "Emeya",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.lotuscars.com/en-US",
+          "existingBankIds": []
+        },
+        {
+          "model": "Evija",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.lotuscars.com/en-US",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "U.S. page markets all four families, but only Emira U.S. delivery status is established in this bounded audit. EV models need U.S. homologation/delivery verification, so not counted current on site-nav evidence alone.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Ineos",
+      "sourceUrls": [
+        "https://ineosgrenadier.com/en/us/"
+      ],
+      "models": [
+        {
+          "model": "Grenadier",
+          "aliases": [
+            "Grenadier Station Wagon"
+          ],
+          "availability": "current",
+          "officialUrl": "https://ineosgrenadier.com/en/us/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Grenadier Quartermaster",
+          "aliases": [
+            "Quartermaster"
+          ],
+          "availability": "current",
+          "officialUrl": "https://ineosgrenadier.com/en/us/",
+          "existingBankIds": []
+        }
+      ],
+      "notes": "Official U.S. page offers station wagon and Quartermaster test drives, finance offers and configurators; pickup kept distinct named model.",
+      "availabilityEvidence": "manufacturer-us-lineup"
+    },
+    {
+      "make": "Bugatti",
+      "sourceUrls": [
+        "https://newsroom.bugatti.com/en/press-releases/bugatti-washington-launches-new-showroom-space-"
+      ],
+      "models": [
+        {
+          "model": "W16 Mistral",
+          "aliases": [
+            "Mistral"
+          ],
+          "availability": "current",
+          "officialUrl": "https://newsroom.bugatti.com/en/press-releases/bugatti-washington-launches-new-showroom-space-",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Tourbillon",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://newsroom.bugatti.com/en/press-releases/bugatti-washington-launches-new-showroom-space-",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        }
+      ],
+      "notes": "Official U.S. showroom release records Mistral and Tourbillon orders, with Tourbillon type approval not yet granted in cited release. Later U.S. deliveries need rechecking; Chiron production era ended, Bolide is track-only.",
+      "availabilityEvidence": "manufacturer-global-range-plus-us-presence; individual-us-deliveries-unverified"
+    },
+    {
+      "make": "Pagani",
+      "sourceUrls": [
+        "https://www.pagani.com/pagani-utopia/",
+        "https://www.pagani.com/news/new-pagani-dealer-in-newport-beach/",
+        "https://www.pagani.com/press/"
+      ],
+      "models": [
+        {
+          "model": "Utopia",
+          "aliases": [
+            "Utopia Roadster"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.pagani.com/pagani-utopia/",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        }
+      ],
+      "notes": "Official Utopia model page and U.S. dealer/Automobili America statements establish brand presence. Current production cars are limited and sold by allocation; exact U.S. delivery status needs individual follow-up.",
+      "availabilityEvidence": "manufacturer-global-range-plus-us-presence; individual-us-deliveries-unverified"
+    },
+    {
+      "make": "Rimac",
+      "sourceUrls": [
+        "https://rimac-automobili.com/nevera/",
+        "https://www.rimac-automobili.com/retailer-map/"
+      ],
+      "models": [
+        {
+          "model": "Nevera",
+          "aliases": [
+            "Nevera R"
+          ],
+          "availability": "current",
+          "officialUrl": "https://rimac-automobili.com/nevera/",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        }
+      ],
+      "notes": "Official retailer map lists U.S. dealerships; Nevera R treated as performance variant within Nevera family.",
+      "availabilityEvidence": "manufacturer-global-range-plus-us-presence; individual-us-deliveries-unverified"
+    },
+    {
+      "make": "Koenigsegg",
+      "sourceUrls": [
+        "https://www.koenigsegg.com/megacars",
+        "https://www.koenigsegg.com/dealer-locator"
+      ],
+      "notes": "Official Current list and U.S. dealer locator establish current marque presence. Individual U.S. allocations/homologation are not separately audited; Jesko Attack/Absolut are grouped as Jesko.",
+      "models": [
+        {
+          "model": "Jesko",
+          "aliases": [
+            "Jesko Attack",
+            "Jesko Absolut"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.koenigsegg.com/megacars",
+          "existingBankIds": [
+            "car-185"
+          ],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "Gemera",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.koenigsegg.com/megacars",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        },
+        {
+          "model": "CC850",
+          "aliases": [
+            "CC 850"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.koenigsegg.com/megacars",
+          "existingBankIds": [],
+          "requiresUsAvailabilityReview": true
+        }
+      ],
+      "availabilityEvidence": "manufacturer-global-range-plus-us-presence; individual-us-deliveries-unverified"
+    }
+  ],
+  "unresolved": [
+    "Niche low-volume/kit/low-speed vehicles are not exhaustively covered; Topolino excluded pending scope.",
+    "Several exotic/global-script sites need U.S.-specific delivered/available evidence before their rows count as complete U.S. coverage.",
+    "BMW current index no longer lists several carryover stock models; official inventory should be audited for i4/iX/8 Series/Z4 if current new-dealer-stock is in scope.",
+    "Low-volume current marque entries document manufacturer range plus U.S. dealer presence; individual U.S. allocation/homologation remains unverified and must not be described as all models available for ordinary U.S. purchase."
+  ]
+}

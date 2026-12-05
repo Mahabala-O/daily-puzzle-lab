@@ -1,0 +1,2137 @@
+[
+  {
+    "car": {
+      "id": "us-import-001",
+      "make": "Toyota",
+      "model": "4Runner",
+      "aliases": [],
+      "detail": "Chunky three-dial climate panel",
+      "image": "/cars/us-import-001.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.375625,
+        0.425833,
+        0.2625,
+        0.35
+      ],
+      "author": "Iamjosemon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_4Runner01.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.31875,
+        0.325,
+        0.3825,
+        0.51
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-002",
+      "make": "Toyota",
+      "model": "Tacoma",
+      "aliases": [],
+      "detail": "Round center vent and radio edge",
+      "image": "/cars/us-import-002.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.540625,
+        0.224444,
+        0.16875,
+        0.3
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Tacoma_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.3775,
+        0.115556,
+        0.365625,
+        0.65
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-004",
+      "make": "Toyota",
+      "model": "Highlander",
+      "aliases": [],
+      "detail": "Sculpted center-console bridge",
+      "image": "/cars/us-import-004.webp",
+      "width": 1600,
+      "height": 1067,
+      "crop": [
+        0.2575,
+        0.545455,
+        0.193125,
+        0.289597
+      ],
+      "author": "Nissangeniss",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Highlander_2025_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.17,
+        0.284911,
+        0.42,
+        0.629803
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-006",
+      "make": "Toyota",
+      "model": "Tundra",
+      "aliases": [],
+      "detail": "Metal-edged rectangular center vent",
+      "image": "/cars/us-import-006.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.57375,
+        0.27,
+        0.16875,
+        0.3
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Tundra_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.4675,
+        0.104444,
+        0.365625,
+        0.65
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-007",
+      "make": "Lexus",
+      "model": "RX",
+      "aliases": [],
+      "detail": "Compact shifter in wood-trimmed console",
+      "image": "/cars/us-import-007.webp",
+      "width": 1600,
+      "height": 1067,
+      "crop": [
+        0.40125,
+        0.709466,
+        0.146875,
+        0.220244
+      ],
+      "author": "Szeremeta",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Lexus_RX_450h%2B_Interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.293125,
+        0.334583,
+        0.43375,
+        0.650422
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-008",
+      "make": "Lexus",
+      "model": "GX",
+      "aliases": [],
+      "detail": "Climate dial in a square display surround",
+      "image": "/cars/us-import-008.webp",
+      "width": 1600,
+      "height": 728,
+      "crop": [
+        0.305,
+        0.43956,
+        0.15,
+        0.32967
+      ],
+      "author": "Husskeyy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_a_New_Right_Hand_Drive_Lexus_GX550_in_Cape_Town.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.2325,
+        0.20467,
+        0.295625,
+        0.649725
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-009",
+      "make": "Honda",
+      "model": "Pilot",
+      "aliases": [],
+      "detail": "Push-button gear selector",
+      "image": "/cars/us-import-009.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.39875,
+        0.73,
+        0.151875,
+        0.27
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Honda_Pilot_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.32,
+        0.36,
+        0.36,
+        0.64
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-010",
+      "make": "Honda",
+      "model": "Odyssey",
+      "aliases": [],
+      "detail": "Raised center audio console",
+      "image": "/cars/us-import-010.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.4675,
+        0.352222,
+        0.163125,
+        0.29
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Honda_Odyssey_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.368125,
+        0.21,
+        0.36,
+        0.64
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-011",
+      "make": "Honda",
+      "model": "Ridgeline",
+      "aliases": [],
+      "detail": "Under-bed trunk and side-opening tailgate",
+      "image": "/cars/us-import-011.webp",
+      "width": 1600,
+      "height": 898,
+      "crop": [
+        0.46125,
+        0.419822,
+        0.2075,
+        0.36971
+      ],
+      "author": "Diana Eng",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_RTL_dual-action_tailgate_and_in-bed_trunk.jpg"
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "easy",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.369375,
+        0.239421,
+        0.381875,
+        0.680401
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-012",
+      "make": "Nissan",
+      "model": "Rogue",
+      "aliases": [],
+      "detail": "Wide center vent above the display",
+      "image": "/cars/us-import-012.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.5125,
+        0.175556,
+        0.163125,
+        0.29
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Rogue_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.415625,
+        0.14,
+        0.34875,
+        0.62
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-013",
+      "make": "Nissan",
+      "model": "Frontier",
+      "aliases": [],
+      "detail": "Tall squared-off center vent surround",
+      "image": "/cars/us-import-013.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.5325,
+        0.295556,
+        0.174375,
+        0.31
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Frontier_D41_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.353125,
+        0.15,
+        0.39375,
+        0.7
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-014",
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "aliases": [],
+      "detail": "Curving center-stack switches",
+      "image": "/cars/us-import-014.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.45125,
+        0.392222,
+        0.18,
+        0.32
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Pathfinder_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.34875,
+        0.2,
+        0.3825,
+        0.68
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-015",
+      "make": "Acura",
+      "model": "RDX",
+      "aliases": [],
+      "detail": "Large drive-mode dial above gear buttons",
+      "image": "/cars/us-import-015.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.4375,
+        0.384444,
+        0.1575,
+        0.28
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Acura_RDX_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.341875,
+        0.27,
+        0.34875,
+        0.62
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-016",
+      "make": "Acura",
+      "model": "MDX",
+      "aliases": [],
+      "detail": "Vertical push-button shifter",
+      "image": "/cars/us-import-016.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.39875,
+        0.73,
+        0.151875,
+        0.27
+      ],
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Acura_MDX_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.3175,
+        0.35,
+        0.365625,
+        0.65
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-017",
+      "make": "Acura",
+      "model": "Integra",
+      "aliases": [],
+      "detail": "Manual shifter and red-stitched console",
+      "image": "/cars/us-import-017.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.486875,
+        0.542222,
+        0.151875,
+        0.27
+      ],
+      "author": "Aos.1905",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Acura_Integra_Type_S_(DE5)_at_Osaka_Auto_Messe_2026.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.394375,
+        0.29,
+        0.3375,
+        0.6
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-018",
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "aliases": [],
+      "detail": "Red hazard bar below the center screen",
+      "image": "/cars/us-import-018.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.711875,
+        0.63,
+        0.21,
+        0.28
+      ],
+      "author": "Kk027",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Subaru_Crosstrek_Limited_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.5125,
+        0.295,
+        0.4875,
+        0.65
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-019",
+      "make": "Kia",
+      "model": "Telluride",
+      "aliases": [],
+      "detail": "Machined wheel and squared wheel arch",
+      "image": "/cars/us-import-019.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.514375,
+        0.56,
+        0.19125,
+        0.34
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Kia_Telluride_rear_end.jpg"
+    },
+    "clue": {
+      "category": "wheels",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.48125,
+        0.36,
+        0.3375,
+        0.6
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-020",
+      "make": "Kia",
+      "model": "K5",
+      "aliases": [],
+      "detail": "Swept chrome rear-window surround",
+      "image": "/cars/us-import-020.webp",
+      "width": 1600,
+      "height": 547,
+      "crop": [
+        0.20375,
+        0.133455,
+        0.136875,
+        0.400366
+      ],
+      "author": "Throwawayacc222",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Kia_K5_white_side.jpg"
+    },
+    "clue": {
+      "category": "trim",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.18,
+        0.0,
+        0.2,
+        0.585009
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-021",
+      "make": "Hyundai",
+      "model": "Elantra",
+      "aliases": [],
+      "detail": "T-shaped shifter beside the console grab rail",
+      "image": "/cars/us-import-021.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.37625,
+        0.444167,
+        0.1875,
+        0.25
+      ],
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Elantra_Interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.2375,
+        0.19,
+        0.465,
+        0.62
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-022",
+      "make": "Hyundai",
+      "model": "Sonata",
+      "aliases": [],
+      "detail": "Two-tone velour seat panels",
+      "image": "/cars/us-import-022.webp",
+      "width": 1280,
+      "height": 959,
+      "crop": [
+        0.442188,
+        0.619395,
+        0.202344,
+        0.270073
+      ],
+      "author": "Hyeonminha",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2004_Hyundai_Sonata_V6_2.7_Interior.jpg"
+    },
+    "clue": {
+      "category": "upholstery",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.320312,
+        0.350365,
+        0.449219,
+        0.599583
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-023",
+      "make": "Hyundai",
+      "model": "Palisade",
+      "aliases": [],
+      "detail": "Tall segmented rear lamps",
+      "image": "/cars/us-import-023.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.36625,
+        0.301111,
+        0.163125,
+        0.29
+      ],
+      "author": "Masamiotter",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Palisade_XRT_Pro_(USDM)_Rear.jpg"
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "easy",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.285,
+        0.144444,
+        0.320625,
+        0.57
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-024",
+      "make": "Genesis",
+      "model": "GV80",
+      "aliases": [],
+      "detail": "Split front lamps and grille edge",
+      "image": "/cars/us-import-024.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.3125,
+        0.251667,
+        0.225,
+        0.3
+      ],
+      "author": "HJUdall",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:25_Genesis_GV80_2.5T_Standard.jpg"
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.2025,
+        0.11,
+        0.435,
+        0.58
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-025",
+      "make": "Genesis",
+      "model": "G70",
+      "aliases": [],
+      "detail": "Three climate dials in red leather surround",
+      "image": "/cars/us-import-025.webp",
+      "width": 1600,
+      "height": 1068,
+      "crop": [
+        0.3925,
+        0.422285,
+        0.166875,
+        0.25
+      ],
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GENESIS_G70_CHINA_VERSION_INTERIOR.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.28625,
+        0.300562,
+        0.386875,
+        0.579588
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-026",
+      "make": "Genesis",
+      "model": "G80",
+      "aliases": [],
+      "detail": "Rotary gear selector and touch controller",
+      "image": "/cars/us-import-026.webp",
+      "width": 1600,
+      "height": 1068,
+      "crop": [
+        0.395625,
+        0.621723,
+        0.186875,
+        0.279963
+      ],
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GENESIS_G80_(RG3)_CHINA_VERSION_INTERIOR.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.27,
+        0.275281,
+        0.43375,
+        0.649813
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-027",
+      "make": "Genesis",
+      "model": "G90",
+      "aliases": [],
+      "detail": "Crystal rotary console controls",
+      "image": "/cars/us-import-027.webp",
+      "width": 1600,
+      "height": 1068,
+      "crop": [
+        0.470625,
+        0.642322,
+        0.186875,
+        0.279963
+      ],
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GENESIS_G90_(RS4)_CHINA_VERSION_INTERIOR.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.34625,
+        0.320225,
+        0.4275,
+        0.640449
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-028",
+      "make": "Genesis",
+      "model": "GV70",
+      "aliases": [],
+      "detail": "Twin console rotary controllers",
+      "image": "/cars/us-import-028.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.386875,
+        0.589167,
+        0.21,
+        0.28
+      ],
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genesis_GV70_Sport_JK1_PE_SDS_I_Obsidian_Black_Mono-tone_(2).jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.25,
+        0.3,
+        0.48,
+        0.64
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-029",
+      "make": "Genesis",
+      "model": "GV60",
+      "aliases": [],
+      "detail": "Yellow dashboard and oval climate panel",
+      "image": "/cars/us-import-029.webp",
+      "width": 1600,
+      "height": 1067,
+      "crop": [
+        0.68375,
+        0.565136,
+        0.193125,
+        0.289597
+      ],
+      "author": "Treeinkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Interior_%E2%80%93_Seoul_Mobility_Show_2025_(06).jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.58,
+        0.30553,
+        0.42,
+        0.629803
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-030",
+      "make": "Infiniti",
+      "model": "QX80",
+      "aliases": [],
+      "detail": "Angled lower touchscreen console",
+      "image": "/cars/us-import-030.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.195,
+        0.47,
+        0.21,
+        0.28
+      ],
+      "author": "Charles",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Infiniti_QX80_(United_States)_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.07,
+        0.23,
+        0.48,
+        0.64
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-031",
+      "make": "Infiniti",
+      "model": "QX60",
+      "aliases": [],
+      "detail": "Electronic shifter and drive-mode control",
+      "image": "/cars/us-import-031.webp",
+      "width": 1600,
+      "height": 1068,
+      "crop": [
+        0.39625,
+        0.626404,
+        0.18,
+        0.269663
+      ],
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:INFINITI_QX60_(L51)_CHINA_VERSION_INTERIOR.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.28125,
+        0.309925,
+        0.41375,
+        0.61985
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-032",
+      "make": "Mazda",
+      "model": "CX-5",
+      "aliases": [],
+      "detail": "Recessed rear lamp and tailgate edge",
+      "image": "/cars/us-import-032.webp",
+      "width": 1446,
+      "height": 1200,
+      "crop": [
+        0.643845,
+        0.206667,
+        0.248963,
+        0.3
+      ],
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX-5_au_SIAM_2020_--_arri%C3%A8re.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX-5_au_SIAM_2020_--_arri%C3%A8re.jpg"
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.518672,
+        0.07,
+        0.481328,
+        0.58
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-033",
+      "make": "Subaru",
+      "model": "Outback",
+      "aliases": [],
+      "detail": "Silver center-stack frame and vents",
+      "image": "/cars/us-import-033.webp",
+      "width": 800,
+      "height": 600,
+      "crop": [
+        0.32,
+        0.483333,
+        0.2175,
+        0.29
+      ],
+      "author": "Ypy31",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Outbackinterior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outbackinterior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.19625,
+        0.27,
+        0.465,
+        0.62
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-034",
+      "make": "Hyundai",
+      "model": "Tucson",
+      "aliases": [],
+      "detail": "Round climate dials and upright vents",
+      "image": "/cars/us-import-034.webp",
+      "width": 1596,
+      "height": 1148,
+      "crop": [
+        0.50188,
+        0.472997,
+        0.194236,
+        0.270035
+      ],
+      "author": "Corvettec6r",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_interior_view.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_interior_view.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.380952,
+        0.255226,
+        0.438596,
+        0.609756
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-035",
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "aliases": [],
+      "detail": "Raised floating center-console bridge",
+      "image": "/cars/us-import-035.webp",
+      "width": 1600,
+      "height": 777,
+      "crop": [
+        0.64,
+        0.391248,
+        0.13625,
+        0.280566
+      ],
+      "author": "AutobildEs",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Hyundai_Santa_Fe_MX5.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.545,
+        0.220077,
+        0.310625,
+        0.63964
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-036",
+      "make": "Nissan",
+      "model": "Altima",
+      "aliases": [],
+      "detail": "Curved console and chrome gear gate",
+      "image": "/cars/us-import-036.webp",
+      "width": 1600,
+      "height": 965,
+      "crop": [
+        0.46125,
+        0.605181,
+        0.18125,
+        0.300518
+      ],
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Altima_2.5SV_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.354375,
+        0.295337,
+        0.391875,
+        0.649741
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-037",
+      "make": "Nissan",
+      "model": "Murano",
+      "aliases": [],
+      "detail": "Push-button gear row and console controls",
+      "image": "/cars/us-import-037.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.45,
+        0.715556,
+        0.140625,
+        0.25
+      ],
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Murano_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.41,
+        0.61,
+        0.219375,
+        0.39
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-038",
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "aliases": [],
+      "detail": "Short electronic gear selector",
+      "image": "/cars/us-import-038.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.43125,
+        0.625556,
+        0.1575,
+        0.28
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Mitsubishi_Outlander_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.3275,
+        0.304444,
+        0.365625,
+        0.65
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-039",
+      "make": "Mazda",
+      "model": "CX-30",
+      "aliases": [],
+      "detail": "Broad stitched dashboard brow",
+      "image": "/cars/us-import-039.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.2725,
+        0.381667,
+        0.225,
+        0.3
+      ],
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Mazda_CX-30_Interior.jpg"
+    },
+    "clue": {
+      "category": "trim",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.13,
+        0.2,
+        0.51,
+        0.68
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-040",
+      "make": "Mazda",
+      "model": "CX-50",
+      "aliases": [],
+      "detail": "Squared rear arch and cladding",
+      "image": "/cars/us-import-040.webp",
+      "width": 1600,
+      "height": 776,
+      "crop": [
+        0.0775,
+        0.310567,
+        0.174375,
+        0.359536
+      ],
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAZDA_CX-50_China.jpg"
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.0,
+        0.109536,
+        0.35875,
+        0.739691
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-041",
+      "make": "Mazda",
+      "model": "CX-90",
+      "aliases": [],
+      "detail": "Horizontal vents above climate panel",
+      "image": "/cars/us-import-041.webp",
+      "width": 1600,
+      "height": 783,
+      "crop": [
+        0.5425,
+        0.482759,
+        0.136875,
+        0.279693
+      ],
+      "author": "Gold Pony",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_Mazda_cx_90.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.45125,
+        0.245211,
+        0.318125,
+        0.650064
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-042",
+      "make": "Toyota",
+      "model": "bZ",
+      "aliases": [],
+      "detail": "Hammerhead front lamp signature",
+      "image": "/cars/us-import-042.webp",
+      "width": 1600,
+      "height": 975,
+      "crop": [
+        0.50875,
+        0.430769,
+        0.1825,
+        0.299487
+      ],
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ_au_SIAM_2026.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ_au_SIAM_2026.JPG"
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.40375,
+        0.215385,
+        0.371875,
+        0.610256
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-043",
+      "make": "Toyota",
+      "model": "bZ Woodland",
+      "aliases": [],
+      "detail": "Rear corner light blade and black surround",
+      "image": "/cars/us-import-043.webp",
+      "width": 1600,
+      "height": 1048,
+      "crop": [
+        0.455,
+        0.285305,
+        0.150625,
+        0.229962
+      ],
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ_Woodland_au_SIAM_2026_--_arri%C3%A8re.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ_Woodland_au_SIAM_2026_--_arri%C3%A8re.JPG"
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.45125,
+        0.115458,
+        0.346875,
+        0.52958
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-044",
+      "make": "Toyota",
+      "model": "Sequoia",
+      "aliases": [],
+      "detail": "Triple front LED elements",
+      "image": "/cars/us-import-044.webp",
+      "width": 1267,
+      "height": 1200,
+      "crop": [
+        0.146803,
+        0.4,
+        0.246251,
+        0.26
+      ],
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_Sequoia_au_SIAM_2026.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_Sequoia_au_SIAM_2026.jpeg"
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.029992,
+        0.255,
+        0.539858,
+        0.57
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-045",
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "aliases": [],
+      "detail": "Fuel flap above the sculpted rear arch",
+      "image": "/cars/us-import-045.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.37375,
+        0.364444,
+        0.151875,
+        0.27
+      ],
+      "author": "Areaseven",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_Cross_-_Rear.jpg"
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.22875,
+        0.264444,
+        0.343125,
+        0.61
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-046",
+      "make": "Toyota",
+      "model": "Mirai",
+      "aliases": [],
+      "detail": "High center console with sculpted shifter",
+      "image": "/cars/us-import-046.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.43375,
+        0.559167,
+        0.195,
+        0.26
+      ],
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Toyota_MIRAI_Z%22Executive_Package%22_(ZBA-JPD20-CEDHS(E))_with_factory-installed_option.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.30125,
+        0.265,
+        0.4575,
+        0.61
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-047",
+      "make": "Toyota",
+      "model": "Crown",
+      "aliases": [],
+      "detail": "Crossover console and compact gear selector",
+      "image": "/cars/us-import-047.webp",
+      "width": 1600,
+      "height": 748,
+      "crop": [
+        0.478125,
+        0.606952,
+        0.12125,
+        0.259358
+      ],
+      "author": "Oq10pass",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Crossover_RS_Advanced_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.395,
+        0.290107,
+        0.29,
+        0.620321
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-048",
+      "make": "Toyota",
+      "model": "Crown Signia",
+      "aliases": [],
+      "detail": "Capsule-shaped passenger air vent",
+      "image": "/cars/us-import-048.webp",
+      "width": 1600,
+      "height": 1067,
+      "crop": [
+        0.743125,
+        0.293346,
+        0.18,
+        0.269916
+      ],
+      "author": "Charles from Port Chester, New York",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Signia_Limited_(2026)_(55213727966).jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.60625,
+        0.164948,
+        0.39375,
+        0.59044
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-049",
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "aliases": [],
+      "detail": "Manual shifter and climate-control panel",
+      "image": "/cars/us-import-049.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.64375,
+        0.61,
+        0.2025,
+        0.27
+      ],
+      "author": "Jirodrig at English Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Mercedes-Benz_C300_Avantgarde_(W204)_interior_01.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.5075,
+        0.285,
+        0.4725,
+        0.63
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-050",
+      "make": "Audi",
+      "model": "Q5",
+      "aliases": [],
+      "detail": "Floating screen above slim central vents",
+      "image": "/cars/us-import-050.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.45,
+        0.344444,
+        0.151875,
+        0.27
+      ],
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Audi_Q5_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.354375,
+        0.164444,
+        0.343125,
+        0.61
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-051",
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "aliases": [],
+      "detail": "Angular rear light lenses",
+      "image": "/cars/us-import-051.webp",
+      "width": 1600,
+      "height": 1067,
+      "crop": [
+        0.519375,
+        0.264292,
+        0.173125,
+        0.259606
+      ],
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VW_Atlas_(LRM_20210914_100653).jpg"
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.42625,
+        0.130272,
+        0.36,
+        0.539831
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-052",
+      "make": "BMW",
+      "model": "X5",
+      "aliases": [],
+      "detail": "Faceted crystal gear selector",
+      "image": "/cars/us-import-052.webp",
+      "width": 1600,
+      "height": 1067,
+      "crop": [
+        0.39625,
+        0.580131,
+        0.18,
+        0.269916
+      ],
+      "author": "User3204",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_BMW_X5_(G05)_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.27375,
+        0.299906,
+        0.426875,
+        0.640112
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-053",
+      "make": "Porsche",
+      "model": "Macan",
+      "aliases": [],
+      "detail": "Dense two-sided console switch bank",
+      "image": "/cars/us-import-053.webp",
+      "width": 1600,
+      "height": 970,
+      "crop": [
+        0.405,
+        0.521649,
+        0.175625,
+        0.289691
+      ],
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "performance",
+      "era": "modern",
+      "hintCrop": [
+        0.29625,
+        0.249485,
+        0.388125,
+        0.640206
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-054",
+      "make": "Mini",
+      "model": "Countryman",
+      "aliases": [],
+      "detail": "Textile dash with an upright metal vent",
+      "image": "/cars/us-import-054.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.23125,
+        0.3,
+        0.1575,
+        0.21
+      ],
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COUNTRYMAN_E_(ZAA-42GA33)_interior.jpg"
+    },
+    "clue": {
+      "category": "trim",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.14375,
+        0.265,
+        0.2925,
+        0.39
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-055",
+      "make": "Polestar",
+      "model": "3",
+      "aliases": [],
+      "detail": "Geometric wheel with gold brake caliper",
+      "image": "/cars/us-import-055.webp",
+      "width": 1600,
+      "height": 1032,
+      "crop": [
+        0.28875,
+        0.572674,
+        0.180625,
+        0.280039
+      ],
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Polestar_3.jpg"
+    },
+    "clue": {
+      "category": "wheels",
+      "difficulty": "hard",
+      "segment": "special",
+      "era": "modern",
+      "hintCrop": [
+        0.22625,
+        0.319767,
+        0.386875,
+        0.599806
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-056",
+      "make": "Volvo",
+      "model": "XC90",
+      "aliases": [],
+      "detail": "Portrait display flanked by vertical vents",
+      "image": "/cars/us-import-056.webp",
+      "width": 1600,
+      "height": 1067,
+      "crop": [
+        0.375625,
+        0.394564,
+        0.206875,
+        0.310216
+      ],
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC90_D5_AWD_Interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.26625,
+        0.220244,
+        0.426875,
+        0.640112
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-057",
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "aliases": [],
+      "detail": "Diagonal-stitched seat fabric and rust bolsters",
+      "image": "/cars/us-import-057.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.340625,
+        0.623333,
+        0.2025,
+        0.27
+      ],
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Volkswagen_ID.4.jpg"
+    },
+    "clue": {
+      "category": "upholstery",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.21125,
+        0.345,
+        0.4575,
+        0.61
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-059",
+      "make": "Porsche",
+      "model": "Cayenne",
+      "aliases": [],
+      "detail": "Glass center console and short selector",
+      "image": "/cars/us-import-059.webp",
+      "width": 1600,
+      "height": 900,
+      "crop": [
+        0.4325,
+        0.605556,
+        0.1575,
+        0.28
+      ],
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_Cayenne_S_Interior.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "performance",
+      "era": "modern",
+      "hintCrop": [
+        0.33,
+        0.29,
+        0.36,
+        0.64
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-060",
+      "make": "Alfa Romeo",
+      "model": "Tonale",
+      "aliases": [],
+      "detail": "Round climate dials and compact shifter",
+      "image": "/cars/us-import-060.webp",
+      "width": 1600,
+      "height": 1200,
+      "crop": [
+        0.43375,
+        0.516667,
+        0.195,
+        0.26
+      ],
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Alfa_Romeo_Tonale_PLUG-IN_HYBRID_Q4_VELOCE_(3LA-AV113_0001).jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "performance",
+      "era": "modern",
+      "hintCrop": [
+        0.2975,
+        0.24,
+        0.465,
+        0.62
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-061",
+      "make": "Maserati",
+      "model": "Grecale",
+      "aliases": [],
+      "detail": "Curved front lamp with separate elements",
+      "image": "/cars/us-import-061.webp",
+      "width": 1600,
+      "height": 1067,
+      "crop": [
+        0.59125,
+        0.410497,
+        0.173125,
+        0.259606
+      ],
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maserati_Grecale.jpg"
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "performance",
+      "era": "modern",
+      "hintCrop": [
+        0.47625,
+        0.259606,
+        0.346875,
+        0.52015
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-062",
+      "make": "Bentley",
+      "model": "Bentayga",
+      "aliases": [],
+      "detail": "Quilted leather rear door panel",
+      "image": "/cars/us-import-062.webp",
+      "width": 1401,
+      "height": 932,
+      "crop": [
+        0.658815,
+        0.371245,
+        0.199857,
+        0.300429
+      ],
+      "author": "Mike-fiesta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_interior.jpg"
+    },
+    "clue": {
+      "category": "upholstery",
+      "difficulty": "hard",
+      "segment": "special",
+      "era": "modern",
+      "hintCrop": [
+        0.533904,
+        0.184549,
+        0.432548,
+        0.650215
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-064",
+      "make": "Jaguar",
+      "model": "F-PACE",
+      "aliases": [],
+      "detail": "Rising rotary gear selector",
+      "image": "/cars/us-import-064.webp",
+      "width": 1600,
+      "height": 1197,
+      "crop": [
+        0.3925,
+        0.596491,
+        0.194375,
+        0.259816
+      ],
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Jaguar_F-PACE_S.jpg"
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.261875,
+        0.294904,
+        0.45625,
+        0.609858
+      ]
+    },
+    "visualReview": false
+  },
+  {
+    "car": {
+      "id": "us-import-065",
+      "make": "Porsche",
+      "model": "Panamera",
+      "aliases": [],
+      "detail": "Vertical center vent with stitched dash brow",
+      "image": "/cars/us-import-065.webp",
+      "width": 1600,
+      "height": 925,
+      "crop": [
+        0.3325,
+        0.245405,
+        0.144375,
+        0.24973
+      ],
+      "author": "TTTNIS",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_S_interior.jpg"
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "performance",
+      "era": "modern",
+      "hintCrop": [
+        0.33125,
+        0.064865,
+        0.318125,
+        0.55027
+      ]
+    },
+    "visualReview": false
+  }
+]

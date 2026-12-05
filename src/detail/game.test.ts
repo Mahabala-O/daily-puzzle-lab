@@ -2,13 +2,15 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import bank from './cars.json';
-import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round } from './game.ts';
+import modelNames from './vehicles.json';
+import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round, type Vehicle } from './game.ts';
 import { CATEGORIES, clueFor, cropRect } from './clues.ts';
 import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 
 const cars = bank as Car[];
 const makes = [...new Set(cars.map(c => c.make))];
 const catalogue = vehicleCatalogue(cars);
+const expandedCatalogue = vehicleCatalogue<Vehicle>([...cars, ...modelNames]);
 afterEach(() => vi.unstubAllGlobals());
 
 describe('make completion', () => {
@@ -27,6 +29,25 @@ describe('make completion', () => {
 });
 
 describe('model identification', () => {
+  it('recognizes researched U.S. models without putting unphotographed cars in sets', () => {
+    expect(expandedCatalogue.length).toBeGreaterThan(700);
+    expect(vehicleLabel(exactVehicle('Ford F-150', expandedCatalogue)!)).toBe('Ford F-150');
+    expect(vehicleLabel(exactVehicle('AMC Gremlin', expandedCatalogue)!)).toBe('AMC Gremlin');
+    expect(vehicleLabel(exactVehicle('Mercury Cougar', expandedCatalogue)!)).toBe('Mercury Cougar');
+    expect(vehicleLabel(exactVehicle('Chevrolet Silverado', expandedCatalogue)!)).toBe('Chevrolet Silverado');
+    expect(vehicleLabel(exactVehicle('Chevrolet Silverado HD', expandedCatalogue)!)).toBe('Chevrolet Silverado');
+    expect(vehicleLabel(exactVehicle('GMC Yukon XL', expandedCatalogue)!)).toBe('GMC Yukon');
+    expect(exactVehicle('Packard', expandedCatalogue)).toBeUndefined();
+    expect(vehicleLabel(exactVehicle('Testarossa', expandedCatalogue)!)).toBe('Ferrari Testarossa');
+    expect(expandedCatalogue.some(c => c.make === 'J.K. Motors')).toBe(false);
+    expect(expandedCatalogue.some(c => c.make === 'McLaren Automotive')).toBe(false);
+    for (const car of expandedCatalogue) expect(exactVehicle(vehicleLabel(car), expandedCatalogue)?.id).toBe(car.id);
+    const round = freshRound(); startRound(round, 0);
+    expect(guessVehicle(round, exactVehicle('Ford F-150', expandedCatalogue)!, cars[0], 1)).toBe('wrong');
+    expect(round.guesses).toEqual(['Ford F-150']);
+    expect(selectCars(cars, 42).every(c => existsSync(resolve('public', c.image.slice(1))))).toBe(true);
+    expect(selectCars(cars, 42).every(c => cars.some(photo => photo.id === c.id))).toBe(true);
+  });
   it('can select every canonical make and model in the expanded catalogue', () => {
     for (const car of catalogue) {
       expect(exactVehicle(vehicleLabel(car), catalogue)?.id).toBe(car.id);
@@ -121,9 +142,9 @@ describe('thirty-second rounds', () => {
 
 describe('bank and daily sets', () => {
   it('ships an expanded model library with varied, attributed part photographs', () => {
-    expect(cars.length).toBeGreaterThanOrEqual(250);
+    expect(cars.length).toBeGreaterThanOrEqual(380);
     expect(new Set(cars.map(c => c.id)).size).toBe(cars.length);
-    expect(catalogue.length).toBeGreaterThanOrEqual(200);
+    expect(catalogue.length).toBeGreaterThanOrEqual(300);
     for (const car of cars) {
       expect(existsSync(resolve('public', car.image.slice(1)))).toBe(true);
       expect(car.author.length).toBeGreaterThan(0);
@@ -158,7 +179,9 @@ describe('bank and daily sets', () => {
     expect(dailyCars(cars, 1).map(c => c.id)).toEqual(['car-008', 'car-081', 'car-021', 'car-075', 'car-099']);
     expect(dailyCars(cars, 1)).toEqual(legacyCars(cars.filter(c => /^car-\d{3}$/.test(c.id) && Number(c.id.slice(4)) <= 100), 1));
     expect(VARIETY_START_DAY).toBe(dayNumber(new Date(2026, 11, 5)));
-    expect(dailyCars(cars, 2)).toEqual(selectCars(cars, 2));
+    expect(dailyCars(cars, 2).map(c => c.id)).toEqual(['car-063', 'car-022-seat', 'car-075', 'car-177', 'car-021']);
+    expect(dailyCars(cars, 2)).toEqual(selectCars(cars.filter(c => /^car-\d{3}(?:-|$)/.test(c.id)), 2));
+    expect(dailyCars(cars, 3)).toEqual(selectCars(cars, 3));
     expect(selectCars([...cars].reverse(), 2)).toEqual(selectCars(cars, 2));
   });
   it('relaxes difficulty before repeating a category in a limited bank', () => {

@@ -1,0 +1,5632 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Historical domestic-American model-family research, chiefly before EPA model-year 1984 coverage. Existing/current-family overlaps are intentional for historical linking. This is an incomplete catalogue, not a claim to every automobile ever sold in the U.S.",
+  "schemaNotes": [
+    "usSaleYears is a verified family interval only when the cited source explicitly supports it; null means not established. documentedYears are isolated documented example/model years and must not be converted into an uninterrupted sales range.",
+    "uncertainUSSale=true means the source establishes a domestic car/exhibit but original U.S. retail-sale evidence still needs verification. Museum collection location alone does not prove U.S. new-car distribution.",
+    "Factory manuals/brochures can be hosted by preservation archives. Manufacturer-origin document and archive host are distinct.",
+    "Marketed historical names/series are retained as research families. Trim/year aliases and marque transfers require editorial normalization before adding answers or claiming denominator completeness.",
+    "A source U.S. coding table may group structurally similar cars; its body/stiffness spans are not treated as full U.S. sales ranges.",
+    "No photographs or gameplay data were imported. This file is catalogue research only.",
+    "familyReviewRequired=true flags a provisional family designation where the cited record verifies the marque but needs a more specific original model brochure; such entries must not be treated as verified playable answers."
+  ],
+  "coverageGaps": [
+    "Pre-1920 letter/number series across many small domestic manufacturers remain incomplete.",
+    "Defunct makes not yet comprehensively researched include Pierce-Arrow, Peerless, Oakland, REO, Hupmobile, Graham-Paige, Durant, Star, Flint, Marmon, Franklin, Cleveland, Chandler, Mitchell, Maxwell, Chalmers, White, Winton, Locomobile, Pierce-Racine, Pope families and numerous brass-era makers.",
+    "Hudson/Essex/Terraplane and Willys/Overland/Willys-Knight earlier series need fuller original catalogue coverage.",
+    "Earlier Checker, Erskine, Frazer, Henry J/Allstate branding, Edsel wagon families and Frontmobile designation and Packard/Clipper marque separation need further sourcing/normalization.",
+    "Canadian-only/export-only names, U.S.-made foreign-marque vehicles and coachbuilt limited runs need explicit U.S. sale verification.",
+    "Domestic trucks, early light vans and delivery vehicles need a separate scope-consistent pass.",
+    "Independent post-Studebaker Avanti, Zimmer, Excalibur, Clenet, Vector, Mosler, Panoz and other low-volume/neo-classic manufacturers are not exhaustively covered here.",
+    "There is no single authoritative complete record of all models ever sold in the U.S.; source-backed reconciliation and an explicit unresolved ledger remain necessary."
+  ],
+  "models": [
+    {
+      "make": "Adams-Farwell",
+      "model": "6A",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1906
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Ajax",
+      "model": "Six",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1925,
+        1926
+      ],
+      "sourceUrls": [
+        "https://www.nashcarclub.org/membership-information/"
+      ],
+      "sourceEvidence": "marque-club-historical-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Club confirms Ajax marque dates; Six family designation requires an original brochure cross-check."
+      ],
+      "familyReviewRequired": true
+    },
+    {
+      "make": "AMC",
+      "model": "Ambassador",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1967,
+        1973
+      ],
+      "sourceUrls": [
+        "https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1960s/1967/pdf/1967-04-20.pdf",
+        "https://www.oldcarmanualproject.com/manuals/AMC/1973/Service/index.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "AMC",
+      "model": "AMX",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1968,
+        1970
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Standalone two-seat AMX family. Later Javelin/Concord/Spirit AMX trim applications must not be imported as separate models."
+      ]
+    },
+    {
+      "make": "AMC",
+      "model": "Concord",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1979
+      ],
+      "sourceUrls": [
+        "https://xr793.com/wp-content/uploads/2018/01/1979-AMC-Full-Line.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "AMC",
+      "model": "Eagle",
+      "aliases": [
+        "Eagle SX/4",
+        "SX-4"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1980
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Includes SX/4 body derivative for family-level coverage."
+      ]
+    },
+    {
+      "make": "AMC",
+      "model": "Gremlin",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1973
+      ],
+      "sourceUrls": [
+        "https://www.oldcarmanualproject.com/manuals/AMC/1973/Service/index.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "AMC",
+      "model": "Hornet",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1973
+      ],
+      "sourceUrls": [
+        "https://www.oldcarmanualproject.com/manuals/AMC/1973/Service/index.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "AMC",
+      "model": "Javelin",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1973
+      ],
+      "sourceUrls": [
+        "https://www.oldcarmanualproject.com/manuals/AMC/1973/Service/index.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "AMC",
+      "model": "Marlin",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1967
+      ],
+      "sourceUrls": [
+        "https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1960s/1967/pdf/1967-04-20.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "AMC",
+      "model": "Matador",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1973
+      ],
+      "sourceUrls": [
+        "https://www.oldcarmanualproject.com/manuals/AMC/1973/Service/index.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "AMC",
+      "model": "Pacer",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1977,
+        1979
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars",
+        "https://xr793.com/wp-content/uploads/2018/01/1979-AMC-Full-Line.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "AMC",
+      "model": "Rambler Six",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "AMC",
+      "model": "Rebel",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1967
+      ],
+      "sourceUrls": [
+        "https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1960s/1967/pdf/1967-04-20.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "AMC",
+      "model": "Spirit",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1979
+      ],
+      "sourceUrls": [
+        "https://xr793.com/wp-content/uploads/2018/01/1979-AMC-Full-Line.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "American",
+      "model": "Underslung",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1913
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "American Austin",
+      "model": "Series 2-75",
+      "aliases": [
+        "2-75"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1933
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Auburn",
+      "model": "851/852",
+      "aliases": [
+        "851",
+        "852",
+        "Speedster"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1936
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Auburn",
+      "model": "Twelve",
+      "aliases": [
+        "12-161A",
+        "12-160",
+        "12-165"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1933
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "Model 60",
+      "aliases": [
+        "60"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1909
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Auto Red Bug",
+      "model": "Electric",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1928
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Baker Electric",
+      "model": "Model V",
+      "aliases": [
+        "V"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1912
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Brewster",
+      "model": "Town Car",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1935
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Briggs & Stratton",
+      "model": "Flyer",
+      "aliases": [
+        "Model D"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1920
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Buick",
+      "model": "Apollo",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Buick",
+      "model": "B-25",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1914
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Buick",
+      "model": "Century",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Buick",
+      "model": "Electra",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Buick",
+      "model": "LeSabre",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Buick",
+      "model": "Model F",
+      "aliases": [
+        "F"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1910
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Buick",
+      "model": "Regal",
+      "aliases": [
+        "Grand National",
+        "GNX"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Buick",
+      "model": "Riviera",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Buick",
+      "model": "Skyhawk",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Buick",
+      "model": "Skylark",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1954
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Buick",
+      "model": "Special",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Buick",
+      "model": "Super",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1949
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "model": "DeVille",
+      "aliases": [
+        "De Ville",
+        "Sedan de Ville",
+        "Coupe de Ville"
+      ],
+      "usSaleYears": {
+        "start": 1949,
+        "end": 2005,
+        "basis": "Official Cadillac legacy page."
+      },
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.cadillac.com/legacy-vehicles"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Cadillac",
+      "model": "Eldorado",
+      "aliases": [
+        "Eldorado Brougham"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1958
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.cadillac.com/legacy-vehicles"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation.",
+        "Official page uses 1952 start; commonly described as 1953 model year. Do not silently conflate calendar and model years."
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "model": "Model A",
+      "aliases": [
+        "A"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1903
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "model": "Model M",
+      "aliases": [
+        "M"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1907
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "model": "Model Thirty",
+      "aliases": [
+        "Model 30",
+        "Thirty"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1912
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "model": "Series 60",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1937
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "model": "Series 62",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1949
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "model": "Seville",
+      "aliases": [],
+      "usSaleYears": {
+        "start": 1975,
+        "end": 2004,
+        "basis": "Official Cadillac legacy page."
+      },
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.cadillac.com/legacy-vehicles"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Cadillac",
+      "model": "V-16",
+      "aliases": [
+        "Series 452C"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1933
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Cartercar",
+      "model": "Model H",
+      "aliases": [
+        "H"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1909
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Checker",
+      "model": "Aerobus",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Checker",
+      "model": "Marathon",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/artifact/74813"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum describes American taxicab use; design-year statement is not used as model introduction date."
+      ]
+    },
+    {
+      "make": "Checker",
+      "model": "Superba",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1960,
+        1961,
+        1962,
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.brakepartsinc.com/dam/jcr%3A040c9ba0-e698-46bd-8f9e-be246793ee6f/BPI-PSAG19A.pdf"
+      ],
+      "sourceEvidence": "parts-manufacturer-fitment-catalogue",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Manufacturer fitment confirms examples; no full retail interval asserted."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Bel Air",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1953
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [
+        "car-053"
+      ],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Camaro",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [
+        "car-052"
+      ],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Caprice",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Cavalier",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Celebrity",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Chevelle",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Chevette",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Citation",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Corvair",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1960
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Corvette",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1953
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [
+        "car-051"
+      ],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Impala",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Malibu",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Master",
+      "aliases": [
+        "Master Series CA"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1933
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Monte Carlo",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Monza",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Nova",
+      "aliases": [
+        "Chevy II"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Series D",
+      "aliases": [
+        "D-5"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1917
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Series FB",
+      "aliases": [
+        "FB-50",
+        "FB"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1920
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Series M",
+      "aliases": [
+        "Copper-Cooled"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1923
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Superior",
+      "aliases": [
+        "Superior Series V"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1926
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "model": "Vega",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.gm.com/heritage/archive/vehicle-information-kits"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chrysler",
+      "model": "300",
+      "aliases": [
+        "300 Letter Series",
+        "300G"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1961,
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf",
+        "https://www.earlycuda.org/docs/parts/61_Mopar_Parts_Catalog.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chrysler",
+      "model": "Airflow",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1934
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Chrysler",
+      "model": "Cordoba",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chrysler",
+      "model": "Fifth Avenue",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chrysler",
+      "model": "Imperial",
+      "aliases": [
+        "Imperial Model 80"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1929
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Chrysler",
+      "model": "LeBaron",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chrysler",
+      "model": "Model B",
+      "aliases": [
+        "B",
+        "Six"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1924
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Chrysler",
+      "model": "New Yorker",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chrysler",
+      "model": "Newport",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chrysler",
+      "model": "Saratoga",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1961
+      ],
+      "sourceUrls": [
+        "https://www.earlycuda.org/docs/parts/61_Mopar_Parts_Catalog.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Chrysler",
+      "model": "Windsor",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1961
+      ],
+      "sourceUrls": [
+        "https://www.earlycuda.org/docs/parts/61_Mopar_Parts_Catalog.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Columbia",
+      "model": "Mark XXXV",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1905
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Columbia",
+      "model": "Victoria",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1901
+      ],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford"
+      ],
+      "sourceEvidence": "museum-us-market-history",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum identifies U.S. owner John McLean, Washington Post publisher."
+      ]
+    },
+    {
+      "make": "Commuter Vehicles",
+      "model": "Comuta-Car",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1980
+      ],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/sets/detail/vehicle-viewer?AssetId=THF91158"
+      ],
+      "sourceEvidence": "museum-us-market-history",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Cord",
+      "model": "810/812",
+      "aliases": [
+        "810",
+        "812",
+        "812 Supercharged"
+      ],
+      "usSaleYears": {
+        "start": 1936,
+        "end": 1937,
+        "basis": "ACD Club identifies 1936 Cord 810, renamed 812 for 1937."
+      },
+      "documentedYears": [
+        1936,
+        1937
+      ],
+      "sourceUrls": [
+        "https://acdclub.org/history/history-cord/",
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "marque-club-historical-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Cord",
+      "model": "L-29",
+      "aliases": [
+        "L29"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1929
+      ],
+      "sourceUrls": [
+        "https://acdclub.org/history/history-cord/"
+      ],
+      "sourceEvidence": "marque-club-historical-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Crosley",
+      "model": "CB41",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1941
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Cunningham",
+      "model": "V-3",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1919
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "DeLorean",
+      "model": "DMC-12",
+      "aliases": [
+        "DMC 12"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [
+        "car-058"
+      ],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "DeSoto",
+      "model": "Adventurer",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1960
+      ],
+      "sourceUrls": [
+        "https://www.chryslerclub.org/1960Chrysler_Manuals/1960_Mopar_Parts_Catalog.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "DeSoto",
+      "model": "Firedome",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/59-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "DeSoto",
+      "model": "Fireflite",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/59-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "DeSoto",
+      "model": "Firesweep",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/59-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "DeSoto",
+      "model": "Suburban",
+      "aliases": [
+        "S-11C"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1947
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Detroit Electric",
+      "model": "Model 46",
+      "aliases": [
+        "46"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1914
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Detroit Electric",
+      "model": "Model 47",
+      "aliases": [
+        "47"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1914
+      ],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford"
+      ],
+      "sourceEvidence": "museum-us-market-history",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum identifies this as Clara Ford's personal car and documents factory sales to her."
+      ]
+    },
+    {
+      "make": "Dodge",
+      "model": "330",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "400",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "440",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Aries",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Aspen",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Challenger",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [
+        "car-054"
+      ],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Charger",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [
+        "car-056"
+      ],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Coronet",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/59-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Custom 880",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Custom Royal",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/59-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Dart",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Diplomat",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Magnum",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Matador",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1960
+      ],
+      "sourceUrls": [
+        "https://www.chryslerclub.org/1960Chrysler_Manuals/1960_Mopar_Parts_Catalog.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Mirada",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Monaco",
+      "aliases": [
+        "Royal Monaco"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Omni",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Pioneer",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1960
+      ],
+      "sourceUrls": [
+        "https://www.chryslerclub.org/1960Chrysler_Manuals/1960_Mopar_Parts_Catalog.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Polara",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Royal",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/59-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "Seneca",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1960
+      ],
+      "sourceUrls": [
+        "https://www.chryslerclub.org/1960Chrysler_Manuals/1960_Mopar_Parts_Catalog.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Dodge",
+      "model": "St. Regis",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Duesenberg",
+      "model": "Model A",
+      "aliases": [
+        "A"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1925
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Duesenberg",
+      "model": "Model J",
+      "aliases": [
+        "J",
+        "SJ",
+        "SSJ"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1934
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Edsel",
+      "model": "Citation",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1958
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Edsel",
+      "model": "Corsair",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1958,
+        1959
+      ],
+      "sourceUrls": [
+        "https://savoymuseum.org/portfolio-items/1959-edsel-corsair-convertible/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum records a 1959 production example and describes the original 1958 brochure; complete U.S. retail interval needs confirmation."
+      ]
+    },
+    {
+      "make": "Edsel",
+      "model": "Pacer",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1958
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Edsel",
+      "model": "Ranger",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1958
+      ],
+      "sourceUrls": [
+        "https://savoymuseum.org/portfolio-items/1959-edsel-corsair-convertible/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum explicitly describes Ranger in the reproduced original 1958 Edsel sales brochure; full retail interval not asserted."
+      ]
+    },
+    {
+      "make": "Erskine",
+      "model": "Six",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1929
+      ],
+      "sourceUrls": [
+        "https://dailyiowan.lib.uiowa.edu/DI/1929/di1929-04-14.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Contemporary Studebaker advertisement names Erskine; exact model-series family mapping still requires original brochure review."
+      ],
+      "familyReviewRequired": true
+    },
+    {
+      "make": "Ford",
+      "model": "Crestliner",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1951
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "De Luxe",
+      "aliases": [
+        "Deluxe",
+        "V-8 Deluxe"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1936
+      ],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/sets/detail/mercury"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Factory Deluxe line retained as a documented historical family; avoid generic body-only Ford names."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Econoline",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/artifact/473452"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Escort",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [
+        "car-112"
+      ],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "EXP",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Fairlane",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1957
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Fairmont",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Falcon",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Galaxie",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/artifact/473452"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Granada",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "LTD",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Maverick",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Model 48",
+      "aliases": [
+        "48"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1935
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Model 50",
+      "aliases": [
+        "50"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1935
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Model 68",
+      "aliases": [
+        "68"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1936
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Model A",
+      "aliases": [
+        "A"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1903
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Model B",
+      "aliases": [
+        "B"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1904,
+        1932
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation.",
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Model C",
+      "aliases": [
+        "C"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1904
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Model K",
+      "aliases": [
+        "K"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1906
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Model T",
+      "aliases": [
+        "T"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1909
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Mustang",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1965
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [
+        "car-046"
+      ],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Pinto",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Ranchero",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Ford",
+      "model": "Thunderbird",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1955
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Ford",
+      "model": "Torino",
+      "aliases": [
+        "Gran Torino",
+        "Elite"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/NASS/2011/Manuals/811676.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Franklin",
+      "model": "Model G",
+      "aliases": [
+        "G"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1908
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Franklin",
+      "model": "Series 10",
+      "aliases": [
+        "10C"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1925
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Franklin",
+      "model": "Series 145",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1930
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Frayer-Miller",
+      "model": "Model B",
+      "aliases": [
+        "B"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1908
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Frazer",
+      "model": "Manhattan",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1948
+      ],
+      "sourceUrls": [
+        "https://oregonnews.uoregon.edu/lccn/sn90051770/1948-02-24/ed-1/seq-9.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Contemporary authorized U.S. dealer advertisement explicitly offers current delivery."
+      ]
+    },
+    {
+      "make": "Graham",
+      "model": "110",
+      "aliases": [
+        "Supercharger"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1936
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Hudson",
+      "model": "Commodore",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1952
+      ],
+      "sourceUrls": [
+        "https://xr793.com/wp-content/uploads/2021/11/1952-Hudson-Full-Line-Prestige-R.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Hudson",
+      "model": "Hornet",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1952
+      ],
+      "sourceUrls": [
+        "https://xr793.com/wp-content/uploads/2021/11/1952-Hudson-Full-Line-Prestige-R.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Hudson",
+      "model": "Jet",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1953
+      ],
+      "sourceUrls": [
+        "https://www.hudsonjet.hetclub.org/hudsonserialnumbers.html"
+      ],
+      "sourceEvidence": "marque-club-serial-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Hudson",
+      "model": "Model 33",
+      "aliases": [
+        "33"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1912
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Hudson",
+      "model": "Pacemaker",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1952
+      ],
+      "sourceUrls": [
+        "https://xr793.com/wp-content/uploads/2021/11/1952-Hudson-Full-Line-Prestige-R.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Hudson",
+      "model": "Super Six",
+      "aliases": [
+        "Series H"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1916
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Hudson",
+      "model": "Super Wasp",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1953
+      ],
+      "sourceUrls": [
+        "https://www.hudsonjet.hetclub.org/hudsonserialnumbers.html"
+      ],
+      "sourceEvidence": "marque-club-serial-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Hudson",
+      "model": "Wasp",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1952
+      ],
+      "sourceUrls": [
+        "https://xr793.com/wp-content/uploads/2021/11/1952-Hudson-Full-Line-Prestige-R.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Hupmobile",
+      "model": "Model 32",
+      "aliases": [
+        "32"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1914
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Imperial",
+      "model": "Crown",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Imperial",
+      "model": "Custom",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Imperial",
+      "model": "LeBaron",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "International Harvester",
+      "model": "K-Series",
+      "aliases": [
+        "K1",
+        "K-1"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1941
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Jeep",
+      "model": "Cherokee",
+      "aliases": [
+        "Cherokee Chief"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1975,
+        1983
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1970s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Official historical site labels SJ Cherokee 1975–1983; model introduction year needs separate verification because other references use 1974."
+      ]
+    },
+    {
+      "make": "Jeep",
+      "model": "CJ",
+      "aliases": [
+        "CJ-2A",
+        "CJ-3A",
+        "CJ-3B",
+        "CJ-5",
+        "CJ-6",
+        "CJ-7",
+        "CJ-8",
+        "Scrambler"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1945,
+        1949,
+        1955,
+        1976
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1940s.html",
+        "https://www.jeep.com/history/1950s.html",
+        "https://www.jeep.com/history/1970s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "CJ generations/length variants grouped; listed years are selected documented examples, not a complete sales interval."
+      ]
+    },
+    {
+      "make": "Jeep",
+      "model": "DJ",
+      "aliases": [
+        "DJ-3A",
+        "Dispatcher"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1955,
+        1970,
+        1984
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1950s.html",
+        "https://www.jeep.com/history/1970s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Jeep",
+      "model": "Forward Control",
+      "aliases": [
+        "FC-150",
+        "FC-170",
+        "FC"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1956
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1950s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Jeep",
+      "model": "Gladiator",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1960s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Original pickup name predates current-generation family already in current U.S. catalogue."
+      ]
+    },
+    {
+      "make": "Jeep",
+      "model": "J-Series",
+      "aliases": [
+        "J-10",
+        "J-20",
+        "J10",
+        "J20",
+        "Honcho"
+      ],
+      "usSaleYears": {
+        "start": 1974,
+        "end": 1987,
+        "basis": "Official history labels both J-10/J-20 1974–1987; predecessor named trucks not included in this interval."
+      },
+      "documentedYears": [
+        1974,
+        1987
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1970s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Jeep",
+      "model": "Jeepster",
+      "aliases": [
+        "Willys Jeepster",
+        "VJ"
+      ],
+      "usSaleYears": {
+        "start": 1948,
+        "end": 1951,
+        "basis": "Official Jeep history labels Jeepster VJ 1948–1951."
+      },
+      "documentedYears": [
+        1948,
+        1951
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1940s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Jeep",
+      "model": "Jeepster Commando",
+      "aliases": [
+        "Commando",
+        "C-101",
+        "C-104"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1967
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1960s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Jeep",
+      "model": "Wagoneer",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963,
+        1983
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1960s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Official history gives SJ platform 1963–1991 but notes Grand Wagoneer rename in 1984; do not label the whole platform span Wagoneer-only retail years."
+      ]
+    },
+    {
+      "make": "Kaiser",
+      "model": "Darrin",
+      "aliases": [
+        "Kaiser-Darrin"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1954
+      ],
+      "sourceUrls": [
+        "https://stage-about.kaiserpermanente.org/who-we-are/our-history/kaiser-built-1954-sports-car-delights-todaye28099s-collectors",
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "manufacturer-founder-heritage",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Kaiser",
+      "model": "Henry J",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1954
+      ],
+      "sourceUrls": [
+        "https://stage-about.kaiserpermanente.org/who-we-are/our-history/kaiser-built-1954-sports-car-delights-todaye28099s-collectors"
+      ],
+      "sourceEvidence": "manufacturer-founder-heritage",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Kaiser",
+      "model": "Manhattan",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1953,
+        1954
+      ],
+      "sourceUrls": [
+        "https://stage-about.kaiserpermanente.org/who-we-are/our-history/kaiser-built-1954-sports-car-delights-todaye28099s-collectors",
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "manufacturer-founder-heritage",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Kaiser",
+      "model": "Special",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1954
+      ],
+      "sourceUrls": [
+        "https://stage-about.kaiserpermanente.org/who-we-are/our-history/kaiser-built-1954-sports-car-delights-todaye28099s-collectors"
+      ],
+      "sourceEvidence": "manufacturer-founder-heritage",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Kaiser",
+      "model": "Traveler",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1951
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Lincoln",
+      "model": "Continental",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1947
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Lincoln",
+      "model": "Model K",
+      "aliases": [
+        "KA",
+        "KB"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1933
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Lincoln",
+      "model": "Zephyr",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1940
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Marmon",
+      "model": "Model 34",
+      "aliases": [
+        "34C"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1924
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Mercury",
+      "model": "Bobcat",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Capri",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Comet",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Cougar",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Custom",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1950,
+        1955
+      ],
+      "sourceUrls": [
+        "https://over-drive-magazine.com/wp-content/uploads/2026/01/1955-Mercury-AMA-Revised-1-25.pdf",
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Mercury",
+      "model": "Cyclone",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/artifact/473452"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Lynx",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Marquis",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Montclair",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1955
+      ],
+      "sourceUrls": [
+        "https://corporate.ford.com/corporate/corporate/articles/history/history-of-the-mercury-brand/",
+        "https://over-drive-magazine.com/wp-content/uploads/2026/01/1955-Mercury-AMA-Revised-1-25.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Montego",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Monterey",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1955
+      ],
+      "sourceUrls": [
+        "https://corporate.ford.com/corporate/corporate/articles/history/history-of-the-mercury-brand/",
+        "https://over-drive-magazine.com/wp-content/uploads/2026/01/1955-Mercury-AMA-Revised-1-25.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Turnpike Cruiser",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://corporate.ford.com/corporate/corporate/articles/history/history-of-the-mercury-brand/"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Mercury",
+      "model": "Zephyr",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.dalnet.org/henryford/docs/AssemblyOperationsManualsCollection_Accession1766.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Metz",
+      "model": "Model 22",
+      "aliases": [
+        "22"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1912
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Nash",
+      "model": "600",
+      "aliases": [
+        "Ambassador 600"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1941,
+        1942
+      ],
+      "sourceUrls": [
+        "https://www.govinfo.gov/content/pkg/FR-1943-12-22/pdf/FR-1943-12-22.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Nash",
+      "model": "Ambassador",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1950
+      ],
+      "sourceUrls": [
+        "https://digitize.gp.lib.mi.us/history/newspapers/gpreview/1945-49/49/1949-09-22.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Nash",
+      "model": "LaFayette",
+      "aliases": [],
+      "usSaleYears": {
+        "start": 1934,
+        "end": 1940,
+        "basis": "Nash Car Club distinguishes 1934–1940 Nash LaFayette from earlier independent marque."
+      },
+      "documentedYears": [
+        1934,
+        1940
+      ],
+      "sourceUrls": [
+        "https://www.nashcarclub.org/membership-information/"
+      ],
+      "sourceEvidence": "marque-club-historical-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Nash",
+      "model": "Metropolitan",
+      "aliases": [
+        "Metropolitan 1500"
+      ],
+      "usSaleYears": {
+        "start": 1954,
+        "end": 1962,
+        "basis": "Nash Car Club documented Metropolitan family span; later Metropolitan branding continued after Nash marque ended."
+      },
+      "documentedYears": [
+        1954,
+        1960,
+        1962
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars",
+        "https://www.nashcarclub.org/membership-information/"
+      ],
+      "sourceEvidence": "marque-club-historical-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified.",
+        "Later sold under Metropolitan name; maker badging is not constant across full family interval."
+      ]
+    },
+    {
+      "make": "Nash",
+      "model": "Nash-Healey",
+      "aliases": [
+        "Healey"
+      ],
+      "usSaleYears": {
+        "start": 1951,
+        "end": 1954,
+        "basis": "Nash Car Club documented family span."
+      },
+      "documentedYears": [
+        1951,
+        1954
+      ],
+      "sourceUrls": [
+        "https://www.nashcarclub.org/membership-information/"
+      ],
+      "sourceEvidence": "marque-club-historical-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Nash",
+      "model": "Rambler",
+      "aliases": [],
+      "usSaleYears": {
+        "start": 1950,
+        "end": 1957,
+        "basis": "Nash Car Club documented family span."
+      },
+      "documentedYears": [
+        1950,
+        1957
+      ],
+      "sourceUrls": [
+        "https://www.nashcarclub.org/membership-information/"
+      ],
+      "sourceEvidence": "marque-club-historical-reference",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Nash",
+      "model": "Statesman",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1950
+      ],
+      "sourceUrls": [
+        "https://digitize.gp.lib.mi.us/history/newspapers/gpreview/1945-49/49/1949-09-22.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "88",
+      "aliases": [
+        "Delta 88",
+        "Delmont 88",
+        "Eighty-Eight"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "98",
+      "aliases": [
+        "Ninety-Eight"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Autocrat",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1911
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Curved Dash",
+      "aliases": [
+        "Runabout",
+        "Model 6C"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1904
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Cutlass",
+      "aliases": [
+        "Cutlass Supreme",
+        "4-4-2",
+        "442"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Cutlass Ciera",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "F-85",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Early F-85 retained separately from later Cutlass family pending original brochure reconciliation."
+      ]
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Firenza",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Model N",
+      "aliases": [
+        "N"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1904
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Omega",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Starfire",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Oldsmobile",
+      "model": "Toronado",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Owen Magnetic",
+      "model": "M-25",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1916
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "110",
+      "aliases": [
+        "One-Ten"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "115",
+      "aliases": [
+        "115-C",
+        "One-Fifteen"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1937
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars",
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified.",
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "120",
+      "aliases": [
+        "One-Twenty"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1940
+      ],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php",
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here.",
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "160",
+      "aliases": [
+        "One-Sixty"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "180",
+      "aliases": [
+        "One-Eighty",
+        "Super Eight Custom One-Eighty"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1942
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation.",
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Caribbean",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Cavalier",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Clipper",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Eight",
+      "aliases": [
+        "902"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1932
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation.",
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Executive",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Four Hundred",
+      "aliases": [
+        "400"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Hawk",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Mayfair",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Model A",
+      "aliases": [
+        "A"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Model B",
+      "aliases": [
+        "B"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1900
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation.",
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Model C",
+      "aliases": [
+        "C"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Model F",
+      "aliases": [
+        "F"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Model K",
+      "aliases": [
+        "K"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Model L",
+      "aliases": [
+        "L"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Model N",
+      "aliases": [
+        "N"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Model S",
+      "aliases": [
+        "24"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Pacific",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Patrician",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Single Six",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Six",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Super Eight",
+      "aliases": [
+        "Super-8"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Thirty",
+      "aliases": [
+        "Model U"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Twelve",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Packard",
+      "model": "Twin Six",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://www.packardclub.org/identify-packard.php"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Model/series identified by marque preservation reference; early letter/number series may require additional family consolidation. No full U.S. sale interval asserted."
+      ]
+    },
+    {
+      "make": "Peerless",
+      "model": "Model 27",
+      "aliases": [
+        "27"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1910
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Pierce-Arrow",
+      "model": "Model 48",
+      "aliases": [
+        "48"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1911
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Pierce-Arrow",
+      "model": "Model 66",
+      "aliases": [
+        "66-A-1"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1913
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Plymouth",
+      "model": "Barracuda",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Belvedere",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "De Luxe",
+      "aliases": [
+        "Deluxe",
+        "P8"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1939
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Plymouth",
+      "model": "Duster",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Fury",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Horizon",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Model Q",
+      "aliases": [
+        "Q"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1929
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Plymouth",
+      "model": "Reliant",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Road Runner",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Satellite",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1974
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf",
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Plymouth",
+      "model": "Savoy",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Scamp",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Valiant",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1963
+      ],
+      "sourceUrls": [
+        "https://www.chrysler300clubinc.com/jholst/63-parts-manual/information.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Plymouth",
+      "model": "Volare",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Astre",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Bonneville",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Catalina",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Chieftain",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1955
+      ],
+      "sourceUrls": [
+        "https://www.pontiacsafari.com/55/ShopManual/00%20-%20Contents%2C%20Models.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Firebird",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [
+        "car-057",
+        "car-057-seat"
+      ],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Grand Am",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Grand LeMans",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Grand Prix",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "GTO",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "LeMans",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Phoenix",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Star Chief",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1955
+      ],
+      "sourceUrls": [
+        "https://www.pontiacsafari.com/55/ShopManual/00%20-%20Contents%2C%20Models.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Sunbird",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Pontiac",
+      "model": "Tempest",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1962
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf",
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Pontiac",
+      "model": "Ventura",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Rainier",
+      "model": "Model C",
+      "aliases": [
+        "C"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1907
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Rambler",
+      "model": "American",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1967
+      ],
+      "sourceUrls": [
+        "https://digitize.gp.lib.mi.us/history/newspapers/grossePointeNews/year_ranges/1960s/1967/pdf/1967-04-20.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Rambler",
+      "model": "Classic",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Rambler Classic research family; primary coding table groups it with later AMC Rebel/Matador and does not establish a precise family sales interval."
+      ]
+    },
+    {
+      "make": "Rambler",
+      "model": "Cross Country",
+      "aliases": [
+        "73-4CC"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1912
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Rockne",
+      "model": "65/10",
+      "aliases": [
+        "65",
+        "10"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1932,
+        1933
+      ],
+      "sourceUrls": [
+        "https://rrvcsdc.org/studebaker-history/1932-33-rockne/",
+        "https://studebakermuseum.org/event/rockne/"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Club reproduces factory specifications, body codes and prices, naming 1932 65 renamed 10 for 1933; museum confirms Studebaker subsidiary."
+      ]
+    },
+    {
+      "make": "Rockne",
+      "model": "75",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1932,
+        1933
+      ],
+      "sourceUrls": [
+        "https://rrvcsdc.org/studebaker-history/1932-33-rockne/",
+        "https://studebakermuseum.org/event/rockne/"
+      ],
+      "sourceEvidence": "marque-club-reference-with-factory-data",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Separate long-wheelbase Rockne family; passenger bodies only, not commercial chassis."
+      ]
+    },
+    {
+      "make": "Sebring-Vanguard",
+      "model": "CitiCar",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1974
+      ],
+      "sourceUrls": [
+        "https://www.thehenryford.org/collections/explore/sets/detail/vehicle-viewer?AssetId=THF91158",
+        "https://www.thehenryford.org/collections/explore/sets/detail/electrics-and-hybrids-at-the-henry-ford"
+      ],
+      "sourceEvidence": "museum-us-market-history",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum identifies CitiCar debut in 1974 and U.S. urban-EV buyers; no complete maker-specific model-year interval asserted."
+      ]
+    },
+    {
+      "make": "Shelby",
+      "model": "Cobra",
+      "aliases": [
+        "AC Cobra",
+        "Cobra 427"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1966
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Stanley",
+      "model": "Model 606",
+      "aliases": [
+        "606"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1914
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Stanley",
+      "model": "Model 810",
+      "aliases": [
+        "810"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1913
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Stearns",
+      "model": "30-60",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1910
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Studebaker",
+      "model": "Avanti",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1962
+      ],
+      "sourceUrls": [
+        "https://studebakermuseum.org/studebakers-last-dance-the-avanti/"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Studebaker family; subsequent independent Avanti manufacturer continuation needs separate marque mapping."
+      ]
+    },
+    {
+      "make": "Studebaker",
+      "model": "Big Six",
+      "aliases": [
+        "Big-Six",
+        "EK"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1923,
+        1924
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://www.njhistorical.org/uploads/Red_Bank/Newspapers/Red_Bank_Register/1920s/1923/1923-06-27.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Studebaker",
+      "model": "Champion",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1947,
+        1953
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/",
+        "https://studebakermuseum.org/archives-and-education/the-studebaker-history/"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Studebaker",
+      "model": "Commander",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1929,
+        1947
+      ],
+      "sourceUrls": [
+        "https://dailyiowan.lib.uiowa.edu/DI/1929/di1929-04-14.pdf",
+        "https://studebakermuseum.org/archives-and-education/the-studebaker-history/"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Studebaker",
+      "model": "Dictator",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1929
+      ],
+      "sourceUrls": [
+        "https://dailyiowan.lib.uiowa.edu/DI/1929/di1929-04-14.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Studebaker",
+      "model": "Electric",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1902
+      ],
+      "sourceUrls": [
+        "https://studebakermuseum.org/archives-and-education/the-studebaker-history/"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Museum identifies first buyer in Macon, Missouri."
+      ]
+    },
+    {
+      "make": "Studebaker",
+      "model": "Hawk",
+      "aliases": [
+        "Flight Hawk",
+        "Power Hawk",
+        "Sky Hawk",
+        "Golden Hawk",
+        "Silver Hawk",
+        "Gran Turismo Hawk",
+        "GT Hawk"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1956
+      ],
+      "sourceUrls": [
+        "https://studebakermuseum.org/archives-and-education/the-studebaker-history/"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Hawk derivatives grouped; not one entry per trim/year."
+      ]
+    },
+    {
+      "make": "Studebaker",
+      "model": "Lark",
+      "aliases": [],
+      "usSaleYears": {
+        "start": 1959,
+        "end": 1966,
+        "basis": "Museum identifies the Lark from 1959 introduction to the final 1966 Studebaker."
+      },
+      "documentedYears": [
+        1959,
+        1966
+      ],
+      "sourceUrls": [
+        "https://studebakermuseum.org/event/love-that-lark/",
+        "https://studebakermuseum.org/archives-and-education/the-studebaker-history/"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Studebaker",
+      "model": "Light Six",
+      "aliases": [
+        "Light-Six"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1920,
+        1923
+      ],
+      "sourceUrls": [
+        "https://studebakermuseum.org/archives-and-education/the-studebaker-history/",
+        "https://www.njhistorical.org/uploads/Red_Bank/Newspapers/Red_Bank_Register/1920s/1923/1923-06-27.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Studebaker",
+      "model": "President",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1929
+      ],
+      "sourceUrls": [
+        "https://dailyiowan.lib.uiowa.edu/DI/1929/di1929-04-14.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Studebaker",
+      "model": "Special Six",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1923
+      ],
+      "sourceUrls": [
+        "https://www.njhistorical.org/uploads/Red_Bank/Newspapers/Red_Bank_Register/1920s/1923/1923-06-27.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Studebaker",
+      "model": "Wagonaire",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1966
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Stutz",
+      "model": "Bearcat",
+      "aliases": [
+        "Series B"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1913
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Stutz",
+      "model": "DV-32",
+      "aliases": [
+        "DV32"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1932
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    },
+    {
+      "make": "Stutz",
+      "model": "Model M",
+      "aliases": [
+        "M"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1929
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Thomas",
+      "model": "Flyer",
+      "aliases": [
+        "Flyer 35"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1907
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Tucker",
+      "model": "48",
+      "aliases": [
+        "Torpedo"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1948
+      ],
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Production/exhibit example documented; original U.S. retail-sale evidence and full sales interval require separate confirmation."
+      ]
+    },
+    {
+      "make": "Willys",
+      "model": "Aero",
+      "aliases": [
+        "Aero-Willys",
+        "Aero Eagle",
+        "Aero Ace",
+        "Aero Lark"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1952
+      ],
+      "sourceUrls": [
+        "https://electronicsandbooks.com/edt/manual/Old%20Pulp%20Magazines/%21%20new/Collier%27s%20-%2029%20March%201952.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Contemporary manufacturer advertisement; named trims grouped under Aero family."
+      ]
+    },
+    {
+      "make": "Willys",
+      "model": "Americar",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1942
+      ],
+      "sourceUrls": [
+        "https://tile.loc.gov/storage-services/service/ll/fedreg/fr010/fr010112/fr010112.pdf"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": [
+        "Federal Register U.S. price schedule explicitly names Americar."
+      ]
+    },
+    {
+      "make": "Willys",
+      "model": "Station Wagon",
+      "aliases": [
+        "Willys Wagon",
+        "Utility Wagon"
+      ],
+      "usSaleYears": {
+        "start": 1946,
+        "end": 1965,
+        "basis": "Official Jeep history labels Willys Wagon 1946–1965."
+      },
+      "documentedYears": [
+        1946,
+        1965
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1940s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Willys",
+      "model": "Truck",
+      "aliases": [
+        "Willys-Overland Truck",
+        "Pickup"
+      ],
+      "usSaleYears": {
+        "start": 1947,
+        "end": 1965,
+        "basis": "Official Jeep history labels Willys-Overland Truck 1947–1965."
+      },
+      "documentedYears": [
+        1947,
+        1965
+      ],
+      "sourceUrls": [
+        "https://www.jeep.com/history/1940s.html"
+      ],
+      "sourceEvidence": "primary-us-market-document",
+      "uncertainUSSale": false,
+      "existingBankIds": [],
+      "notes": []
+    },
+    {
+      "make": "Willys-Knight",
+      "model": "Model 56",
+      "aliases": [
+        "56"
+      ],
+      "usSaleYears": null,
+      "documentedYears": [
+        1928
+      ],
+      "sourceUrls": [
+        "https://www.calautomuseum.org/thecars"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production example; not a claim that its complete U.S. sales history has been verified."
+      ]
+    },
+    {
+      "make": "Woods",
+      "model": "Mobilette",
+      "aliases": [],
+      "usSaleYears": null,
+      "documentedYears": [
+        1913
+      ],
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/"
+      ],
+      "sourceEvidence": "museum-inventory-example",
+      "uncertainUSSale": true,
+      "existingBankIds": [],
+      "notes": [
+        "Museum-listed production family; original U.S. retail interval not independently confirmed here."
+      ]
+    }
+  ],
+  "excludedExamples": [
+    {
+      "make": "Winton",
+      "model": "Flyer",
+      "reason": "Museum detail identifies a 1969 film replica made by Von Dutch, rather than a 1904 production model.",
+      "sourceUrls": [
+        "https://www.stahlsauto.com/automobiles/1904-winton-movie-replica/"
+      ]
+    },
+    {
+      "make": "Frontmobile",
+      "model": "Touring",
+      "reason": "Museum entry supplies a body description but no verified model-family designation; retain in unresolved ledger, not denominator.",
+      "sourceUrls": [
+        "https://automuseum.org/vehicle-inventory/"
+      ]
+    }
+  ],
+  "summary": {
+    "candidateFamilies": 316,
+    "makes": 66,
+    "usMarketEvidenceFamilies": 227,
+    "uncertainUSSaleFamilies": 89,
+    "verifiedIntervalFamilies": 12,
+    "provisionalFamilyDesignationFamilies": 2,
+    "existingBankMatches": 9,
+    "exhaustive": false
+  }
+}

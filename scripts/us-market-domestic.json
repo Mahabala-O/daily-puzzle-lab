@@ -1,0 +1,1108 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "American-brand U.S.-market cars, SUVs, pickups and light-van model families. Current means actively advertised U.S. lineup on the checked date, including finite-production/limited-stock vehicles; it is not a warranty of local dealer inventory. Trims, powertrains and length variants are grouped unless a distinct named EV/model family. Cargo-centric light-van families are explicitly flagged for scope review; heavy chassis/cabs, motorcycles, autocycles and track-only cars excluded. This is not an all-history list.",
+  "coverageNotes": [
+    "Official manufacturer sources only for availability. Current and legacy bank generations may differ; presence of a family does not assert a current-generation U.S.-spec photo.",
+    "A legacy/upcoming row is an explicit exclusion from the current-lineup denominator. Historical American nameplates not listed here remain a separate expansion.",
+    "Small-volume/coachbuilt manufacturers included where an official current offering or delivery source was found. This does not claim exhaustive coverage of every coachbuilder."
+  ],
+  "unresolvedCoverage": [
+    {
+      "make": "Faraday Future",
+      "notes": "FF 91 historical deliveries established, but current U.S. site fetch now surfaces robot platform content. Current retail availability not verified; do not silently include/exclude from a completeness claim.",
+      "sourceUrls": [
+        "https://www.ff.com/us/",
+        "https://investors.ff.com/"
+      ]
+    },
+    {
+      "make": "Drako",
+      "notes": "Current customer-delivery/retail evidence not verified.",
+      "sourceUrls": [
+        "https://www.drako.com/"
+      ]
+    },
+    {
+      "make": "Panoz",
+      "notes": "Current new road-car retail production not verified.",
+      "sourceUrls": [
+        "https://panoz.com/"
+      ]
+    },
+    {
+      "make": "Saleen",
+      "notes": "Ford-based conversions are trim/coachwork; S1 current new-car delivery not verified.",
+      "sourceUrls": [
+        "https://saleen.com/"
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "make": "Ford",
+      "sourceUrls": [
+        "https://www.ford.com/",
+        "https://www.ford.com/suvs-crossovers/escape/",
+        "https://www.ford.com/trucks/f150-lightning/",
+        "https://www.ford.com/electric/fathom/"
+      ],
+      "models": [
+        {
+          "model": "Bronco",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": [
+            "car-050",
+            "car-050-switches"
+          ]
+        },
+        {
+          "model": "Bronco Sport",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Expedition",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Explorer",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Mustang",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": [
+            "car-046"
+          ]
+        },
+        {
+          "model": "Mustang Mach-E",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Maverick",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Ranger",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "F-150",
+          "aliases": [
+            "F150"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Super Duty",
+          "aliases": [
+            "F-250",
+            "F-350",
+            "F-450",
+            "F250",
+            "F350",
+            "F450"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": [],
+          "notes": "Pickup configurations only; excludes chassis-cab/heavy commercial derivatives."
+        },
+        {
+          "model": "Transit",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "E-Transit",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ford.com/",
+          "existingBankIds": [],
+          "notes": "Electric van included for model coverage; current Ford listing is commercial-oriented, and passenger/cargo configuration needs photo-specific review."
+        },
+        {
+          "model": "Escape",
+          "aliases": [
+            "Kuga"
+          ],
+          "availability": "legacy",
+          "officialUrl": "https://www.ford.com/suvs-crossovers/escape/",
+          "existingBankIds": [
+            "car-115"
+          ],
+          "notes": "Official page explicitly says discontinued. Existing bank depicts regional Kuga, not a verified U.S.-spec Escape."
+        },
+        {
+          "model": "F-150 Lightning",
+          "aliases": [
+            "F150 Lightning"
+          ],
+          "availability": "legacy",
+          "officialUrl": "https://www.ford.com/trucks/f150-lightning/",
+          "existingBankIds": [],
+          "notes": "Official page says no longer available in its current form."
+        },
+        {
+          "model": "Fathom",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.ford.com/electric/fathom/",
+          "existingBankIds": [],
+          "notes": "Official reveal page says preorders begin early 2027."
+        }
+      ]
+    },
+    {
+      "make": "Lincoln",
+      "sourceUrls": [
+        "https://www.lincoln.com/"
+      ],
+      "models": [
+        {
+          "model": "Navigator",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.lincoln.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Aviator",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.lincoln.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Nautilus",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.lincoln.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Corsair",
+          "aliases": [
+            "Corsair Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.lincoln.com/",
+          "existingBankIds": [],
+          "notes": "Current official lineup presents 2027 Corsair Hybrid; one family."
+        }
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "sourceUrls": [
+        "https://www.chevrolet.com/",
+        "https://www.chevrolet.com/vehicles",
+        "https://www.chevrolet.com/vans"
+      ],
+      "models": [
+        {
+          "model": "Colorado",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Silverado 1500",
+          "aliases": [
+            "Silverado"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Silverado HD",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Silverado EV",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Bolt",
+          "aliases": [
+            "Bolt EV",
+            "Bolt EUV"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": [],
+          "notes": "New official Bolt lineup is current; prior Bolt generations may provide distinct historical photos."
+        },
+        {
+          "model": "Trax",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Trailblazer",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Equinox",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Equinox EV",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Blazer",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Blazer EV",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Traverse",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Tahoe",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Suburban",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Corvette",
+          "aliases": [
+            "Corvette Stingray",
+            "Corvette Z06",
+            "Corvette ZR1",
+            "Corvette ZR1X",
+            "Corvette Grand Sport"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/",
+          "existingBankIds": [
+            "car-051"
+          ],
+          "notes": "Performance versions grouped as one model family."
+        },
+        {
+          "model": "Express",
+          "aliases": [
+            "Express Passenger"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.chevrolet.com/vans",
+          "existingBankIds": [],
+          "notes": "Current official van page advertises Express Passenger seating up to 15; passenger/cargo family grouped, excludes cutaway chassis."
+        }
+      ]
+    },
+    {
+      "make": "GMC",
+      "sourceUrls": [
+        "https://www.gmc.com/"
+      ],
+      "models": [
+        {
+          "model": "Canyon",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Sierra 1500",
+          "aliases": [
+            "Sierra"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Sierra HD",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Sierra EV",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Terrain",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Acadia",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Yukon",
+          "aliases": [
+            "Yukon XL"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": [],
+          "notes": "Standard/long wheelbase grouped as one family."
+        },
+        {
+          "model": "Hummer EV Pickup",
+          "aliases": [
+            "Hummer EV Truck"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Hummer EV SUV",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Savana",
+          "aliases": [
+            "Savana Passenger"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.gmc.com/",
+          "existingBankIds": [],
+          "notes": "Passenger/cargo family grouped; excludes cutaway chassis."
+        }
+      ]
+    },
+    {
+      "make": "Buick",
+      "sourceUrls": [
+        "https://www.buick.com/"
+      ],
+      "models": [
+        {
+          "model": "Envista",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.buick.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Encore GX",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.buick.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Envision",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.buick.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Enclave",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.buick.com/",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Cadillac",
+      "sourceUrls": [
+        "https://www.cadillac.com/",
+        "https://www.cadillac.com/legacy-vehicles"
+      ],
+      "models": [
+        {
+          "model": "Optiq",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Celestiq",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Escalade IQ",
+          "aliases": [
+            "Escalade IQL"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": [],
+          "notes": "Standard/long-wheelbase electric versions grouped as one family."
+        },
+        {
+          "model": "Vistiq",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Lyriq",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Escalade",
+          "aliases": [
+            "Escalade ESV",
+            "Escalade-V"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": [],
+          "notes": "ICE Escalade is separate from Escalade IQ; ESV/V are family variants."
+        },
+        {
+          "model": "XT5",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "CT5",
+          "aliases": [
+            "CT5-V",
+            "CT5-V Blackwing"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "CT4",
+          "aliases": [
+            "CT4-V",
+            "CT4-V Blackwing"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.cadillac.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "XT4",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.cadillac.com/legacy-vehicles",
+          "existingBankIds": [],
+          "notes": "XT4 model link redirects to official legacy vehicles, despite a stale 2025 link in homepage navigation."
+        }
+      ]
+    },
+    {
+      "make": "Chrysler",
+      "sourceUrls": [
+        "https://www.chrysler.com/",
+        "https://www.chrysler.com/voyager.html"
+      ],
+      "models": [
+        {
+          "model": "Pacifica",
+          "aliases": [
+            "Pacifica Hybrid"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.chrysler.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Voyager",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.chrysler.com/voyager.html",
+          "existingBankIds": [],
+          "notes": "Official 2026 model page says limited quantities available; dealer availability varies."
+        }
+      ]
+    },
+    {
+      "make": "Dodge",
+      "sourceUrls": [
+        "https://www.dodge.com/",
+        "https://www.dodge.com/hornet.html"
+      ],
+      "models": [
+        {
+          "model": "Charger",
+          "aliases": [
+            "Charger Daytona",
+            "Charger Sixpack"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.dodge.com/",
+          "existingBankIds": [
+            "car-056"
+          ],
+          "notes": "Current two-door/four-door and ICE/EV versions grouped under Charger for model-level answers."
+        },
+        {
+          "model": "Durango",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.dodge.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Hornet",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.dodge.com/hornet.html",
+          "existingBankIds": [],
+          "notes": "Official page describes Hornet as a past vehicle and points to current Charger/Durango lineup."
+        }
+      ]
+    },
+    {
+      "make": "Jeep",
+      "sourceUrls": [
+        "https://www.jeep.com/",
+        "https://www.jeep.com/recon.html"
+      ],
+      "models": [
+        {
+          "model": "Compass",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.jeep.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Cherokee",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.jeep.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Wrangler",
+          "aliases": [
+            "Wrangler 4xe"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.jeep.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Grand Cherokee",
+          "aliases": [
+            "Grand Cherokee L",
+            "Grand Cherokee 4xe"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.jeep.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Gladiator",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.jeep.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Grand Wagoneer",
+          "aliases": [
+            "Grand Wagoneer L"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.jeep.com/",
+          "existingBankIds": [],
+          "notes": "Standard/long wheelbase grouped as one model family; former Wagoneer remains a separate legacy name, not assumed identical."
+        },
+        {
+          "model": "Wagoneer S",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.jeep.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Recon",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.jeep.com/recon.html",
+          "existingBankIds": [],
+          "notes": "Official 2026 page offers build/find inventory, limited quantities; some promotional photos explicitly preproduction."
+        }
+      ]
+    },
+    {
+      "make": "Ram",
+      "sourceUrls": [
+        "https://www.ramtrucks.com/",
+        "https://www.ramtrucks.com/ram-promaster-city.html"
+      ],
+      "models": [
+        {
+          "model": "1500",
+          "aliases": [
+            "Ram 1500",
+            "1500 RHO",
+            "1500 TRX",
+            "1500 Rumble Bee"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ramtrucks.com/",
+          "existingBankIds": [],
+          "notes": "Performance variants are one 1500 family."
+        },
+        {
+          "model": "2500",
+          "aliases": [
+            "Ram 2500"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ramtrucks.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "3500",
+          "aliases": [
+            "Ram 3500"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.ramtrucks.com/",
+          "existingBankIds": [],
+          "notes": "Pickup only; excludes chassis cab."
+        },
+        {
+          "model": "ProMaster",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ramtrucks.com/",
+          "existingBankIds": [],
+          "notes": "Current van family; chiefly cargo, so photo inclusion needs passenger/camper scope review."
+        },
+        {
+          "model": "ProMaster City",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.ramtrucks.com/ram-promaster-city.html",
+          "existingBankIds": [],
+          "notes": "2027 official page advertises passenger/cargo versions, including up to eight passengers."
+        }
+      ]
+    },
+    {
+      "make": "Tesla",
+      "sourceUrls": [
+        "https://www.tesla.com/",
+        "https://www.tesla.com/model3",
+        "https://www.tesla.com/modely",
+        "https://www.tesla.com/cybertruck",
+        "https://www.tesla.com/models",
+        "https://www.tesla.com/modelx",
+        "https://www.tesla.com/roadster"
+      ],
+      "models": [
+        {
+          "model": "Model 3",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.tesla.com/model3",
+          "existingBankIds": [
+            "car-060"
+          ]
+        },
+        {
+          "model": "Model Y",
+          "aliases": [
+            "Model Y L"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.tesla.com/modely",
+          "existingBankIds": [],
+          "notes": "Model Y L appears in current U.S. homepage terms; one Model Y family."
+        },
+        {
+          "model": "Cybertruck",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.tesla.com/cybertruck",
+          "existingBankIds": [
+            "car-061"
+          ]
+        },
+        {
+          "model": "Model S",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.tesla.com/models",
+          "existingBankIds": [
+            "car-059"
+          ],
+          "notes": "Official model page explicitly says no longer in production."
+        },
+        {
+          "model": "Model X",
+          "aliases": [],
+          "availability": "legacy",
+          "officialUrl": "https://www.tesla.com/modelx",
+          "existingBankIds": [],
+          "notes": "Official model page explicitly says no longer in production."
+        },
+        {
+          "model": "Roadster",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.tesla.com/roadster",
+          "existingBankIds": [],
+          "notes": "New Roadster page exists; current retail delivery was not verified. Original Roadster is a legacy generation."
+        }
+      ]
+    },
+    {
+      "make": "Rivian",
+      "sourceUrls": [
+        "https://rivian.com/",
+        "https://rivian.com/stories/r2-path-to-own",
+        "https://rivian.com/stories/r2-launch-june-9-2026"
+      ],
+      "models": [
+        {
+          "model": "R1T",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://rivian.com/",
+          "existingBankIds": [
+            "car-062"
+          ]
+        },
+        {
+          "model": "R1S",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://rivian.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "R2",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://rivian.com/stories/r2-path-to-own",
+          "existingBankIds": [],
+          "notes": "Official August 2026 ownership article confirms U.S. customer deliveries underway."
+        },
+        {
+          "model": "R3",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://rivian.com/r3",
+          "existingBankIds": [],
+          "notes": "Do not count as current retail without delivery confirmation."
+        }
+      ]
+    },
+    {
+      "make": "Lucid",
+      "sourceUrls": [
+        "https://lucidmotors.com/"
+      ],
+      "models": [
+        {
+          "model": "Air",
+          "aliases": [
+            "Air Sapphire"
+          ],
+          "availability": "current",
+          "officialUrl": "https://lucidmotors.com/",
+          "existingBankIds": []
+        },
+        {
+          "model": "Gravity",
+          "aliases": [
+            "Gravity GT-S"
+          ],
+          "availability": "current",
+          "officialUrl": "https://lucidmotors.com/",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Karma",
+      "sourceUrls": [
+        "https://karmaautomotive.com/divi_mega_pro/new-mega-pro/",
+        "https://karmaautomotive.com/karma-news/karma-automotive-at-the-2026-concours-at-wynn-las-vegas/",
+        "https://karmaautomotive.com/karma-news/karma-automotive-our-story-our-evolution-our-future/"
+      ],
+      "models": [
+        {
+          "model": "Revero",
+          "aliases": [
+            "Invictus"
+          ],
+          "availability": "current",
+          "officialUrl": "https://karmaautomotive.com/divi_mega_pro/new-mega-pro/",
+          "existingBankIds": [],
+          "notes": "Invictus is an officially described bespoke Revero variant, not another family."
+        },
+        {
+          "model": "Gyesera",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://karmaautomotive.com/karma-news/karma-automotive-at-the-2026-concours-at-wynn-las-vegas/",
+          "existingBankIds": [],
+          "notes": "Official November 2026 news says dealerships in December; actual deliveries not confirmed on December 4."
+        },
+        {
+          "model": "Amaris",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://karmaautomotive.com/karma-news/karma-automotive-at-the-2026-concours-at-wynn-las-vegas/",
+          "existingBankIds": [],
+          "notes": "Officially anticipated for 2027 model year."
+        },
+        {
+          "model": "Kaveya",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://karmaautomotive.com/karma-news/karma-automotive-our-story-our-evolution-our-future/",
+          "existingBankIds": [],
+          "notes": "Official September 2026 roadmap says due Q1 2028."
+        },
+        {
+          "model": "Ivara",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://karmaautomotive.com/divi_mega_pro/new-mega-pro/",
+          "existingBankIds": [],
+          "notes": "Future utility vehicle in official model menu; retail deliveries unverified."
+        }
+      ]
+    },
+    {
+      "make": "Hennessey",
+      "sourceUrls": [
+        "https://www.hennesseyspecialvehicles.com/"
+      ],
+      "models": [
+        {
+          "model": "Venom F5",
+          "aliases": [
+            "Venom F5 Roadster",
+            "Venom F5 Revolution",
+            "Venom F5-M"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.hennesseyspecialvehicles.com/",
+          "existingBankIds": [],
+          "notes": "Limited-production family; may be allocation-limited/sold out."
+        },
+        {
+          "model": "Blackbird",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://www.hennesseyspecialvehicles.com/",
+          "existingBankIds": [],
+          "notes": "Revealed August 2026 and allocation sold out; delivery status not confirmed."
+        }
+      ]
+    },
+    {
+      "make": "SSC",
+      "sourceUrls": [
+        "https://www.sscnorthamerica.com/reserve",
+        "https://sscnorthamerica.com/model/tuatara"
+      ],
+      "models": [
+        {
+          "model": "Tuatara",
+          "aliases": [
+            "Tuatara Striker",
+            "Tuatara Aggressor"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.sscnorthamerica.com/reserve",
+          "existingBankIds": [],
+          "notes": "Current finite-production ownership allocation request; track-only Aggressor variant requires exclusion from road-legal photo pool."
+        }
+      ]
+    },
+    {
+      "make": "Czinger",
+      "sourceUrls": [
+        "https://www.czinger.com/news/36",
+        "https://www.czinger.com/new-czinger-21c-spyder"
+      ],
+      "models": [
+        {
+          "model": "21C",
+          "aliases": [
+            "21C VMax",
+            "21C Spyder"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.czinger.com/news/36",
+          "existingBankIds": [],
+          "notes": "Official June 2026 news confirms fully street-legal U.S. customer delivery; variants share family."
+        }
+      ]
+    },
+    {
+      "make": "Rezvani",
+      "sourceUrls": [
+        "https://www.rezvanimotors.com/build",
+        "https://www.rezvanimotors.com/past-models"
+      ],
+      "models": [
+        {
+          "model": "Tank",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.rezvanimotors.com/build",
+          "existingBankIds": [],
+          "notes": "Coachbuilt Jeep-based model; retain original make/model label for photograph."
+        },
+        {
+          "model": "Vengeance",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.rezvanimotors.com/build",
+          "existingBankIds": []
+        },
+        {
+          "model": "Fortress",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.rezvanimotors.com/build",
+          "existingBankIds": []
+        },
+        {
+          "model": "Dark Knight",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.rezvanimotors.com/build",
+          "existingBankIds": []
+        },
+        {
+          "model": "Beast",
+          "aliases": [
+            "Beast X"
+          ],
+          "availability": "current",
+          "officialUrl": "https://www.rezvanimotors.com/build",
+          "existingBankIds": []
+        },
+        {
+          "model": "RR1",
+          "aliases": [],
+          "availability": "current",
+          "officialUrl": "https://www.rezvanimotors.com/build",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Scout",
+      "sourceUrls": [
+        "https://support.scoutmotors.com/en/articles/12632038-which-configurations-of-the-scout-vehicles-will-be-produced-and-available-first",
+        "https://www.scoutmotors.com/newsroom/scout-motors-reveals-two-distinct-expressions-of-the-scout-r-traveler-tm-suv"
+      ],
+      "models": [
+        {
+          "model": "Traveler",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://support.scoutmotors.com/en/articles/12632038-which-configurations-of-the-scout-vehicles-will-be-produced-and-available-first",
+          "existingBankIds": [],
+          "notes": "Official delivery expectation 2028."
+        },
+        {
+          "model": "Terra",
+          "aliases": [],
+          "availability": "upcoming",
+          "officialUrl": "https://support.scoutmotors.com/en/articles/12632038-which-configurations-of-the-scout-vehicles-will-be-produced-and-available-first",
+          "existingBankIds": [],
+          "notes": "Official delivery expectation 2028."
+        }
+      ]
+    }
+  ]
+}

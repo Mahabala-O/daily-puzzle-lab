@@ -1,0 +1,5654 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Bounded historical European-origin U.S. automobile-family supplement: pre-1984 names and defunct/imported marques, for merging with the EPA 1984+ backbone and current official-U.S. audit. This is an evidence audit and research queue, not every European car ever sold in America.",
+  "completeness": "incomplete-early-history-and-niche-importers",
+  "familyRules": [
+    "Families rather than every trim/model year. Regional/rebadge aliases indicate name overlap only and must not be automatically accepted across makes.",
+    "Manufacturer history, period U.S. price lists, specific U.S. retail statistics, dated U.S. brochures and identified U.S. importer histories establish documented offers. Insurance model schedules are separately labelled corroboration.",
+    "NHTSA/NCIC coding alone is a candidate source: it includes global/gray-import models, grouped names and placeholder dates; such rows have uncertainUSSale=true.",
+    "usSaleYears is null unless complete endpoints were verified. documentedYears are dated examples, not continuous sale ranges.",
+    "existingBankIds shows family/name overlap only; a U.S. family listing never proves an existing photo depicts a U.S.-spec generation.",
+    "Gray/importer-federalized sales are distinct from factory distribution. Age-exempt collector imports do not establish a historic new-car offer."
+  ],
+  "sources": {
+    "nhtsa": "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf",
+    "ornl": "https://nhts.ornl.gov/media/2001/doc/UsersGuide.pdf",
+    "rt59": "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf",
+    "itcItaly": "https://www.usitc.gov/publications/332/pub1203.pdf#page=64",
+    "itcFrance": "https://www.usitc.gov/publications/332/pub1203.pdf#page=37",
+    "itcUK": "https://www.usitc.gov/publications/332/pub1203.pdf#page=35",
+    "itc85": "https://www.usitc.gov/publications/332/pub1762.pdf",
+    "bl70": "https://www.dbraun99.com/Technical%20Index/1970%20Price%20List%20701106.pdf",
+    "citroen": "https://www.seattlecitroen.net/citroencarscorporation",
+    "citroen2": "https://www.citroenet.org.uk/foreign/usa/00-02.html",
+    "citroenUS": "https://www.citroenet.org.uk/foreign/usa/00-01.html",
+    "franceUS": "https://www.mag.autocar.co.uk/slideshow/picture-history-french-cars-america",
+    "saab": "https://www.saabmuseum.com/milestones/index.html",
+    "saabUS": "https://supportsaabcarmuseum.com/historical-saab-history-of-saab-in-the-usa/",
+    "saabhistory": "https://saabworld.net/wp/history-saab-usa/",
+    "bmw": "https://www.press.bmwgroup.com/usa/article/detail/T0449389EN_US/bmw-of-north-america-celebrates-50-years-and-the-opening-of-a-new-u-s-headquarters",
+    "bmw02": "https://www.press.bmwgroup.com/usa/article/detail/T0447510EN_US/bmw-na-50th-anniversary-%7C-50-stories-for-50-years-chapter-1%3A-%E2%80%9Cturn-your-hymnals-to-2002%E2%80%9D?language=en_US",
+    "volvo": "https://www.volvocars.com/uk/media/press-releases/2771F6B94636A5C7/",
+    "volvowagons": "https://www.volvocars.com/us/media/press-releases/5F654D5DB13343B0/",
+    "volvo544": "https://www.volvocars.com/us/media/press-releases/230D2A1C4EA8C7CD/",
+    "mbSL": "https://media.mbusa.com/news/the-mercedes-benz-sl-an-automotive-icon",
+    "mbS": "https://media.mbusa.com/news/generations-of-innovation-the-mercedes-benz-s-class",
+    "mbUS": "https://group.mercedes-benz.com/company/north-america/mercedes-benz-north-america-chronicle.html",
+    "porsche": "https://newsroom.porsche.com/en_US/company/porsche-cars-north-america-historical-background-18072.html",
+    "roverP6": "https://roverp6australia.net/sales-brochures/sales-brochures-nada/",
+    "roverTest": "https://autohistorypreservationsociety.org/wp-content/uploads/1964-03-CD-1964-Rover-2000-Test-1-7.pdf",
+    "renault4CV": "https://www.renaultgroup.com/en/magazine/our-group-news/80-years-of-the-renault-4cv-the-car-that-put-renault-and-france-back-on-the-road/",
+    "renaultD": "https://www.renaultgroup.com/en/magazine/our-group-news/70-years-of-the-dauphine-the-car-that-took-renault-to-a-whole-new-level/",
+    "renaultC": "https://cdn.group.renault.com/ren/master/renault-classic/tools-and-services/FLORIDE.pdf.asset.pdf/47dbe3f679.pdf",
+    "renault5": "https://cdn.group.renault.com/ren/master/renault-classic/tools-and-services/Renault540ans.pdf.asset.pdf/9542ef6c52.pdf",
+    "renault1517": "https://archives-catalogues-automobiles.fr/laurentbunnik/ren17001.html",
+    "peugeot": "https://www.autoweek.com/car-life/classic-cars/a1718591/peugeot-plots-comeback-look-back-french-marques-us-models/",
+    "austinMarina": "https://www.brochuremuseum.nl/austin/austinoverzicht.shtml",
+    "austinUS": "https://www.auto-brochures.com/austin",
+    "hillman": "https://autocatalogarchive.com/hillman/",
+    "humber": "https://www.autopaper.com/humber/super-snipe.php",
+    "simca": "https://oldmotors.net/simca-1204-flashback/",
+    "opel": "https://www.ojp.gov/pdffiles1/Digitization/87571NCJRS.pdf",
+    "vauxhall": "https://www.motorgrail.com/features/vauxhall-viva-victor-and-cresta/",
+    "mg": "https://www.tschmidt.com/MG/MGLiterature.htm",
+    "tr250": "https://bringatrailer.com/listing/1968-triumph-tr250-105/",
+    "sunbeam": "https://www.pacifictigerclub.com/history.html",
+    "fulvia": "https://www.govinfo.gov/content/pkg/FR-1995-05-12/pdf/95-11731.pdf",
+    "insurance": "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf"
+  },
+  "models": [
+    {
+      "make": "Renault",
+      "model": "4CV",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.renaultgroup.com/en/magazine/our-group-news/80-years-of-the-renault-4cv-the-car-that-put-renault-and-france-back-on-the-road/",
+        "https://www.renaultgroup.com/en/magazine/our-group-news/70-years-of-the-dauphine-the-car-that-took-renault-to-a-whole-new-level/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-export-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Renault",
+      "model": "Dauphine",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.renaultgroup.com/en/magazine/our-group-news/70-years-of-the-dauphine-the-car-that-took-renault-to-a-whole-new-level/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-export-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Renault",
+      "model": "Caravelle",
+      "aliases": [
+        "Floride"
+      ],
+      "sourceUrls": [
+        "https://cdn.group.renault.com/ren/master/renault-classic/tools-and-services/FLORIDE.pdf.asset.pdf/47dbe3f679.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-presentation-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Caravelle is the U.S. marketed name; Floride is a regional alias, not evidence every global version was U.S.-sold."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "12",
+      "aliases": [
+        "R12"
+      ],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=37",
+        "https://archives-catalogues-automobiles.fr/laurentbunnik/ren17001.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "USITC separates 12 and combines 15/17 in its sales columns; no exact family endpoints inferred."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "15",
+      "aliases": [
+        "R15"
+      ],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=37",
+        "https://archives-catalogues-automobiles.fr/laurentbunnik/ren17001.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "USITC separates 12 and combines 15/17 in its sales columns; no exact family endpoints inferred."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "17",
+      "aliases": [
+        "R17"
+      ],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=37",
+        "https://archives-catalogues-automobiles.fr/laurentbunnik/ren17001.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "USITC separates 12 and combines 15/17 in its sales columns; no exact family endpoints inferred."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "5",
+      "aliases": [
+        "R5",
+        "Le Car"
+      ],
+      "sourceUrls": [
+        "https://cdn.group.renault.com/ren/master/renault-classic/tools-and-services/Renault540ans.pdf.asset.pdf/9542ef6c52.pdf",
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=37"
+      ],
+      "existingBankIds": [
+        "car-090"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-launch-and-usitc-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [
+        1976
+      ],
+      "notes": [
+        "Manufacturer history dates U.S. retail launch to spring 1976. Does not establish U.S. sale of later global Renault 5 generations."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "8",
+      "aliases": [
+        "R8"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "10",
+      "aliases": [
+        "R10"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "16",
+      "aliases": [
+        "R16"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "18",
+      "aliases": [
+        "R18",
+        "18i",
+        "Sportwagon"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "Fuego",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "Alliance",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "Encore",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Renault",
+      "model": "Medallion",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "model": "403",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.autoweek.com/car-life/classic-cars/a1718591/peugeot-plots-comeback-look-back-french-marques-us-models/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-market-retrospective-and-federal-model-code",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. model history identifies this family; exact retail-year endpoints remain unaudited."
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "model": "404",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.autoweek.com/car-life/classic-cars/a1718591/peugeot-plots-comeback-look-back-french-marques-us-models/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-market-retrospective-and-federal-model-code",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. model history identifies this family; exact retail-year endpoints remain unaudited."
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "model": "504",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.autoweek.com/car-life/classic-cars/a1718591/peugeot-plots-comeback-look-back-french-marques-us-models/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [
+        "car-131"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-market-retrospective-and-federal-model-code",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. model history identifies this family; exact retail-year endpoints remain unaudited."
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "model": "505",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.autoweek.com/car-life/classic-cars/a1718591/peugeot-plots-comeback-look-back-french-marques-us-models/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-market-retrospective-and-federal-model-code",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. model history identifies this family; exact retail-year endpoints remain unaudited."
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "model": "604",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.autoweek.com/car-life/classic-cars/a1718591/peugeot-plots-comeback-look-back-french-marques-us-models/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-market-retrospective-and-federal-model-code",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. model history identifies this family; exact retail-year endpoints remain unaudited."
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "model": "405",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.autoweek.com/car-life/classic-cars/a1718591/peugeot-plots-comeback-look-back-french-marques-us-models/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [
+        "car-130"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-market-retrospective-and-federal-model-code",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. model history identifies this family; exact retail-year endpoints remain unaudited."
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "model": "304",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=194"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [
+        1971,
+        1972,
+        1973
+      ],
+      "notes": [
+        "NHTSA table explicitly codes 304 for 1971–1973. Keep as a candidate until a period U.S. retail/import source is attached; do not silently omit it or treat worldwide production dates as U.S. dates."
+      ]
+    },
+    {
+      "make": "Citroën",
+      "model": "Traction Avant",
+      "aliases": [
+        "11",
+        "15",
+        "11CV",
+        "15CV"
+      ],
+      "sourceUrls": [
+        "https://www.seattlecitroen.net/citroencarscorporation",
+        "https://www.citroenet.org.uk/foreign/usa/00-01.html",
+        "https://www.mag.autocar.co.uk/slideshow/picture-history-french-cars-america"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-archive-with-period-documents",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Citroën",
+      "model": "2CV",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.seattlecitroen.net/citroencarscorporation",
+        "https://www.citroenet.org.uk/foreign/usa/00-01.html"
+      ],
+      "existingBankIds": [
+        "car-092"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-archive-with-period-documents",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Citroën",
+      "model": "DS",
+      "aliases": [
+        "ID",
+        "D-Series"
+      ],
+      "sourceUrls": [
+        "https://www.seattlecitroen.net/citroencarscorporation",
+        "https://www.citroenet.org.uk/foreign/usa/00-01.html"
+      ],
+      "existingBankIds": [
+        "car-091"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-archive-with-period-documents",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Citroën",
+      "model": "Ami 6",
+      "aliases": [
+        "Ami"
+      ],
+      "sourceUrls": [
+        "https://www.seattlecitroen.net/citroencarscorporation",
+        "https://www.citroenet.org.uk/foreign/usa/00-01.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-archive-with-period-documents",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Citroën",
+      "model": "Méhari",
+      "aliases": [
+        "Mehari",
+        "Dyane 6 Mehari"
+      ],
+      "sourceUrls": [
+        "https://www.seattlecitroen.net/citroencarscorporation",
+        "https://www.citroenet.org.uk/foreign/usa/00-01.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-archive-with-period-documents",
+      "usSaleYears": null,
+      "documentedYears": [
+        1969,
+        1970
+      ],
+      "notes": [
+        "Méhari was a documented U.S. offer; the underlying Dyane hatchback is not automatically included."
+      ]
+    },
+    {
+      "make": "Citroën",
+      "model": "SM",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.seattlecitroen.net/citroencarscorporation",
+        "https://www.citroenet.org.uk/foreign/usa/00-01.html"
+      ],
+      "existingBankIds": [
+        "car-179"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-archive-with-period-documents",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Citroën",
+      "model": "CX",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.citroenet.org.uk/foreign/usa/00-02.html"
+      ],
+      "existingBankIds": [
+        "car-137"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "documented-independent-us-importer",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Not factory-distributed in the U.S. Hundreds were sold through independent import businesses. This is distinct from factory U.S. availability and does not prove every worldwide CX variant was federalized."
+      ]
+    },
+    {
+      "make": "Simca",
+      "model": "Aronde",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Simca",
+      "model": "Ariane",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Simca",
+      "model": "Vedette",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Simca",
+      "model": "1000",
+      "aliases": [
+        "1118"
+      ],
+      "sourceUrls": [
+        "https://oldmotors.net/simca-1204-flashback/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-retail-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1969
+      ],
+      "notes": [
+        "1118 was a late U.S. marketed designation; not a separate family."
+      ]
+    },
+    {
+      "make": "Simca",
+      "model": "1204",
+      "aliases": [
+        "1100"
+      ],
+      "sourceUrls": [
+        "https://oldmotors.net/simca-1204-flashback/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-retail-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1969,
+        1970
+      ],
+      "notes": [
+        "1204 is the U.S. name for this family. No claim that every global Simca 1100 version was sold in the U.S."
+      ]
+    },
+    {
+      "make": "Panhard",
+      "model": "Dyna Z",
+      "aliases": [
+        "Dyna"
+      ],
+      "sourceUrls": [
+        "https://www.seattlecitroen.net/citroencarscorporation"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-archive-with-period-documents",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Citroën U.S. importer archive documents the Dyna offer around 1957–1959, with dealer-front photographs. PL17 requires separate proof."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "America",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.dbraun99.com/Technical%20Index/1970%20Price%20List%20701106.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-retail-price-list",
+      "usSaleYears": null,
+      "documentedYears": [
+        1970
+      ],
+      "notes": []
+    },
+    {
+      "make": "Austin",
+      "model": "Marina",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.brochuremuseum.nl/austin/austinoverzicht.shtml"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "dated-us-brochure-index",
+      "usSaleYears": null,
+      "documentedYears": [
+        1974
+      ],
+      "notes": [
+        "Explicit USA brochure, code 500M 3/74. The full scan and precise retail range should be audited separately."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "Mini",
+      "aliases": [
+        "850",
+        "Mini Cooper"
+      ],
+      "sourceUrls": [
+        "https://www.auto-brochures.com/austin"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-brochure-index",
+      "usSaleYears": null,
+      "documentedYears": [
+        1960
+      ],
+      "notes": [
+        "Austin 850/Morris 850 period brochure; original Mini is separate from the later BMW-era MINI brand."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A40",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A50",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A55",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A60",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A90 Atlantic",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A90 Westminster",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A95 Westminster",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A99 Westminster",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A110 Westminster",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A30",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A35",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin",
+      "model": "A70",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "Sprite",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Federal coding specifically identifies Sprite. Period U.S. brochure or retail source still required by this audit."
+      ]
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "100",
+      "aliases": [
+        "100-4",
+        "100/4"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Federal 3000 code includes 100; separate historically marketed family retained pending direct U.S. offer citation."
+      ]
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "100-6",
+      "aliases": [
+        "100/6"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Austin-Healey",
+      "model": "3000",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Federal coding identifies 3000; direct U.S. retail evidence pending."
+      ]
+    },
+    {
+      "make": "MG",
+      "model": "MGB",
+      "aliases": [
+        "MGB GT"
+      ],
+      "sourceUrls": [
+        "https://www.dbraun99.com/Technical%20Index/1970%20Price%20List%20701106.pdf"
+      ],
+      "existingBankIds": [
+        "car-174"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-retail-price-list",
+      "usSaleYears": null,
+      "documentedYears": [
+        1970
+      ],
+      "notes": []
+    },
+    {
+      "make": "MG",
+      "model": "Midget",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.dbraun99.com/Technical%20Index/1970%20Price%20List%20701106.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-retail-price-list",
+      "usSaleYears": null,
+      "documentedYears": [
+        1970
+      ],
+      "notes": []
+    },
+    {
+      "make": "MG",
+      "model": "MGC",
+      "aliases": [
+        "MGC GT"
+      ],
+      "sourceUrls": [
+        "https://www.tschmidt.com/MG/MGLiterature.htm",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "dated-us-brochure-index",
+      "usSaleYears": null,
+      "documentedYears": [
+        1968
+      ],
+      "notes": [
+        "Literature index distinguishes BMH (USA) MG range material including MGC; scan verification and endpoints remain to do."
+      ]
+    },
+    {
+      "make": "MG",
+      "model": "T-Type",
+      "aliases": [
+        "TA",
+        "TB",
+        "TC",
+        "TD",
+        "TF"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=186"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "MG",
+      "model": "MGA",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=186"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "MG",
+      "model": "Magnette",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=186"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "MG",
+      "model": "1100/1300",
+      "aliases": [
+        "1100",
+        "1300"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=186"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "MG",
+      "model": "Y-Type",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=186"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "TR2",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "TR3",
+      "aliases": [
+        "TR3A",
+        "TR3B"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "TR4",
+      "aliases": [
+        "TR4A"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "TR6",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "TR7",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "TR8",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "Spitfire",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [
+        "car-175"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "GT6",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "Herald",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "Sports 6",
+      "aliases": [
+        "Vitesse"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "Stag",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "Mayflower",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=205"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Triumph",
+      "model": "TR250",
+      "aliases": [],
+      "sourceUrls": [
+        "https://bringatrailer.com/listing/1968-triumph-tr250-105/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "surviving-period-us-retail-sales-documents",
+      "usSaleYears": null,
+      "documentedYears": [
+        1968
+      ],
+      "notes": [
+        "Individual U.S. new-car transaction with original sales documents and Heritage certificate, rather than a modern gray import. TR5 is not automatically a U.S. alias."
+      ]
+    },
+    {
+      "make": "Hillman",
+      "model": "Minx",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Hillman",
+      "model": "Husky",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Hillman",
+      "model": "Super Minx",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autocatalogarchive.com/hillman/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "dated-us-brochure-index",
+      "usSaleYears": null,
+      "documentedYears": [
+        1962
+      ],
+      "notes": [
+        "Archive explicitly indexes a 1962 U.S. brochure; full brochure inspection and endpoints remain to do."
+      ]
+    },
+    {
+      "make": "Humber",
+      "model": "Super Snipe",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf",
+        "https://www.autopaper.com/humber/super-snipe.php"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-distribution-report-and-us-brochure-index",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959,
+        1960
+      ],
+      "notes": []
+    },
+    {
+      "make": "Sunbeam",
+      "model": "Alpine",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.pacifictigerclub.com/history.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-marque-club-import-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. marque club history establishes the family in the American importer/dealer story; full year-by-year retail audit remains to do."
+      ]
+    },
+    {
+      "make": "Sunbeam",
+      "model": "Tiger",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.pacifictigerclub.com/history.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-marque-club-import-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. marque club history establishes the family in the American importer/dealer story; full year-by-year retail audit remains to do."
+      ]
+    },
+    {
+      "make": "Sunbeam",
+      "model": "Rapier",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.pacifictigerclub.com/history.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-marque-club-import-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. marque club history establishes the family in the American importer/dealer story; full year-by-year retail audit remains to do."
+      ]
+    },
+    {
+      "make": "Sunbeam",
+      "model": "Imp",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=202"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Sunbeam",
+      "model": "Arrow",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=202"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Sunbeam",
+      "model": "Sunbeam-Talbot 90",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=202"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Vauxhall",
+      "model": "Victor",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.motorgrail.com/features/vauxhall-viva-victor-and-cresta/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-distribution-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. Pontiac-dealer offer. Canadian Vauxhall ranges are not automatically U.S. models."
+      ]
+    },
+    {
+      "make": "Morris",
+      "model": "Minor",
+      "aliases": [
+        "Minor 1000"
+      ],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf",
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=35"
+      ],
+      "existingBankIds": [
+        "car-177"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-show-report-and-usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959,
+        1964,
+        1965
+      ],
+      "notes": []
+    },
+    {
+      "make": "Morris",
+      "model": "Mini",
+      "aliases": [
+        "850"
+      ],
+      "sourceUrls": [
+        "https://www.auto-brochures.com/austin"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-brochure-index",
+      "usSaleYears": null,
+      "documentedYears": [
+        1960
+      ],
+      "notes": [
+        "Distinct U.S. marketed marque retained; related Austin Mini should be deduplicated by the final family policy if desired."
+      ]
+    },
+    {
+      "make": "Rover",
+      "model": "P6",
+      "aliases": [
+        "2000",
+        "2000TC",
+        "2000 Automatic",
+        "3500S"
+      ],
+      "sourceUrls": [
+        "https://roverp6australia.net/sales-brochures/sales-brochures-nada/",
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1964-03-CD-1964-Rover-2000-Test-1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-brochure-and-period-us-dealer-count",
+      "usSaleYears": null,
+      "documentedYears": [
+        1964,
+        1966,
+        1968,
+        1969,
+        1970
+      ],
+      "notes": [
+        "Group displacement badges within P6; do not assume the non-U.S. 2200 or all global P6 configurations were offered."
+      ]
+    },
+    {
+      "make": "Rover",
+      "model": "P4",
+      "aliases": [
+        "75",
+        "90",
+        "100",
+        "110"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Rover",
+      "model": "P5",
+      "aliases": [
+        "3-Litre",
+        "3.5-Litre"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Rover",
+      "model": "SD1",
+      "aliases": [
+        "3500"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "Isetta",
+      "aliases": [
+        "Isetta 300"
+      ],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf",
+        "https://www.press.bmwgroup.com/usa/article/detail/T0447510EN_US/bmw-na-50th-anniversary-%7C-50-stories-for-50-years-chapter-1%3A-%E2%80%9Cturn-your-hymnals-to-2002%E2%80%9D?language=en_US"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-pricing-and-manufacturer-us-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "BMW",
+      "model": "600",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf",
+        "https://www.press.bmwgroup.com/usa/article/detail/T0447510EN_US/bmw-na-50th-anniversary-%7C-50-stories-for-50-years-chapter-1%3A-%E2%80%9Cturn-your-hymnals-to-2002%E2%80%9D?language=en_US"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-pricing-and-manufacturer-us-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "BMW",
+      "model": "2002",
+      "aliases": [
+        "02 Series",
+        "1600-2",
+        "1602",
+        "1802"
+      ],
+      "sourceUrls": [
+        "https://www.press.bmwgroup.com/usa/article/detail/T0449389EN_US/bmw-of-north-america-celebrates-50-years-and-the-opening-of-a-new-u-s-headquarters",
+        "https://www.press.bmwgroup.com/usa/article/detail/T0447510EN_US/bmw-na-50th-anniversary-%7C-50-stories-for-50-years-chapter-1%3A-%E2%80%9Cturn-your-hymnals-to-2002%E2%80%9D?language=en_US"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-sales-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1975
+      ],
+      "notes": [
+        "Aliases identify family overlap, not an assertion every named trim or version was officially U.S.-sold."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "Bavaria",
+      "aliases": [
+        "2500",
+        "2800"
+      ],
+      "sourceUrls": [
+        "https://www.press.bmwgroup.com/usa/article/detail/T0449389EN_US/bmw-of-north-america-celebrates-50-years-and-the-opening-of-a-new-u-s-headquarters",
+        "https://www.press.bmwgroup.com/usa/article/detail/T0447510EN_US/bmw-na-50th-anniversary-%7C-50-stories-for-50-years-chapter-1%3A-%E2%80%9Cturn-your-hymnals-to-2002%E2%80%9D?language=en_US"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-sales-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1975
+      ],
+      "notes": [
+        "Aliases identify family overlap, not an assertion every named trim or version was officially U.S.-sold."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "New Six Coupé",
+      "aliases": [
+        "2800 CS",
+        "3.0 CS",
+        "3.0 CSi",
+        "3.0 CSL",
+        "E9"
+      ],
+      "sourceUrls": [
+        "https://www.press.bmwgroup.com/usa/article/detail/T0449389EN_US/bmw-of-north-america-celebrates-50-years-and-the-opening-of-a-new-u-s-headquarters",
+        "https://www.press.bmwgroup.com/usa/article/detail/T0447510EN_US/bmw-na-50th-anniversary-%7C-50-stories-for-50-years-chapter-1%3A-%E2%80%9Cturn-your-hymnals-to-2002%E2%80%9D?language=en_US"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-sales-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1975
+      ],
+      "notes": [
+        "Aliases identify family overlap, not an assertion every named trim or version was officially U.S.-sold."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "507",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.press.bmwgroup.com/usa/article/detail/T0447510EN_US/bmw-na-50th-anniversary-%7C-50-stories-for-50-years-chapter-1%3A-%E2%80%9Cturn-your-hymnals-to-2002%E2%80%9D?language=en_US"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-import-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "BMW",
+      "model": "700",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=149"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "New Class",
+      "aliases": [
+        "1500",
+        "1800",
+        "2000",
+        "2000 CS"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=149"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "3 Series",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=149"
+      ],
+      "existingBankIds": [
+        "car-029",
+        "car-029-arch",
+        "car-029-handle"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "5 Series",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=149"
+      ],
+      "existingBankIds": [
+        "car-033",
+        "car-033-handle"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "6 Series",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=149"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "7 Series",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=149"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "BMW",
+      "model": "M1",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=149"
+      ],
+      "existingBankIds": [
+        "car-030"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Audi",
+      "model": "Super 90",
+      "aliases": [
+        "90 (F103)"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Audi",
+      "model": "100",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Audi",
+      "model": "Fox",
+      "aliases": [
+        "80 (B1)"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Audi",
+      "model": "4000",
+      "aliases": [
+        "80 (B2)",
+        "Coupe GT"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Audi",
+      "model": "5000",
+      "aliases": [
+        "100 (C2)",
+        "100 (C3)"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Audi",
+      "model": "Quattro",
+      "aliases": [
+        "Ur-Quattro"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [
+        "car-040",
+        "car-040-trim"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "SL",
+      "aliases": [
+        "190 SL",
+        "300 SL",
+        "230 SL",
+        "250 SL",
+        "280 SL",
+        "350 SL",
+        "450 SL",
+        "380 SL",
+        "560 SL"
+      ],
+      "sourceUrls": [
+        "https://media.mbusa.com/news/the-mercedes-benz-sl-an-automotive-icon"
+      ],
+      "existingBankIds": [
+        "car-034",
+        "car-034-mirror"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1954
+      ],
+      "notes": [
+        "SL family grouped across generations; 190 SL and 300 SL nameplate heritage retained as aliases rather than trims duplicated as rows."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "S-Class",
+      "aliases": [
+        "Ponton 220",
+        "220 SE",
+        "300 SE",
+        "W111",
+        "W112",
+        "W116",
+        "W126"
+      ],
+      "sourceUrls": [
+        "https://media.mbusa.com/news/generations-of-innovation-the-mercedes-benz-s-class",
+        "https://group.mercedes-benz.com/company/north-america/mercedes-benz-north-america-chronicle.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Predecessors are grouped as the manufacturer history does; this is not proof all global engines were U.S.-sold."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "170",
+      "aliases": [
+        "170 S",
+        "170 V"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=183"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "180/190 Ponton",
+      "aliases": [
+        "180",
+        "180 D",
+        "190 D"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=183"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "190",
+      "aliases": [
+        "190 E",
+        "190 D (W201)"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=183"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "220/230/250/280 Sedan",
+      "aliases": [
+        "W114",
+        "W115",
+        "Stroke Eight"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=183"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "300 Adenauer",
+      "aliases": [
+        "300",
+        "300 b",
+        "300 c",
+        "300 d"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=183"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "600",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=183"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "E-Class",
+      "aliases": [
+        "W123"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=183"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "SLC",
+      "aliases": [
+        "450 SLC",
+        "380 SLC"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=183"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Porsche",
+      "model": "356",
+      "aliases": [
+        "356 A",
+        "356 B",
+        "356 C",
+        "Speedster"
+      ],
+      "sourceUrls": [
+        "https://newsroom.porsche.com/en_US/company/porsche-cars-north-america-historical-background-18072.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Porsche",
+      "model": "911",
+      "aliases": [
+        "930",
+        "911 Turbo"
+      ],
+      "sourceUrls": [
+        "https://newsroom.porsche.com/en_US/company/porsche-cars-north-america-historical-background-18072.html"
+      ],
+      "existingBankIds": [
+        "car-001",
+        "car-001-arch"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1964
+      ],
+      "notes": [
+        "930 is a 911 Turbo generation/variant, not another family."
+      ]
+    },
+    {
+      "make": "Porsche",
+      "model": "912",
+      "aliases": [
+        "912 E"
+      ],
+      "sourceUrls": [
+        "https://newsroom.porsche.com/en_US/company/porsche-cars-north-america-historical-background-18072.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1965
+      ],
+      "notes": []
+    },
+    {
+      "make": "Porsche",
+      "model": "914",
+      "aliases": [
+        "914/6"
+      ],
+      "sourceUrls": [
+        "https://newsroom.porsche.com/en_US/company/porsche-cars-north-america-historical-background-18072.html"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1970
+      ],
+      "notes": []
+    },
+    {
+      "make": "Porsche",
+      "model": "924",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=198"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Porsche",
+      "model": "928",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=198"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Porsche",
+      "model": "944",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=198"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Beetle",
+      "aliases": [
+        "Type 1",
+        "Super Beetle"
+      ],
+      "sourceUrls": [
+        "https://www.vw.com/en/about-vw/our-history/our-heritage.html",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [
+        "car-043"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Manufacturer U.S. heritage history names this model in the American range; precise first/last U.S. sale dates remain unaudited."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Karmann Ghia",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.vw.com/en/about-vw/our-history/our-heritage.html",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Manufacturer U.S. heritage history names this model in the American range; precise first/last U.S. sale dates remain unaudited."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Type 3",
+      "aliases": [
+        "Squareback",
+        "Fastback",
+        "1600"
+      ],
+      "sourceUrls": [
+        "https://www.vw.com/en/about-vw/our-history/our-heritage.html",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Manufacturer U.S. heritage history names this model in the American range; precise first/last U.S. sale dates remain unaudited."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "411/412",
+      "aliases": [
+        "411",
+        "412",
+        "Type 4"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Bus",
+      "aliases": [
+        "Type 2",
+        "Transporter",
+        "Microbus",
+        "Kombi",
+        "Vanagon"
+      ],
+      "sourceUrls": [
+        "https://www.vw.com/en/about-vw/our-history/our-heritage.html",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Manufacturer U.S. heritage history names this model in the American range; precise first/last U.S. sale dates remain unaudited."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Thing",
+      "aliases": [
+        "181"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Golf",
+      "aliases": [
+        "Rabbit",
+        "Cabriolet"
+      ],
+      "sourceUrls": [
+        "https://www.vw.com/en/about-vw/our-history/our-heritage.html",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [
+        "car-042"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Manufacturer U.S. heritage history names this model in the American range; precise first/last U.S. sale dates remain unaudited."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Rabbit Pickup",
+      "aliases": [
+        "Caddy"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Dasher",
+      "aliases": [
+        "Passat (B1)"
+      ],
+      "sourceUrls": [
+        "https://www.vw.com/en/about-vw/our-history/our-heritage.html",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Manufacturer U.S. heritage history names this model in the American range; precise first/last U.S. sale dates remain unaudited."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Jetta",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [
+        "car-119"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Scirocco",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.vw.com/en/about-vw/our-history/our-heritage.html",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [
+        "car-044"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-model-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Manufacturer U.S. heritage history names this model in the American range; precise first/last U.S. sale dates remain unaudited."
+      ]
+    },
+    {
+      "make": "Volkswagen",
+      "model": "Quantum",
+      "aliases": [
+        "Passat (B2)"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=207"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volvo",
+      "model": "PV444",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.volvocars.com/uk/media/press-releases/2771F6B94636A5C7/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-export-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1955
+      ],
+      "notes": []
+    },
+    {
+      "make": "Volvo",
+      "model": "PV544",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.volvocars.com/us/media/press-releases/230D2A1C4EA8C7CD/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-export-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Volvo",
+      "model": "Duett",
+      "aliases": [
+        "P210"
+      ],
+      "sourceUrls": [
+        "https://www.volvocars.com/us/media/press-releases/5F654D5DB13343B0/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-export-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Volvo",
+      "model": "Amazon",
+      "aliases": [
+        "122S"
+      ],
+      "sourceUrls": [
+        "https://www.volvocars.com/us/media/press-releases/5F654D5DB13343B0/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-export-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Volvo",
+      "model": "140",
+      "aliases": [
+        "142",
+        "144",
+        "145"
+      ],
+      "sourceUrls": [
+        "https://www.volvocars.com/us/media/press-releases/5F654D5DB13343B0/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-export-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Volvo",
+      "model": "240",
+      "aliases": [
+        "242",
+        "244",
+        "245"
+      ],
+      "sourceUrls": [
+        "https://www.volvocars.com/us/media/press-releases/5F654D5DB13343B0/",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [
+        "car-099",
+        "car-099-glovebox"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "manufacturer-us-export-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Volvo",
+      "model": "164",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=208"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volvo",
+      "model": "1800",
+      "aliases": [
+        "P1800",
+        "1800 S",
+        "1800 E",
+        "1800 ES"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=208"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volvo",
+      "model": "260",
+      "aliases": [
+        "262",
+        "264",
+        "265"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=208"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Volvo",
+      "model": "760",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=208"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Saab",
+      "model": "93",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.saabmuseum.com/milestones/index.html",
+        "https://supportsaabcarmuseum.com/historical-saab-history-of-saab-in-the-usa/",
+        "https://saabworld.net/wp/history-saab-usa/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-and-marque-museum-history",
+      "usSaleYears": null,
+      "documentedYears": [
+        1956
+      ],
+      "notes": []
+    },
+    {
+      "make": "Saab",
+      "model": "95",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.saabmuseum.com/milestones/index.html",
+        "https://supportsaabcarmuseum.com/historical-saab-history-of-saab-in-the-usa/",
+        "https://saabworld.net/wp/history-saab-usa/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-and-marque-museum-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Saab",
+      "model": "96",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.saabmuseum.com/milestones/index.html",
+        "https://supportsaabcarmuseum.com/historical-saab-history-of-saab-in-the-usa/",
+        "https://saabworld.net/wp/history-saab-usa/"
+      ],
+      "existingBankIds": [
+        "car-145"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-and-marque-museum-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": []
+    },
+    {
+      "make": "Saab",
+      "model": "Sonett",
+      "aliases": [
+        "Sonett II",
+        "Sonett III",
+        "Sonett V4",
+        "97"
+      ],
+      "sourceUrls": [
+        "https://www.saabmuseum.com/milestones/index.html",
+        "https://supportsaabcarmuseum.com/historical-saab-history-of-saab-in-the-usa/",
+        "https://saabworld.net/wp/history-saab-usa/"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-importer-and-marque-museum-history",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Sonett I show prototype is excluded; this family row is the retail II/III/V4 line."
+      ]
+    },
+    {
+      "make": "Saab",
+      "model": "99",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [
+        "car-146"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Saab",
+      "model": "900",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [
+        "car-100"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "124",
+      "aliases": [
+        "124 Spider",
+        "Spider 2000",
+        "124 Sport Coupe"
+      ],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=64",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "USITC combines 128/X1/9 and groups 124 derivatives. Game family normalization should preserve 124 Spider and coupe/sedan aliases without claiming all variants sold."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "128",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=64",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "USITC combines 128/X1/9 and groups 124 derivatives. Game family normalization should preserve 124 Spider and coupe/sedan aliases without claiming all variants sold."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "X1/9",
+      "aliases": [
+        "X19"
+      ],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=64",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "USITC combines 128/X1/9 and groups 124 derivatives. Game family normalization should preserve 124 Spider and coupe/sedan aliases without claiming all variants sold."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "131",
+      "aliases": [
+        "Brava"
+      ],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=64",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "USITC combines 128/X1/9 and groups 124 derivatives. Game family normalization should preserve 124 Spider and coupe/sedan aliases without claiming all variants sold."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "Strada",
+      "aliases": [
+        "Ritmo"
+      ],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=64",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "USITC combines 128/X1/9 and groups 124 derivatives. Game family normalization should preserve 124 Spider and coupe/sedan aliases without claiming all variants sold."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "600",
+      "aliases": [
+        "600 Multipla"
+      ],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Fiat",
+      "model": "500",
+      "aliases": [
+        "Nuova 500"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=163"
+      ],
+      "existingBankIds": [
+        "car-094"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "850",
+      "aliases": [
+        "850 Spider",
+        "850 Coupe"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=163"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "1100",
+      "aliases": [
+        "1100 Gran Luce"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=163"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "1200",
+      "aliases": [
+        "1200 Spider",
+        "1200 Cabriolet"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=163"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "1500",
+      "aliases": [
+        "1500 Cabriolet",
+        "1500 Spider"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=163"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "1800",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=163"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Fiat",
+      "model": "2100",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=163"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lancia",
+      "model": "Appia",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Lancia",
+      "model": "Aurelia",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lancia",
+      "model": "Flaminia",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lancia",
+      "model": "Flavia",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lancia",
+      "model": "Fulvia",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [
+        "car-180"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lancia",
+      "model": "Beta",
+      "aliases": [
+        "Beta Sedan",
+        "Beta Coupe",
+        "HPE",
+        "Zagato"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Lancia",
+      "model": "Scorpion",
+      "aliases": [
+        "Montecarlo"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Giulietta",
+      "aliases": [
+        "Giulietta Spider",
+        "Giulietta Sprint"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=145"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Giulia",
+      "aliases": [
+        "Giulia Super",
+        "Giulia Sprint GT"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=145"
+      ],
+      "existingBankIds": [
+        "car-095"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Spider",
+      "aliases": [
+        "Duetto",
+        "Spider Veloce"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=145"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "1750/2000 Berlina",
+      "aliases": [
+        "1750 Berlina",
+        "2000 Berlina"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=145"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "GTV",
+      "aliases": [
+        "1750 GTV",
+        "2000 GTV"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=145"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Alfetta",
+      "aliases": [
+        "Alfetta GT",
+        "Sport Sedan"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=145"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "GTV6",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=145"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "XK",
+      "aliases": [
+        "XK120",
+        "XK140",
+        "XK150"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "Mark VII",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "Mark VIII",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "Mark IX",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "Mark 1",
+      "aliases": [
+        "2.4 Litre",
+        "3.4 Litre"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "Mark 2",
+      "aliases": [
+        "240",
+        "340"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "S-Type",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "420",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "Mark X/420G",
+      "aliases": [
+        "Mark X",
+        "420G"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "E-Type",
+      "aliases": [
+        "XK-E",
+        "XKE"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [
+        "car-077"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "XJ",
+      "aliases": [
+        "XJ6",
+        "XJ12",
+        "XJ8"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [
+        "car-079",
+        "car-079-seat"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Jaguar",
+      "model": "XJ-S",
+      "aliases": [
+        "XJS"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=175"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Lotus",
+      "model": "Elite",
+      "aliases": [],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": [
+        "U.S. insurance rate symbols corroborate the 1981 model offer, but are not exact first/last retail dates."
+      ]
+    },
+    {
+      "make": "Lotus",
+      "model": "Eclat",
+      "aliases": [],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": [
+        "U.S. insurance rate symbols corroborate the 1981 model offer, but are not exact first/last retail dates."
+      ]
+    },
+    {
+      "make": "Lotus",
+      "model": "Esprit",
+      "aliases": [],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [
+        "car-081"
+      ],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": [
+        "U.S. insurance rate symbols corroborate the 1981 model offer, but are not exact first/last retail dates."
+      ]
+    },
+    {
+      "make": "Lotus",
+      "model": "Elan",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=180"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lotus",
+      "model": "Europa",
+      "aliases": [
+        "Europe"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=180"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Lotus",
+      "model": "Seven",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=180"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Aston Martin",
+      "model": "V8",
+      "aliases": [
+        "V8 Volante",
+        "V8 Vantage"
+      ],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": []
+    },
+    {
+      "make": "Aston Martin",
+      "model": "Lagonda",
+      "aliases": [],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": []
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DB2",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DB2/4",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DB Mark III",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DB4",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DB5",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [
+        "car-074"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DB6",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Aston Martin",
+      "model": "DBS",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=147"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Merak",
+      "aliases": [
+        "Merak SS"
+      ],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": []
+    },
+    {
+      "make": "Maserati",
+      "model": "Quattroporte",
+      "aliases": [],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": []
+    },
+    {
+      "make": "Maserati",
+      "model": "3500 GT",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Sebring",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Mistral",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Mexico",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Ghibli",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Indy",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Bora",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Khamsin",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Kyalami",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Maserati",
+      "model": "Biturbo",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=181"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Ferrari",
+      "model": "250",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=162"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Ferrari",
+      "model": "275",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=162"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Ferrari",
+      "model": "330",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=162"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Ferrari",
+      "model": "365",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=162"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Ferrari",
+      "model": "Dino 206/246",
+      "aliases": [
+        "Dino 206 GT",
+        "Dino 246 GT",
+        "Dino 246 GTS"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=162"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Ferrari",
+      "model": "308",
+      "aliases": [
+        "308 GTB",
+        "308 GTS",
+        "308 GT4"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=162"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "350 GT",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "400 GT",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Miura",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [
+        "car-070",
+        "car-070-instruments"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Espada",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Islero",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Jarama",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Urraco",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Silhouette",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Countach",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [
+        "car-067"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Lamborghini",
+      "model": "Jalpa",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=178"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "De Tomaso",
+      "model": "Pantera",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=64"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "usitc-model-retail-sales",
+      "usSaleYears": null,
+      "documentedYears": [
+        1971,
+        1972,
+        1973,
+        1974,
+        1975
+      ],
+      "notes": [
+        "USITC places Pantera sales under Ford as importer; retain De Tomaso as the automobile make. Later independently imported Panteras need their own audit."
+      ]
+    },
+    {
+      "make": "De Tomaso",
+      "model": "Mangusta",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=160"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Bentley",
+      "model": "Mulsanne",
+      "aliases": [],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": []
+    },
+    {
+      "make": "Bentley",
+      "model": "Mark VI",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=146"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Bentley",
+      "model": "R Type",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=146"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Bentley",
+      "model": "S Series",
+      "aliases": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=146"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Bentley",
+      "model": "T Series",
+      "aliases": [
+        "T1",
+        "T2"
+      ],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=146"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Silver Spirit",
+      "aliases": [],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": []
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Silver Spur",
+      "aliases": [],
+      "sourceUrls": [
+        "https://downloads.regulations.gov/NHTSA-2011-0016-0009/attachment_5.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "us-insurance-model-schedule",
+      "usSaleYears": null,
+      "documentedYears": [
+        1981
+      ],
+      "notes": []
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Silver Wraith",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Silver Dawn",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "The federal coding appendix records this name; a model-specific U.S. brochure, dated retail sale or importer history is still needed. Coding years are not accepted as retail dates."
+      ]
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Silver Cloud",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Silver Shadow",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Phantom",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [
+        "car-084"
+      ],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Corniche",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Camargue",
+      "aliases": [],
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=199"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Morgan",
+      "model": "Plus 4",
+      "aliases": [
+        "Plus Four"
+      ],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Goliath",
+      "model": "1100",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Goggomobil",
+      "model": "T400",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Goggomobil",
+      "model": "T600",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": [
+        "Period report gives a T600 U.S. price. Verify distinction from Glas Isar export naming when normalizing families.",
+        "Although the period U.S. report gives a price, the model designation needs reconciliation with Glas Isar naming; excluded from verified denominator for now."
+      ]
+    },
+    {
+      "make": "Abarth",
+      "model": "750",
+      "aliases": [],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": false,
+      "usMarketStatus": "documented-us-offer",
+      "sourceEvidence": "period-us-auto-show-report-with-us-pricing",
+      "usSaleYears": null,
+      "documentedYears": [
+        1959
+      ],
+      "notes": []
+    },
+    {
+      "make": "Jensen",
+      "model": "541",
+      "aliases": [
+        "541R"
+      ],
+      "sourceUrls": [
+        "https://autohistorypreservationsociety.org/wp-content/uploads/1959-05_RT_1959_NYC_Foreign_Car_Auto_Show_1-7.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "research-candidate-broad-make-reference-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Research candidate only. Cited federal appendix is a broad make/history pointer, not verified model-specific retail evidence. Obtain a U.S. importer brochure, dated retail sale or manufacturer U.S. history before inclusion."
+      ]
+    },
+    {
+      "make": "Opel",
+      "model": "Rekord",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.ojp.gov/pdffiles1/Digitization/87571NCJRS.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. federal make/model-code evidence identifies the Buick-imported Opel range. Direct period U.S. brochure/retail citation remains to attach. Isuzu-built Opel is Japanese origin but a U.S. Opel identity."
+      ]
+    },
+    {
+      "make": "Opel",
+      "model": "Kadett",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.ojp.gov/pdffiles1/Digitization/87571NCJRS.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. federal make/model-code evidence identifies the Buick-imported Opel range. Direct period U.S. brochure/retail citation remains to attach. Isuzu-built Opel is Japanese origin but a U.S. Opel identity."
+      ]
+    },
+    {
+      "make": "Opel",
+      "model": "GT",
+      "aliases": [],
+      "sourceUrls": [
+        "https://www.ojp.gov/pdffiles1/Digitization/87571NCJRS.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. federal make/model-code evidence identifies the Buick-imported Opel range. Direct period U.S. brochure/retail citation remains to attach. Isuzu-built Opel is Japanese origin but a U.S. Opel identity."
+      ]
+    },
+    {
+      "make": "Opel",
+      "model": "Manta",
+      "aliases": [
+        "Manta Luxus",
+        "Manta Rallye",
+        "Sport Coupe"
+      ],
+      "sourceUrls": [
+        "https://www.ojp.gov/pdffiles1/Digitization/87571NCJRS.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. federal make/model-code evidence identifies the Buick-imported Opel range. Direct period U.S. brochure/retail citation remains to attach. Isuzu-built Opel is Japanese origin but a U.S. Opel identity."
+      ]
+    },
+    {
+      "make": "Opel",
+      "model": "Opel by Isuzu",
+      "aliases": [
+        "Buick Opel",
+        "Opel Isuzu",
+        "Isuzu Gemini"
+      ],
+      "sourceUrls": [
+        "https://www.ojp.gov/pdffiles1/Digitization/87571NCJRS.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-only",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "U.S. federal make/model-code evidence identifies the Buick-imported Opel range. Direct period U.S. brochure/retail citation remains to attach. Isuzu-built Opel is Japanese origin but a U.S. Opel identity."
+      ]
+    },
+    {
+      "make": "Opel",
+      "model": "Ascona",
+      "aliases": [
+        "1900"
+      ],
+      "sourceUrls": [
+        "https://www.ojp.gov/pdffiles1/Digitization/87571NCJRS.pdf",
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "existingBankIds": [],
+      "uncertainUSSale": true,
+      "usMarketStatus": "needs-us-retail-proof",
+      "sourceEvidence": "federal-model-code-requires-family-split",
+      "usSaleYears": null,
+      "documentedYears": [],
+      "notes": [
+        "Related to Manta but retained separately as the Ascona/1900 sedan-wagon family. Confirm U.S. badges and period brochure before inclusion."
+      ]
+    }
+  ],
+  "excludedOrUnresolved": [
+    {
+      "make": "Porsche",
+      "models": [
+        "959"
+      ],
+      "status": "not-regular-us-new-car-offer",
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf#page=198"
+      ],
+      "notes": "NHTSA historical table expressly says not imported to U.S.; later show-and-display/age-exempt imports do not establish factory U.S. retail."
+    },
+    {
+      "make": "Renault",
+      "models": [
+        "4",
+        "6",
+        "14",
+        "20",
+        "25",
+        "Clio",
+        "Mégane",
+        "Scénic",
+        "Twingo",
+        "Premier"
+      ],
+      "status": "unverified-or-non-us-badge",
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=37"
+      ],
+      "notes": "Do not infer U.S. sales from worldwide histories. Premier launched under Eagle in the U.S.; retain the Eagle family in the domestic/EPA catalogue. Existing global bank clues remain playable independently."
+    },
+    {
+      "make": "Peugeot",
+      "models": [
+        "203",
+        "204",
+        "104",
+        "205",
+        "106",
+        "206",
+        "306"
+      ],
+      "status": "unverified-us-new-car-offer",
+      "sourceUrls": [
+        "https://www.autoweek.com/car-life/classic-cars/a1718591/peugeot-plots-comeback-look-back-french-marques-us-models/"
+      ],
+      "notes": "Do not equate present collector imports or global production with an original U.S. offer. 203/204 require separate archival research; later listed hatchbacks are not regular factory U.S. offers."
+    },
+    {
+      "make": "Citroën",
+      "models": [
+        "Dyane hatchback",
+        "Ami 8",
+        "GS",
+        "GSA",
+        "BX",
+        "AX",
+        "XM",
+        "C3"
+      ],
+      "status": "mixed-independent-import-and-non-us-offer-review",
+      "sourceUrls": [
+        "https://www.citroenet.org.uk/foreign/usa/00-02.html"
+      ],
+      "notes": "Source explains conflicting French sales tables: testing and independent imports are mixed with factory U.S. data. GS independent sales are mentioned but not importer/model-year verified here. XM and other names need independent-sale proof; never treat Méhari evidence as proof of the Dyane hatchback."
+    },
+    {
+      "make": "Lancia",
+      "models": [
+        "Delta",
+        "Stratos",
+        "Gamma",
+        "Thema"
+      ],
+      "status": "not-verified-regular-us-offer",
+      "sourceUrls": [
+        "https://www.govinfo.gov/content/pkg/FR-1995-05-12/pdf/95-11731.pdf"
+      ],
+      "notes": "Global rally fame and modern U.S. collector listings do not establish new-car U.S. retail. Fulvia is separately pending with a 1973 nonconforming-car eligibility decision; that ruling does not prove no earlier Fulvia was sold new."
+    },
+    {
+      "make": "Saab",
+      "models": [
+        "92",
+        "Sonett I"
+      ],
+      "status": "not-verified-retail",
+      "sourceUrls": [
+        "https://www.saabmuseum.com/milestones/index.html",
+        "https://supportsaabcarmuseum.com/historical-saab-history-of-saab-in-the-usa/"
+      ],
+      "notes": "93 U.S. introduction is documented. Earlier 92 and the six Sonett I prototypes must not become regular U.S. retail families from museum presence alone."
+    },
+    {
+      "make": "Austin",
+      "models": [
+        "Allegro",
+        "Maxi",
+        "3-Litre"
+      ],
+      "status": "unverified-us-new-car-offer",
+      "sourceUrls": [
+        "https://www.brochuremuseum.nl/austin/austinoverzicht.shtml"
+      ],
+      "notes": "U.K./European range catalogues and Canadian sales do not prove a U.S. offer; Allegro is already a global playable-bank clue."
+    },
+    {
+      "make": "Hillman",
+      "models": [
+        "Imp",
+        "Hunter",
+        "Avenger"
+      ],
+      "status": "us-badge-differs",
+      "sourceUrls": [
+        "https://autocatalogarchive.com/hillman/",
+        "https://www.pacifictigerclub.com/history.html"
+      ],
+      "notes": "Research U.S.-market names Sunbeam Imp, Sunbeam Arrow and Plymouth Cricket rather than creating unverified Hillman-badged U.S. entries."
+    },
+    {
+      "make": "Humber",
+      "models": [
+        "Hawk",
+        "Sceptre",
+        "Imperial"
+      ],
+      "status": "unverified-us-new-car-offer",
+      "sourceUrls": [
+        "https://www.autopaper.com/humber/super-snipe.php"
+      ],
+      "notes": "Super Snipe evidence does not prove the entire British/Canadian Humber range was offered in the U.S."
+    },
+    {
+      "make": "Vauxhall",
+      "models": [
+        "Velox",
+        "Cresta",
+        "Viva",
+        "Viscount"
+      ],
+      "status": "unverified-us-new-car-offer",
+      "sourceUrls": [
+        "https://www.motorgrail.com/features/vauxhall-viva-victor-and-cresta/"
+      ],
+      "notes": "Canadian distribution is often conflated with U.S. sales. The reviewed history identifies Victor as the regular U.S. Vauxhall-badged offer."
+    },
+    {
+      "make": "Fiat",
+      "models": [
+        "126",
+        "127",
+        "Panda",
+        "Uno",
+        "Punto",
+        "Dino"
+      ],
+      "status": "unverified-regular-us-offer",
+      "sourceUrls": [
+        "https://www.usitc.gov/publications/332/pub1203.pdf#page=64"
+      ],
+      "notes": "Do not promote worldwide Fiat names from a global model list. Dino may have independent import evidence to audit; listed later small cars are not regular factory U.S. offers."
+    },
+    {
+      "make": "Ferrari",
+      "models": [
+        "365 GT4 BB",
+        "512 BB",
+        "512 BBi",
+        "365 GT4 2+2",
+        "400",
+        "412"
+      ],
+      "status": "independent-federalized-import-research-needed",
+      "sourceUrls": [
+        "https://static.nhtsa.gov/nhtsa/downloads/Ped/96PedMan.pdf"
+      ],
+      "notes": "These are common U.S. gray-import traps. Add only with importer/certification and sale evidence, not because broad Ferrari rows or modern auction listings exist."
+    },
+    {
+      "make": "Opel",
+      "models": [
+        "Astra",
+        "Corsa",
+        "Omega",
+        "Senator",
+        "Speedster"
+      ],
+      "status": "non-us-badge-or-unverified",
+      "sourceUrls": [
+        "https://www.ojp.gov/pdffiles1/Digitization/87571NCJRS.pdf"
+      ],
+      "notes": "U.S. Saturn, Cadillac and Buick derivatives belong under their marketed U.S. marques. They do not establish an Opel-badged U.S. retail family."
+    }
+  ],
+  "pendingMarques": [
+    {
+      "make": "Borgward",
+      "familiesToResearch": [
+        "Isabella",
+        "Hansa 1500",
+        "Hansa 1800",
+        "P100"
+      ]
+    },
+    {
+      "make": "Lloyd",
+      "familiesToResearch": [
+        "600",
+        "Alexander"
+      ]
+    },
+    {
+      "make": "DKW",
+      "familiesToResearch": [
+        "3=6",
+        "F89",
+        "F91",
+        "F93",
+        "Junior"
+      ]
+    },
+    {
+      "make": "Auto Union",
+      "familiesToResearch": [
+        "1000"
+      ]
+    },
+    {
+      "make": "NSU",
+      "familiesToResearch": [
+        "Prinz",
+        "Sport Prinz",
+        "1000",
+        "Ro 80"
+      ]
+    },
+    {
+      "make": "Glas",
+      "familiesToResearch": [
+        "Isar",
+        "1300 GT",
+        "1700 GT"
+      ]
+    },
+    {
+      "make": "Messerschmitt",
+      "familiesToResearch": [
+        "KR175",
+        "KR200",
+        "TG500"
+      ]
+    },
+    {
+      "make": "Heinkel",
+      "familiesToResearch": [
+        "Kabine"
+      ]
+    },
+    {
+      "make": "Isetta",
+      "familiesToResearch": [
+        "Iso Isetta"
+      ]
+    },
+    {
+      "make": "Panhard",
+      "familiesToResearch": [
+        "PL17",
+        "24"
+      ]
+    },
+    {
+      "make": "Moretti",
+      "familiesToResearch": [
+        "750",
+        "1200"
+      ]
+    },
+    {
+      "make": "Facel Vega",
+      "familiesToResearch": [
+        "FV",
+        "HK500",
+        "Facel II",
+        "Facellia",
+        "Facel III"
+      ]
+    },
+    {
+      "make": "Talbot-Lago",
+      "familiesToResearch": [
+        "America"
+      ]
+    },
+    {
+      "make": "Iso",
+      "familiesToResearch": [
+        "Rivolta",
+        "Grifo",
+        "Lele"
+      ]
+    },
+    {
+      "make": "Bizzarrini",
+      "familiesToResearch": [
+        "5300"
+      ]
+    },
+    {
+      "make": "AC",
+      "familiesToResearch": [
+        "Ace",
+        "Aceca",
+        "Cobra",
+        "428"
+      ]
+    },
+    {
+      "make": "Arnolt",
+      "familiesToResearch": [
+        "Bristol",
+        "MG"
+      ]
+    },
+    {
+      "make": "Berkeley",
+      "familiesToResearch": [
+        "Sports",
+        "T60"
+      ]
+    },
+    {
+      "make": "Jensen",
+      "familiesToResearch": [
+        "Interceptor",
+        "Jensen-Healey",
+        "GT"
+      ]
+    },
+    {
+      "make": "TVR",
+      "familiesToResearch": [
+        "Grantura",
+        "Griffith",
+        "Tuscan",
+        "Vixen",
+        "2500M"
+      ]
+    },
+    {
+      "make": "Morgan",
+      "familiesToResearch": [
+        "4/4",
+        "Plus 8"
+      ]
+    },
+    {
+      "make": "Reliant",
+      "familiesToResearch": [
+        "Sabre",
+        "Scimitar"
+      ]
+    },
+    {
+      "make": "Marcos",
+      "familiesToResearch": [
+        "GT"
+      ]
+    },
+    {
+      "make": "Bristol",
+      "familiesToResearch": [
+        "400",
+        "401",
+        "402",
+        "403",
+        "404",
+        "405",
+        "406",
+        "407",
+        "408",
+        "409",
+        "410",
+        "411"
+      ]
+    },
+    {
+      "make": "Daimler",
+      "familiesToResearch": [
+        "SP250",
+        "Majestic"
+      ]
+    },
+    {
+      "make": "Lanchester",
+      "familiesToResearch": [
+        "Ten"
+      ]
+    },
+    {
+      "make": "Jowett",
+      "familiesToResearch": [
+        "Javelin",
+        "Jupiter"
+      ]
+    },
+    {
+      "make": "Singer",
+      "familiesToResearch": [
+        "Nine",
+        "SM1500",
+        "Hunter",
+        "Gazelle"
+      ]
+    },
+    {
+      "make": "Standard",
+      "familiesToResearch": [
+        "Vanguard",
+        "Eight",
+        "Ten",
+        "Pennant"
+      ]
+    },
+    {
+      "make": "Wolseley",
+      "familiesToResearch": [
+        "4/44",
+        "15/50",
+        "6/90"
+      ]
+    },
+    {
+      "make": "Riley",
+      "familiesToResearch": [
+        "RM",
+        "Pathfinder",
+        "One-Point-Five"
+      ]
+    },
+    {
+      "make": "Land Rover",
+      "familiesToResearch": [
+        "Series I",
+        "Series II",
+        "Series III"
+      ]
+    },
+    {
+      "make": "Bugatti",
+      "familiesToResearch": [
+        "Type 35",
+        "Type 41",
+        "Type 44",
+        "Type 46",
+        "Type 49",
+        "Type 50",
+        "Type 55",
+        "Type 57",
+        "Type 101"
+      ]
+    },
+    {
+      "make": "Delage",
+      "familiesToResearch": [
+        "D6",
+        "D8"
+      ]
+    },
+    {
+      "make": "Delahaye",
+      "familiesToResearch": [
+        "135",
+        "145",
+        "165",
+        "175"
+      ]
+    },
+    {
+      "make": "Hispano-Suiza",
+      "familiesToResearch": [
+        "H6",
+        "J12"
+      ]
+    },
+    {
+      "make": "Voisin",
+      "familiesToResearch": [
+        "C-series"
+      ]
+    },
+    {
+      "make": "Napier",
+      "familiesToResearch": [
+        "early models"
+      ]
+    },
+    {
+      "make": "Rolls-Royce",
+      "familiesToResearch": [
+        "prewar Silver Ghost",
+        "Twenty",
+        "20/25",
+        "25/30",
+        "Wraith"
+      ]
+    },
+    {
+      "make": "Bentley",
+      "familiesToResearch": [
+        "prewar 3 Litre",
+        "4.5 Litre",
+        "6.5 Litre",
+        "8 Litre",
+        "3.5 Litre",
+        "4.25 Litre"
+      ]
+    },
+    {
+      "make": "Mercedes-Benz",
+      "familiesToResearch": [
+        "prewar models"
+      ]
+    },
+    {
+      "make": "Fiat",
+      "familiesToResearch": [
+        "prewar U.S. imported and U.S.-built models"
+      ]
+    },
+    {
+      "make": "Renault",
+      "familiesToResearch": [
+        "prewar U.S. importer range"
+      ]
+    },
+    {
+      "make": "Peugeot",
+      "familiesToResearch": [
+        "prewar U.S. importer range"
+      ]
+    }
+  ],
+  "limitations": [
+    "No exhaustive prewar importer/dealer catalogue has been completed. Many early French, British, German and Italian marques remain in pendingMarques.",
+    "This bounded pass deliberately retains familiar but unsourced model-family names as uncertain instead of upgrading general fleet codes into retail facts.",
+    "Date endpoints, original badges and the U.S. specification of individual photo candidates need additional archival inspection.",
+    "No licensed images were downloaded or game-bank rows modified by this audit. Current European audit and its 17 niche current-availability reviews remain unchanged.",
+    "Jaguar, Alfa Romeo, British sports cars and Italian exotics have substantial obvious U.S.-sold families still awaiting model-specific source attachment in this strict audit."
+  ],
+  "summary": {
+    "modelRows": 266,
+    "documentedOfferRows": 92,
+    "uncertainRows": 174,
+    "makes": 40,
+    "rowsWithExistingClues": 34,
+    "excludedOrUnresolvedGroups": 13,
+    "pendingMarques": 44
+  }
+}

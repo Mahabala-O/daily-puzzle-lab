@@ -1,0 +1,367 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Licensed candidate photographs for missing U.S.-market European/luxury model families. These are research candidates, not installed game assets. Identity and license text verified on Commons; pixels/crops and U.S.-shared part suitability remain pending.",
+  "candidates": [
+    {
+      "make": "Volkswagen",
+      "model": "Atlas",
+      "file": "File:VW Atlas (LRM 20210914 100653).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VW_Atlas_(LRM_20210914_100653).jpg",
+      "author": "Matti Blume",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 4230,
+      "height": 2820,
+      "partIdeas": [
+        "lighting",
+        "bodywork",
+        "wheels"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:VW_Atlas_(LRM_20210914_100653).jpg",
+      "notes": "Caption explicitly identifies US-spec Atlas. Multi-version BY-SA license permits selecting 4.0."
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "file": "File:2020 BMW X5 (G05) interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_BMW_X5_(G05)_interior.jpg",
+      "author": "User3204",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 6124,
+      "height": 4082,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:2020_BMW_X5_(G05)_interior.jpg",
+      "notes": "Hong Kong photographed interior; confirm the chosen feature is shared with U.S. G05, avoid market-specific switches."
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "file": "File:Mercedes-Benz C200 W205 Avantgarde interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C200_W205_Avantgarde_interior.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 5184,
+      "height": 3136,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C200_W205_Avantgarde_interior.jpg",
+      "notes": "W205 generation. Shared C-Class architecture, right-hand-drive region; crop out region-specific dials if needed."
+    },
+    {
+      "make": "Mercedes-Benz",
+      "model": "C-Class",
+      "file": "File:2007 Mercedes-Benz C300 Avantgarde (W204) interior 01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2007_Mercedes-Benz_C300_Avantgarde_(W204)_interior_01.jpg",
+      "author": "Jirodrig",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "width": 3264,
+      "height": 2448,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:2007_Mercedes-Benz_C300_Avantgarde_(W204)_interior_01.jpg",
+      "notes": "Description identifies 2008 C300 Sport manual-transmission interior; useful past U.S. generation."
+    },
+    {
+      "make": "Audi",
+      "model": "Q5",
+      "file": "File:Audi Q5 interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Audi_Q5_interior.jpg",
+      "author": "Nenad Stojković (Shixart1985)",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 5571,
+      "height": 3719,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Audi_Q5_interior.jpg",
+      "notes": "Commons uploader is Shixart1985; embedded credit/author names Nenad Stojković. Preserve both attribution identifiers."
+    },
+    {
+      "make": "Audi",
+      "model": "Q5",
+      "file": "File:2022 Audi Q5 interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Audi_Q5_interior.jpg",
+      "author": "Deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 4032,
+      "height": 2268,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:2022_Audi_Q5_interior.jpg",
+      "notes": "Photographed in Indiana; useful U.S.-spec candidate."
+    },
+    {
+      "make": "Porsche",
+      "model": "Macan",
+      "file": "File:Porsche Macan interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_interior.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "width": 5163,
+      "height": 3129,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_interior.jpg",
+      "notes": "First-generation 95B cabin; badge-safe crop must retain enough Macan-specific layout to distinguish from Panamera/Cayenne."
+    },
+    {
+      "make": "Mini",
+      "model": "Countryman",
+      "file": "File:BMW MINI COUNTRYMAN E (ZAA-42GA33) interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COUNTRYMAN_E_(ZAA-42GA33)_interior.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 2560,
+      "height": 1920,
+      "partIdeas": [
+        "dashboard",
+        "trim",
+        "upholstery"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:BMW_MINI_COUNTRYMAN_E_(ZAA-42GA33)_interior.jpg",
+      "notes": "Current U25 electric cabin photographed in Japan; shared family is Countryman, but check market-specific features."
+    },
+    {
+      "make": "Polestar",
+      "model": "3",
+      "file": "File:2024 Polestar 3.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Polestar_3.jpg",
+      "author": "MrWalkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 4574,
+      "height": 2949,
+      "partIdeas": [
+        "lighting",
+        "bodywork",
+        "wheels"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:2024_Polestar_3.jpg",
+      "notes": "Full exterior allows varied rear/body/light clues after pixel review."
+    },
+    {
+      "make": "Volvo",
+      "model": "XC90",
+      "file": "File:2018 Volvo XC90 D5 AWD Interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC90_D5_AWD_Interior.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 6000,
+      "height": 4000,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC90_D5_AWD_Interior.jpg",
+      "notes": "SPA-generation cabin photographed in UK. Avoid engine/market-specific instrument text."
+    },
+    {
+      "make": "Volkswagen",
+      "model": "ID.4",
+      "file": "File:The interior of Volkswagen ID.4.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Volkswagen_ID.4.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 2560,
+      "height": 1920,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Volkswagen_ID.4.jpg",
+      "notes": "Initial market/angle must be checked visually; use ID.4-specific cabin context instead of generic VW screen only."
+    },
+    {
+      "make": "Ineos",
+      "model": "Grenadier Quartermaster",
+      "file": "File:2025 INEOS Grenadier Quartermaster.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_INEOS_Grenadier_Quartermaster.jpg",
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 5712,
+      "height": 4284,
+      "partIdeas": [
+        "bodywork",
+        "wheels",
+        "lighting"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:2025_INEOS_Grenadier_Quartermaster.jpg",
+      "notes": "New York International Auto Show source. Required credit is Oleg Yunakov / CC BY-SA 4.0."
+    },
+    {
+      "make": "Porsche",
+      "model": "Cayenne",
+      "file": "File:2018 Porsche Cayenne S Interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_Cayenne_S_Interior.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 5312,
+      "height": 2988,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:2018_Porsche_Cayenne_S_Interior.jpg",
+      "notes": "Production interior; retain Cayenne context because switchgear is shared within Porsche range."
+    },
+    {
+      "make": "Alfa Romeo",
+      "model": "Tonale",
+      "file": "File:The interior of Alfa Romeo Tonale PLUG-IN HYBRID Q4 VELOCE (3LA-AV113 0001).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Alfa_Romeo_Tonale_PLUG-IN_HYBRID_Q4_VELOCE_(3LA-AV113_0001).jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 2560,
+      "height": 1920,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Alfa_Romeo_Tonale_PLUG-IN_HYBRID_Q4_VELOCE_(3LA-AV113_0001).jpg",
+      "notes": "Production PHEV source, not the misleading 2019 Tonale concept interior search result."
+    },
+    {
+      "make": "Maserati",
+      "model": "Grecale",
+      "file": "File:Maserati Grecale.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maserati_Grecale.jpg",
+      "author": "Alexandre Prevot",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 3500,
+      "height": 2333,
+      "partIdeas": [
+        "lighting",
+        "bodywork",
+        "wheels"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Maserati_Grecale.jpg",
+      "notes": "Flickr license reviewed by FlickreviewR 2 in Commons; needs visual detail selection."
+    },
+    {
+      "make": "Bentley",
+      "model": "Bentayga",
+      "file": "File:Bentley Bentayga interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_interior.jpg",
+      "author": "Mike-fiesta",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 1401,
+      "height": 932,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "upholstery"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_interior.jpg",
+      "notes": "Lower-resolution source but enough for a moderately wide cabin clue; do not overcrop generic leather."
+    },
+    {
+      "make": "Rolls-Royce",
+      "model": "Cullinan",
+      "file": "File:Rolls Royce Cullinan Interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Cullinan_Interior.jpg",
+      "author": "Kārlis Dambrāns",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "width": 3240,
+      "height": 2160,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Cullinan_Interior.jpg",
+      "notes": "Flickr-origin license reviewed by FlickreviewR 2. Cullinan-specific geometry needed to avoid confusion with Phantom/Ghost."
+    },
+    {
+      "make": "Jaguar",
+      "model": "F-PACE",
+      "file": "File:The interior of Jaguar F-PACE S.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Jaguar_F-PACE_S.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 2548,
+      "height": 1906,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Jaguar_F-PACE_S.jpg",
+      "notes": "Production F-PACE cabin; avoid shared Jaguar rotary-shifter-only clue without wider architecture."
+    },
+    {
+      "make": "Porsche",
+      "model": "Panamera",
+      "file": "File:Porsche Panamera S interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_S_interior.jpg",
+      "author": "TTTNIS",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "width": 5174,
+      "height": 2991,
+      "partIdeas": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "reviewStatus": "source-and-license-verified; visual-crop-review-pending",
+      "licenseEvidenceUrl": "https://commons.wikimedia.org/wiki/File:Porsche_Panamera_S_interior.jpg",
+      "notes": "970-generation source; distinctive button-rich console could give an enthusiast clue with useful wider context."
+    }
+  ]
+}

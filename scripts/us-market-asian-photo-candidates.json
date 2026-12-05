@@ -1,0 +1,1196 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Licensed photo candidates for missing U.S. model families. Candidate pages were researched; no files downloaded and no crop/visual or market-generation QA claimed.",
+  "summary": {
+    "candidatePhotos": 50,
+    "missingCurrentFamiliesWithCandidate": 49,
+    "missingCurrentFamiliesStillNeedingSource": 35
+  },
+  "candidates": [
+    {
+      "make": "Toyota",
+      "model": "4Runner",
+      "sourceFile": "File:2023 Toyota 4Runner01.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_4Runner01.jpg",
+      "author": "Iamjosemon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2023 fifth generation",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Toyota",
+      "model": "Tacoma",
+      "sourceFile": "File:2023 Toyota Tacoma interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Tacoma_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2023 N300 SR Access Cab",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Toyota",
+      "model": "Sienna",
+      "sourceFile": "File:Toyota Sienna.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sienna.JPG",
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Sienna.JPG",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2006–2009 XL20",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "trim"
+      ],
+      "notes": "North American 2006–2009 van photographed in Montreal. Avoid the badge on rear/side crops; this is not the unrelated international Honda Odyssey."
+    },
+    {
+      "make": "Toyota",
+      "model": "Highlander",
+      "sourceFile": "File:Toyota Highlander 2025 interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Highlander_2025_interior.jpg",
+      "author": "Nissangeniss",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2025 XU70",
+      "proposedParts": [
+        "dashboard",
+        "gear controls",
+        "upholstery"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Toyota",
+      "model": "Grand Highlander",
+      "sourceFile": "File:Салон Toyota Grand Highlander.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B0%D0%BB%D0%BE%D0%BD_Toyota_Grand_Highlander.png",
+      "author": "Euro1212",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "AS10",
+      "proposedParts": [
+        "dashboard",
+        "gear controls",
+        "trim"
+      ],
+      "notes": "Description identifies Grand Highlander; Commons uploader and CC0 statement observed. Visual review still required; a smaller 1157×845 source."
+    },
+    {
+      "make": "Toyota",
+      "model": "Tundra",
+      "sourceFile": "File:2023 Toyota Tundra interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Toyota_Tundra_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2023 XK70 1794 Edition CrewMax",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Do not relabel this Tundra image as Sequoia even though a wiki also uses it on a Sequoia page."
+    },
+    {
+      "make": "Lexus",
+      "model": "RX",
+      "sourceFile": "File:2026 Lexus RX 450h+ Interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Lexus_RX_450h+_Interior.jpg",
+      "author": "Szeremeta",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2026 ALA10 Luxury",
+      "proposedParts": [
+        "upholstery",
+        "trim",
+        "gear controls"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Lexus",
+      "model": "GX",
+      "sourceFile": "File:Interior of a New Right Hand Drive Lexus GX550 in Cape Town.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_a_New_Right_Hand_Drive_Lexus_GX550_in_Cape_Town.jpg",
+      "author": "Husskeyy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2026 GX550 VJA252",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "RHD South African GX550, same family but check region-specific controls against U.S. car before selecting the detail."
+    },
+    {
+      "make": "Honda",
+      "model": "Pilot",
+      "sourceFile": "File:2023 Honda Pilot interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Honda_Pilot_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2023 fourth generation Touring",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Honda",
+      "model": "Odyssey",
+      "sourceFile": "File:2012 Honda Odyssey interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012_Honda_Odyssey_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2012 RL5 EX-L",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Verified North American Odyssey RL5; do not substitute the visually different Japanese/international Odyssey."
+    },
+    {
+      "make": "Honda",
+      "model": "Ridgeline",
+      "sourceFile": "File:2017 Honda Ridgeline RTL dual-action tailgate and in-bed trunk.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_RTL_dual-action_tailgate_and_in-bed_trunk.jpg",
+      "author": "Diana Eng",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2017 second generation RTL",
+      "proposedParts": [
+        "bodywork",
+        "trim"
+      ],
+      "notes": "Especially distinctive bed/trunk/tailgate detail. Attribution is Diana Eng, confirmed by Commons VRT ticket and explicit licensing; not the uploader name."
+    },
+    {
+      "make": "Honda",
+      "model": "Ridgeline",
+      "sourceFile": "File:2009-2014 Honda Ridgeline RTL-with navigation-Interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2009-2014_Honda_Ridgeline_RTL-with_navigation-Interior.jpg",
+      "author": "McChizzle",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2009-2014_Honda_Ridgeline_RTL-with_navigation-Interior.jpg",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2009–2014 first generation RTL",
+      "proposedParts": [
+        "dashboard",
+        "gear controls",
+        "trim"
+      ],
+      "notes": "Commons description credits McChizzle, while the migrated PD tag renders an odd generic author. Preserve source page and credited photographer."
+    },
+    {
+      "make": "Nissan",
+      "model": "Rogue",
+      "sourceFile": "File:Nissan Rogue interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Rogue_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2019 T32 SV AWD",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "This is a Rogue T32, not a Qashqai/Rogue Sport."
+    },
+    {
+      "make": "Nissan",
+      "model": "Frontier",
+      "sourceFile": "File:Nissan Frontier D41 interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Frontier_D41_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2022 D41 crew cab",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Nissan",
+      "model": "Pathfinder",
+      "sourceFile": "File:2018 Nissan Pathfinder interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Pathfinder_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2018 R52 SL",
+      "proposedParts": [
+        "dashboard",
+        "gear controls",
+        "trim"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Acura",
+      "model": "RDX",
+      "sourceFile": "File:2023 Acura RDX interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Acura_RDX_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2023 TC1/TC2",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Acura",
+      "model": "MDX",
+      "sourceFile": "File:2018 Acura MDX interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2018_Acura_MDX_interior.jpg",
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2018 third generation",
+      "proposedParts": [
+        "dashboard",
+        "gear controls",
+        "trim"
+      ],
+      "notes": "License is CC BY 4.0, not the CC BY-SA license used on many other photos by this contributor."
+    },
+    {
+      "make": "Acura",
+      "model": "Integra",
+      "sourceFile": "File:Interior of Acura Integra Type S (DE5) at Osaka Auto Messe 2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Acura_Integra_Type_S_(DE5)_at_Osaka_Auto_Messe_2026.jpg",
+      "author": "Aos.1905",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "DE5 Type S",
+      "proposedParts": [
+        "gear controls",
+        "upholstery",
+        "dashboard"
+      ],
+      "notes": "North American-spec production Integra Type S exhibited in Japan. Avoid a readable Type S/model script."
+    },
+    {
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "sourceFile": "File:2019 Subaru Crosstrek Limited interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Subaru_Crosstrek_Limited_interior.jpg",
+      "author": "Kk027",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2019 second generation Limited",
+      "proposedParts": [
+        "dashboard",
+        "gear controls",
+        "trim"
+      ],
+      "notes": "Select crop and wider hint only after visual review; exclude readable model names and badges."
+    },
+    {
+      "make": "Kia",
+      "model": "Telluride",
+      "sourceFile": "File:2023 Kia Telluride rear end.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Kia_Telluride_rear_end.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2023 ON facelift SX",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "trim"
+      ],
+      "notes": "Rear angle offers tail-light geometry; crop/hint must exclude the prominent tailgate model script."
+    },
+    {
+      "make": "Kia",
+      "model": "K5",
+      "sourceFile": "File:2021 Kia K5 white side.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Kia_K5_white_side.jpg",
+      "author": "Throwawayacc222",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2021 DL3",
+      "proposedParts": [
+        "bodywork",
+        "trim",
+        "lighting"
+      ],
+      "notes": "Description says rear view despite filename side. Visually review actual angle before choosing roof/quarter-panel/light crop."
+    },
+    {
+      "make": "Hyundai",
+      "model": "Elantra",
+      "sourceFile": "File:2020 Hyundai Elantra Interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Elantra_Interior.jpg",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2020 CN7",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Korean-market Avante/Elantra cockpit; check U.S. shared controls and exclude language-specific display clues."
+    },
+    {
+      "make": "Hyundai",
+      "model": "Sonata",
+      "sourceFile": "File:2004 Hyundai Sonata V6 2.7 Interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2004_Hyundai_Sonata_V6_2.7_Interior.jpg",
+      "author": "Hyeonminha",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2004 EF facelift",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Description explicitly identifies U.S.-spec 2004 Sonata. Useful older-generation ordinary car."
+    },
+    {
+      "make": "Hyundai",
+      "model": "Palisade",
+      "sourceFile": "File:2026 Hyundai Palisade XRT Pro (USDM) Rear.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Hyundai_Palisade_XRT_Pro_(USDM)_Rear.jpg",
+      "author": "Masamiotter",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2026 LX3 XRT Pro",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "trim"
+      ],
+      "notes": "Explicit U.S.-market rear view. Exclude model script from both initial and wider crop."
+    },
+    {
+      "make": "Genesis",
+      "model": "GV80",
+      "sourceFile": "File:25 Genesis GV80 2.5T Standard.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:25_Genesis_GV80_2.5T_Standard.jpg",
+      "author": "HJUdall",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2025 GV80 facelift",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "wheels"
+      ],
+      "notes": "Photographed at Genesis of Chandler, Arizona. Visual review needed for exact angle and distinct body/wheel crop."
+    },
+    {
+      "make": "Genesis",
+      "model": "G70",
+      "sourceFile": "File:GENESIS G70 CHINA VERSION INTERIOR.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GENESIS_G70_CHINA_VERSION_INTERIOR.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "G70 facelift",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Chinese-market facelift car; choose shared physical controls rather than regional display text."
+    },
+    {
+      "make": "Genesis",
+      "model": "G80",
+      "sourceFile": "File:GENESIS G80 (RG3) CHINA VERSION INTERIOR.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GENESIS_G80_(RG3)_CHINA_VERSION_INTERIOR.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "RG3",
+      "proposedParts": [
+        "gear controls",
+        "trim",
+        "dashboard"
+      ],
+      "notes": "Chinese-market RG3. Use shared console/trim context, not regional infotainment text."
+    },
+    {
+      "make": "Genesis",
+      "model": "G90",
+      "sourceFile": "File:GENESIS G90 (RS4) CHINA VERSION INTERIOR.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GENESIS_G90_(RS4)_CHINA_VERSION_INTERIOR.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "RS4 LWB",
+      "proposedParts": [
+        "gear controls",
+        "trim",
+        "dashboard"
+      ],
+      "notes": "Chinese long-wheelbase RS4. Front controls may be shared; do not use unique China/LWB rear fittings as U.S.-specific evidence."
+    },
+    {
+      "make": "Genesis",
+      "model": "GV70",
+      "sourceFile": "File:Genesis GV70 Sport JK1 PE SDS I Obsidian Black Mono-tone (2).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genesis_GV70_Sport_JK1_PE_SDS_I_Obsidian_Black_Mono-tone_(2).jpg",
+      "author": "Damian B Oh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "JK1 facelift Sport",
+      "proposedParts": [
+        "upholstery",
+        "trim",
+        "gear controls"
+      ],
+      "notes": "Korean display vehicle with Jacquard-pattern carbon trim; use shared detail and confirm regional trim relevance."
+    },
+    {
+      "make": "Genesis",
+      "model": "GV60",
+      "sourceFile": "File:Genesis GV60 JW1 PE Interior – Seoul Mobility Show 2025 (06).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Genesis_GV60_JW1_PE_Interior_%E2%80%93_Seoul_Mobility_Show_2025_(06).jpg",
+      "author": "Treeinkr",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "JW1 facelift",
+      "proposedParts": [
+        "gear controls",
+        "trim",
+        "dashboard"
+      ],
+      "notes": "Potential crystal-sphere selector clue; verify the exact photographed detail visually rather than relying on filename."
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX80",
+      "sourceFile": "File:2025 Infiniti QX80 (United States) interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Infiniti_QX80_(United_States)_interior.jpg",
+      "author": "Charles",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2025 Z63",
+      "proposedParts": [
+        "gear controls",
+        "trim",
+        "dashboard"
+      ],
+      "notes": "U.S.-spec interior at New York show, reviewed Flickr license recorded on Commons."
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX60",
+      "sourceFile": "File:INFINITI QX60 (L51) CHINA VERSION INTERIOR.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:INFINITI_QX60_(L51)_CHINA_VERSION_INTERIOR.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "L51",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Chinese-market L51. Select shared physical controls; do not infer U.S. availability from photograph region."
+    },
+    {
+      "make": "Infiniti",
+      "model": "QX65",
+      "sourceFile": "File:2027 Infiniti QX65 Fairview Pointe-Claire.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2027_Infiniti_QX65_Fairview_Pointe-Claire.png",
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2027_Infiniti_QX65_Fairview_Pointe-Claire.png",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2027 production model",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "trim"
+      ],
+      "notes": "Production QX65, not Monograph concept. Source only 1136×640 and metadata notes Screenshot, so assess quality before use."
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-5",
+      "sourceFile": "File:2020 Mazda CX-5 au SIAM 2020 -- arrière.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX-5_au_SIAM_2020_--_arri%C3%A8re.jpg",
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2020_Mazda_CX-5_au_SIAM_2020_--_arri%C3%A8re.jpg",
+      "licenseEvidence": "The Commons file page explicitly identifies this license in its Licensing section or structured copyright-license statement.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2020 KF",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "trim"
+      ],
+      "notes": "North American vehicle at Montreal auto show, useful rear three-quarter crop; exclude model badge."
+    },
+    {
+      "make": "Subaru",
+      "model": "Outback",
+      "sourceFile": "File:Outbackinterior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Outbackinterior.jpg",
+      "author": "Ypy31",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Outbackinterior.jpg",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "BP",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Older BP-generation cabin; inspect whether enough context distinguishes it from Legacy."
+    },
+    {
+      "make": "Hyundai",
+      "model": "Tucson",
+      "sourceFile": "File:Hyundai Tucson interior view.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_interior_view.jpg",
+      "author": "Corvettec6r",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hyundai_Tucson_interior_view.jpg",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "JM",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "JM-generation cockpit, source is 1596×1148; family-level coverage, not current-generation photo coverage."
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Fe",
+      "sourceFile": "File:Interior of Hyundai Santa Fe MX5.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_of_Hyundai_Santa_Fe_MX5.jpg",
+      "author": "AutobildEs",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "MX5",
+      "proposedParts": [
+        "gear controls",
+        "trim",
+        "dashboard"
+      ],
+      "notes": "Commons identifies a pre-August-2025 YouTube CC BY 3.0 source; retain exact attribution and source provenance."
+    },
+    {
+      "make": "Nissan",
+      "model": "Altima",
+      "sourceFile": "File:Nissan Altima 2.5SV interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nissan_Altima_2.5SV_interior.jpg",
+      "author": "TTTNIS",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Requires visual crop/wider-hint QA and readable model-badge exclusion."
+    },
+    {
+      "make": "Nissan",
+      "model": "Murano",
+      "sourceFile": "File:2025 Nissan Murano interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Murano_interior.jpg",
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2025 Z53",
+      "proposedParts": [
+        "gear controls",
+        "trim",
+        "dashboard"
+      ],
+      "notes": "Requires visual crop/wider-hint QA and readable model-badge exclusion."
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Outlander",
+      "sourceFile": "File:2023 Mitsubishi Outlander interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Mitsubishi_Outlander_interior.jpg",
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2023 fourth generation SE",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Requires visual crop/wider-hint QA and readable model-badge exclusion."
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-30",
+      "sourceFile": "File:2019 Mazda CX-30 Interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Mazda_CX-30_Interior.jpg",
+      "author": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2019 DM",
+      "proposedParts": [
+        "trim",
+        "gear controls",
+        "dashboard"
+      ],
+      "notes": "UK/RHD car; confirm physical detail is shared with U.S. vehicle."
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-50",
+      "sourceFile": "File:MAZDA CX-50 China.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MAZDA_CX-50_China.jpg",
+      "author": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "VA China-market",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "wheels"
+      ],
+      "notes": "Chinese version; inspect regional body differences. Prefer a North American alternative if its distinctive detail differs."
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-90",
+      "sourceFile": "File:Interior Mazda cx 90.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interior_Mazda_cx_90.jpg",
+      "author": "Gold Pony",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "first generation",
+      "proposedParts": [
+        "gear controls",
+        "upholstery",
+        "trim"
+      ],
+      "notes": "Commons records YouTube-derived CC BY 3.0 screenshot; retain exact file/source provenance."
+    },
+    {
+      "make": "Toyota",
+      "model": "bZ",
+      "sourceFile": "File:2026 Toyota bZ au SIAM 2026.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ_au_SIAM_2026.JPG",
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ_au_SIAM_2026.JPG",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2026 facelift",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "wheels"
+      ],
+      "notes": "North American auto-show vehicle; source title uses current bZ name."
+    },
+    {
+      "make": "Toyota",
+      "model": "bZ Woodland",
+      "sourceFile": "File:2026 Toyota bZ Woodland au SIAM 2026 -- arrière.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ_Woodland_au_SIAM_2026_--_arri%C3%A8re.JPG",
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_bZ_Woodland_au_SIAM_2026_--_arri%C3%A8re.JPG",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2026",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "trim"
+      ],
+      "notes": "North American show rear angle; exclude bZ Woodland model marking."
+    },
+    {
+      "make": "Toyota",
+      "model": "Sequoia",
+      "sourceFile": "File:2026 Toyota Sequoia au SIAM 2026.jpeg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_Sequoia_au_SIAM_2026.jpeg",
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2026_Toyota_Sequoia_au_SIAM_2026.jpeg",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2026 XK80",
+      "proposedParts": [
+        "bodywork",
+        "lighting",
+        "trim"
+      ],
+      "notes": "North American show photograph; use its own photo rather than a Tundra cockpit substitute."
+    },
+    {
+      "make": "Toyota",
+      "model": "Corolla Cross",
+      "sourceFile": "File:2020 Toyota Corolla Cross - Rear.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_Cross_-_Rear.jpg",
+      "author": "Areaseven",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2020 XG10",
+      "proposedParts": [
+        "lighting",
+        "bodywork",
+        "trim"
+      ],
+      "notes": "Philippines vehicle: first-generation Corolla Cross family, but check taillamp/bumper equivalence with U.S. before choosing a part."
+    },
+    {
+      "make": "Toyota",
+      "model": "Mirai",
+      "sourceFile": "File:The interior of Toyota MIRAI Z\"Executive Package\" (ZBA-JPD20-CEDHS(E)) with factory-installed option.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_interior_of_Toyota_MIRAI_Z%22Executive_Package%22_(ZBA-JPD20-CEDHS(E))_with_factory-installed_option.jpg",
+      "author": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "JPD20",
+      "proposedParts": [
+        "gear controls",
+        "trim",
+        "dashboard"
+      ],
+      "notes": "JDM/RHD second-generation Mirai; select shared physical controls and exclude regional display text."
+    },
+    {
+      "make": "Toyota",
+      "model": "Crown",
+      "sourceFile": "File:Toyota Crown Crossover RS Advanced interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Crossover_RS_Advanced_interior.jpg",
+      "author": "Oq10pass",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2023 S230 Crossover",
+      "proposedParts": [
+        "gear controls",
+        "dashboard",
+        "trim"
+      ],
+      "notes": "Japan-market Crown Crossover corresponds to the modern U.S. Crown body; do not substitute Crown Sport or Crown Kluger."
+    },
+    {
+      "make": "Toyota",
+      "model": "Crown Signia",
+      "sourceFile": "File:Toyota Crown Signia Limited (2026) (55213727966).jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyota_Crown_Signia_Limited_(2026)_(55213727966).jpg",
+      "author": "Charles",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "licenseEvidence": "Commons file-level licensing text or structured copyright-license statement explicitly identifies the recorded license.",
+      "checkedAt": "2026-12-04",
+      "status": "candidate-needs-visual-review",
+      "generation": "2026",
+      "proposedParts": [
+        "bodywork",
+        "lighting",
+        "wheels"
+      ],
+      "notes": "Flickr photo reviewed as CC0 on Commons. This is Signia, not Crown sedan or Japan-only Crown Sport."
+    }
+  ],
+  "pendingModels": [
+    {
+      "make": "Lexus",
+      "model": "ES",
+      "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+      "status": "source-needed"
+    },
+    {
+      "make": "Lexus",
+      "model": "LX",
+      "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+      "status": "source-needed"
+    },
+    {
+      "make": "Lexus",
+      "model": "NX",
+      "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+      "status": "source-needed"
+    },
+    {
+      "make": "Lexus",
+      "model": "RZ",
+      "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+      "status": "source-needed"
+    },
+    {
+      "make": "Lexus",
+      "model": "TX",
+      "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+      "status": "source-needed"
+    },
+    {
+      "make": "Lexus",
+      "model": "UX",
+      "officialUrl": "https://pressroom.lexus.com/whats-new-for-2027/",
+      "status": "source-needed"
+    },
+    {
+      "make": "Lexus",
+      "model": "LS",
+      "officialUrl": "https://www.lexus.com/models/LS/?cid=LS12NBANNOUNCE",
+      "status": "source-needed"
+    },
+    {
+      "make": "Honda",
+      "model": "Passport",
+      "officialUrl": "https://automobiles.honda.com/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Honda",
+      "model": "Prologue",
+      "officialUrl": "https://automobiles.honda.com/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Acura",
+      "model": "ADX",
+      "officialUrl": "https://www.acura.com/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Nissan",
+      "model": "Armada",
+      "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+      "status": "source-needed"
+    },
+    {
+      "make": "Nissan",
+      "model": "Kicks",
+      "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+      "status": "source-needed"
+    },
+    {
+      "make": "Nissan",
+      "model": "Z",
+      "officialUrl": "https://www.nissanusa.com/vehicles/new.html",
+      "status": "source-needed"
+    },
+    {
+      "make": "Mazda",
+      "model": "CX-70",
+      "officialUrl": "https://www.mazdausa.com/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Subaru",
+      "model": "Ascent",
+      "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+      "status": "source-needed"
+    },
+    {
+      "make": "Subaru",
+      "model": "Solterra",
+      "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+      "status": "source-needed"
+    },
+    {
+      "make": "Subaru",
+      "model": "Trailseeker",
+      "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+      "status": "source-needed"
+    },
+    {
+      "make": "Subaru",
+      "model": "Uncharted",
+      "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+      "status": "source-needed"
+    },
+    {
+      "make": "Subaru",
+      "model": "WRX",
+      "officialUrl": "https://www.subaru.com/vehicles/all-vehicles.html",
+      "status": "source-needed"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Eclipse Cross",
+      "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs",
+      "status": "source-needed"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Eclipse Sportback EV",
+      "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs/eclipse-sportback-ev",
+      "status": "source-needed"
+    },
+    {
+      "make": "Mitsubishi",
+      "model": "Outlander Sport",
+      "officialUrl": "https://www.mitsubishicars.com/cars-and-suvs",
+      "status": "source-needed"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Ioniq 6",
+      "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Ioniq 9",
+      "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Kona",
+      "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Santa Cruz",
+      "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Hyundai",
+      "model": "Venue",
+      "officialUrl": "https://www.hyundaiusa.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Kia",
+      "model": "Carnival",
+      "officialUrl": "https://www.kia.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Kia",
+      "model": "EV3",
+      "officialUrl": "https://www.kia.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Kia",
+      "model": "EV6",
+      "officialUrl": "https://www.kia.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Kia",
+      "model": "EV9",
+      "officialUrl": "https://www.kia.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Kia",
+      "model": "K4",
+      "officialUrl": "https://www.kia.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Kia",
+      "model": "Niro",
+      "officialUrl": "https://www.kia.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Kia",
+      "model": "Seltos",
+      "officialUrl": "https://www.kia.com/us/en/vehicles",
+      "status": "source-needed"
+    },
+    {
+      "make": "Kia",
+      "model": "Sorento",
+      "officialUrl": "https://www.kia.com/us/en/vehicles",
+      "status": "source-needed"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Genesis_(Hyundai)_G90_3.3T_white_interior_view_in_Brunei.jpg",
+      "reason": "Filename incorrectly says G90; description explicitly corrects it to G70. Do not use as G90."
+    },
+    {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lexus_LF-NX_interior.jpg",
+      "reason": "LF-NX concept, not a production Lexus NX."
+    },
+    {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infiniti_QX65_Monograph_au_SIAM_2026.JPG",
+      "reason": "Monograph concept, not the production QX65."
+    },
+    {
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Odyssey3interior.jpg",
+      "reason": "International/Japanese Odyssey, not the North American model targeted by U.S. coverage."
+    }
+  ],
+  "importRequirements": [
+    "Verify file-level metadata on download; retain author/license/source in CREDITS and XMP.",
+    "Inspect full photo, initial crop and wider hint; never rely on model badging to identify a crop.",
+    "Keep hint square and containing the initial crop; add useful model-specific context.",
+    "Check regional/generation equivalence before counting an international-market photo toward U.S. coverage."
+  ]
+}

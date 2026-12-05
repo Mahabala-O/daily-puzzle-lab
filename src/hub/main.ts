@@ -50,11 +50,8 @@ function inDetailStatus(): Status {
   return { state: 'new', text: `Play Nº ${day}`, streak };
 }
 
-function inDetailArt(): SVGSVGElement {
-  return s('svg', { class: 'art', viewBox: '0 0 280 150', 'aria-hidden': 'true' },
-    s('defs', {}, s('clipPath', { id: 'detail-preview-clip' }, s('rect', { x: 64, y: 13, width: 152, height: 124, rx: 6 }))),
-    s('image', { href: '/cars/001.webp', x: -460, y: -210, width: 900, height: 600, 'clip-path': 'url(#detail-preview-clip)' }),
-    s('path', { class: 'a-guess', d: 'M54 38V10h28 M198 10h28v28 M226 112v28h-28 M82 140H54v-28' }));
+function inDetailArt(): HTMLImageElement {
+  return h('img', { class: 'art', src: '/art/in-detail.svg', alt: '', width: '280', height: '150', 'aria-hidden': 'true', decoding: 'async' }) as HTMLImageElement;
 }
 
 /* Small drawings for each card, in the same ink-and-orange style. */
@@ -92,7 +89,7 @@ interface Game {
   kind: string;
   blurb: string;
   length: string;
-  art: () => SVGSVGElement;
+  art: () => SVGSVGElement | HTMLImageElement;
   status: () => Status;
 }
 

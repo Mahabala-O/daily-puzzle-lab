@@ -1,0 +1,1782 @@
+{
+  "checkedAt": "2026-12-04",
+  "scope": "Historical Asian-origin supplement for U.S.-market automobile model families: pre-1984 names missing from EPA coverage, defunct Japanese U.S. passenger-vehicle brands, and Japanese-built captive imports. Intended to merge with EPA 1984+ and current official lineup manifests. Not a claim of complete every-model-ever coverage.",
+  "yearSemantics": "verifiedYears are periods or dated examples attested by the cited source, often model years or calendar retail years as explicitly labelled. They are not assumed complete retail production ranges. NHTSA coding manuals contain placeholder 1900/1998 years and combine models; those placeholders are never accepted as real endpoints.",
+  "familyRules": [
+    "Each marketed U.S. make/model identity is retained; rebadges under another make do not become answer aliases automatically.",
+    "Renamed/displacement/trim names may be grouped when noted; global regional aliases never establish every generation was U.S.-sold.",
+    "Existing bank IDs indicate family/name overlap only, never proof the photo depicts a U.S.-market generation.",
+    "Confirmed status requires specific U.S. history, dated U.S. sales, a dated U.S. brochure index, or federal U.S. model entry. Brochure-index and federal-coding evidence remains labelled for later primary scan/year audit."
+  ],
+  "summary": {
+    "brands": 15,
+    "modelRows": 112,
+    "confirmedRows": 112,
+    "rowsWithBankClues": 13,
+    "excludedOrUnresolved": 10
+  },
+  "brands": [
+    {
+      "make": "Toyota",
+      "models": [
+        {
+          "model": "Crown",
+          "aliases": [
+            "Toyopet Crown"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1958 U.S. sales began; historical U.S. generations pre-1984; modern revival handled by EPA/current catalogue",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/company-history/",
+            "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/sales/activity/north_america/index.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Do not duplicate Toyopet as a separate make for this family. Crown Signia is a distinct model. Early U.S. export suspension in 1960 does not establish final historical retail year."
+        },
+        {
+          "model": "Land Cruiser",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1958 U.S. sales began",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/company-history/",
+            "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/sales/activity/north_america/index.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-012",
+            "car-012-seat"
+          ]
+        },
+        {
+          "model": "Corona",
+          "aliases": [
+            "Tiara",
+            "Toyota Tiara"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "Tiara exports June 1960; Corona April 1965; U.S. archive 1966–1982",
+          "sourceUrls": [
+            "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/sales/activity/north_america/index.html",
+            "https://pressroom.toyota.com/historic-vehicles/corona/",
+            "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section9/item5_a.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Tiara is the second-generation Corona export name, grouped here. Archive starts 1966 but U.S. launch narrative says 1965. Do not use global production 1957–2001 as U.S. retail years."
+        },
+        {
+          "model": "Stout",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1964–1967",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/historic-vehicles/stout/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        },
+        {
+          "model": "2000GT",
+          "aliases": [
+            "2000 GT"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1967 U.S.-market vehicle; 62 LHD examples imported",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/toyota-supra-icon-half-century-in-making/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "The official article establishes U.S. import and sale; it does not establish complete year-by-year U.S. retail inventory."
+        },
+        {
+          "model": "Corolla",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "Introduced to American drivers in 1968",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/company-history/",
+            "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/sales/activity/north_america/index.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-101"
+          ]
+        },
+        {
+          "model": "Hilux",
+          "aliases": [
+            "Hi-Lux",
+            "Truck",
+            "Pickup",
+            "Toyota Truck",
+            "Toyota Pickup"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1969 North America introduction; dated U.S. truck archives pre-1984",
+          "sourceUrls": [
+            "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/sales/activity/north_america/index.html",
+            "https://pressroom.toyota.com/historic-vehicles/hi-lux-truck/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-106"
+          ],
+          "notes": "Unbadged Truck/Pickup names and Hilux are one lineage; do not conflate later Tacoma/T100/Tundra. Verify the existing Hilux photograph is a generation sold in U.S. before treating family coverage as U.S.-photo coverage."
+        },
+        {
+          "model": "Corona Mark II",
+          "aliases": [
+            "Mark II",
+            "Corona MKII",
+            "Corona Mk II"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1969–1976",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/historic-vehicles/mark-ii/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Distinct larger family from Corona, despite the shared name prefix; later Japan-only Mark II generations are not established U.S. retail models."
+        },
+        {
+          "model": "Celica",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1971 U.S. introduction",
+          "sourceUrls": [
+            "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/sales/activity/north_america/index.html",
+            "https://www.auto-brochures.com/toyota.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-010",
+            "car-010-seat"
+          ]
+        },
+        {
+          "model": "Carina",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1972–1973",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/album/1972-1973-toyota-carina-first-1st-generation/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        },
+        {
+          "model": "Cressida",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1978–1992 U.S. archive generations",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/historic-vehicles/cressida/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "North America history table places an ambiguous Cressida entry beside Hilux under 1969; use the U.S. model archive 1978 introduction, not that table, for U.S. years."
+        },
+        {
+          "model": "Supra",
+          "aliases": [
+            "Celica Supra"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1979 original U.S. introduction",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/toyota-supra-icon-half-century-in-making/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-007",
+            "car-007-climate"
+          ],
+          "notes": "Grouped with Celica Supra historical name; distinct answer from Celica."
+        },
+        {
+          "model": "Tercel",
+          "aliases": [
+            "Corolla Tercel"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1980–1998 U.S. archive generations",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/historic-vehicles/tercel/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        },
+        {
+          "model": "Starlet",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1981–1984",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/CAFE/CarGroup2007.pdf"
+          ],
+          "evidenceBasis": "federal-us-vehicle-group",
+          "existingBankIds": [],
+          "notes": "Federal safety/CAFE group records U.S. Starlet 1981–84. Later global Starlet generations are not established U.S. retail models."
+        },
+        {
+          "model": "Camry",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1983 U.S. introduction",
+          "sourceUrls": [
+            "https://pressroom.toyota.com/toyota-10-million-camry-sales/"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-102"
+          ]
+        },
+        {
+          "model": "Trekker",
+          "aliases": [
+            "Winnebago Trekker"
+          ],
+          "usMarketStatus": "confirmed-us-converter-retail",
+          "verifiedYears": "1981–1983",
+          "sourceUrls": [
+            "https://importarchive.com/toyota/trekker",
+            "https://www.govinfo.gov/content/pkg/USCOURTS-moed-2_16-cv-00024/pdf/USCOURTS-moed-2_16-cv-00024-0.pdf"
+          ],
+          "evidenceBasis": "court-record-and-us-brochure-index",
+          "existingBankIds": [],
+          "notes": "Winnebago/Toyota pickup conversion, separate from factory 4Runner. Retain as converter-built commercial offering; do not call it TMC-developed 4Runner prototype."
+        }
+      ]
+    },
+    {
+      "make": "Honda",
+      "models": [
+        {
+          "model": "N600",
+          "aliases": [
+            "600 Sedan"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1969 Hawaii; mainland U.S. May 1970",
+          "sourceUrls": [
+            "https://hondanews.com/en-US/releases/release-9e656d2ddcb8abd9b64194004c34c6d8-honda-division-product-history",
+            "https://global.honda/en/about/history-digest/75years-history/chapter2/section2/page2.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Honda officially identifies this as first official U.S. automobile; S600 earlier private imports do not establish U.S. retail lineup."
+        },
+        {
+          "model": "Z600",
+          "aliases": [
+            "600 Coupe"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1970 family introduction in official N600/Z600 combined U.S. table",
+          "sourceUrls": [
+            "https://hondanews.com/en-US/honda-corporate/releases/release-ce25b2bdc6167d48c9de61f4f909d0a1-digital-factbook-north-america-sales"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Official factbook combines N600/Z600 under 1970; exact Z600-specific first and last retail years remain to verify. Separate coupe identity from N600 sedan."
+        },
+        {
+          "model": "Civic",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1973 U.S. introduction",
+          "sourceUrls": [
+            "https://hondanews.com/en-US/releases/release-9e656d2ddcb8abd9b64194004c34c6d8-honda-division-product-history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-013",
+            "car-013-arch",
+            "car-013-mirror"
+          ]
+        },
+        {
+          "model": "Accord",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1976 U.S. introduction",
+          "sourceUrls": [
+            "https://hondanews.com/en-US/releases/release-9e656d2ddcb8abd9b64194004c34c6d8-honda-division-product-history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-107"
+          ]
+        },
+        {
+          "model": "Prelude",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1979 U.S. model year introduction",
+          "sourceUrls": [
+            "https://hondanews.com/en-US/releases/release-9e656d2ddcb8abd9b64194004c34c6d8-honda-division-product-history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-016",
+            "car-016-arch",
+            "car-016-mirror"
+          ]
+        }
+      ]
+    },
+    {
+      "make": "Subaru",
+      "models": [
+        {
+          "model": "360",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1968–1969 in Subaru of America product history",
+          "sourceUrls": [
+            "https://subarumedia.iconicweb.com/mediasite/attachments/Subaru_of_America_Announces_50th_Anniversary_Celebration_Year_FINAL_2-16-17_Update.pdf",
+            "https://www.subaru.com/about/history-of-subaru.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Federal coding lists 1969–1970; official U.S. history says 1968 debut and 1968–69 production. These are source-specific periods, not an assertion all remaining inventory stopped in 1969."
+        },
+        {
+          "model": "FF-1",
+          "aliases": [
+            "FF1",
+            "Star"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1970–1972",
+          "sourceUrls": [
+            "https://subarumedia.iconicweb.com/mediasite/attachments/Subaru_of_America_Announces_50th_Anniversary_Celebration_Year_FINAL_2-16-17_Update.pdf"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Star is a historical U.S. FF-1 naming alias; do not confuse with Subaru 360."
+        },
+        {
+          "model": "DL/GL",
+          "aliases": [
+            "Leone",
+            "DL",
+            "GL",
+            "GLF",
+            "GF",
+            "FE",
+            "Standard",
+            "Loyale"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1973–1990 DL/GL product history; Loyale 1990–1994 federal coding",
+          "sourceUrls": [
+            "https://subarumedia.iconicweb.com/mediasite/attachments/Subaru_of_America_Announces_50th_Anniversary_Celebration_Year_FINAL_2-16-17_Update.pdf",
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "U.S. early cars were sold by grade name, unlike Leone overseas. Group overlapping grades and body styles. Loyale is the later U.S. rename; generation-specific photo verification remains necessary."
+        },
+        {
+          "model": "BRAT",
+          "aliases": [
+            "Bi-drive Recreational All-terrain Transporter"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1978–1987 U.S. product history",
+          "sourceUrls": [
+            "https://subarumedia.iconicweb.com/mediasite/attachments/Subaru_of_America_Announces_50th_Anniversary_Celebration_Year_FINAL_2-16-17_Update.pdf"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "A 1977 global calendar introduction corresponds to the 1978 U.S. product/model-year history."
+        }
+      ]
+    },
+    {
+      "make": "Mazda",
+      "models": [
+        {
+          "model": "1200",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1971 and 1973 U.S. brochure index",
+          "sourceUrls": [
+            "https://importarchive.com/mazda/1200"
+          ],
+          "evidenceBasis": "dated-us-brochure-index",
+          "existingBankIds": [],
+          "notes": "U.S. brochure listing supports 1971; 1973 return appears in U.S. model-code listing. Do not copy worldwide launch year 1968."
+        },
+        {
+          "model": "R100",
+          "aliases": [
+            "Familia Rotary Coupe"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1971–1972 U.S. brochure index",
+          "sourceUrls": [
+            "https://importarchive.com/mazda/1200",
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "dated-us-brochure-index-and-federal-model-code",
+          "existingBankIds": [],
+          "notes": "Different rotary identity from piston 1200. Exact 1970 initial U.S. arrival versus 1971 model year requires primary sales archive reconciliation."
+        },
+        {
+          "model": "1800",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1971 U.S. brochure B5 7004N 99-187",
+          "sourceUrls": [
+            "https://importarchive.com/mazda/1800"
+          ],
+          "evidenceBasis": "dated-explicit-us-market-brochure-index",
+          "existingBankIds": []
+        },
+        {
+          "model": "616",
+          "aliases": [
+            "618"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "616 1971; 618 1972 U.S. brochures",
+          "sourceUrls": [
+            "https://importarchive.com/mazda/rx2"
+          ],
+          "evidenceBasis": "dated-us-brochure-index",
+          "existingBankIds": [],
+          "notes": "Piston-engine Capella displacement rename grouped; RX-2 is separately named rotary model. Do not equate all later global Capella generations to these U.S. names."
+        },
+        {
+          "model": "RX-2",
+          "aliases": [
+            "RX2"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1971 U.S. introduction",
+          "sourceUrls": [
+            "https://news.mazdausa.com/mazda-history",
+            "https://importarchive.com/mazda/rx2"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        },
+        {
+          "model": "808",
+          "aliases": [
+            "Mizer"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1972 U.S. introduction; Mizer name 1976",
+          "sourceUrls": [
+            "https://news.mazdausa.com/mazda-history",
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Mizer was the economical 808 derivative/marketing name, grouped to avoid counting a trim as a new family."
+        },
+        {
+          "model": "RX-3",
+          "aliases": [
+            "RX3"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1972 U.S. introduction",
+          "sourceUrls": [
+            "https://news.mazdausa.com/mazda-history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        },
+        {
+          "model": "RX-4",
+          "aliases": [
+            "RX4"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1974 U.S. introduction",
+          "sourceUrls": [
+            "https://news.mazdausa.com/mazda-history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        },
+        {
+          "model": "Rotary Pickup",
+          "aliases": [
+            "REPU",
+            "Rotary Engine Pickup"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1974 North America launch; 1974 U.S. MSRP record",
+          "sourceUrls": [
+            "https://newsroom.mazda.com/en/publicity/release/2023/202310/231030b.html",
+            "https://www.jdpower.com/cars/1974/mazda/rotary/pickup"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Distinct rotary pickup identity from piston B-Series. Complete U.S. retail end year not audited."
+        },
+        {
+          "model": "B-Series",
+          "aliases": [
+            "Truck",
+            "B1600",
+            "B1800",
+            "B2000",
+            "B2200",
+            "B2300",
+            "B2500",
+            "B2600",
+            "B3000",
+            "B4000"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1978 dated U.S. full-line brochure; earlier 1972 truck relationship with Ford Courier",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/makes/Mazda/Mazda_US%20Full%20Line_1978.pdf",
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "dated-us-brochure-and-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Displacement suffixes grouped as pickup family; first U.S. model-year endpoint should be verified against 1972 sales archive. Mazda U.S. history confusingly says B-Series introduction in 1978, not used to erase earlier B1600 evidence."
+        },
+        {
+          "model": "Cosmo",
+          "aliases": [
+            "RX-5",
+            "Cosmo AP"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1976–1978 U.S. brochure index",
+          "sourceUrls": [
+            "https://importarchive.com/mazda/cosmo"
+          ],
+          "evidenceBasis": "dated-us-brochure-index",
+          "existingBankIds": [],
+          "notes": "Only CD Cosmo AP here. Original 1967 Cosmo Sport/110S and 1990 Eunos Cosmo were not ordinary Mazda U.S. retail lineup models."
+        },
+        {
+          "model": "GLC",
+          "aliases": [
+            "Great Little Car"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1977 U.S. introduction",
+          "sourceUrls": [
+            "https://news.mazdausa.com/mazda-history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Familia/323 overseas name; later U.S. 323/Protege are rename lineage, reconcile with EPA catalogue rather than count duplicate GLC trim names."
+        },
+        {
+          "model": "RX-7",
+          "aliases": [
+            "RX7"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1978 U.S. calendar launch / 1979 model year",
+          "sourceUrls": [
+            "https://news.mazdausa.com/mazda-history",
+            "https://www.auto-brochures.com/makes/Mazda/Mazda_US%20Full%20Line_1978.pdf"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [
+            "car-005",
+            "car-005-seat"
+          ]
+        },
+        {
+          "model": "626",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1978 calendar introduction / 1979 U.S. model year",
+          "sourceUrls": [
+            "https://news.mazdausa.com/mazda-history",
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Datsun",
+      "models": [
+        {
+          "model": "1000",
+          "aliases": [
+            "Datsun Sedan",
+            "L210",
+            "211"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1958 U.S.-spec L210 heritage vehicle; initial North America exports",
+          "sourceUrls": [
+            "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/datsun_1000_sedan_163.html",
+            "https://importarchive.com/datsun/1000"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Not the unrelated B10 Sunny 1000. Nissan marketing heritage page gives contradictory 1958/1959 first-show narratives; use 1958 U.S.-spec heritage vehicle, not invented exact retail date."
+        },
+        {
+          "model": "Bluebird",
+          "aliases": [
+            "1200 Sedan",
+            "310 Bluebird",
+            "311",
+            "312"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1960–1963 dated U.S. brochure index",
+          "sourceUrls": [
+            "https://importarchive.com/datsun/bluebird"
+          ],
+          "evidenceBasis": "dated-us-brochure-index",
+          "existingBankIds": [],
+          "notes": "Early 310-series sedan/wagon only; later 1979–82 Datsun 310 is a separate front-drive model."
+        },
+        {
+          "model": "410",
+          "aliases": [
+            "411",
+            "1300 Sedan",
+            "PL411",
+            "RL411"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1964–1967 U.S. brochure index; explicitly U.S. 1966 forms 202-T/205-T",
+          "sourceUrls": [
+            "https://importarchive.com/datsun/410"
+          ],
+          "evidenceBasis": "dated-explicit-us-brochure-index",
+          "existingBankIds": [],
+          "notes": "410/411 numeric and engine-update names grouped as one family; do not treat global Bluebird as automatically U.S.-sold in every generation."
+        },
+        {
+          "model": "Sports",
+          "aliases": [
+            "Fairlady",
+            "Roadster",
+            "Fairlady 1200",
+            "Sports 1500",
+            "Sports 1600",
+            "Sports 2000",
+            "SPL212",
+            "SPL213",
+            "SPL310",
+            "SPL311",
+            "SRL311"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1961 Fairlady 1200 official U.S. import; 1963/1970 U.S. roadster brochures",
+          "sourceUrls": [
+            "https://www.nissanusa.com/about/heritage.html",
+            "https://www.auto-brochures.com/datsun.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Datsun Sports roadsters are separate from Z cars. Do not alias Fairlady Z to Sports. No attempt to treat engine displacement variants as separate families."
+        },
+        {
+          "model": "510",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1968 U.S. launch; 1968–1973 and 1978–1981 U.S. generations",
+          "sourceUrls": [
+            "https://usa.nissannews.com/en-US/releases/nissan-heritage-collection-spotlight-datsun-510",
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "The reused 510 name covers P510 and A10 U.S. generations; Bluebird/Violet regional identities differ."
+        },
+        {
+          "model": "1200",
+          "aliases": [
+            "B110"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1971 U.S. introduction",
+          "sourceUrls": [
+            "https://usa.nissannews.com/en-US/releases/1971-datsun-1200-coupe-b110"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Do not confuse with early Bluebird 1200 Sedan. Original Sunny/B110 U.S. coupe/sedan family."
+        },
+        {
+          "model": "B-210",
+          "aliases": [
+            "B210",
+            "Honey Bee"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1974–1978 U.S. model run",
+          "sourceUrls": [
+            "https://www.nissanusa.com/about/heritage.html",
+            "https://importarchive.com/datsun"
+          ],
+          "evidenceBasis": "official-us-heritage-and-us-model-index",
+          "existingBankIds": [],
+          "notes": "Keep distinct from later 210/B310 and earlier 1200/B110 despite common Sunny lineage."
+        },
+        {
+          "model": "210",
+          "aliases": [
+            "B310"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1979–1980 U.S. retail sales table; full run not audited",
+          "sourceUrls": [
+            "https://www.govinfo.gov/content/pkg/CPRT-96HPRT63000O/pdf/CPRT-96HPRT63000O.pdf",
+            "https://www.usitc.gov/publications/332/pub1203.pdf"
+          ],
+          "evidenceBasis": "federal-us-retail-sales-tables",
+          "existingBankIds": [],
+          "notes": "U.S. 210/B310 family, not 1958 210-chassis 1000 sedan. Complete final model year must be reconciled with EPA/federal retail records."
+        },
+        {
+          "model": "310",
+          "aliases": [
+            "Pulsar N10"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1979–1982",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF",
+            "https://importarchive.com/datsun"
+          ],
+          "evidenceBasis": "federal-model-code-and-us-model-index",
+          "existingBankIds": [],
+          "notes": "Front-drive N10 family; separate from 1960s 310 Bluebird. Do not use broad Pulsar alias without generation context."
+        },
+        {
+          "model": "610",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1973–1976 U.S. model-code period",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF",
+            "https://www.auto-brochures.com/datsun.html"
+          ],
+          "evidenceBasis": "federal-model-code-and-dated-us-brochures",
+          "existingBankIds": []
+        },
+        {
+          "model": "710",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1974–1977 U.S. model-code period",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF",
+            "https://www.auto-brochures.com/datsun.html"
+          ],
+          "evidenceBasis": "federal-model-code-and-dated-us-brochures",
+          "existingBankIds": []
+        },
+        {
+          "model": "810",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1977 U.S. retail sales table; later 810 Maxima naming transition",
+          "sourceUrls": [
+            "https://www.usitc.gov/publications/332/pub1203.pdf",
+            "https://www.nissanusa.com/about/heritage.html"
+          ],
+          "evidenceBasis": "federal-us-retail-sales-and-official-us-history",
+          "existingBankIds": [],
+          "notes": "Keep early 810 P810 separate from successor Maxima; 810 Maxima is a transitional alias of the Maxima row."
+        },
+        {
+          "model": "F-10",
+          "aliases": [
+            "F10",
+            "Cherry F10"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1976–1979 attested calendar retail sales",
+          "sourceUrls": [
+            "https://www.usitc.gov/publications/332/pub1203.pdf",
+            "https://www.auto-brochures.com/datsun.html"
+          ],
+          "evidenceBasis": "federal-us-retail-sales-and-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Federal sales includes 1979 carryover sales. NHTSA coding gives 1977–78; do not treat either as exact complete production run."
+        },
+        {
+          "model": "200SX",
+          "aliases": [
+            "200-SX"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1977 U.S. retail sales; full historical run extends into Nissan era",
+          "sourceUrls": [
+            "https://www.usitc.gov/publications/332/pub1203.pdf",
+            "https://www.auto-brochures.com/datsun.html"
+          ],
+          "evidenceBasis": "federal-us-retail-sales-and-us-brochures",
+          "existingBankIds": [],
+          "notes": "S10/S110 Silvia-based coupe in early U.S. years. The 1995–98 Nissan 200SX is a later Sentra-based reuse; avoid collapsing generation-specific photos without labels."
+        },
+        {
+          "model": "240Z",
+          "aliases": [
+            "240 Z"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1970–1973",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/datsun.html",
+            "https://www.nissanusa.com/about/heritage.html"
+          ],
+          "evidenceBasis": "dated-us-brochures-and-official-us-heritage",
+          "existingBankIds": [],
+          "notes": "Model-name identity retained for matching; no trim/year expansion."
+        },
+        {
+          "model": "260Z",
+          "aliases": [
+            "260 Z"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1974 U.S. model-year evidence",
+          "sourceUrls": [
+            "https://usa.nissannews.com/en-US/releases/1974-datsun-260z-2-2-grls30",
+            "https://www.govinfo.gov/content/pkg/FR-1974-02-27/pdf/FR-1974-02-27.pdf"
+          ],
+          "evidenceBasis": "official-us-heritage-and-federal-1974-vehicle-record",
+          "existingBankIds": [],
+          "notes": "The U.S. 260Z model is attested in 1974. Do not apply global 1974–75 or longer production ranges as U.S. retail years."
+        },
+        {
+          "model": "280Z",
+          "aliases": [
+            "280 Z"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1975–1978",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/datsun.html",
+            "https://www.nissanusa.com/about/heritage.html",
+            "https://ww2.arb.ca.gov/sites/default/files/classic/msprog/nvepb/executive_orders/EO%20Web%20Files/PC-LDT-MDV/1975/0002/pc-ldt-mdv_pc_a-15-6.pdf"
+          ],
+          "evidenceBasis": "dated-us-brochures-and-official-us-heritage",
+          "existingBankIds": [],
+          "notes": "Model-name identity retained for matching; no trim/year expansion."
+        },
+        {
+          "model": "280ZX",
+          "aliases": [
+            "280 ZX"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1979–1983",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/datsun.html",
+            "https://www.nissanusa.com/about/heritage.html"
+          ],
+          "evidenceBasis": "dated-us-brochures-and-official-us-heritage",
+          "existingBankIds": [],
+          "notes": "Model-name identity retained for matching; no trim/year expansion."
+        },
+        {
+          "model": "Truck",
+          "aliases": [
+            "Pickup",
+            "1000 Truck",
+            "1200 Truck",
+            "320",
+            "520",
+            "521",
+            "620",
+            "720",
+            "King Cab",
+            "Li’l Hustler"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1958/1959 initial U.S. truck; 1965 320; 1973 and 1982 U.S. truck brochures",
+          "sourceUrls": [
+            "https://www.nissanusa.com/about/heritage.html",
+            "https://www.auto-brochures.com/datsun.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Chassis codes and King Cab grouped as pickup lineage. Datsun/Nissan transition and later Hardbody/Frontier should be reconciled by model identity, not duplicate make rows."
+        }
+      ]
+    },
+    {
+      "make": "Nissan",
+      "models": [
+        {
+          "model": "Patrol",
+          "aliases": [
+            "Datsun Patrol"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1962–1969 U.S. dealer sale",
+          "sourceUrls": [
+            "https://usa.nissannews.com/en-US/releases/stories-1967-patrol-paving-the-way-for-decades-of-tough-nissan-suvs"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Nissan-badged Patrol sold through Datsun dealers. Do not count later gray-import Patrols as official U.S. nameplate sales; later Armada is separately marketed."
+        },
+        {
+          "model": "Maxima",
+          "aliases": [
+            "Datsun Maxima",
+            "Datsun 810 Maxima",
+            "810 Maxima"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1981 first-generation U.S. Maxima",
+          "sourceUrls": [
+            "https://usa.nissannews.com/en-US/releases/maxima-heritage-a-look-back-at-seven-generations-of-4-door-sports-cars",
+            "https://usa.nissannews.com/en-US/releases/nissan-maxima-40-years-a-flagship"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Early 810 Maxima naming transition; avoid a duplicate Datsun Maxima row. Modern EPA years belong to the same marketed Maxima lineage."
+        },
+        {
+          "model": "Stanza",
+          "aliases": [
+            "Datsun Stanza"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1982 U.S. archive vehicle",
+          "sourceUrls": [
+            "https://usa.nissannews.com/en-US/photos/1982-datsun-stanza-5"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        },
+        {
+          "model": "Sentra",
+          "aliases": [
+            "Datsun Sentra"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1982 U.S. introduction",
+          "sourceUrls": [
+            "https://www.nissanusa.com/about/heritage.html"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": []
+        },
+        {
+          "model": "Pulsar NX",
+          "aliases": [
+            "Datsun Pulsar",
+            "Pulsar",
+            "EXA"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1983–1990 federal U.S. model-code period",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "federal-us-model-code",
+          "existingBankIds": [],
+          "notes": "U.S. Pulsar/NX family; global EXA name is contextual alias, not proof later global Pulsar hatchbacks were sold here."
+        }
+      ]
+    },
+    {
+      "make": "Mitsubishi",
+      "models": [
+        {
+          "model": "Tredia",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1982 calendar America debut / 1983 U.S. model introduction",
+          "sourceUrls": [
+            "https://www.mitsubishicars.com/what-drives-us/history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Official brand timeline uses calendar 1982; reconcile model-year records with EPA backbone."
+        },
+        {
+          "model": "Cordia",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1982 calendar America debut / 1983 U.S. model introduction",
+          "sourceUrls": [
+            "https://www.mitsubishicars.com/what-drives-us/history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Official brand timeline uses calendar 1982; reconcile model-year records with EPA backbone."
+        },
+        {
+          "model": "Starion",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1982 calendar America debut / 1983 U.S. model introduction",
+          "sourceUrls": [
+            "https://www.mitsubishicars.com/what-drives-us/history"
+          ],
+          "evidenceBasis": "official-us-history",
+          "existingBankIds": [],
+          "notes": "Official brand timeline uses calendar 1982; reconcile model-year records with EPA backbone."
+        },
+        {
+          "model": "Montero",
+          "aliases": [
+            "Pajero"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1983 U.S. generation in captive-import model index",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports",
+            "https://www.auto-brochures.com/mitsubishi.html"
+          ],
+          "evidenceBasis": "us-captive-import-and-dated-brochure-index",
+          "existingBankIds": [
+            "car-167"
+          ],
+          "notes": "Existing bank uses overseas Pajero name. Family equivalence does not establish photographed generation was sold in U.S.; retain U.S. model answer alias."
+        },
+        {
+          "model": "Mighty Max",
+          "aliases": [
+            "Truck",
+            "Pickup"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1983–1986 U.S. family in captive-import index; 1987–1996 successor",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Forte/L200 foreign names require generation-specific matching. D50/Ram50/Arrow Truck are separate U.S. marketed captive makes."
+        }
+      ]
+    },
+    {
+      "make": "Isuzu",
+      "models": [
+        {
+          "model": "I-Mark",
+          "aliases": [
+            "I Mark"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1981–1990 federal U.S. model code",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "Impulse",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1983–1992 federal U.S. model code",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "P’up",
+          "aliases": [
+            "P'up",
+            "Pup",
+            "Pickup"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1982 U.S. P’UP brochure",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/makes/isuzu/Isuzu_US%20Pup_1982.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Pickup/P’up is one family. Isuzu Faster foreign name does not establish all generations sold under Isuzu in U.S."
+        },
+        {
+          "model": "Trooper",
+          "aliases": [
+            "Trooper II"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1985/1987 U.S. brochures",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/isuzu.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Acura SLX is separately marketed rebadge; do not erase it through answer aliases."
+        },
+        {
+          "model": "Stylus",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1991–1994 federal model-code period",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Federal coding end year is not confirmed last U.S. retail model year; other archives list 1993. EPA reconciliation required."
+        },
+        {
+          "model": "Amigo",
+          "aliases": [
+            "Rodeo Sport"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1999 Amigo brochure; 2001 Rodeo Sport U.S. advertisement",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/isuzu.html",
+            "https://www.usmodernist.org/HG/HG-2000-12.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Rodeo Sport was renamed short-wheelbase Amigo, distinct from four-door Rodeo."
+        },
+        {
+          "model": "Rodeo",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1999 U.S. brochure; 2001 U.S. advertisement",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/isuzu.html",
+            "https://www.usmodernist.org/HG/HG-2000-12.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "Oasis",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1996 federal model code",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Honda Odyssey-based minivan, separately marketed U.S. make/model."
+        },
+        {
+          "model": "Hombre",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1999 U.S. brochure",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/isuzu.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Chevrolet S-10-based pickup, separately marketed U.S. name."
+        },
+        {
+          "model": "VehiCROSS",
+          "aliases": [
+            "Vehicross"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1999 U.S. announcement",
+          "sourceUrls": [
+            "https://www.isuzu-global.com/en/company/history.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Official history specifically records U.S. announcement April 1999."
+        },
+        {
+          "model": "Axiom",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2002 U.S. brochure",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/isuzu.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "Ascender",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2008 U.S. full-line brochure",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/isuzu.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "i-Series",
+          "aliases": [
+            "i-280",
+            "i-290",
+            "i-350",
+            "i-370"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2007/2008 U.S. full-line brochures",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/isuzu.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Engine/displacement names grouped as one pickup family; reconcile individual EPA names without adding trim duplicates."
+        }
+      ]
+    },
+    {
+      "make": "Suzuki",
+      "models": [
+        {
+          "model": "Samurai",
+          "aliases": [
+            "SJ413"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1986 U.S. brochure; sales began in 1985",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/makes/Suzuki/Samurai/Suzuki_US%20Samurai_1986.pdf",
+            "https://cdn.ca9.uscourts.gov/datastore/opinions/2002/06/24/0056043.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Do not count modern Jimny bank image as this historical U.S. generation."
+        },
+        {
+          "model": "Forsa",
+          "aliases": [
+            "SA310"
+          ],
+          "usMarketStatus": "confirmed-us-territorial-retail",
+          "verifiedYears": "1985,1987,1988 EPA/territorial entries noted in archive",
+          "sourceUrls": [
+            "https://importarchive.com/suzuki/forsa"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Hawaii/Puerto Rico distribution; continental nationwide retail not established. Parent EPA should reconcile SA310 name."
+        },
+        {
+          "model": "Swift",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1989 U.S. brochure; federal 1989–2001 period",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/suzuki.html",
+            "https://nhts.ornl.gov/media/2009/doc/DerivedAddedVariables2009.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [
+            "car-154"
+          ],
+          "notes": "Existing bank Swift is later non-U.S. generation; family coverage only."
+        },
+        {
+          "model": "Sidekick",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1989–1998 U.S. captive-import model period",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Geo/Chevrolet Tracker is separately marketed rebadge."
+        },
+        {
+          "model": "Esteem",
+          "aliases": [
+            "Cultus Crescent",
+            "Baleno"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1995–2002 federal U.S. period",
+          "sourceUrls": [
+            "https://nhts.ornl.gov/media/2009/doc/DerivedAddedVariables2009.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Baleno is regional alias for this generation only; newer global Baleno is not established U.S. sale."
+        },
+        {
+          "model": "X-90",
+          "aliases": [
+            "X90"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "Federal U.S. model entry; complete retail years pending",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/GES/GES05/Manual/ges05.PDF"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Kept separate from Vitara despite misleading federal shared coding."
+        },
+        {
+          "model": "Vitara",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1999–2004 U.S. captive-import model period",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Do not include current overseas Vitara generations without U.S. evidence."
+        },
+        {
+          "model": "Grand Vitara",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1999 and 2006–2013 U.S. brochures",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/suzuki.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Retained U.S. marketed identity; overlap with Vitara names needs generation-aware family grouping."
+        },
+        {
+          "model": "XL-7",
+          "aliases": [
+            "XL7"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2003,2006,2007 U.S. brochures",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/suzuki.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "Both compact first-generation and GM-platform second-generation share U.S. marketed name."
+        },
+        {
+          "model": "Aerio",
+          "aliases": [
+            "Liana"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2002–2007 federal U.S. period",
+          "sourceUrls": [
+            "https://nhts.ornl.gov/media/2009/doc/DerivedAddedVariables2009.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "Forenza",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2004–2008 federal U.S. period",
+          "sourceUrls": [
+            "https://nhts.ornl.gov/media/2009/doc/DerivedAddedVariables2009.pdf",
+            "https://static.nhtsa.gov/odi/rcl/2005/RCDNN-05V022-2468.PDF"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "GM Daewoo-built; separately marketed from Reno."
+        },
+        {
+          "model": "Verona",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2004–2006 federal U.S. period",
+          "sourceUrls": [
+            "https://nhts.ornl.gov/media/2009/doc/DerivedAddedVariables2009.pdf",
+            "https://static.nhtsa.gov/odi/rcl/2005/RCDNN-05V022-2468.PDF"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "Reno",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2005–2008 federal U.S. period",
+          "sourceUrls": [
+            "https://nhts.ornl.gov/media/2009/doc/DerivedAddedVariables2009.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "SX4",
+          "aliases": [
+            "SX-4"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2007 U.S. brochure; 2013 manufacturer U.S. release",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/suzuki.html",
+            "https://www.prnewswire.com/news-releases/2013-suzuki-sx4-unique-compact-available-in-3-flavors-168983546.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        },
+        {
+          "model": "Equator",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2010–2012 U.S. brochures; 2013 brochure indexed",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/suzuki.html"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": [],
+          "notes": "2013 brochure existence does not prove 2013 model-year retail; audit EPA years."
+        },
+        {
+          "model": "Kizashi",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "2010–2013 U.S. brochures and 2013 federal AALA listing",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/suzuki.html",
+            "https://www.nhtsa.gov/sites/nhtsa.gov/files/2013_aala_alpha-11-21-13.pdf"
+          ],
+          "evidenceBasis": "federal-record-or-dated-us-brochure",
+          "existingBankIds": []
+        }
+      ]
+    },
+    {
+      "make": "Daihatsu",
+      "models": [
+        {
+          "model": "Charade",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1988–1992",
+          "sourceUrls": [
+            "https://importarchive.com/daihatsu",
+            "https://www.latimes.com/archives/la-xpm-1992-02-14-fi-2360-story.html"
+          ],
+          "evidenceBasis": "us-brochure-index-and-contemporary-report",
+          "existingBankIds": [],
+          "notes": "Hatch and sedan grouped. Source confirms 1988–89 initial hatch-only U.S. range; sedan added 1990."
+        },
+        {
+          "model": "Rocky",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1990–1992",
+          "sourceUrls": [
+            "https://importarchive.com/daihatsu",
+            "https://www.latimes.com/archives/la-xpm-1992-02-14-fi-2360-story.html"
+          ],
+          "evidenceBasis": "us-brochure-index-and-contemporary-report",
+          "existingBankIds": [],
+          "notes": "Use U.S. F300 Rocky, not larger Rugger/Fourtrak also called Rocky elsewhere."
+        }
+      ]
+    },
+    {
+      "make": "Dodge",
+      "models": [
+        {
+          "model": "Colt",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1971–1983 pre-EPA portion; later years in EPA",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Multiple Galant/Lancer/Mirage donor generations under one marketed U.S. name."
+        },
+        {
+          "model": "Challenger",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1978–1983 Mitsubishi-built coupe",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [
+            "car-054"
+          ],
+          "notes": "Name reused after original U.S. Challenger. Existing bank Challenger photo covers other generation; a U.S.-market historical crop still needs dedicated photo."
+        },
+        {
+          "model": "D50",
+          "aliases": [
+            "Ram 50",
+            "D-50"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "D50 1979–1980; Ram 50 1981–1983 pre-EPA portion",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Renamed Mitsubishi pickup. Do not alias full-size Dodge D-Series/Ram to this compact pickup."
+        },
+        {
+          "model": "Conquest",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1983 pre-EPA introduction",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Starion-based coupe; later Chrysler Conquest is separately marketed make."
+        }
+      ]
+    },
+    {
+      "make": "Plymouth",
+      "models": [
+        {
+          "model": "Colt",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1983 U.S. name after 1979–1982 Champ; later years in EPA",
+          "sourceUrls": [
+            "https://www.brakeproparts.com/dam/jcr%3Ae89146e1-02be-46c9-9e67-a9567ed63656/BPI-MSTRAG19.pdf",
+            "https://en.wikipedia.org/wiki/Mitsubishi_Mirage"
+          ],
+          "evidenceBasis": "manufacturer-us-application-catalogue-with-historical-corroboration",
+          "existingBankIds": [],
+          "notes": "Earlier Plymouth Colt/Cricket Galant variants were Canadian market and must not be inferred U.S.-sold from captive-import table. U.S. Colt replaces Champ from 1983."
+        },
+        {
+          "model": "Champ",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1979–1982",
+          "sourceUrls": [
+            "https://www.brakeproparts.com/dam/jcr%3Ae89146e1-02be-46c9-9e67-a9567ed63656/BPI-MSTRAG19.pdf",
+            "https://en.wikipedia.org/wiki/Mitsubishi_Mirage"
+          ],
+          "evidenceBasis": "manufacturer-us-application-catalogue-with-historical-corroboration",
+          "existingBankIds": [],
+          "notes": "Mirage-based hatchback, renamed Plymouth Colt for 1983 U.S. model year."
+        },
+        {
+          "model": "Arrow",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1976 U.S. launch; complete retail endpoint pending",
+          "sourceUrls": [
+            "https://tile.loc.gov/storage-services/service/ll/fedreg/fr041/fr041189/fr041189.pdf",
+            "https://archive.newportbeachlibrary.org/NBPL/ElectronicFile.aspx?dbid=0&docid=1230496"
+          ],
+          "evidenceBasis": "federal-register-and-contemporary-us-report",
+          "existingBankIds": [],
+          "notes": "Passenger coupe from Mitsubishi, distinct from Arrow Truck. Captive-index first year 1977 conflicts with explicit 1976 U.S. sale evidence and is not used."
+        },
+        {
+          "model": "Sapporo",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1978–1983",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Galant Lambda-based coupe."
+        },
+        {
+          "model": "Arrow Truck",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1979–1982",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Mitsubishi pickup; separate from Arrow passenger coupe."
+        },
+        {
+          "model": "Conquest",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1983 pre-EPA introduction",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Starion-based coupe."
+        }
+      ]
+    },
+    {
+      "make": "Ford",
+      "models": [
+        {
+          "model": "Courier",
+          "aliases": [],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1972–1982 Mazda-built U.S. pickup",
+          "sourceUrls": [
+            "https://importarchive.com/captiveimports"
+          ],
+          "evidenceBasis": "us-captive-import-index",
+          "existingBankIds": [],
+          "notes": "Earlier 1952–60 Courier sedan delivery is a different U.S. body/name reuse, outside this Asian-donor supplement."
+        }
+      ]
+    },
+    {
+      "make": "Chevrolet",
+      "models": [
+        {
+          "model": "LUV",
+          "aliases": [
+            "Light Utility Vehicle"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1972–1982 U.S. pickup",
+          "sourceUrls": [
+            "https://www.auto-brochures.com/isuzu.html",
+            "https://www.motortrend.com/features/chevy-truck-history"
+          ],
+          "evidenceBasis": "us-brochure-index-and-historical-report",
+          "existingBankIds": [],
+          "notes": "Isuzu Faster-built U.S. pickup. Later Latin American LUV/D-Max names are not U.S. retail evidence."
+        }
+      ]
+    },
+    {
+      "make": "Buick",
+      "models": [
+        {
+          "model": "Opel by Isuzu",
+          "aliases": [
+            "Opel Isuzu",
+            "Opel"
+          ],
+          "usMarketStatus": "confirmed-us-retail",
+          "verifiedYears": "1976–1979 federal U.S. model-code period",
+          "sourceUrls": [
+            "https://static.nhtsa.gov/nhtsa/downloads/NASS/2009/Manuals/CDS2009.pdf"
+          ],
+          "evidenceBasis": "federal-us-model-code",
+          "existingBankIds": [],
+          "notes": "Japanese-built Isuzu Gemini marketed through Buick. Earlier German Opel Kadett is separate. Federal coding uses Opel Isuzu; dealer badge wording varies."
+        }
+      ]
+    }
+  ],
+  "excludedOrUnresolved": [
+    {
+      "make": "Honda",
+      "model": "S600/S800",
+      "status": "private-import-only-not-confirmed-regular-retail",
+      "sourceUrls": [
+        "https://hondanews.com/en-US/ahm-collection-hall/releases/release-cc39196e84787a20ec3cb086fb079961-1970-honda-n600"
+      ],
+      "notes": "Honda says small numbers of S600 were imported privately before official N600. S800 ordinary U.S. sales not established."
+    },
+    {
+      "make": "Mazda",
+      "model": "Cosmo Sport / 110S",
+      "status": "special-official-import-not-normal-retail",
+      "sourceUrls": [
+        "https://news.mazdausa.com/mazda-history"
+      ],
+      "notes": "Two Curtiss-Wright official 1967 imports recorded; not proof Mazda dealer retail lineup. Do not conflate with 1976–78 Cosmo AP."
+    },
+    {
+      "make": "Mazda",
+      "model": "Eunos Cosmo",
+      "status": "not-confirmed-us-retail",
+      "sourceUrls": [
+        "https://importarchive.com/mazda/cosmo"
+      ],
+      "notes": "The U.S. Cosmo evidence concerns CD Cosmo AP only. Later JDM Eunos Cosmo requires gray-import classification."
+    },
+    {
+      "make": "Datsun",
+      "model": "Cedric",
+      "status": "us-market-brochure-but-sales-unresolved",
+      "sourceUrls": [
+        "https://importarchive.com/datsun/cedric"
+      ],
+      "notes": "Archive indexes 1963 U.S. version brochure and 1963–65 family. Could be test marketing/territorial rather than actual mainland sales; do not count as confirmed until dated U.S. sales or dealer evidence located."
+    },
+    {
+      "make": "Toyota",
+      "model": "Sports 800",
+      "status": "limited-territorial-or-test-import-unresolved",
+      "sourceUrls": [
+        "https://importarchive.com/toyota"
+      ],
+      "notes": "U.S. index listing or federal other-car category alone cannot establish retail. Verify Hawaii dealer sale vs test imports before adding to confirmed scope."
+    },
+    {
+      "make": "Subaru",
+      "model": "Sambar",
+      "status": "us-conversion-evidence-not-subaru-oem-retail",
+      "sourceUrls": [
+        "https://importarchive.com/captiveimports",
+        "https://www.subaru.co.jp/en/license/"
+      ],
+      "notes": "Modern U.S. enthusiast imports do not establish historical Subaru dealer offering. Jet Electra Van 600 conversion may be distinct U.S. converter offering and needs primary evidence."
+    },
+    {
+      "make": "Suzuki",
+      "model": "LJ10/LJ20",
+      "status": "independent-commercial-import-needs-primary-evidence",
+      "sourceUrls": [
+        "https://www.motor1.com/news/178066/suzuki-jimny-alternatives-samurai-lj/"
+      ],
+      "notes": "Reported Intercontinental Equipment Corp commercial imports c1970–74 precede American Suzuki Samurai. Do not silently exclude as modern gray imports; investigate period distributor brochure before promoting to confirmed."
+    },
+    {
+      "make": "Hyundai",
+      "model": "Pony",
+      "status": "canadian-retail-does-not-prove-us-retail",
+      "sourceUrls": [],
+      "notes": "No pre-1984 U.S. Hyundai model established in this pass. Do not copy Canadian/global Pony history into U.S. catalogue."
+    },
+    {
+      "make": "Toyota",
+      "model": "Century / Publica / later JDM Mark II",
+      "status": "not-confirmed-us-regular-retail",
+      "sourceUrls": [],
+      "notes": "Private import presence or English-language global catalogues do not establish official U.S. retail."
+    },
+    {
+      "make": "Plymouth",
+      "model": "Mitsubishi-based Cricket / early Colt",
+      "status": "canada-only-not-confirmed-us-retail",
+      "sourceUrls": [
+        "https://en.wikipedia.org/wiki/Dodge_Colt"
+      ],
+      "notes": "1974–75 Mitsubishi Cricket and 1976-era Plymouth Colt referenced in global captive tables are Canadian. The 1971–73 U.S. Cricket was British Hillman Avenger, so belongs to European-origin supplement."
+    }
+  ],
+  "remainingAudit": [
+    "Reconcile EPA aliases with renamed early families without merging unrelated numeric-name reuse.",
+    "Retrieve and inspect period scanned brochures where this pass could read only the host index. Some PDF screenshot requests were inaccessible.",
+    "Complete exact first/last U.S. retail model years from primary sales records; preserve source conflicts rather than copy global production dates.",
+    "Investigate Hawaii/Puerto Rico-only offerings and independent importer/converter vehicles explicitly.",
+    "Parent EPA backbone supplies 1984+ discontinued Asian models outside the defunct-brand examples here (Scion, Acura, Lexus, Hyundai, Kia, Genesis, Nissan, Mitsubishi, Honda, Mazda, Subaru)."
+  ]
+}

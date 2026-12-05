@@ -18,4 +18,7 @@ The crop opens out into the original photograph on reveal. Weak generic clues ha
 ## QUALITY BAR
 Real locally served photographs, accurate makes and models, credit links, keyboard-operable typo-tolerant completion, readable mobile controls, no layout overflow, bounded animations, and a deadline based on elapsed time rather than ticks.
 
+## LIBRARY DIRECTION
+Build U.S. coverage across current and historical model families, including discontinued makes, before the overseas expansion. A larger researched answer list must not be mistaken for playable photo coverage. Only reviewed source photos and fair, badge-safe crop/hint pairs enter the selection bank. Preserve both already-playable 4–5 December dailies through the expansion cutover.
+
 Seed: none (pinned). This bounded game addition inherits the existing Puzzle Lab shell, shared typography, neutral surfaces and orange accent; no replacement visual world or independent page concept was requested. The user specified the core five-round photographic interaction, make completion, 30-second timer, statistics and feedback animations.

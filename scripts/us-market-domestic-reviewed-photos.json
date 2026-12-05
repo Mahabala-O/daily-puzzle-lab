@@ -1,0 +1,1927 @@
+[
+  {
+    "car": {
+      "id": "us-domestic-001",
+      "make": "Ford",
+      "model": "Maverick",
+      "aliases": [],
+      "detail": "Horizontal passenger air vent and utility shelf",
+      "image": "/cars/us-domestic-001.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_interior.jpg",
+      "crop": [
+        0.771094,
+        0.209722,
+        0.157812,
+        0.280556
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.577344,
+        0.115278,
+        0.365625,
+        0.65
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-002",
+      "make": "Ford",
+      "model": "Mustang Mach-E",
+      "aliases": [],
+      "detail": "Contrast stitching around the center-console switches",
+      "image": "/cars/us-domestic-002.webp",
+      "width": 1280,
+      "height": 853,
+      "author": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Mach-E_CX727_Premium_RWD_interior.jpg",
+      "crop": [
+        0.658594,
+        0.655334,
+        0.153125,
+        0.229777
+      ]
+    },
+    "clue": {
+      "category": "trim",
+      "difficulty": "hard",
+      "segment": "performance",
+      "era": "modern",
+      "hintCrop": [
+        0.539844,
+        0.534584,
+        0.3,
+        0.450176
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-003",
+      "make": "Lincoln",
+      "model": "Aviator",
+      "aliases": [],
+      "detail": "Vertical grille bars and hood edge",
+      "image": "/cars/us-domestic-003.webp",
+      "width": 1280,
+      "height": 805,
+      "author": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3ALincoln-Aviator.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lincoln-Aviator.jpg",
+      "crop": [
+        0.72082,
+        0.32,
+        0.138359,
+        0.22
+      ]
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "classic",
+      "hintCrop": [
+        0.635918,
+        0.195,
+        0.308164,
+        0.49
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-004",
+      "make": "Lincoln",
+      "model": "Corsair",
+      "aliases": [],
+      "detail": "Front grille pattern",
+      "image": "/cars/us-domestic-004.webp",
+      "width": 1280,
+      "height": 960,
+      "author": "Ee2mba",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Lincoln_Corsair.jpg",
+      "crop": [
+        0.4125,
+        0.44,
+        0.195,
+        0.26
+      ]
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.2775,
+        0.23,
+        0.465,
+        0.62
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-006",
+      "make": "Chevrolet",
+      "model": "Trailblazer",
+      "aliases": [],
+      "detail": "Passenger-side vent surround",
+      "image": "/cars/us-domestic-006.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_TrailBlazer_interior.jpg",
+      "crop": [
+        0.820938,
+        0.255,
+        0.118125,
+        0.21
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.619688,
+        0.135,
+        0.320625,
+        0.57
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-007",
+      "make": "Chevrolet",
+      "model": "Traverse",
+      "aliases": [],
+      "detail": "Shifter below the curved climate panel",
+      "image": "/cars/us-domestic-007.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Traverse_interior.jpg",
+      "crop": [
+        0.419531,
+        0.575,
+        0.140625,
+        0.25
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.325781,
+        0.330556,
+        0.348438,
+        0.619444
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-009",
+      "make": "Ford",
+      "model": "Bronco Sport",
+      "aliases": [],
+      "detail": "Centre vent and screen surround",
+      "image": "/cars/us-domestic-009.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Ford_Bronco_Sport_interior.jpg",
+      "crop": [
+        0.478125,
+        0.29,
+        0.12375,
+        0.22
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.345625,
+        0.14,
+        0.34875,
+        0.62
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-010",
+      "make": "Ford",
+      "model": "Expedition",
+      "aliases": [],
+      "detail": "Centre-console control dial",
+      "image": "/cars/us-domestic-010.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Ford_Expedition_MAX_interior.jpg",
+      "crop": [
+        0.396563,
+        0.535,
+        0.106875,
+        0.19
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.287187,
+        0.175,
+        0.365625,
+        0.65
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-011",
+      "make": "Ford",
+      "model": "Explorer",
+      "aliases": [],
+      "detail": "Circular dashboard vent",
+      "image": "/cars/us-domestic-011.webp",
+      "width": 1280,
+      "height": 577,
+      "author": "TTTNIS",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AFord_Explorer_XLT_interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_XLT_interior.jpg",
+      "crop": [
+        0.840414,
+        0.19,
+        0.099172,
+        0.22
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "classic",
+      "hintCrop": [
+        0.572227,
+        0.072531,
+        0.367359,
+        0.814939
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-013",
+      "make": "Ford",
+      "model": "F-150",
+      "aliases": [],
+      "detail": "Climate-control dials below a wide center display",
+      "image": "/cars/us-domestic-013.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_interior.jpg",
+      "crop": [
+        0.422656,
+        0.484722,
+        0.174219,
+        0.309722
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.324219,
+        0.230556,
+        0.371094,
+        0.659722
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-017",
+      "make": "Lincoln",
+      "model": "Navigator",
+      "aliases": [],
+      "detail": "Centre-stack climate panel",
+      "image": "/cars/us-domestic-017.webp",
+      "width": 1280,
+      "height": 960,
+      "author": "Anorak Cline",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:07_Lincoln_Navigator_interior.jpg",
+      "crop": [
+        0.40375,
+        0.555,
+        0.1725,
+        0.23
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.2575,
+        0.33,
+        0.465,
+        0.62
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-018",
+      "make": "Lincoln",
+      "model": "Nautilus",
+      "aliases": [],
+      "detail": "Door handle and speaker grille",
+      "image": "/cars/us-domestic-018.webp",
+      "width": 1280,
+      "height": 853,
+      "author": "SummerBreezing",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025MY_Lincoln_Nautilus_Inside_Door_Handle.jpg",
+      "crop": [
+        0.360031,
+        0.4,
+        0.159938,
+        0.24
+      ]
+    },
+    "clue": {
+      "category": "trim",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.280086,
+        0.15,
+        0.439828,
+        0.66
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-019",
+      "make": "Chevrolet",
+      "model": "Silverado 1500",
+      "aliases": [],
+      "detail": "Radio controls and dashboard trim",
+      "image": "/cars/us-domestic-019.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Chevrolet_Silverado_interior.jpg",
+      "crop": [
+        0.438125,
+        0.43,
+        0.12375,
+        0.22
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.213125,
+        0.13,
+        0.39375,
+        0.7
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-021",
+      "make": "Chevrolet",
+      "model": "Silverado EV",
+      "aliases": [],
+      "detail": "Stacked front lamps beneath the frunk edge",
+      "image": "/cars/us-domestic-021.webp",
+      "width": 1249,
+      "height": 960,
+      "author": "UltraTech66",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Silverado_EV.jpg",
+      "crop": [
+        0.521217,
+        0.469792,
+        0.176942,
+        0.230208
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.522018,
+        0.335417,
+        0.376301,
+        0.489583
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-022",
+      "make": "Chevrolet",
+      "model": "Bolt",
+      "aliases": [],
+      "detail": "Electronic shifter beside the open cupholders",
+      "image": "/cars/us-domestic-022.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Bolt_EV_interior.jpg",
+      "crop": [
+        0.730469,
+        0.769444,
+        0.129688,
+        0.230556
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.595313,
+        0.45,
+        0.309375,
+        0.55
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-023",
+      "make": "Chevrolet",
+      "model": "Trax",
+      "aliases": [],
+      "detail": "Climate-control dials",
+      "image": "/cars/us-domestic-023.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2020_Chevrolet_Trax_interior.jpg",
+      "crop": [
+        0.475313,
+        0.505,
+        0.129375,
+        0.23
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.324375,
+        0.2,
+        0.37125,
+        0.66
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-024",
+      "make": "Chevrolet",
+      "model": "Equinox",
+      "aliases": [],
+      "detail": "Center climate dials and vertical vent frame",
+      "image": "/cars/us-domestic-024.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Equinox_interior.jpg",
+      "crop": [
+        0.464062,
+        0.425,
+        0.151562,
+        0.269444
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.365625,
+        0.230556,
+        0.348438,
+        0.619444
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-025",
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "aliases": [],
+      "detail": "Horizontal vents below the wide display",
+      "image": "/cars/us-domestic-025.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "Booredatwork.com",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Equinox_EV_AWD_(United_States)_interior.png",
+      "crop": [
+        0.553906,
+        0.365278,
+        0.151562,
+        0.269444
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.425781,
+        0.220833,
+        0.348438,
+        0.619444
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-026",
+      "make": "Chevrolet",
+      "model": "Blazer",
+      "aliases": [],
+      "detail": "Circular climate-control vents",
+      "image": "/cars/us-domestic-026.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Blazer_interior.jpg",
+      "crop": [
+        0.4825,
+        0.48,
+        0.135,
+        0.24
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "easy",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.37,
+        0.2,
+        0.36,
+        0.64
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-027",
+      "make": "Chevrolet",
+      "model": "Blazer EV",
+      "aliases": [],
+      "detail": "Curved charging-port surround and front arch",
+      "image": "/cars/us-domestic-027.webp",
+      "width": 1280,
+      "height": 832,
+      "author": "TaurusEmerald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tiburon_Police_Department_2025_Chevrolet_Blazer_EV.jpg",
+      "crop": [
+        0.351562,
+        0.430288,
+        0.15625,
+        0.240385
+      ]
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.314844,
+        0.310096,
+        0.350781,
+        0.539663
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-029",
+      "make": "Chevrolet",
+      "model": "Express",
+      "aliases": [],
+      "detail": "Stacked rectangular front lamps",
+      "image": "/cars/us-domestic-029.webp",
+      "width": 1140,
+      "height": 652,
+      "author": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AChevrolet-Express.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chevrolet-Express.jpg",
+      "crop": [
+        0.731579,
+        0.490798,
+        0.136842,
+        0.239264
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.595614,
+        0.309816,
+        0.308772,
+        0.539877
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-030",
+      "make": "GMC",
+      "model": "Canyon",
+      "aliases": [],
+      "detail": "Centre climate-control panel",
+      "image": "/cars/us-domestic-030.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_GMC_Canyon_interior.jpg",
+      "crop": [
+        0.458125,
+        0.51,
+        0.12375,
+        0.22
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.180625,
+        0.11,
+        0.43875,
+        0.78
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-032",
+      "make": "GMC",
+      "model": "Sierra HD",
+      "aliases": [],
+      "detail": "Headlamp and grille corner",
+      "image": "/cars/us-domestic-032.webp",
+      "width": 965,
+      "height": 410,
+      "author": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AGMC_Sierra_HD_Crew_Cab_PLHP.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GMC_Sierra_HD_Crew_Cab_PLHP.jpg",
+      "crop": [
+        0.678031,
+        0.17,
+        0.203938,
+        0.48
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.588808,
+        0.02,
+        0.382383,
+        0.9
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-033",
+      "make": "GMC",
+      "model": "Sierra EV",
+      "aliases": [],
+      "detail": "Centre-console cupholder surround",
+      "image": "/cars/us-domestic-033.webp",
+      "width": 1280,
+      "height": 960,
+      "author": "Aguywhodoestuff",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Titus-WillsierraEVdashboard.jpg",
+      "crop": [
+        0.565,
+        0.51,
+        0.21,
+        0.28
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.37625,
+        0.205,
+        0.4875,
+        0.65
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-034",
+      "make": "GMC",
+      "model": "Terrain",
+      "aliases": [],
+      "detail": "Portrait-screen control dial and lower frame",
+      "image": "/cars/us-domestic-034.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_GMC_Terrain_interior.jpg",
+      "crop": [
+        0.435156,
+        0.544444,
+        0.129688,
+        0.230556
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.320312,
+        0.240278,
+        0.360156,
+        0.640278
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-035",
+      "make": "GMC",
+      "model": "Acadia",
+      "aliases": [],
+      "detail": "Control dial in the portrait-screen frame",
+      "image": "/cars/us-domestic-035.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "Deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_GMC_Acadia_Denali_interior.jpg",
+      "crop": [
+        0.432812,
+        0.559722,
+        0.135156,
+        0.240278
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.320312,
+        0.25,
+        0.360156,
+        0.640278
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-036",
+      "make": "GMC",
+      "model": "Yukon",
+      "aliases": [],
+      "detail": "Vertical gear buttons beside the center screen",
+      "image": "/cars/us-domestic-036.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2023_GMC_Yukon_XL_Denali_interior.jpg",
+      "crop": [
+        0.352344,
+        0.309722,
+        0.135156,
+        0.240278
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.197656,
+        0.140278,
+        0.404687,
+        0.719444
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-038",
+      "make": "GMC",
+      "model": "Hummer EV SUV",
+      "aliases": [],
+      "detail": "Vertical rear lamp beside the spare carrier",
+      "image": "/cars/us-domestic-038.webp",
+      "width": 1280,
+      "height": 937,
+      "author": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GMC_Hummer_EV_Edition_1_SUV_(2024)_(53624376222).jpg",
+      "crop": [
+        0.489844,
+        0.420491,
+        0.160938,
+        0.219851
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "special",
+      "era": "modern",
+      "hintCrop": [
+        0.3875,
+        0.170758,
+        0.365625,
+        0.499466
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-039",
+      "make": "GMC",
+      "model": "Savana",
+      "aliases": [],
+      "detail": "Rectangular headlamp beside the black grille",
+      "image": "/cars/us-domestic-039.webp",
+      "width": 1280,
+      "height": 892,
+      "author": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AGMC_Savana.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:GMC_Savana.jpg",
+      "crop": [
+        0.285156,
+        0.434978,
+        0.160156,
+        0.229821
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.111719,
+        0.270179,
+        0.376563,
+        0.540359
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-040",
+      "make": "Buick",
+      "model": "Envista",
+      "aliases": [],
+      "detail": "Gear-selector surround",
+      "image": "/cars/us-domestic-040.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "Deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Buick_Envista_interior.jpg",
+      "crop": [
+        0.455313,
+        0.645,
+        0.129375,
+        0.23
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.230625,
+        0.22,
+        0.43875,
+        0.78
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-042",
+      "make": "Buick",
+      "model": "Envision",
+      "aliases": [],
+      "detail": "Ambient-light rail over the angled passenger vent",
+      "image": "/cars/us-domestic-042.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "Deathpallie325",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Buick_Envision_interior.jpg",
+      "crop": [
+        0.724219,
+        0.284722,
+        0.151562,
+        0.269444
+      ]
+    },
+    "clue": {
+      "category": "trim",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.603906,
+        0.125,
+        0.332031,
+        0.590278
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-043",
+      "make": "Buick",
+      "model": "Enclave",
+      "aliases": [],
+      "detail": "Centre dashboard vent rail",
+      "image": "/cars/us-domestic-043.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "Deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Buick_Enclave_interior.jpg",
+      "crop": [
+        0.509687,
+        0.335,
+        0.140625,
+        0.25
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.325,
+        0.08,
+        0.45,
+        0.8
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-044",
+      "make": "Cadillac",
+      "model": "Optiq",
+      "aliases": [],
+      "detail": "Rotary controller beside the cupholders",
+      "image": "/cars/us-domestic-044.webp",
+      "width": 1280,
+      "height": 856,
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cadillac_Optiq_Auto_Zuerich_2025_DSC_3363.jpg",
+      "crop": [
+        0.403125,
+        0.60514,
+        0.153906,
+        0.23014
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.272656,
+        0.33528,
+        0.394531,
+        0.589953
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-045",
+      "make": "Cadillac",
+      "model": "Escalade IQ",
+      "aliases": [],
+      "detail": "Panoramic display above the long air-vent rail",
+      "image": "/cars/us-domestic-045.webp",
+      "width": 1280,
+      "height": 853,
+      "author": "Wlb5V",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2025_Cadillac_Escalade_IQ_Interior.jpg",
+      "crop": [
+        0.673438,
+        0.315358,
+        0.153125,
+        0.229777
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.583594,
+        0.154748,
+        0.353125,
+        0.529894
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-046",
+      "make": "Cadillac",
+      "model": "Lyriq",
+      "aliases": [],
+      "detail": "Grille light slats beside the vertical front lamp",
+      "image": "/cars/us-domestic-046.webp",
+      "width": 1280,
+      "height": 728,
+      "author": "BuickCentury04",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026_Cadillac_Lyriq_Luxury.jpg",
+      "crop": [
+        0.70625,
+        0.410714,
+        0.147656,
+        0.259615
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.609375,
+        0.259615,
+        0.341406,
+        0.600275
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-047",
+      "make": "Cadillac",
+      "model": "Escalade",
+      "aliases": [],
+      "detail": "Vertical rear lamp rising to the roof",
+      "image": "/cars/us-domestic-047.webp",
+      "width": 1280,
+      "height": 630,
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cadillac_Escalade.jpg",
+      "crop": [
+        0.278125,
+        0.295238,
+        0.123438,
+        0.250794
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.252344,
+        0.074603,
+        0.235937,
+        0.479365
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-048",
+      "make": "Cadillac",
+      "model": "XT5",
+      "aliases": [],
+      "detail": "Rear light and quarter panel",
+      "image": "/cars/us-domestic-048.webp",
+      "width": 1280,
+      "height": 744,
+      "author": "TastyPoutine",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cadillac_XT5.jpg",
+      "crop": [
+        0.167344,
+        0.305,
+        0.145313,
+        0.25
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.140156,
+        0.165,
+        0.319688,
+        0.550001
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-049",
+      "make": "Cadillac",
+      "model": "CT5",
+      "aliases": [],
+      "detail": "Slim headlamp above the vertical running light",
+      "image": "/cars/us-domestic-049.webp",
+      "width": 1280,
+      "height": 855,
+      "author": "TastyPoutine",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cadillac_CT5.jpg",
+      "crop": [
+        0.210156,
+        0.360234,
+        0.160156,
+        0.239766
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.116406,
+        0.224561,
+        0.367188,
+        0.549708
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-050",
+      "make": "Cadillac",
+      "model": "CT4",
+      "aliases": [],
+      "detail": "Vertical running light under the headlamp brow",
+      "image": "/cars/us-domestic-050.webp",
+      "width": 1280,
+      "height": 960,
+      "author": "Jengtingchen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cadillac_CT4_001.jpg",
+      "crop": [
+        0.4,
+        0.505208,
+        0.179688,
+        0.239583
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.219531,
+        0.339583,
+        0.420312,
+        0.560417
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-051",
+      "make": "Chrysler",
+      "model": "Pacifica",
+      "aliases": [],
+      "detail": "Rotary gear selector",
+      "image": "/cars/us-domestic-051.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Chrysler_Pacifica_interior.jpg",
+      "crop": [
+        0.348125,
+        0.46,
+        0.12375,
+        0.22
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.28125,
+        0.21,
+        0.3375,
+        0.6
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-053",
+      "make": "Dodge",
+      "model": "Durango",
+      "aliases": [],
+      "detail": "Center-stack dials beneath the wide touchscreen",
+      "image": "/cars/us-domestic-053.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Dodge_Durango_interior.jpg",
+      "crop": [
+        0.476562,
+        0.469444,
+        0.146094,
+        0.259722
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.367188,
+        0.234722,
+        0.365625,
+        0.65
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-055",
+      "make": "Jeep",
+      "model": "Cherokee",
+      "aliases": [],
+      "detail": "Glovebox handle and dash panel",
+      "image": "/cars/us-domestic-055.webp",
+      "width": 1280,
+      "height": 960,
+      "author": "Ryder267",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1993JeepCherokeeCountryinterior.jpg",
+      "crop": [
+        0.42625,
+        0.355,
+        0.1875,
+        0.25
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "classic",
+      "hintCrop": [
+        0.2,
+        0.09,
+        0.54,
+        0.72
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-056",
+      "make": "Jeep",
+      "model": "Wrangler",
+      "aliases": [],
+      "detail": "Centre climate controls",
+      "image": "/cars/us-domestic-056.webp",
+      "width": 1280,
+      "height": 780,
+      "author": "TTTNIS",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AJeep_Wrangler_Unlimited_Sport_interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeep_Wrangler_Unlimited_Sport_interior.jpg",
+      "crop": [
+        0.372969,
+        0.57,
+        0.134063,
+        0.22
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.242812,
+        0.18,
+        0.414375,
+        0.68
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-057",
+      "make": "Jeep",
+      "model": "Grand Cherokee",
+      "aliases": [],
+      "detail": "Vertical vents beside the center touchscreen",
+      "image": "/cars/us-domestic-057.webp",
+      "width": 1280,
+      "height": 722,
+      "author": "TTTNIS",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File%3AJeep_Grand_Cherokee_Limited_interior.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_Limited_interior.jpg",
+      "crop": [
+        0.416406,
+        0.339335,
+        0.146875,
+        0.260388
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.309375,
+        0.180055,
+        0.360938,
+        0.639889
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-059",
+      "make": "Jeep",
+      "model": "Grand Wagoneer",
+      "aliases": [],
+      "detail": "Rotary gear selector below a second touchscreen",
+      "image": "/cars/us-domestic-059.webp",
+      "width": 1280,
+      "height": 699,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_Jeep_Grand_Wagoneer_interior.jpg",
+      "crop": [
+        0.454688,
+        0.699571,
+        0.13125,
+        0.240343
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.339844,
+        0.310443,
+        0.360156,
+        0.659514
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-060",
+      "make": "Jeep",
+      "model": "Wagoneer S",
+      "aliases": [],
+      "detail": "Thin front lamp and seven grille slots",
+      "image": "/cars/us-domestic-060.webp",
+      "width": 1280,
+      "height": 833,
+      "author": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_Jeep_Wagoneer_S_Launch_Edition_4xe,_front_NYIAS_2025.jpg",
+      "crop": [
+        0.351562,
+        0.309724,
+        0.15625,
+        0.240096
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.271094,
+        0.154862,
+        0.357812,
+        0.54982
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-061",
+      "make": "Ram",
+      "model": "1500",
+      "aliases": [],
+      "detail": "Rotary truck gear selector beside the radio",
+      "image": "/cars/us-domestic-061.webp",
+      "width": 1280,
+      "height": 720,
+      "author": "deathpallie325",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021_Ram_1500_interior.jpg",
+      "crop": [
+        0.325,
+        0.475,
+        0.129688,
+        0.230556
+      ]
+    },
+    "clue": {
+      "category": "gear controls",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.279687,
+        0.240278,
+        0.360156,
+        0.640278
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-065",
+      "make": "Ram",
+      "model": "ProMaster City",
+      "aliases": [],
+      "detail": "Rear quarter-window blanking panel",
+      "image": "/cars/us-domestic-065.webp",
+      "width": 1280,
+      "height": 797,
+      "author": "TaurusEmerald",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Siemens_Ram_ProMaster_City.jpg",
+      "crop": [
+        0.592828,
+        0.31,
+        0.174344,
+        0.28
+      ]
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "hard",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.494523,
+        0.15,
+        0.410953,
+        0.66
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-067",
+      "make": "Rivian",
+      "model": "R1S",
+      "aliases": [],
+      "detail": "Cargo quarter-window beside the contrasting rear pillar",
+      "image": "/cars/us-domestic-067.webp",
+      "width": 1280,
+      "height": 852,
+      "author": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rivian_R1S_IMG_6123.jpg",
+      "crop": [
+        0.54375,
+        0.380282,
+        0.132812,
+        0.199531
+      ]
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "medium",
+      "segment": "special",
+      "era": "modern",
+      "hintCrop": [
+        0.426563,
+        0.230047,
+        0.266406,
+        0.400235
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-068",
+      "make": "Lucid",
+      "model": "Air",
+      "aliases": [],
+      "detail": "Rear light strip and boot lip",
+      "image": "/cars/us-domestic-068.webp",
+      "width": 1280,
+      "height": 960,
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucid_Air.jpg",
+      "crop": [
+        0.5175,
+        0.42,
+        0.165,
+        0.22
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "performance",
+      "era": "modern",
+      "hintCrop": [
+        0.43,
+        0.2,
+        0.42,
+        0.56
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-069",
+      "make": "Lucid",
+      "model": "Gravity",
+      "aliases": [],
+      "detail": "Headlamp and front air intake",
+      "image": "/cars/us-domestic-069.webp",
+      "width": 1280,
+      "height": 853,
+      "author": "Joseph Zadeh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lucid_gravity.jpg",
+      "crop": [
+        0.606699,
+        0.275,
+        0.166602,
+        0.25
+      ]
+    },
+    "clue": {
+      "category": "lighting",
+      "difficulty": "medium",
+      "segment": "everyday",
+      "era": "modern",
+      "hintCrop": [
+        0.45675,
+        0.14,
+        0.4265,
+        0.64
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-071",
+      "make": "Hennessey",
+      "model": "Venom F5",
+      "aliases": [],
+      "detail": "Headlamp and sculpted bonnet",
+      "image": "/cars/us-domestic-071.webp",
+      "width": 1280,
+      "height": 914,
+      "author": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hennessey_Venom_F5.jpg",
+      "crop": [
+        0.400742,
+        0.355,
+        0.178516,
+        0.25
+      ]
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "medium",
+      "segment": "special",
+      "era": "modern",
+      "hintCrop": [
+        0.298641,
+        0.18,
+        0.442719,
+        0.62
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-072",
+      "make": "SSC",
+      "model": "Tuatara",
+      "aliases": [],
+      "detail": "Tall upright touchscreen and center-tunnel trim",
+      "image": "/cars/us-domestic-072.webp",
+      "width": 1280,
+      "height": 924,
+      "author": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_SSC_Tuatara_Striker_interior_at_Waveny_Park_2024.jpg",
+      "crop": [
+        0.539062,
+        0.49026,
+        0.202344,
+        0.280303
+      ]
+    },
+    "clue": {
+      "category": "dashboard",
+      "difficulty": "hard",
+      "segment": "special",
+      "era": "modern",
+      "hintCrop": [
+        0.359375,
+        0.219697,
+        0.461719,
+        0.63961
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-073",
+      "make": "Czinger",
+      "model": "21C",
+      "aliases": [],
+      "detail": "Carbon bucket-seat shell and triangular aperture",
+      "image": "/cars/us-domestic-073.webp",
+      "width": 1280,
+      "height": 853,
+      "author": "Prova MO",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Czinger_21C_blackbird_interior_at_Quail_2023.jpg",
+      "crop": [
+        0.510156,
+        0.509965,
+        0.160156,
+        0.240328
+      ]
+    },
+    "clue": {
+      "category": "upholstery",
+      "difficulty": "hard",
+      "segment": "special",
+      "era": "modern",
+      "hintCrop": [
+        0.453125,
+        0.225088,
+        0.392969,
+        0.589683
+      ]
+    },
+    "visualReview": true
+  },
+  {
+    "car": {
+      "id": "us-domestic-074",
+      "make": "Rezvani",
+      "model": "Tank",
+      "aliases": [],
+      "detail": "Angular side-door sculpting",
+      "image": "/cars/us-domestic-074.webp",
+      "width": 1279,
+      "height": 853,
+      "author": "Vincehive",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rezvani_tank.jpg",
+      "crop": [
+        0.390149,
+        0.410317,
+        0.160281,
+        0.240328
+      ]
+    },
+    "clue": {
+      "category": "bodywork",
+      "difficulty": "medium",
+      "segment": "special",
+      "era": "modern",
+      "hintCrop": [
+        0.178264,
+        0.200469,
+        0.413604,
+        0.620164
+      ]
+    },
+    "visualReview": true
+  }
+]

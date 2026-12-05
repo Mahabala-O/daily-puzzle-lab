@@ -1,0 +1,11 @@
+{
+  "sourceUrl": "https://www.fueleconomy.gov/feg/epadata/vehicles.csv",
+  "documentationUrl": "https://www.fueleconomy.gov/feg/ws/index.shtml",
+  "sourceLastModified": "2026-11-20T14:30:23Z",
+  "sha256": "b8d177982bdee2decec93e06f83dfbae00bb791fcacb3ecac265447e0c59c23a",
+  "certificationRecords": 50744,
+  "firstModelYear": 1984,
+  "lastModelYear": 2027,
+  "grouping": "EPA baseModel; certified trim/model forms retained as aliases. Missing baseModel uses original model. Certification is not retail-delivery proof.",
+  "coverage": "1984+ EPA passenger/light-vehicle records; not an all-history U.S. sales catalogue."
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" fill="none">
+  <title>In Detail</title>
+  <desc>A sculpted headlight with three projector lenses, framed by orange crop marks.</desc>
+  <style>
+    :root { color: #161616; --orange: #ff5a1f; }
+    .seam { stroke: currentColor; stroke-width: 1.5; opacity: .28; }
+    .shell { stroke: currentColor; stroke-width: 3.5; }
+    .rail { stroke: currentColor; stroke-width: 2; opacity: .55; }
+    .lens { fill: currentColor; fill-opacity: .07; stroke: currentColor; stroke-width: 2.5; }
+    .glint { stroke: currentColor; stroke-width: 2; opacity: .6; }
+    .crop { stroke: var(--orange); stroke-width: 3.5; }
+    @media (prefers-color-scheme: dark) { :root { color: #efeee9; --orange: #ff6a33; } }
+  </style>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path class="seam" d="M25 40C98 16 171 16 251 34M29 115C105 129 189 127 249 110"/>
+    <path class="shell" d="M41 58C82 37 127 35 171 42L238 53C243 54 244 59 240 64L214 94C210 99 204 102 196 102L79 97C62 94 50 80 41 58Z"/>
+    <path class="rail" d="M60 53C103 43 136 44 171 49L225 58M72 87L199 92"/>
+    <circle class="lens" cx="90" cy="68" r="13"/>
+    <circle class="lens" cx="134" cy="70" r="15"/>
+    <circle class="lens" cx="182" cy="74" r="17"/>
+    <path class="glint" d="M85 63L92 70M128 64L136 72M175 67L184 76"/>
+    <path class="crop" d="M111 54V41H124M144 41H157V54M157 86V99H144M124 99H111V86"/>
+  </g>
+</svg>

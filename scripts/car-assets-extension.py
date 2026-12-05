@@ -74,7 +74,7 @@ if '--prepare' in sys.argv or '--publish' in sys.argv:
  primary_specs=json.loads((ROOT/'scripts/car-assets-extension-crops.json').read_text())
  variants=json.loads((ROOT/'scripts/car-assets-variants.json').read_text())
  profiles=json.loads((ROOT/'scripts/car-assets-profiles.json').read_text())
- bank=json.loads((ROOT/'src/detail/cars.json').read_text());original=[b for b in bank if re.fullmatch(r'car-0\d\d|car-100',b['id'])]
+ bank=json.loads((ROOT/'src/detail/cars.json').read_text());extras=[b for b in bank if b['id'].startswith('us-')];original=[b for b in bank if re.fullmatch(r'car-0\d\d|car-100',b['id'])]
  assert len(original)==100
  fixes=json.loads((ROOT/'scripts/car-assets-primary-fixes.json').read_text())
  original=[fixes.get(b['id'],{}).get('entry',b) for b in original]
@@ -95,14 +95,14 @@ if '--prepare' in sys.argv or '--publish' in sys.argv:
  if hint_overrides.exists():
   for id,spec in json.loads(hint_overrides.read_text()).items():
    b=by_id[id];im=Image.open(ROOT/'public'/b['image'].lstrip('/'));clues[id]['hintCrop']=rect(im,spec)
- bank=original+new
+ bank=original+new+extras
  # Every new wider hint must retain the original clue as it adds context.
  for b in new:
   x,y,w,h=b['crop'];hx,hy,hw,hh=clues[b['id']]['hintCrop']
   ex,ey=2/b['width'],2/b['height']
   assert hx<=x+ex and hy<=y+ey and hx+hw>=x+w-ex and hy+hh>=y+h-ey, b['id']
  assert len(bank)>=250
- assert len({b['make']+'\x00'+b['model'] for b in bank})==200
+ assert len({b['make']+'\x00'+b['model'] for b in original+new})==200
  assert len({b['id'] for b in bank})==len(bank)
  for b in bank:
   assert b['author'] and b['licenseUrl'].startswith('https://'), (b['id'],b['author'],b['licenseUrl'])
@@ -126,7 +126,9 @@ if '--prepare' in sys.argv or '--publish' in sys.argv:
   for s in sources:
    b=next(b for b in bank if b['id']==s['id']);embed_source_xmp(DEST/(s['id'][-3:]+'.webp'),b)
   credits=['# Car photograph credits','','Each photograph was resized and converted to WebP. The game displays selected crops. Photographs are licensed independently of application code. For CC BY-SA photographs, resized and cropped adaptations remain available under the same Creative Commons license as their source.','','| File | Car | Photographer | License | Original |','| --- | --- | --- | --- | --- |']
+  credited=set()
   for b in bank:
-   if b['id'] not in {s['id'] for s in sources}|set(by_id):continue
+   if b['image'] in credited:continue
+   credited.add(b['image'])
    author=b['author'].replace('|','\\|').replace('\n',' ');credits.append(f"| {b['image'].rsplit('/',1)[1]} | {b['make']} {b['model']} | {author} | [{b['license']}]({b['licenseUrl']}) | [Source]({b['sourceUrl']}) |")
   (DEST/'CREDITS.md').write_text('\n'.join(credits)+'\n');print('Published atomically.',flush=True)
