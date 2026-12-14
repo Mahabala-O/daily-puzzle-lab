@@ -129,7 +129,7 @@ function showSummary() {
     countdown.textContent = formatCountdown(msUntilTomorrow());
   }, 1000);
 
-  // Hand off to the next unplayed game today, or to stats once all three are done (F20).
+  // Hand off to the next unplayed game today, or to stats once every game is done (F20).
   const handoff = nextPuzzleLink('close');
   main.className = 'card summary';
   main.replaceChildren(

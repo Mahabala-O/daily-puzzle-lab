@@ -1,0 +1,200 @@
+/* Pub Argument: two typographic car cards on the shared lab case. In Detail is the reference frame. */
+
+.pub-app ::selection { background: var(--primary); color: var(--primary-ink); }
+.daily-link { display: inline-flex; align-items: center; min-height: 24px; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
+.daily-link:hover { color: var(--ink); text-decoration-color: currentColor; }
+.pub-icon { display: inline-block; width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+
+/* ---------- round strip: ten numbers, a check or cross once played ---------- */
+
+.pub-rounds li { justify-content: center; gap: 6px; padding-inline: 4px; }
+.round-number { font: 500 15px 'DM Mono', monospace; font-variant-numeric: tabular-nums; }
+.pub-rounds .current .round-number { font-weight: 700; }
+.pub-rounds .pub-icon { width: 15px; height: 15px; }
+.pub-rounds .missed { color: var(--ink-2); }
+
+/* ---------- the game card ---------- */
+
+.pub-game { display: grid; gap: 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+.pub-kicker { font: 500 12px 'DM Mono', monospace; color: var(--muted); letter-spacing: 0.02em; }
+.pub-head h2 { font-size: 34px; line-height: 1.08; letter-spacing: -0.03em; margin-top: 6px; text-wrap: balance; }
+.pub-game h2[tabindex='-1']:focus { outline: none; }
+
+.pub-pair { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px; align-items: stretch; }
+.pub-vs { align-self: center; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); font: 500 13px 'DM Mono', monospace; color: var(--muted); }
+
+/* A card: identity on top, the figure at the foot. Before the reveal the whole card is the button. */
+.pc {
+  position: relative; display: grid; grid-template-rows: 1fr auto; gap: 18px; min-width: 0; min-height: 230px;
+  padding: 20px 22px 18px; border-radius: 14px; text-align: left; color: var(--ink);
+  background: var(--well); box-shadow: inset 0 0 0 1px var(--well-line);
+  transition: box-shadow 0.15s, transform 0.15s, background-color 0.2s;
+}
+.pc-pick:hover { box-shadow: inset 0 0 0 1px var(--faint), var(--shadow-lift); transform: translateY(-2px); background: var(--panel); }
+.pc-pick:active { transform: translateY(0); }
+.pc-pick:focus-visible { outline-offset: 3px; }
+.pc-id { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-width: 0; }
+.pc-make { font-size: 15px; font-weight: 700; color: var(--ink-2); }
+.pc-model { font-size: 32px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; overflow-wrap: anywhere; text-wrap: balance; }
+.pc-variant { margin-top: 6px; font-size: 15px; line-height: 1.35; color: var(--ink-2); overflow-wrap: anywhere; }
+.pc-meta { margin-top: 6px; font: 400 12px/1.5 'DM Mono', monospace; color: var(--muted); overflow-wrap: anywhere; }
+.pc-key { position: absolute; top: 14px; right: 14px; display: none; font: 500 12px 'DM Mono', monospace; padding: 2px 7px; border-radius: 5px; background: var(--panel); border: 1px solid var(--faint); border-bottom-width: 2px; color: var(--ink); }
+
+.pc-readout { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'label source' 'figure figure'; align-items: baseline; gap: 2px 12px; padding-top: 14px; border-top: 1px dashed var(--faint); }
+.pc-label { grid-area: label; font: 400 12px 'DM Mono', monospace; color: var(--muted); }
+.pc-figure { grid-area: figure; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; min-width: 0; }
+.pc-value { font: 500 40px/1.1 'DM Mono', monospace; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.pc-value.is-hidden { color: var(--muted); }
+.pc-unit { font-size: 0.55em; letter-spacing: -0.01em; color: var(--ink-2); }
+.pc-conv { font: 400 15px 'DM Mono', monospace; color: var(--ink-2); white-space: nowrap; }
+.pc-mark { font: 500 12px 'DM Mono', monospace; color: var(--accent-text); margin-left: 3px; vertical-align: super; letter-spacing: 0; }
+.pc-source { grid-area: source; justify-self: end; display: inline-flex; align-items: center; min-height: 24px; font-size: 13px; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 3px; }
+.pc-source:hover { color: var(--ink); text-decoration-color: currentColor; }
+
+/* Revealed: the winner takes the orange ring and the panel white; the other stays in the well. */
+.pc.is-winner { background: var(--panel); box-shadow: inset 0 0 0 2px var(--accent); }
+.pc-tags { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; position: absolute; top: 14px; right: 14px; max-width: calc(100% - 28px); }
+/* The tags sit where the key badge was, so a long model name keeps clear of them. */
+.pc-id:has(.pc-tags) .pc-make { padding-right: 11em; }
+.pc-tag { display: inline-flex; align-items: center; gap: 4px; padding: 4px 9px; border-radius: 8px; font: 500 12px 'DM Mono', monospace; white-space: nowrap; }
+.pc-tag .pub-icon { width: 14px; height: 14px; }
+.pc-tag.win { background: var(--primary); color: var(--primary-ink); }
+.pc-tag.pick { background: var(--ink); color: var(--panel); }
+.pc-tag.pick.wrong { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--faint); }
+.pc-tag.champ { background: var(--panel); color: var(--ink); box-shadow: inset 0 0 0 1px var(--faint); }
+
+.pub-hint { color: var(--ink-2); font-size: 14px; text-align: center; }
+.pub-hint kbd, .key-hint kbd { font: 500 12px 'DM Mono', monospace; padding: 2px 7px; border-radius: 5px; background: var(--panel); border: 1px solid var(--faint); border-bottom-width: 2px; color: var(--ink); }
+.key-only, .key-hint { display: none; }
+
+/* ---------- the verdict ---------- */
+
+.pub-verdict { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px 24px; padding-top: 18px; border-top: 1px solid var(--line); }
+.verdict-text { display: grid; gap: 4px; min-width: 0; }
+.verdict-mark { display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
+.is-right .verdict-mark { color: var(--accent-text); }
+.verdict-mark .pub-icon { width: 22px; height: 22px; }
+.verdict-line { color: var(--ink-2); }
+.verdict-go { display: grid; gap: 6px; justify-items: center; }
+.pub-next, .pub-again { min-width: 220px; min-height: 48px; }
+.key-hint { font-size: 13px; color: var(--ink-2); text-align: center; }
+.pub-notes { list-style: none; display: grid; gap: 4px; margin-top: -6px; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+.pub-notes li { display: flex; gap: 6px; max-width: 90ch; }
+.pub-notes .pc-mark { margin: 0; vertical-align: baseline; }
+
+/* ---------- end of a Keep arguing run ---------- */
+
+.run-end { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px 24px; padding: 18px 20px; border-radius: 14px; background: var(--display); color: var(--display-ink); }
+.run-end .summary-score span { color: var(--display-muted); }
+.run-end .summary-line { color: var(--display-muted); margin-top: 6px; }
+.run-actions { display: grid; gap: 10px; justify-items: stretch; }
+.run-actions .secondary { background: transparent; color: var(--display-ink); box-shadow: inset 0 0 0 1px var(--display-line); }
+.run-actions .daily-link { justify-self: center; color: var(--display-muted); }
+.run-actions .daily-link:hover { color: var(--display-ink); }
+
+/* ---------- the day's summary ---------- */
+
+.pub-summary { grid-template-columns: minmax(0, 1fr) minmax(0, 300px); grid-template-areas: 'head actions' 'list actions'; grid-template-rows: auto 1fr; gap: 0 40px; align-items: start; }
+.pub-summary .summary-head { grid-area: head; }
+.pub-summary .pub-breakdown { grid-area: list; }
+.pub-summary .summary-actions { grid-area: actions; }
+.summary-head h2 { font-size: 34px; letter-spacing: -0.03em; line-height: 1.1; text-wrap: balance; }
+.summary-line { margin-top: 10px; color: var(--ink-2); }
+.summary-actions { display: grid; gap: 14px; }
+.summary-score { font: 500 76px/1 'DM Mono', monospace; letter-spacing: -0.04em; }
+.summary-score span { font-size: 22px; letter-spacing: -0.02em; color: var(--ink-2); }
+.summary-squares { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; max-width: 280px; }
+/* Misses are a muted 'off' square in both themes: only a hit carries the accent. */
+.summary-squares i { aspect-ratio: 1; border-radius: 4px; background: var(--faint); }
+.summary-squares i.on { background: var(--accent); }
+.summary-actions .share { margin: 0; font-size: 13px; overflow-wrap: anywhere; }
+.keep-box { display: grid; gap: 6px; }
+.keep-box p { font-size: 13px; color: var(--ink-2); text-align: center; }
+.next-set { color: var(--ink-2); font-size: 14px; }
+.pub-breakdown { list-style: none; display: grid; margin-top: 18px; }
+.pub-breakdown li { display: grid; grid-template-columns: 2ch minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.bd-n { font: 500 14px 'DM Mono', monospace; color: var(--muted); }
+.bd-text { display: grid; gap: 2px; min-width: 0; }
+.bd-q { font-size: 13px; color: var(--ink-2); }
+.bd-cars { font-size: 15px; overflow-wrap: anywhere; }
+.bd-cars b { font-weight: 700; }
+.bd-vs { color: var(--ink-2); }
+.bd-mark { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--line); }
+.is-right .bd-mark { color: var(--accent-text); box-shadow: inset 0 0 0 1.5px var(--accent); }
+
+/* ---------- below the card ---------- */
+
+.pub-alt { color: var(--ink-2); font-size: 15px; }
+.pub-help { border-bottom: 1px solid var(--line); padding: 0 0 16px; }
+.pub-help summary { cursor: pointer; font-size: 16px; font-weight: 700; padding: 8px 0; min-height: 44px; }
+.pub-help p { margin-top: 12px; max-width: 68ch; color: var(--ink-2); }
+.storage-note { background: var(--well); padding: 14px; border: 1px solid var(--line); border-radius: 8px; }
+
+/* ---------- motion: the figures land, the winner's ring draws in ---------- */
+
+.just-revealed .pc-figure { animation: figure-in 420ms cubic-bezier(.16, 1, .3, 1) both; }
+.just-revealed .pc:last-of-type .pc-figure { animation-delay: 90ms; }
+.just-revealed .pc-tags, .just-revealed .pub-verdict { animation: fade-in 320ms ease-out both; }
+@keyframes figure-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+
+@media (hover: hover) and (pointer: fine) {
+  .pc-key { display: inline-block; }
+  .key-only, .key-hint { display: inline; }
+  .key-hint { display: block; }
+  .touch-only { display: none; }
+}
+
+@media (max-width: 820px) {
+  .pub-game { padding: 18px; }
+  .pub-head h2 { font-size: 28px; }
+  .pc { min-height: 200px; padding: 18px; }
+  .pc-model { font-size: 27px; }
+  .pc-value { font-size: 32px; }
+  .pub-summary { grid-template-columns: minmax(0, 1fr) minmax(0, 260px); gap: 0 24px; }
+}
+
+@media (max-width: 600px) {
+  #app.pub-app { gap: 14px; }
+  .pub-rounds li { padding: 7px 0; }
+  .round-number { font-size: 13px; }
+  /* On a phone the check or cross stands in for a finished round's number. */
+  .pub-rounds .finished .round-number { display: none; }
+  .pub-game { padding: 14px; gap: 14px; }
+  .pub-head h2 { font-size: 24px; margin-top: 4px; }
+  /* Stacked: identity on the left, the figure on the right, vs on the seam. */
+  .pub-pair { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .pub-vs { justify-self: center; width: 36px; height: 36px; margin: -8px 0; position: relative; z-index: 1; font-size: 12px; }
+  .pc { min-height: 0; grid-template-rows: none; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; padding: 14px; }
+  .pc-pick:hover { transform: none; }
+  .pc-make { font-size: 13px; }
+  .pc-model { font-size: 22px; }
+  .pc-variant { margin-top: 3px; font-size: 13px; }
+  .pc-meta { margin-top: 3px; font-size: 11px; }
+  .pc-readout { grid-template-columns: auto; grid-template-areas: 'label' 'figure' 'source'; justify-items: end; align-content: center; text-align: right; padding: 0 0 0 12px; border-top: 0; border-left: 1px dashed var(--faint); min-width: 84px; }
+  .pc-figure { flex-direction: column; align-items: flex-end; gap: 0; }
+  .pc-value { font-size: 24px; }
+  .pc-unit { font-size: 0.55em; letter-spacing: -0.01em; color: var(--ink-2); }
+.pc-conv { font-size: 12px; }
+  .pc-tags { position: static; justify-content: flex-start; margin-bottom: 6px; max-width: none; }
+  .pc-id:has(.pc-tags) .pc-make { padding-right: 0; }
+  .pub-verdict { grid-template-columns: minmax(0, 1fr); padding-top: 14px; }
+  .verdict-mark { font-size: 19px; }
+  .verdict-line { font-size: 15px; }
+  .pub-next, .pub-again { width: 100%; min-width: 0; }
+  .run-end { grid-template-columns: minmax(0, 1fr); padding: 16px; }
+  .pub-summary { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'head' 'actions' 'list'; grid-template-rows: none; }
+  .pub-summary .summary-actions { margin-top: 18px; }
+  .summary-head h2 { font-size: 28px; }
+  .summary-score { font-size: 60px; }
+  .pub-breakdown li { gap: 10px; }
+}
+
+@media (max-width: 600px), (pointer: coarse) {
+  .pub-next, .pub-again, .run-actions .secondary { min-height: 48px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pub-app *, .pub-app *::before, .pub-app *::after { animation: none !important; transition: none !important; }
+  .pc-pick:hover { transform: none; }
+}

@@ -6,7 +6,11 @@ import { puzzleNumber } from '../how-early/daily.ts';
 import { ROUNDS as CLOSE_ROUNDS } from '../close/puzzles.ts';
 import { dayNumber } from '../close/store.ts';
 import { barList, calendar, columnChart, segmented } from './chart.ts';
-import { calendarWeeks, CLOSE_MAX, dateKey, EARLY_MAX, DETAIL_MAX, loadHistory, mean, streaks, summarize, type CloseDay, type EarlyDay, type DetailDay, type Summary } from './data.ts';
+import { calendarWeeks, CLOSE_MAX, dateKey, EARLY_MAX, DETAIL_MAX, loadHistory, mean, PUB_MAX, streaks, summarize, type CloseDay, type EarlyDay, type DetailDay, type PubDay, type Summary } from './data.ts';
+import { countWord, GAMES_WORD, TODAY_GAMES } from '../today.ts';
+import { dayNumber as pubDayNumber, loadStats as loadPubStats, mergeStats as mergePubStats } from '../pub/store.ts';
+import { STATS as PUB_STATS } from '../pub/questions.ts';
+import { STAT_KEYS } from '../pub/types.ts';
 
 const root = document.querySelector<HTMLDivElement>('#app')!;
 const DAY_MS = 86_400_000;
@@ -33,6 +37,7 @@ try {
 }
 
 const history = loadHistory();
+const allDays: { date: Date }[] = [...history.close, ...history.early, ...history.detail, ...history.pub];
 
 /* ---------------------------------------------------------------- pieces */
 
@@ -86,32 +91,76 @@ function empty(text: string): HTMLElement {
 
 function overview(): HTMLElement {
   const done = new Map<string, number>();
-  for (const d of [...history.close, ...history.early, ...history.detail]) done.set(dateKey(d.date), (done.get(dateKey(d.date)) ?? 0) + 1);
+  for (const d of allDays) done.set(dateKey(d.date), (done.get(dateKey(d.date)) ?? 0) + 1);
   const index = (d: Date) => Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY_MS);
   const days = [...done.keys()].map((k) => {
     const [y, m, d] = k.split('-').map(Number);
     return index(new Date(y, m - 1, d));
   });
   const lab = streaks(days, index(todayStart));
-  const allThree = [...done.values()].filter((n) => n === 3).length;
+  const games = TODAY_GAMES.length;
+  const allGames = [...done.values()].filter((n) => n >= games).length;
   const narrow = matchMedia('(max-width: 600px)').matches;
   // Start just before the first saved day rather than months of empty weeks (F27).
-  const firstDay = [...history.close, ...history.early, ...history.detail].reduce<Date | null>((a, d) => (a && +a <= +d.date ? a : d.date), null);
+  const firstDay = allDays.reduce<Date | null>((a, d) => (a && +a <= +d.date ? a : d.date), null);
   const weeks = calendarWeeks(firstDay, todayStart, narrow ? 16 : 26);
 
   return section('overview', 'Every game', 'Your days in the lab', null,
     h('div', { class: 'tiles' },
       tile('Days played', String(done.size), 'at least one game'),
-      tile('All three games', String(allThree), done.size ? `${pct(allThree / done.size)} of your days` : 'nothing yet'),
+      tile(`All ${GAMES_WORD} games`, String(allGames), done.size ? `${pct(allGames / done.size)} of your days` : 'nothing yet'),
       tile('Squint streak', String(lab.current), `best ${lab.best}`, lab.current > 0 ? 'hot' : ''),
-      tile('Games finished', String(history.close.length + history.early.length + history.detail.length), 'all time')),
+      tile('Games finished', String(allDays.length), 'all time')),
     h('div', { class: 'cal-wrap' },
-      calendar(done, todayStart, weeks, dateKey, 3),
+      calendar(done, todayStart, weeks, dateKey, games),
       h('ul', { class: 'legend cal-legend' },
         h('li', {}, h('i', { class: 'cal-cell l0', 'aria-hidden': 'true' }), 'Nothing'),
         h('li', {}, h('i', { class: 'cal-cell l1', 'aria-hidden': 'true' }), 'One game'),
-        h('li', {}, h('i', { class: 'cal-cell l2', 'aria-hidden': 'true' }), 'Two games'),
-        h('li', {}, h('i', { class: 'cal-cell l3', 'aria-hidden': 'true' }), 'All three'))));
+        h('li', {}, h('i', { class: 'cal-cell l2', 'aria-hidden': 'true' }), games > 3 ? `Two to ${countWord(games - 1)}` : 'Two games'),
+        h('li', {}, h('i', { class: 'cal-cell l3', 'aria-hidden': 'true' }), `All ${GAMES_WORD}`))));
+}
+
+/** Times a question must have been asked before it can be called your best or toughest. */
+const PUB_LABEL_MIN = 5;
+
+function pubSection(): HTMLElement {
+  const all = history.pub;
+  const days = inRange(all);
+  const record = loadPubStats();
+  const runNote = record.runs ? h('p', { class: 'empty' }, `Keep arguing: best run ${record.bestRun} in a row, over ${record.runs} ${record.runs === 1 ? 'run' : 'runs'}.`) : null;
+  if (!all.length) return section('pub', 'Car specs', 'Pub Argument', '../pub-argument/', empty('No finished days yet.'), runNote);
+  if (!days.length) return section('pub', 'Car specs', 'Pub Argument', '../pub-argument/', h('p', { class: 'empty' }, 'Nothing in this range. Try “All time”.'), runNote);
+  const sum = summarize(days, (d: PubDay) => d.score, pubDayNumber());
+  sum.streaks = streaks(all.map((d) => d.n), pubDayNumber());
+  const rounds = days.flatMap((d) => d.rounds);
+  const right = rounds.filter((r) => r.correct).length;
+  const byStat = STAT_KEYS.map((k) => {
+    const asked = rounds.filter((r) => r.stat === k);
+    return { label: PUB_STATS[k].label, asked: asked.length, value: asked.length ? (asked.filter((r) => r.correct).length / asked.length) * 100 : 0 };
+  }).filter((b) => b.asked);
+  // Best and toughest only when there is enough to go on: asked at least
+  // PUB_LABEL_MIN times, and a clear leader (no tie) at either end.
+  const eligible = byStat.filter((b) => b.asked >= PUB_LABEL_MIN).sort((a, b) => b.value - a.value);
+  const top = eligible.length > 1 && eligible[0].value > eligible[1].value ? eligible[0] : null;
+  const bottom = eligible.length > 1 && eligible[eligible.length - 1].value < eligible[eligible.length - 2].value ? eligible[eligible.length - 1] : null;
+  const dist = Array.from({ length: PUB_MAX + 1 }, (_, k) => days.filter((d) => d.score === k).length);
+  const lo = Math.min(...days.map((d) => d.score)), hi = Math.max(...days.map((d) => d.score));
+  return section('pub', 'Car specs', 'Pub Argument', '../pub-argument/', tiles(sum, PUB_MAX),
+    h('div', { class: 'block' },
+      h('h3', {}, 'Daily scores', h('span', { class: 'key' }, h('i', { class: 'k-bar' }), 'right', h('i', { class: 'k-line' }), '7-day average')),
+      chartFor(days, (d: PubDay) => d.score, PUB_MAX, [0, 5, 10], '/ 10')),
+    h('div', { class: 'split' },
+      h('div', { class: 'block' },
+        h('h3', {}, 'Score distribution', h('span', { class: 'key' }, 'days')),
+        // From your best score down to your worst, so the bars stay few and in order.
+        barList(dist.map((n, k) => ({ label: `${k} right`, value: n })).slice(lo, hi + 1).reverse(), Math.max(1, ...dist))),
+      h('div', { class: 'block' },
+        h('h3', {}, 'Right by question', h('span', { class: 'key' }, '% right')),
+        barList(byStat.map((b) => ({ label: b.label, value: b.value, note: b === top ? 'your best' : b === bottom ? 'your toughest' : undefined })), 100),
+        h('dl', { class: 'facts gap' },
+          h('dt', {}, 'Rounds called right'), h('dd', {}, String(right), h('small', {}, ` of ${rounds.length} · ${pct(right / rounds.length)}`)),
+          h('dt', {}, 'Perfect days'), h('dd', {}, String(days.filter((d) => d.score === PUB_MAX).length)),
+          h('dt', {}, 'Best Keep arguing run'), h('dd', {}, String(record.bestRun), h('small', {}, record.runs ? ` in a row · ${record.runs} ${record.runs === 1 ? 'run' : 'runs'}` : ' · not played yet'))))));
 }
 
 function detailSection(): HTMLElement {
@@ -207,10 +256,11 @@ function earlySection(): HTMLElement {
 }
 
 function historySection(): HTMLElement {
-  const rows = new Map<string, { date: Date; close?: CloseDay; early?: EarlyDay; detail?: DetailDay }>();
+  const rows = new Map<string, { date: Date; close?: CloseDay; early?: EarlyDay; detail?: DetailDay; pub?: PubDay }>();
   for (const d of history.close) rows.set(dateKey(d.date), { ...(rows.get(dateKey(d.date)) ?? { date: d.date }), close: d });
   for (const d of history.early) rows.set(dateKey(d.date), { ...(rows.get(dateKey(d.date)) ?? { date: d.date }), early: d });
   for (const d of history.detail) rows.set(dateKey(d.date), { ...(rows.get(dateKey(d.date)) ?? { date: d.date }), detail: d });
+  for (const d of history.pub) rows.set(dateKey(d.date), { ...(rows.get(dateKey(d.date)) ?? { date: d.date }), pub: d });
   const list = [...rows.values()].sort((a, b) => +b.date - +a.date);
   if (!list.length) return section('history', 'Every day', 'Previous days', null, h('p', { class: 'empty' }, 'Your finished days will show up here.'));
 
@@ -220,7 +270,7 @@ function historySection(): HTMLElement {
   const more = h('button', { type: 'button', class: 'secondary more' }, 'Show older days');
 
   function row(r: (typeof list)[number]): HTMLElement {
-    const c = r.close, e = r.early, detail = r.detail;
+    const c = r.close, e = r.early, detail = r.detail, pub = r.pub;
     const head = (name: string, score: Child) => h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, name), score);
     // Played games get their own cell; the rest fold into one quiet line (F27).
     const games: { name: string; cell: HTMLElement | null }[] = [
@@ -235,6 +285,9 @@ function historySection(): HTMLElement {
       { name: 'In Detail', cell: detail ? h('div', { class: 'day-game' },
         head('In Detail', h('span', { class: 'dg-score mono' }, String(detail.total), h('small', {}, ' / 500'))),
         h('p', { class: 'dg-detail' }, `${detail.correct} of 5 cars named · ${detail.scores.join(' / ')}`)) : null },
+      { name: 'Pub Argument', cell: pub ? h('div', { class: 'day-game' },
+        head('Pub Argument', h('span', { class: 'dg-score mono' }, String(pub.score), h('small', {}, ` / ${PUB_MAX}`))),
+        h('p', { class: 'dg-squares', role: 'img', 'aria-label': `${pub.score} of ${PUB_MAX} right` }, ...pub.rounds.map((x) => h('i', { class: x.correct ? 'on' : '' })))) : null },
     ];
     const missed = games.filter((g) => !g.cell).map((g) => g.name);
     return h('li', { class: 'day' },
@@ -256,7 +309,8 @@ function historySection(): HTMLElement {
 
 /* ---------------------------------------------------------------- backup */
 
-const PREFIXES = ['how-early:', 'close-enough:', 'in-detail:'];
+const PREFIXES = ['how-early:', 'close-enough:', 'in-detail:', 'pub-argument:'];
+const PUB_STATS_KEY = 'pub-argument:v1:stats';
 
 function playedCount(raw: string): number {
   try {
@@ -302,6 +356,12 @@ function backupSection(): HTMLElement {
       let added = 0;
       for (const [k, v] of entries) {
         const current = localStorage.getItem(k);
+        if (k === PUB_STATS_KEY) {
+          // Pub Argument's record holds the dailies and the Keep arguing best: merge, don't replace.
+          const merged = mergePubStats(current, v as string);
+          if (merged) { localStorage.setItem(k, JSON.stringify(merged)); added++; }
+          continue;
+        }
         if (current === null || (k.endsWith('record') || k.endsWith('stats') ? playedCount(v as string) > playedCount(current) : (v as string).length > current.length)) {
           localStorage.setItem(k, v as string);
           added++;
@@ -337,10 +397,10 @@ function render() {
     });
     return b;
   }));
-  body.replaceChildren(earlySection(), closeSection(), detailSection());
+  body.replaceChildren(earlySection(), closeSection(), detailSection(), pubSection());
 }
 
-const totalGames = history.close.length + history.early.length + history.detail.length;
+const totalGames = allDays.length;
 root.append(
   frameNav({ home: '../' }),
   frameHeader('Your stats', 'Every game you’ve finished in this browser',

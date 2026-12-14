@@ -1,5 +1,5 @@
 /**
- * Today's set across all three games: where each one stands, read from the
+ * Today's set across every game: where each one stands, read from the
  * games' own saves, and which one to play next. The hub's status chips and
  * every game's end screen use this, so they always agree.
  */
@@ -7,17 +7,27 @@ import { h } from './dom.ts';
 import { loadGame, puzzleNumber } from './how-early/daily.ts';
 import { dayNumber as closeDay, loadProgress as loadCloseProgress } from './close/store.ts';
 import { dailyProgress, dayNumber as detailDay } from './detail/store.ts';
+import { dayNumber as pubDay, dayState as pubDayState } from './pub/store.ts';
 
-export type GameId = 'early' | 'close' | 'detail';
+export type GameId = 'early' | 'close' | 'detail' | 'pub';
 export type PlayState = 'new' | 'playing' | 'done';
 export type TodayStates = Record<GameId, PlayState>;
 
-/** The three games in hub order. Paths are relative to the site root. */
+/** The games in hub order. Paths are relative to the site root. Counts in copy derive from its length. */
 export const TODAY_GAMES: readonly { id: GameId; name: string; path: string }[] = [
   { id: 'early', name: 'How Early?', path: 'how-early/' },
   { id: 'close', name: 'Close Enough', path: 'close-enough/' },
   { id: 'detail', name: 'In Detail', path: 'in-detail/' },
+  { id: 'pub', name: 'Pub Argument', path: 'pub-argument/' },
 ];
+
+const WORDS = ['none', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+/** "four" for 4, so copy like "All four done" follows the number of games. */
+export function countWord(n: number): string {
+  return WORDS[n] ?? String(n);
+}
+/** How many games make up today's set, as a word ("four"). */
+export const GAMES_WORD = countWord(TODAY_GAMES.length);
 
 export function howEarlyState(now = new Date()): PlayState {
   const game = loadGame(`day-${puzzleNumber(now)}`);
@@ -39,8 +49,12 @@ export function inDetailState(now = new Date()): PlayState {
   return done || progress?.rounds.some((r) => r.deadline !== null) ? 'playing' : 'new';
 }
 
+export function pubArgumentState(now = new Date()): PlayState {
+  return pubDayState(pubDay(now));
+}
+
 export function todayStates(now = new Date()): TodayStates {
-  return { early: howEarlyState(now), close: closeEnoughState(now), detail: inDetailState(now) };
+  return { early: howEarlyState(now), close: closeEnoughState(now), detail: inDetailState(now), pub: pubArgumentState(now) };
 }
 
 export type NextPuzzle =
@@ -64,7 +78,7 @@ export function nextPuzzle(current: GameId, states: TodayStates): NextPuzzle {
 
 /**
  * The end-screen handoff: a quiet link to the next unplayed game with a
- * three-mark tally of today's set, or to the stats page once all three are done.
+ * one-mark-per-game tally of today's set, or to the stats page once all are done.
  * `root` is the path from the current page to the site root.
  */
 export function nextPuzzleLink(current: GameId, root = '../', states: TodayStates = todayStates()): HTMLElement {
@@ -74,10 +88,10 @@ export function nextPuzzleLink(current: GameId, root = '../', states: TodayState
   if (next.kind === 'all-done') {
     return h('a', { class: 'next-puzzle all-done', href: `${root}stats/` },
       h('span', { class: 'np-line' }, tally, 'Today’s set'),
-      h('span', { class: 'np-name' }, 'All three done — see your stats', h('span', { class: 'np-go', 'aria-hidden': 'true' }, '→')));
+      h('span', { class: 'np-name' }, `All ${GAMES_WORD} done — see your stats`, h('span', { class: 'np-go', 'aria-hidden': 'true' }, '→')));
   }
   const href = next.id === current ? './' : `${root}${next.path}`;
-  return h('a', { class: 'next-puzzle', href, 'aria-label': `Next puzzle: ${next.name}. ${next.left} of 3 left today.` },
-    h('span', { class: 'np-line' }, tally, h('span', {}, 'Next puzzle · ', h('span', { class: 'np-left' }, `${next.left} of 3 left`))),
+  return h('a', { class: 'next-puzzle', href, 'aria-label': `Next puzzle: ${next.name}. ${next.left} of ${TODAY_GAMES.length} left today.` },
+    h('span', { class: 'np-line' }, tally, h('span', {}, 'Next puzzle · ', h('span', { class: 'np-left' }, `${next.left} of ${TODAY_GAMES.length} left`))),
     h('span', { class: 'np-name' }, next.name, h('span', { class: 'np-go', 'aria-hidden': 'true' }, '→')));
 }

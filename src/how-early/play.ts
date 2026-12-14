@@ -319,7 +319,7 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       }
     }
 
-    // Hand off to the next unplayed game today, or to stats once all three are done (F20).
+    // Hand off to the next unplayed game today, or to stats once every game is done (F20).
     const handoff = nextPuzzleLink('early');
     const summary =
       count === MAX_PICKS ? 'Three picks, all banked.' : count ? `${count} of ${MAX_PICKS} picks banked.` : 'No picks this time.';

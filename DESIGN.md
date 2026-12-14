@@ -191,11 +191,11 @@ The shared brand reduces from 30px to 24px at the shell breakpoint; the round he
 
 ## Layout
 
-The shared shell is centered with a maximum width of 1080px, padding `28px 24px 40px` and a 20px grid gap. At 820px it uses `16px 16px 28px` and 14px gaps. Shared game cards place the stage alongside a 270px control panel, with 32px column gaps, then stack at 820px. The hub uses an auto-filling grid with a 420px minimum that contracts to available width and 18px gaps.
+The shared shell is centered with a maximum width of 1080px, padding `28px 24px 40px` and a 20px grid gap. At 820px it uses `16px 16px 28px` and 14px gaps. Shared game cards place the stage alongside a 270px control panel, with 32px column gaps, then stack at 820px. The hub uses an auto-filling grid with a 420px minimum that contracts to available width and 18px gaps; from 900px the four cards sit two by two.
 
 In Detail uses a local `1.2fr / .85fr` photo/control grid with 34px gaps and 24px padding. At 820px it becomes equal columns with 22px gaps and 18px padding; at 600px it stacks with 16px gaps and 14px padding. Its square photo is locally capped at 300px and 32vh on narrow screens, expanding to 36vh on reveal. In-game statistics change from six columns to three at 820px. These are local adaptations, not replacements for the shared shell.
 
-The central statistics page inherits the same shell, card, well and control tokens. Its history has four desktop columns (date plus three games), stacking at 820px; its tiles become two columns at that breakpoint. Calendar legends wrap. Statistics-specific rarity, calendar and trend colors remain local to `src/stats/style.css`; the shared palette is unchanged. Central statistics also use Inter Tight for tile values and history scores, a local exception to the game readout pairing.
+The central statistics page inherits the same shell, card, well and control tokens. Its history has five desktop columns (date plus four games), stacking at 820px; its tiles become two columns at that breakpoint. Calendar legends wrap. Statistics-specific rarity, calendar and trend colors remain local to `src/stats/style.css`; the shared palette is unchanged. Central statistics also use Inter Tight for tile values and history scores, a local exception to the game readout pairing.
 
 ## Elevation & Depth
 
@@ -228,6 +228,10 @@ Hub status chips use compact DM Mono. New games use primary fill, in-progress ga
 Every page wears the same frame, from In Detail: a top nav with underlined text links (“All puzzles” left, “Your stats” right, linking to the game's section of /stats/), the title with its orange dot, a date line in body type indented under the title (“Nº 16 · 14 December”; the hub shows the weekday instead of a number), the running total on the right, and a footer with a one-line tagline and a “Squint” link home. The hub drops “All puzzles”; the stats page drops “Your stats”.
 
 Round progress is an underlined strip of equal columns under the header: a 2px bottom rule in `line`, orange for current and solved, `ink-2` for finished. Each game keeps its own items in it (In Detail's numbers and captions, How Early's three picks, Close Enough's round icons and scores). At 600px the items centre and shorten. Breadcrumbs in compact DM Mono remain only on How Early's internal `?all` review page.
+
+### Pub Argument
+
+Two typographic car cards (no photos) on the shared panel, side by side with a round `vs` marker between them, stacked on phones with the figure moved to the right of each card. Cards use the `well` surface with an inset `well-line`, 14px corners, Inter Tight for make, model and variant and DM Mono for years and figures. Before the reveal the whole card is the button and its figure is a muted `?`; after it the winner turns `panel` with a 2px `accent` ring and a primary "Wins" chip (white on orange, the same approved 3.1:1 as primary buttons), the player's pick an ink "Your pick" chip. Units in a figure are set smaller than the number. The verdict, primary Next button and note footnotes sit under a 1px `line` rule. The end of a Keep arguing run uses the dark `display` panel. Its primary button is the shared orange one, not In Detail's ink variant. Numbers and units are joined by a no-break space so a line never ends between them. Footnotes carry only short player-facing notes (test figures, limiters, estimates), never the data set's audit notes. On the end screen a miss is a muted `faint` square and only a hit carries the accent. Hub art: two pint glasses in ink line with soft fills (`line`, `accent-soft`); the single solid orange accent is the winning pint's head.
 
 ### Game feedback
 

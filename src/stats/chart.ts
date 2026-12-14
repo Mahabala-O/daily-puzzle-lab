@@ -152,7 +152,9 @@ export function calendar(done: Map<string, number>, to: Date, weeks: number, key
       const future = date > end;
       const n = done.get(key(date)) ?? 0;
       const label = `${long(date)}: ${n === 0 ? 'nothing played' : n === games ? 'every game done' : `${n} of ${games} games done`}`;
-      cells.push(h('i', { class: `cal-cell ${future ? 'future' : `l${n}`}${+date === +end ? ' today' : ''}`, title: future ? false : label, 'aria-label': future ? false : label, role: future ? false : 'img' }));
+      // Three shades whatever the number of games: one, some, all of them.
+      const level = n === 0 ? 0 : n >= games ? 3 : n === 1 ? 1 : 2;
+      cells.push(h('i', { class: `cal-cell ${future ? 'future' : `l${level}`}${+date === +end ? ' today' : ''}`, title: future ? false : label, 'aria-label': future ? false : label, role: future ? false : 'img' }));
     }
     const month = new Date(start.getFullYear(), start.getMonth(), start.getDate() + w * 7);
     // Name the month where it starts, and on the first column unless the next one starts a month.
