@@ -137,6 +137,20 @@ describe('thirty-second rounds', () => {
     expect(r.outcome).toBe('timeout');
     expect(r.score).toBe(0);
   });
+  it('gives relaxed practice rounds no practical time limit, in the same saved format', () => {
+    const memory = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
+    const p = loadProgress('relaxed-7', ['a', 'b', 'c', 'd', 'e']);
+    startRound(p.rounds[0], 1_000, true);
+    const dayLater = 1_000 + 86_400_000;
+    expect(expireRound(p.rounds[0], dayLater)).toBe(false);
+    expect(guessMake(p.rounds[0], 'Toyota', 'Toyota', dayLater)).toBe('correct');
+    saveProgress('relaxed-7', p);
+    expect(memory.has('in-detail:v1:relaxed-7')).toBe(true);
+    expect(loadProgress('relaxed-7', ['a', 'b', 'c', 'd', 'e']).rounds[0]).toEqual(p.rounds[0]);
+    expect(shareText(1, p.rounds, 'https://x.test/', true, true)).toContain('Relaxed practice');
+    expect(shareText(1, p.rounds, 'https://x.test/')).toContain('Thirty seconds each.');
+  });
   it('keeps guesses, wider crop and deadline through a saved reload', () => {
     const memory = new Map<string, string>();
     vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
@@ -245,6 +259,18 @@ describe('bank and daily sets', () => {
       expect(x + w).toBeGreaterThanOrEqual(cx + cw - 0.001); expect(y + h).toBeGreaterThanOrEqual(cy + ch - 0.001);
     }
     expect(cropRect(cars[98], true)[2]).toBeGreaterThan(cars[98].crop[2] * 2);
+  });
+  it('keeps the Morris Minor wider crop left of the "Minor 1000" script on the bonnet', () => {
+    const minor = cars.find(c => c.id === 'car-177')!;
+    const [x, , w] = cropRect(minor, true);
+    expect((x + w) * minor.width).toBeLessThan(615); // The script starts at about x = 630px.
+  });
+  it('credits photographers by name, without file names or upload boilerplate', () => {
+    for (const car of cars) {
+      expect(car.author, car.id).not.toMatch(/\.(jpe?g|png|webp|gif|tiff?|svg)\b/i);
+      expect(car.author, car.id).not.toMatch(/derivative work|original uploader|\(talk\)|\n/i);
+      expect(car.author.trim(), car.id).not.toBe('');
+    }
   });
   it('resumes a v1 practice set with its saved cars, attempts and deadline, under the model rules', () => {
     const memory = new Map<string, string>();

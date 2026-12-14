@@ -17,8 +17,10 @@ const today = dayNumber();
 const query = new URLSearchParams(location.search);
 const seedText = query.get('practice');
 const practice = seedText !== null;
+// Relaxed practice drops the clock (WCAG 2.2.1). Daily games always keep 30 seconds.
+const relaxed = practice && query.get('relaxed') === '1';
 const seed = practice ? Math.abs(Number(seedText) || 1) % 2_147_483_647 : today;
-const key = practice ? `practice-${seed}` : `day-${today}`;
+const key = practice ? `${relaxed ? 'relaxed' : 'practice'}-${seed}` : `day-${today}`;
 const proposed = practice ? selectCars(cars, seed + 10_000_000) : dailyCars(cars, today);
 // Saved games own their chosen cars, including v1 practice links and active timers.
 const progress = loadProgress(key, proposed.map(c => c.id), cars.map(c => c.id));
@@ -55,16 +57,18 @@ function save() {
   if (!saveProgress(key, progress)) storageNote.hidden = false;
   if (!practice) recordFinish(today, progress.rounds);
 }
+function relaxedLink(): string { return `?practice=${Date.now() % 2_147_483_647}&relaxed=1`; }
 const icon = (kind: 'check' | 'cross' | 'clock') => s('svg', { viewBox: '0 0 24 24', class: 'detail-icon', 'aria-hidden': 'true' },
   kind === 'check' ? s('path', { d: 'm5 12 4 4 10-10' }) : kind === 'cross' ? s('path', { d: 'm6 6 12 12M18 6 6 18' }) : s('g', {}, s('circle', { cx: 12, cy: 12, r: 9 }), s('path', { d: 'M12 6v6l4 2' })));
 
 root.append(
   frameNav({ home: '../', stats: '../stats/#detail' }),
-  frameHeader('In Detail', practice ? 'Practice · doesn’t affect your stats' : `Nº ${today} · ${frameDate()}`, frameTotal(total, 'of 500 points', 'Score')),
+  frameHeader('In Detail', relaxed ? 'Relaxed practice · no timer · doesn’t affect your stats' : practice ? 'Practice · doesn’t affect your stats' : `Nº ${today} · ${frameDate()}`, frameTotal(total, 'of 500 points', 'Score')),
   strip, main, storageNote,
   h('details', { class: 'detail-help', open: firstVisit() }, h('summary', {}, 'How to play'),
-    h('p', {}, 'Five details, five cars. Name the model, or type the make and model. A unique model name is enough; make-only answers don’t count. Choose a suggestion to complete the name. You have 30 seconds and three guesses per car.'),
-    h('p', {}, 'Start at 100 points. Each wrong guess costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
+    h('p', {}, `Five details, five cars. Name the model, or type the make and model. A unique model name is enough; make-only answers don’t count. Choose a suggestion to complete the name. You have ${relaxed ? 'no time limit' : '30 seconds'} and three guesses per car.`),
+    h('p', {}, `Start at 100 points. Each wrong guess costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip${relaxed ? '' : ' or timeout'} scores zero.${relaxed ? '' : ' The timer keeps running if you leave or reload the page.'}`),
+    relaxed ? null : h('p', {}, 'Want more time? ', h('a', { class: 'daily-link', href: relaxedLink() }, 'Play a relaxed practice set'), ' with no timer. It doesn’t count toward your stats.'),
     h('p', {}, `${photographedModels.length} models and ${cars.length} photographed details, from everyday cars old and new to performance and special cars. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
   statsHost,
   frameFooter('Small details. Big giveaways.'),
@@ -118,7 +122,7 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
     if (!round.outcome) { round.deadline = null; save(); }
   });
   image.addEventListener('load', () => {
-    if (started && !round.outcome && round.deadline === null) { startRound(round); save(); }
+    if (started && !round.outcome && round.deadline === null) { startRound(round, Date.now(), relaxed); save(); }
   });
   const stage = h('section', { class: 'detail-stage', 'aria-label': revealed ? 'The full photograph' : 'Car detail' }, frame,
     h('div', { class: 'photo-caption' }, h('span', {}, revealed ? 'The bigger picture' : round.wider ? 'Wider crop' : 'A little piece of the puzzle'), h('span', {}, car.detail)));
@@ -148,8 +152,13 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
 
   const seconds = h('span', {}, '30'); clockFace = seconds;
   const fill = h('i'); clockBar = fill;
-  const timer = h('div', { class: 'detail-timer', role: 'timer', 'aria-label': 'Seconds remaining', 'aria-live': 'off' }, icon('clock'), seconds, h('span', {}, 'seconds'));
-  panel.append(timer, h('div', { class: 'timer-track', 'aria-hidden': 'true' }, fill),
+  if (relaxed) { clockFace = null; clockBar = null; }
+  const timer = relaxed
+    ? h('p', { class: 'detail-timer is-relaxed' }, h('span', { class: 'relaxed-badge' }, 'Relaxed'), 'No timer. Take your time.')
+    : h('div', { class: 'detail-timer', role: 'timer', 'aria-label': 'Seconds remaining', 'aria-live': 'off' }, icon('clock'), seconds, h('span', {}, 'seconds'));
+  panel.append(timer);
+  if (!relaxed) panel.append(h('div', { class: 'timer-track', 'aria-hidden': 'true' }, fill));
+  panel.append(
     h('h2', {}, 'Name the model.'), h('p', { class: 'answer-intro' }, 'You know the details. Can you place the model?'));
 
   const form = h('form', { class: 'make-form', autocomplete: 'off' });
@@ -240,7 +249,7 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   wider.addEventListener('click', event => {
     if (expireRound(round)) { save(); showRound('', 'ran-out'); return; }
     if (round.wider || round.outcome || round.deadline === null) return;
-    round.wider = true; save(); showRound('A little more to go on. The timer is still running.');
+    round.wider = true; save(); showRound(relaxed ? 'A little more to go on.' : 'A little more to go on. The timer is still running.');
     focusAnswer(event.detail === 0);
   });
   const skip = h('button', { class: 'skip-button', type: 'button', disabled: !started }, 'Skip this detail');
@@ -249,7 +258,7 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
 
   if (!started) {
     const ready = h('button', { type: 'button', class: 'primary start-round', disabled: true }, 'Loading photo…') as HTMLButtonElement;
-    const overlay = h('div', { class: 'ready-layer' }, icon('clock'), h('p', {}, `Detail ${i + 1} of 5`), h('strong', {}, '30 seconds. Trust your eye.'), ready, keyHint('to start'));
+    const overlay = h('div', { class: 'ready-layer' }, relaxed ? null : icon('clock'), h('p', {}, `Detail ${i + 1} of 5`), h('strong', {}, relaxed ? 'Look as long as you like.' : '30 seconds. Trust your eye.'), ready, keyHint('to start'));
     frame.append(overlay);
     const loaded = () => {
       ready.disabled = false; ready.textContent = i === 0 ? 'Start the first detail' : 'Start this detail'; imageIssue.hidden = true;
@@ -260,7 +269,7 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
     image.addEventListener('load', loaded);
     if (image.complete && image.naturalWidth) loaded();
     ready.addEventListener('click', event => {
-      startRound(round); save(); showRound('', 'just-started'); announce('Thirty seconds. Name the model.');
+      startRound(round, Date.now(), relaxed); save(); showRound('', 'just-started'); announce(relaxed ? 'No timer. Name the model.' : 'Thirty seconds. Name the model.');
       if (narrowScreen()) main.scrollIntoView({ block: 'start', behavior: 'instant' });
       focusAnswer(event.detail === 0);
     });
@@ -327,7 +336,7 @@ function showSummary() {
   save(); renderStats(); renderStrip(); clockFace = null; clockBar = null;
   const score = progress.rounds.reduce((sum, r) => sum + r.score, 0);
   const found = progress.rounds.filter(r => r.outcome === 'correct').length;
-  const text = shareText(today, progress.rounds, `${location.origin}/in-detail/`, practice);
+  const text = shareText(today, progress.rounds, `${location.origin}/in-detail/`, practice, relaxed);
   main.className = 'detail-game detail-summary';
   main.replaceChildren();
   const copy = h('button', { type: 'button', class: 'primary' }, 'Copy result');
@@ -344,6 +353,7 @@ function showSummary() {
       h('p', { class: 'summary-line' }, `${found} of 5 ${answerNoun} found · ${practice ? 'practice complete' : 'today’s set complete'}`)),
     h('aside', { class: 'summary-actions' }, h('p', { class: 'summary-score' }, String(score), h('span', {}, '/500')), copy, shared,
       h('a', { class: 'secondary link', href: `?practice=${Date.now() % 2_147_483_647}` }, 'Play a practice set'),
+      h('a', { class: 'daily-link', href: relaxedLink() }, 'Relaxed practice, no timer'),
       practice ? h('a', { class: 'daily-link', href: './' }, 'Back to today’s game') : dayNumber() !== today
         ? h('a', { class: 'daily-link', href: './' }, 'A new daily set is ready') : h('p', { class: 'next-set' }, 'Next daily set in ', countdown)),
     h('ol', { class: 'detail-breakdown', 'aria-label': 'Your five cars' }, ...set.map((car, i) => h('li', {}, h('img', { src: car.image, alt: '', loading: 'lazy' }),

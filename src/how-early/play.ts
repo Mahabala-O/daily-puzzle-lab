@@ -47,7 +47,7 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
   let state: GameState = (!isPractice && loadGame(saveKey)) || newGame();
   let flash = '';
   let suggestion: { text: string; answer: Answer } | null = null;
-  let tally: Tally | null | 'loading' = null;
+  let tally: Tally | null | 'loading' | 'failed' = null;
   let record: PlayRecord | null = isPractice ? null : loadRecord();
 
   /* ------------------------------------------------------------ shell */
@@ -340,12 +340,17 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
     if (!over) return;
 
     const mine = new Set(picks(state).map((p) => p.answerId));
-    const t = tally && tally !== 'loading' ? tally : null;
+    const t = tally && tally !== 'loading' && tally !== 'failed' ? tally : null;
     const players = t?.players ?? 0;
 
     const head: HTMLElement[] = [h('div', { class: 'kicker' }, 'The full list'), h('h2', {}, 'Every answer')];
     if (isPractice) head.push(h('p', { class: 'tally' }, 'Practice rounds don’t add to the shared numbers.'));
     else if (tally === 'loading') head.push(h('p', { class: 'tally' }, 'Counting how other players answered…'));
+    else if (tally === 'failed') {
+      const retry = h('button', { class: 'secondary tally-retry', type: 'button' }, 'Try again');
+      retry.addEventListener('click', () => { syncTally(); renderAnswers(); });
+      head.push(h('p', { class: 'tally', role: 'status' }, 'Couldn’t load other players’ answers right now. ', retry));
+    }
     else if (t && players === 1) head.push(h('p', { class: 'tally' }, 'You’re the first to finish today. Come back later to see how everyone else answered.'));
     else if (t && players > 1) head.push(h('p', { class: 'tally' }, `Percentages show how many of today’s ${players} players picked each answer. Answers with none were found by nobody.`));
 
@@ -395,7 +400,7 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
     const request = hasSent(puzzle) ? loadTally(puzzle, round.id) : sendPicks(puzzle, round.id, ids);
     request.then((t) => {
       if (t && !hasSent(puzzle)) markSent(puzzle);
-      tally = t;
+      tally = t ?? 'failed';
       renderAnswers();
     });
   }

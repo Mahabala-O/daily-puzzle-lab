@@ -20,6 +20,9 @@ export interface Car extends Vehicle {
 }
 
 export const ROUND_MS = 30_000;
+/** Relaxed practice has no clock. Its rounds still get a (far-off) deadline so the
+ *  saved format stays the same: a deadline marks a started round. */
+export const RELAXED_MS = 100 * 365 * 86_400_000;
 export const normalise = (s: string): string => s.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const ALIASES: Record<string, string[]> = {
   'Volkswagen': ['VW'], 'Mercedes-Benz': ['Mercedes', 'Merc', 'Benz'],
@@ -178,7 +181,7 @@ export const freshRound = (): Round => ({ guesses: [], wider: false, deadline: n
 export const availablePoints = (r: Round): number => Math.max(20, 100 - r.guesses.length * 30 - Number(r.wider) * 20);
 export const remainingMs = (r: Round, now = Date.now()): number => r.deadline === null ? ROUND_MS : Math.max(0, r.deadline - now);
 
-export function startRound(r: Round, now = Date.now()): void { if (!r.outcome && r.deadline === null) r.deadline = now + ROUND_MS; }
+export function startRound(r: Round, now = Date.now(), relaxed = false): void { if (!r.outcome && r.deadline === null) r.deadline = now + (relaxed ? RELAXED_MS : ROUND_MS); }
 export function expireRound(r: Round, now = Date.now()): boolean {
   if (!r.outcome && r.deadline !== null && now >= r.deadline) { r.outcome = 'timeout'; r.score = 0; return true; }
   return false;
@@ -298,7 +301,8 @@ export function selectCars(bank: Car[], seed: number): Car[] {
   return picked;
 }
 
-export function shareText(day: number, rounds: Round[], url: string, practice = false): string {
+export function shareText(day: number, rounds: Round[], url: string, practice = false, relaxed = false): string {
   const squares = rounds.map(r => r.score >= 80 ? '🟧' : r.score > 0 ? '🟨' : '⬛').join('');
-  return `In Detail · ${practice ? 'Practice' : `Nº ${day}`}\n${squares} ${rounds.reduce((sum, r) => sum + r.score, 0)}/500\nName five models. Thirty seconds each.\n${url}`;
+  const label = relaxed ? 'Relaxed practice' : practice ? 'Practice' : `Nº ${day}`;
+  return `In Detail · ${label}\n${squares} ${rounds.reduce((sum, r) => sum + r.score, 0)}/500\nName five models. ${relaxed ? 'No clock.' : 'Thirty seconds each.'}\n${url}`;
 }

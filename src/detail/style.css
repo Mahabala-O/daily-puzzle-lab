@@ -24,6 +24,8 @@
 .timer-track { height: 4px; background: var(--line); overflow: hidden; margin-bottom: 10px; border-radius: 2px; }
 .timer-track i { display: block; width: 100%; height: 100%; background: var(--ink-2); transform-origin: left; transition: transform 100ms linear; }
 .timer-track i.urgent { background: var(--accent); }
+.detail-timer.is-relaxed { min-height: 32px; margin: 0 0 14px; }
+.detail-timer.is-relaxed .relaxed-badge { font: 700 13px/1 'Inter Tight', sans-serif; color: var(--ink); min-width: 0; padding: 5px 9px; border-radius: 999px; background: var(--well); box-shadow: inset 0 0 0 1px var(--line); }
 .make-form { display: grid; gap: 8px; margin-top: 6px; }
 .make-form label { font-size: 14px; font-weight: 700; }
 .make-combobox { position: relative; }
