@@ -12,12 +12,21 @@
 .pub-rounds .current .round-number { font-weight: 700; }
 .pub-rounds .pub-icon { width: 15px; height: 15px; }
 .pub-rounds .missed { color: var(--ink-2); }
+.pub-rounds li { flex-wrap: wrap; row-gap: 0; }
+/* The kind of round, small under the number: a short word on desktop and tablet, one letter on a phone. */
+.round-mark { display: none; }
+.round-type { flex-basis: 100%; text-align: center; font: 400 11px/1.3 'DM Mono', monospace; color: var(--ink-2); font-weight: 400; letter-spacing: -0.01em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Half a point: the accent rule, broken. */
+.frame-rounds .partial { border-color: var(--accent); border-bottom-style: dashed; }
+.frame-rounds .partial > svg { color: var(--accent-text); }
+.pub-icon .fill { fill: currentColor; stroke: none; }
 
 /* ---------- the game card ---------- */
 
 .pub-game { display: grid; gap: 20px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
 .pub-kicker { font: 500 12px 'DM Mono', monospace; color: var(--muted); letter-spacing: 0.02em; }
 .pub-head h2 { font-size: 34px; line-height: 1.08; letter-spacing: -0.03em; margin-top: 6px; text-wrap: balance; }
+.pub-ask { margin-top: 6px; color: var(--ink-2); max-width: 62ch; }
 .pub-game h2[tabindex='-1']:focus { outline: none; }
 
 .pub-pair { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 14px; align-items: stretch; }
@@ -41,14 +50,16 @@
 .pc-key { position: absolute; top: 14px; right: 14px; display: none; font: 500 12px 'DM Mono', monospace; padding: 2px 7px; border-radius: 5px; background: var(--panel); border: 1px solid var(--faint); border-bottom-width: 2px; color: var(--ink); }
 
 .pc-readout { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'label source' 'figure figure'; align-items: baseline; gap: 2px 12px; padding-top: 14px; border-top: 1px dashed var(--faint); }
-.pc-label { grid-area: label; font: 400 12px 'DM Mono', monospace; color: var(--muted); }
+.pc-label, .pub-label { font: 400 12px 'DM Mono', monospace; color: var(--muted); }
+.pc-readout .pc-label { grid-area: label; }
 .pc-figure { grid-area: figure; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; min-width: 0; }
 .pc-value { font: 500 40px/1.1 'DM Mono', monospace; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .pc-value.is-hidden { color: var(--muted); }
 .pc-unit { font-size: 0.55em; letter-spacing: -0.01em; color: var(--ink-2); }
 .pc-conv { font: 400 15px 'DM Mono', monospace; color: var(--ink-2); white-space: nowrap; }
 .pc-mark { font: 500 12px 'DM Mono', monospace; color: var(--accent-text); margin-left: 3px; vertical-align: super; letter-spacing: 0; }
-.pc-source { grid-area: source; justify-self: end; display: inline-flex; align-items: center; min-height: 24px; font-size: 13px; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 3px; }
+.pc-readout .pc-source, .cf-cell .pc-source { grid-area: source; justify-self: end; }
+.pc-source { display: inline-flex; align-items: center; min-height: 24px; font-size: 13px; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 3px; }
 .pc-source:hover { color: var(--ink); text-decoration-color: currentColor; }
 
 /* Revealed: the winner takes the orange ring and the panel white; the other stays in the well. */
@@ -72,7 +83,7 @@
 .pub-verdict { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px 24px; padding-top: 18px; border-top: 1px solid var(--line); }
 .verdict-text { display: grid; gap: 4px; min-width: 0; }
 .verdict-mark { display: flex; align-items: center; gap: 8px; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
-.is-right .verdict-mark { color: var(--accent-text); }
+.is-right .verdict-mark, .is-half .verdict-mark { color: var(--accent-text); }
 .verdict-mark .pub-icon { width: 22px; height: 22px; }
 .verdict-line { color: var(--ink-2); }
 .verdict-go { display: grid; gap: 6px; justify-items: center; }
@@ -81,6 +92,151 @@
 .pub-notes { list-style: none; display: grid; gap: 4px; margin-top: -6px; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
 .pub-notes li { display: flex; gap: 6px; max-width: 90ch; }
 .pub-notes .pc-mark { margin: 0; vertical-align: baseline; }
+
+/* ---------- pub claim: the claim as a quote, then two big buttons ---------- */
+
+.pub-claim { position: relative; padding: 26px 30px 22px; border-radius: 14px; background: var(--well); box-shadow: inset 0 0 0 1px var(--well-line); }
+.pub-claim blockquote p { font-size: 32px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; text-wrap: balance; max-width: 30ch; }
+.pub-claim blockquote p::before { content: '“'; color: var(--accent-text); }
+.pub-claim blockquote p::after { content: '”'; color: var(--accent-text); }
+.pub-claim figcaption { margin-top: 12px; font: 400 12px 'DM Mono', monospace; color: var(--muted); }
+.pub-choices { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.choice { position: relative; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 76px; padding: 14px 18px; border-radius: 14px; color: var(--ink); background: var(--well); box-shadow: inset 0 0 0 1px var(--well-line); transition: box-shadow 0.15s, transform 0.15s, background-color 0.2s; }
+.choice-label { font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+button.choice:hover { box-shadow: inset 0 0 0 1px var(--faint), var(--shadow-lift); transform: translateY(-2px); background: var(--panel); }
+button.choice:active { transform: none; }
+div.choice { min-height: 60px; justify-content: space-between; flex-wrap: wrap; }
+div.choice .choice-label { font-size: 20px; }
+.choice.is-winner { background: var(--panel); box-shadow: inset 0 0 0 2px var(--accent); }
+.choice .pc-tags { position: static; max-width: none; }
+.choice.is-loser .choice-label { color: var(--ink-2); }
+
+.claim-facts { display: grid; gap: 14px; }
+.cf { display: grid; gap: 8px; }
+.cf-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.cf-holds { display: inline-flex; align-items: center; align-self: center; gap: 4px; font: 500 12px 'DM Mono', monospace; color: var(--ink-2); }
+.cf-holds.yes { color: var(--accent-text); }
+.cf-holds .pub-icon { width: 14px; height: 14px; }
+.cf-cells { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+.cf-cell { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'name source' 'fig fig'; align-items: baseline; gap: 2px 12px; padding: 12px 16px 14px; border-radius: 12px; background: var(--well); box-shadow: inset 0 0 0 1px var(--well-line); min-width: 0; }
+.cf-cell.is-winner { background: var(--panel); box-shadow: inset 0 0 0 2px var(--accent); }
+.cf-name { grid-area: name; font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
+.cf-fig { grid-area: fig; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; min-width: 0; }
+.cf-fig .pc-value { font-size: 32px; }
+
+/* ---------- whose spec sheet: a printed sheet on the left, three suspects on the right ---------- */
+
+.sheet-layout { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); gap: 16px; align-items: start; }
+.spec-sheet { padding: 16px 20px 8px; border-radius: 14px; background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); border-top: 4px solid var(--ink); }
+.ss-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding-bottom: 10px; font: 500 12px 'DM Mono', monospace; color: var(--muted); }
+.ss-era { padding: 3px 9px; border-radius: 6px; background: var(--well); color: var(--ink); box-shadow: inset 0 0 0 1px var(--well-line); }
+.ss-row { display: flex; justify-content: space-between; align-items: baseline; gap: 4px 12px; padding: 11px 0; border-top: 1px dashed var(--faint); }
+.ss-row dt { font: 400 13px 'DM Mono', monospace; color: var(--ink-2); }
+.ss-row dd { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: baseline; gap: 2px 12px; text-align: right; min-width: 0; }
+.ss-value { font: 500 28px/1.1 'DM Mono', monospace; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sheet-options { display: grid; gap: 10px; }
+.pc.opt { min-height: 0; grid-template-rows: none; gap: 10px; padding: 14px 18px; }
+.opt .pc-model { font-size: 24px; }
+.opt .pc-variant { margin-top: 3px; font-size: 14px; }
+.opt .pc-meta { margin-top: 3px; }
+.opt-note { font-size: 14px; color: var(--ink-2); }
+.opt-diffs { list-style: none; display: grid; gap: 4px; padding-top: 10px; border-top: 1px dashed var(--faint); }
+.opt-diffs li { display: grid; grid-template-columns: 7.5em auto minmax(0, 1fr) auto; align-items: baseline; gap: 2px 10px; }
+.od-fig { white-space: nowrap; }
+.od-value { font: 500 20px 'DM Mono', monospace; letter-spacing: -0.03em; white-space: nowrap; }
+.od-fig .pc-conv { font-size: 13px; }
+.od-vs { font: 400 12px 'DM Mono', monospace; color: var(--muted); }
+.opt-diffs .pc-source { justify-self: end; }
+
+/* ---------- in order: slots on top, four cards to tap ---------- */
+
+.order-slots { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.order-slots li { display: grid; gap: 1px; min-width: 0; padding: 8px 12px; border-radius: 10px; border: 1px dashed var(--faint); }
+.order-slots li.is-filled { border: 1px solid var(--well-line); background: var(--well); }
+.order-slots li.is-next { border-color: var(--ink); }
+.os-n { font: 500 12px 'DM Mono', monospace; color: var(--muted); }
+.os-car { font-size: 14px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.order-slots li:not(.is-filled) .os-car { color: var(--muted); font-weight: 500; }
+.order-cars { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; }
+/* The page draws its own pressed and selected states; the browser's tap flash on a phone read as a selection. */
+main.pub-game button { -webkit-tap-highlight-color: transparent; }
+.pc.oc { min-height: 0; grid-template-rows: none; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 16px; padding: 16px 44px 16px 16px; }
+.oc .pc-model { font-size: 24px; }
+.oc .pc-variant { margin-top: 3px; font-size: 14px; }
+.oc .pc-meta { margin-top: 3px; }
+.oc-pos { order: -1; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; border: 1.5px dashed var(--faint); font: 500 15px 'DM Mono', monospace; letter-spacing: -0.02em; }
+.pc.oc.is-placed { background: var(--panel); box-shadow: inset 0 0 0 2px var(--ink); }
+.oc.is-placed .oc-pos { border: 0; background: var(--ink); color: var(--panel); }
+.order-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: stretch; }
+.order-actions .secondary { min-width: 120px; min-height: 48px; }
+.order-go { margin-left: auto; min-width: 220px; min-height: 48px; }
+
+.ot-title { margin-bottom: -12px; }
+.order-truth { list-style: none; display: grid; gap: 8px; }
+.ot-row { display: grid; grid-template-columns: 3em minmax(0, 1fr) auto 6.5em auto; align-items: center; gap: 4px 16px; padding: 12px 16px; border-radius: 12px; background: var(--well); box-shadow: inset 0 0 0 1px var(--well-line); }
+.ot-row.is-same { background: var(--panel); box-shadow: inset 0 0 0 2px var(--accent); }
+.ot-pos { font: 500 16px 'DM Mono', monospace; }
+.ot-car { display: grid; min-width: 0; }
+.ot-car b { font-size: 17px; overflow-wrap: anywhere; }
+.ot-meta { font: 400 12px 'DM Mono', monospace; color: var(--muted); overflow-wrap: anywhere; }
+.ot-fig { display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: baseline; gap: 0 10px; text-align: right; }
+.ot-value { font: 500 26px/1.1 'DM Mono', monospace; letter-spacing: -0.04em; white-space: nowrap; }
+.ot-fig .pc-conv { font-size: 13px; }
+.ot-you { display: inline-flex; align-items: center; gap: 4px; font: 500 12px 'DM Mono', monospace; color: var(--ink-2); white-space: nowrap; }
+.ot-you .pub-icon { width: 14px; height: 14px; }
+.is-same .ot-you { color: var(--accent-text); }
+
+/* ---------- guess the figure: the car, a big readout, a slider with a labelled scale ---------- */
+
+.guess-layout { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 16px; align-items: stretch; }
+.pc.guess-car { min-height: 0; grid-template-rows: none; align-content: center; }
+.guess-box { display: grid; gap: 14px; align-content: start; padding: 18px 20px 20px; border-radius: 14px; box-shadow: inset 0 0 0 1px var(--line); min-width: 0; }
+.gb-read { display: grid; gap: 4px; cursor: text; }
+.gb-line { display: flex; align-items: baseline; gap: 10px; border-bottom: 2px solid var(--ink); }
+.gb-line:focus-within { border-color: var(--accent); }
+.gb-input { flex: 1; min-width: 0; width: 100%; padding: 2px 0; border: 0; background: transparent; color: var(--ink); font: 500 44px/1.15 'DM Mono', monospace; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.gb-input:focus-visible { outline: none; }
+.gb-input::placeholder { color: var(--muted); opacity: 1; }
+.gb-unit { font: 500 20px 'DM Mono', monospace; color: var(--ink-2); white-space: nowrap; }
+.gs-wrap { position: relative; padding-bottom: 24px; }
+/* The slider: a 28px orange thumb on a thin rule. Ticks sit under the thumb's centre at each value. */
+/* Untouched: a hollow thumb, so the middle of the scale doesn't read as a guess. */
+.guess-box.is-untouched .gs-range::-webkit-slider-thumb { background: var(--panel); box-shadow: 0 0 0 2px var(--primary), var(--shadow); }
+.guess-box.is-untouched .gs-range::-moz-range-thumb { background: var(--panel); box-shadow: 0 0 0 2px var(--primary), var(--shadow); }
+input.gs-range { -webkit-appearance: none; appearance: none; display: block; width: 100%; height: 44px; margin: 0; background: transparent; }
+.gs-range::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--line); }
+.gs-range::-moz-range-track { height: 6px; border-radius: 3px; background: var(--line); }
+.gs-range::-webkit-slider-thumb { -webkit-appearance: none; width: 28px; height: 28px; margin-top: -11px; border-radius: 50%; background: var(--primary); border: 3px solid var(--panel); box-shadow: 0 0 0 1px var(--faint), var(--shadow); cursor: grab; }
+.gs-range::-moz-range-thumb { width: 28px; height: 28px; box-sizing: border-box; border-radius: 50%; background: var(--primary); border: 3px solid var(--panel); box-shadow: 0 0 0 1px var(--faint), var(--shadow); cursor: grab; }
+.gs-range:focus-visible { outline: none; }
+.gs-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--accent); }
+.gs-range:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 2px var(--panel), 0 0 0 4px var(--accent); }
+.gs-ticks { position: absolute; left: 14px; right: 14px; bottom: 0; height: 22px; }
+.gs-tick { position: absolute; top: 4px; transform: translateX(-50%); font: 400 11px 'DM Mono', monospace; color: var(--muted); white-space: nowrap; }
+.gs-tick::before { content: ''; position: absolute; left: 50%; top: -6px; width: 1px; height: 5px; background: var(--faint); }
+.guess-go { min-height: 48px; }
+
+.guess-box.is-done { gap: 8px; }
+.guess-result { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.gr-item { display: grid; align-content: start; justify-items: start; gap: 2px; min-width: 0; }
+.gr-value { font: 500 30px/1.1 'DM Mono', monospace; letter-spacing: -0.04em; white-space: nowrap; }
+.guess-scale { position: relative; padding: 40px 14px 58px; }
+.guess-scale .gs-ticks { left: 14px; right: 14px; }
+.gs-track { position: relative; height: 8px; border-radius: 4px; background: var(--line); }
+.gs-band { position: absolute; top: 0; bottom: 0; border-radius: 4px; }
+.gs-band.half { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent-soft); }
+.gs-band.full { background: var(--accent); opacity: 0.5; }
+.gs-marker { position: absolute; top: 50%; width: 0; height: 0; }
+.gs-marker::before { content: ''; position: absolute; left: -1.5px; top: -14px; width: 3px; height: 28px; border-radius: 2px; background: currentColor; }
+.gs-marker.actual { color: var(--accent); }
+.gs-marker.you { color: var(--ink); }
+.gs-mlabel { position: absolute; left: 0; transform: translateX(-50%); white-space: nowrap; font: 500 13px 'DM Mono', monospace; color: var(--ink); }
+.actual .gs-mlabel { bottom: 18px; color: var(--accent-text); }
+.you .gs-mlabel { top: 18px; }
+.at-start .gs-mlabel { transform: translateX(-10px); }
+.at-end .gs-mlabel { transform: translateX(calc(-100% + 10px)); }
+.gs-mname { color: var(--ink-2); margin-right: 6px; font-weight: 400; }
+.guess-scale .gs-ticks { bottom: 0; }
 
 /* ---------- end of a Keep arguing run ---------- */
 
@@ -107,6 +263,8 @@
 /* Misses are a muted 'off' square in both themes: only a hit carries the accent. */
 .summary-squares i { aspect-ratio: 1; border-radius: 4px; background: var(--faint); }
 .summary-squares i.on { background: var(--accent); }
+/* Half a point: half the square. */
+.summary-squares i.half { background: linear-gradient(135deg, var(--accent) 50%, var(--faint) 50%); }
 .summary-actions .share { margin: 0; font-size: 13px; overflow-wrap: anywhere; }
 .keep-box { display: grid; gap: 6px; }
 .keep-box p { font-size: 13px; color: var(--ink-2); text-align: center; }
@@ -115,12 +273,14 @@
 .pub-breakdown li { display: grid; grid-template-columns: 2ch minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .bd-n { font: 500 14px 'DM Mono', monospace; color: var(--muted); }
 .bd-text { display: grid; gap: 2px; min-width: 0; }
-.bd-q { font-size: 13px; color: var(--ink-2); }
+.bd-type { font: 400 12px 'DM Mono', monospace; color: var(--muted); }
+.bd-q { font-size: 13px; color: var(--ink-2); overflow-wrap: anywhere; }
 .bd-cars { font-size: 15px; overflow-wrap: anywhere; }
 .bd-cars b { font-weight: 700; }
 .bd-vs { color: var(--ink-2); }
 .bd-mark { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--line); }
 .is-right .bd-mark { color: var(--accent-text); box-shadow: inset 0 0 0 1.5px var(--accent); }
+.is-half .bd-mark { color: var(--accent-text); box-shadow: inset 0 0 0 1.5px var(--faint); }
 
 /* ---------- below the card ---------- */
 
@@ -128,6 +288,8 @@
 .pub-help { border-bottom: 1px solid var(--line); padding: 0 0 16px; }
 .pub-help summary { cursor: pointer; font-size: 16px; font-weight: 700; padding: 8px 0; min-height: 44px; }
 .pub-help p { margin-top: 12px; max-width: 68ch; color: var(--ink-2); }
+.help-types { margin-top: 8px; padding-left: 1.2em; display: grid; gap: 4px; max-width: 68ch; color: var(--ink-2); }
+.help-types b { color: var(--ink); }
 .storage-note { background: var(--well); padding: 14px; border: 1px solid var(--line); border-radius: 8px; }
 
 /* ---------- motion: the figures land, the winner's ring draws in ---------- */
@@ -135,6 +297,11 @@
 .just-revealed .pc-figure { animation: figure-in 420ms cubic-bezier(.16, 1, .3, 1) both; }
 .just-revealed .pc:last-of-type .pc-figure { animation-delay: 90ms; }
 .just-revealed .pc-tags, .just-revealed .pub-verdict { animation: fade-in 320ms ease-out both; }
+.just-revealed .cf-fig, .just-revealed .ot-row, .just-revealed .opt-diffs, .just-revealed .gr-value { animation: figure-in 420ms cubic-bezier(.16, 1, .3, 1) both; }
+.just-revealed .ot-row:nth-child(2) { animation-delay: 60ms; }
+.just-revealed .ot-row:nth-child(3) { animation-delay: 120ms; }
+.just-revealed .ot-row:nth-child(4) { animation-delay: 180ms; }
+.just-revealed .gs-marker { animation: fade-in 320ms ease-out both; }
 @keyframes figure-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
 
@@ -152,6 +319,9 @@
   .pc-model { font-size: 27px; }
   .pc-value { font-size: 32px; }
   .pub-summary { grid-template-columns: minmax(0, 1fr) minmax(0, 260px); gap: 0 24px; }
+  .pub-claim blockquote p { font-size: 27px; }
+  .sheet-layout, .guess-layout { grid-template-columns: minmax(0, 1fr); }
+  .round-type { font-size: 10px; }
 }
 
 @media (max-width: 600px) {
@@ -188,6 +358,59 @@
   .summary-head h2 { font-size: 28px; }
   .summary-score { font-size: 60px; }
   .pub-breakdown li { gap: 10px; }
+  .round-type { display: none; }
+  .round-mark { display: block; flex-basis: 100%; text-align: center; font: 500 10px/1.2 'DM Mono', monospace; color: var(--ink-2); }
+  .pub-ask { font-size: 15px; }
+
+  .pub-claim { padding: 18px 18px 16px; }
+  .pub-claim blockquote p { font-size: 22px; }
+  .pub-choices { gap: 10px; }
+  .choice { min-height: 64px; }
+  .choice-label { font-size: 21px; }
+  div.choice { min-height: 52px; padding: 10px 14px; }
+  div.choice .choice-label { font-size: 18px; }
+  .cf-cells { gap: 8px; }
+  .cf-cell { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'name' 'fig' 'source'; padding: 10px 12px 8px; }
+  .cf-cell .pc-source { justify-self: start; }
+  .cf-name { font-size: 14px; }
+  .cf-fig .pc-value { font-size: 24px; }
+
+  .spec-sheet { padding: 12px 14px 4px; }
+  .ss-row { padding: 9px 0; }
+  .ss-value { font-size: 22px; }
+  .pc.opt { padding: 12px 14px; display: grid; grid-template-columns: minmax(0, 1fr); }
+  .opt .pc-model { font-size: 20px; }
+  .opt-diffs li { grid-template-columns: 6.6em minmax(0, 1fr) auto; }
+  .od-vs { grid-column: 2 / 4; grid-row: 2; }
+  .od-fig .pc-conv { display: block; }
+  .opt-diffs .pc-source { grid-column: 3; grid-row: 1; }
+  .od-fig { white-space: normal; }
+
+  /* One slot a row, so the whole name of each placed car can be read back. */
+  .order-slots { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .order-slots li { grid-template-columns: 2.6em minmax(0, 1fr); align-items: baseline; gap: 8px; min-height: 36px; padding: 7px 10px; }
+  .os-car { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
+  .order-cars { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .pc.oc { grid-template-columns: auto minmax(0, 1fr); gap: 12px; padding: 12px 14px; }
+  .oc .pc-model { font-size: 20px; }
+  .oc-pos { width: 44px; height: 44px; font-size: 14px; }
+  .order-actions .secondary { flex: 1; min-width: 0; }
+  .order-go { flex-basis: 100%; margin-left: 0; min-width: 0; }
+  .ot-row { grid-template-columns: 2.4em minmax(0, 1fr) auto; grid-template-areas: 'pos car fig' 'pos you source'; gap: 2px 10px; padding: 10px 12px; }
+  .ot-pos { grid-area: pos; align-self: start; }
+  .ot-car { grid-area: car; }
+  .ot-fig { grid-area: fig; flex-direction: column; align-items: flex-end; }
+  .ot-you { grid-area: you; }
+  .ot-row .pc-source { grid-area: source; justify-self: end; }
+  .ot-value { font-size: 20px; }
+  .ot-car b { font-size: 15px; }
+
+  .pc.guess-car { padding: 14px; }
+  .guess-box { padding: 14px 14px 16px; }
+  .gb-input { font-size: 36px; }
+  .gr-value { font-size: 20px; white-space: normal; }
+  .guess-result { gap: 8px; }
+  .gs-mlabel { font-size: 12px; }
 }
 
 @media (max-width: 600px), (pointer: coarse) {

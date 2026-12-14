@@ -65,6 +65,8 @@ export interface EndlessRun {
   last?: Answer;
   /** The car that won the last round and stayed on (absent on a fresh pair). */
   champion?: string;
+  /** How many rounds in a row the champion has won (with `champion`; absent in older saves). */
+  wins?: number;
   /**
    * The round just won (its pick is `last`), while its reveal is on screen.
    * Cleared when the player moves on, so a reload shows the reveal again.
@@ -80,6 +82,10 @@ export interface EndlessRun {
  */
 export const ROUND_TYPES = ['hl', 'claim', 'sheet', 'order', 'guess'] as const;
 export type RoundType = (typeof ROUND_TYPES)[number];
+/** Round labels for the strip, the end screen and the stats page. */
+export const ROUND_LABELS: Readonly<Record<RoundType, string>> = {
+  hl: 'Higher or lower', claim: 'Pub claim', sheet: 'Whose spec sheet?', order: 'In order', guess: 'Guess the figure',
+};
 
 /** Higher or lower: two cars, one stat, pick the winner. */
 export interface HlRound extends Pairing { type: 'hl' }

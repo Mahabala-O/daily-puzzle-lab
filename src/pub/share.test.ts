@@ -12,6 +12,12 @@ describe('share text', () => {
   it('handles all wrong', () => {
     expect(shareText(12, answers.map(() => ({ correct: false })))).toBe('Pub Argument #12 · 0/10\n⬛⬛⬛⬛⬛⬛⬛⬛⬛⬛');
   });
+  it('shows half points as a yellow square and in the score', () => {
+    const mixed = [...answers.slice(0, 8), { correct: false, score: 0.5 }, { correct: false, score: 0 }];
+    expect(shareText(5, mixed)).toBe('Pub Argument #5 · 6.5/10\n🟧🟧⬛🟧🟧🟧⬛🟧🟨⬛');
+    // v1 answers (no score) still share as before.
+    expect(shareText(1, answers).split('\n')[0]).toBe('Pub Argument #1 · 8/10');
+  });
   it('shares a run', () => {
     expect(runShareText(14, 'https://x.test/pub-argument/')).toBe('Pub Argument · Keep arguing · 14 in a row\nhttps://x.test/pub-argument/');
   });

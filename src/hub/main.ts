@@ -8,7 +8,7 @@ import { loadGame, loadRecord as loadHowEarlyRecord, puzzleNumber } from '../how
 import { picks, totalScore } from '../how-early/game.ts';
 import { dayNumber, loadProgress, loadRecord as loadCloseRecord } from '../close/store.ts';
 import { dailyProgress, dayNumber as detailDayNumber, loadStats as loadDetailStats } from '../detail/store.ts';
-import { dailyProgress as pubProgress, dayNumber as pubDayNumber, loadStats as loadPubStats, ROUNDS as PUB_ROUNDS } from '../pub/store.ts';
+import { dailyProgress as pubProgress, dayNumber as pubDayNumber, dayScore as pubDayScore, formatScore as formatPubScore, loadStats as loadPubStats, ROUNDS as PUB_ROUNDS } from '../pub/store.ts';
 import { closeEnoughState, countWord, howEarlyState, inDetailState, pubArgumentState, TODAY_GAMES } from '../today.ts';
 
 interface Status {
@@ -62,7 +62,7 @@ function pubArgumentStatus(): Status {
   const state = pubArgumentState();
   if (state === 'new') return { state, text: 'Play today', streak };
   if (state === 'playing') return { state, text: `In progress · ${answers.length} of ${PUB_ROUNDS} rounds`, streak };
-  return { state, text: `Done · ${answers.filter((a) => a.correct).length}/${PUB_ROUNDS}`, streak };
+  return { state, text: `Done · ${formatPubScore(pubDayScore({ answers }))}/${PUB_ROUNDS}`, streak };
 }
 
 function inDetailArt(): HTMLImageElement {
@@ -160,8 +160,8 @@ const GAMES: Game[] = [
     href: 'pub-argument/',
     name: 'Pub Argument',
     kind: 'Car specs',
-    blurb: 'Two cars, one spec. Settle it. More power, quicker to 60, lighter, rarer: ten calls a day, every figure sourced.',
-    length: '2–3 min',
+    blurb: 'Settle it with sourced specs. Higher or lower, pub claims, mystery spec sheets, a line-up to order and a figure to guess: ten rounds a day.',
+    length: '3–4 min',
     art: pubArgumentArt,
     status: pubArgumentStatus,
   },

@@ -187,7 +187,8 @@ export function validRun(v: unknown, ok?: PairingCheck): v is EndlessRun {
   return int(v.seed, 4294967295) && int(v.step) && int(v.streak) && (v.streak as number) <= (v.step as number) &&
     validPairing(v.round, ok) && (v.prev === undefined || (!v.over && validAnswer(v.last) && validPairing(v.prev, ok))) && Array.isArray(v.recent) && v.recent.length <= 64 && v.recent.every(isId) &&
     typeof v.over === 'boolean' && (v.last === undefined || validAnswer(v.last)) && (!v.over || v.last !== undefined) &&
-    (v.champion === undefined || (isId(v.champion) && (v.champion === (v.round as Pairing).a || v.champion === (v.round as Pairing).b)));
+    (v.champion === undefined || (isId(v.champion) && (v.champion === (v.round as Pairing).a || v.champion === (v.round as Pairing).b))) &&
+    (v.wins === undefined || (v.champion !== undefined && int(v.wins, 1e6)));
 }
 export function loadRun(ok?: PairingCheck): EndlessRun | null {
   const v = read('endless');
@@ -203,7 +204,7 @@ export interface Stats {
   v: 2;
   /** Daily sets finished. */
   played: number;
-  /** Points across all finished dailies, in half points (average = totalScore / played). */
+  /** Points across all finished dailies; may hold halves (average = totalScore / played). */
   totalScore: number;
   bestScore: number;
   /** Days in a row with a finished daily. */

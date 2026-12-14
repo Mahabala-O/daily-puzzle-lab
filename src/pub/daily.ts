@@ -22,12 +22,10 @@ export const DAILY_ROUNDS = 10;
 export const MIX: Readonly<Record<RoundType, number>> = { hl: 3, claim: 2, sheet: 2, order: 2, guess: 1 };
 /** No stat is compared more than this many times in one day (a two-part claim counts both). */
 export const MAX_PER_STAT = 2;
-/** Round labels for the strip and the end screen. */
-export const ROUND_LABELS: Readonly<Record<RoundType, string>> = {
-  hl: 'Higher or lower', claim: 'Pub claim', sheet: 'Whose spec sheet?', order: 'In order', guess: 'Guess the figure',
-};
+/** Round labels for the strip and the end screen (kept in types.ts so the stats page can read them without the engine). */
+export { ROUND_LABELS } from './types.ts';
 
-/** Difficulty for round i of n: medium (0.4) at the start, hard (0.95) at the end. */
+/** Difficulty for round i of n: medium (0.55) at the start, hard (0.98) at the end. */
 export function difficulty(i: number, n = DAILY_ROUNDS): number {
   return 0.55 + (0.43 * i) / Math.max(1, n - 1);
 }
@@ -46,14 +44,12 @@ const STATS_FOR: Readonly<Record<RoundType, readonly StatKey[]>> = {
   hl: STAT_KEYS, claim: STAT_KEYS, order: STAT_KEYS, guess: GUESS_STATS, sheet: [],
 };
 
-function dealOne(cars: readonly PubCar[], rng: Rng, type: RoundType, d: number, used: Set<string>, count: Map<StatKey, number>, lastStat: StatKey | null): Round | null {
-  const ctx: GenCtx = { cars, rng, used };
+function dealOne(cars: readonly PubCar[], rng: Rng, type: RoundType, d: number, used: Set<string>, count: Map<StatKey, number>, lastStat: StatKey | null, truth: boolean, recent: ReadonlyMap<string, number>): Round | null {
+  const ctx: GenCtx = { cars, rng, used, recent };
   if (type === 'sheet') return genSheet(ctx, d);
   // Least-used stats first, then a change of subject, then random.
   const free = STATS_FOR[type].filter((k) => (count.get(k) ?? 0) < MAX_PER_STAT);
   const ranked = shuffle(rng, [...free]).sort((x, y) => (count.get(x) ?? 0) - (count.get(y) ?? 0) || Number(x === lastStat) - Number(y === lastStat));
-  // A claim's coin is tossed once per round, before any stat is tried, so a retry can't bias it.
-  const truth = rng() < 0.5;
   for (const stat of ranked) {
     let r: Round | null = null;
     if (type === 'hl') r = genHl(ctx, stat, d);
@@ -69,22 +65,63 @@ function dealOne(cars: readonly PubCar[], rng: Rng, type: RoundType, d: number, 
 }
 
 /**
- * The day's ten rounds. Seeded from the day number only, so the same for
- * everyone. Throws only if the data can't make a day at all.
+ * Days are dealt in weeks of this many, and within a week each day knows
+ * which cars the days before it used, so the same few cars don't come up
+ * day after day. (Only within a week: day 1 of a week needs no history, so
+ * any day can be dealt from its number alone, cheaply.)
+ */
+export const RECENT_WEEK = 7;
+/** How much an appearance a day earlier counts against a car, relative to yesterday's. */
+export const RECENT_DECAY = 0.95;
+
+const dealt = new WeakMap<readonly PubCar[], Map<number, Round[]>>();
+function dealtDay(cars: readonly PubCar[], day: number): Round[] {
+  let m = dealt.get(cars);
+  if (!m) dealt.set(cars, (m = new Map()));
+  let rs = m.get(day);
+  if (!rs) m.set(day, (rs = dealDay(cars, day)));
+  return rs;
+}
+
+/** How much each car was seen earlier in this day's week: 1 for yesterday, decaying by RECENT_DECAY a day. */
+export function recentUse(cars: readonly PubCar[], day: number): Map<string, number> {
+  const start = day - ((((day - 1) % RECENT_WEEK) + RECENT_WEEK) % RECENT_WEEK);
+  const out = new Map<string, number>();
+  for (let d = start; d < day; d++) {
+    const w = Math.pow(RECENT_DECAY, day - 1 - d);
+    for (const id of dealtDay(cars, d).flatMap(roundCars)) out.set(id, (out.get(id) ?? 0) + w);
+  }
+  return out;
+}
+
+/**
+ * The day's ten rounds. Seeded from the day number only (and the earlier
+ * days of its week, which are too), so the same for everyone. Throws only
+ * if the data can't make a day at all.
  */
 export function dailyRounds(cars: readonly PubCar[], day: number): Round[] {
+  return structuredClone(dealtDay(cars, day));
+}
+
+function dealDay(cars: readonly PubCar[], day: number): Round[] {
+  const recent = recentUse(cars, day);
   const rng = mulberry32(hashSeed(`pub-argument:v2:day:${day}`));
+  // One coin for the day's claims, tossed before anything else: one claim is true and the other false.
+  const firstTrue = rng() < 0.5;
   for (let attempt = 0; attempt < 40; attempt++) {
     const types = typeSchedule(rng);
     const used = new Set<string>();
     const count = new Map<StatKey, number>();
     const rounds: Round[] = [];
     let lastStat: StatKey | null = null;
+    let claims = 0;
     for (let i = 0; i < types.length; i++) {
       const d = difficulty(i);
+      const truth = claims === 0 ? firstTrue : !firstTrue;
       // Only when today's cars run out may a car come back (an order needs four).
-      const r = dealOne(cars, rng, types[i], d, used, count, lastStat) ?? (attempt >= 20 ? dealOne(cars, rng, types[i], d, new Set(), count, lastStat) : null);
+      const r = dealOne(cars, rng, types[i], d, used, count, lastStat, truth, recent) ?? (attempt >= 20 ? dealOne(cars, rng, types[i], d, new Set(), count, lastStat, truth, recent) : null);
       if (!r) break;
+      if (r.type === 'claim') claims++;
       rounds.push(r);
       for (const id of roundCars(r)) used.add(id);
       for (const k of roundStats(r)) count.set(k, (count.get(k) ?? 0) + 1);

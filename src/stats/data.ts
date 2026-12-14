@@ -25,10 +25,11 @@ export interface PubDay {
   /** Points out of ten (half points from orders and guesses). */
   score: number;
   /**
-   * Each round's kind, its stat (the first compared; null for a spec sheet),
-   * its points and whether it was fully right, in order.
+   * Each round's kind, the stats it compared (both parts of a two-part
+   * claim; none for a spec sheet), its points and whether it was fully
+   * right, in order.
    */
-  rounds: { type: RoundType; stat: StatKey | null; score: number; correct: boolean }[];
+  rounds: { type: RoundType; stats: StatKey[]; score: number; correct: boolean }[];
 }
 
 /** Pub Argument Nº 1 is 14 December 2026 (local date). */
@@ -38,7 +39,7 @@ export function pubDay(n: number, progress: PubProgress): PubDay | null {
   if (progress.rounds.length !== PUB_ROUNDS || progress.answers.length !== PUB_ROUNDS) return null;
   const rounds = progress.rounds.map((r, i) => ({
     type: r.type,
-    stat: r.type === 'claim' ? r.parts[0].stat : r.type === 'sheet' ? null : r.stat,
+    stats: r.type === 'claim' ? r.parts.map((p) => p.stat) : r.type === 'sheet' ? [] : [r.stat],
     score: pubAnswerScore(progress.answers[i]),
     correct: progress.answers[i].correct,
   }));

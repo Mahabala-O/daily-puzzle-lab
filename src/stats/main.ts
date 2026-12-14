@@ -8,9 +8,9 @@ import { dayNumber } from '../close/store.ts';
 import { barList, calendar, columnChart, segmented } from './chart.ts';
 import { calendarWeeks, CLOSE_MAX, dateKey, EARLY_MAX, DETAIL_MAX, loadHistory, mean, PUB_MAX, streaks, summarize, type CloseDay, type EarlyDay, type DetailDay, type PubDay, type Summary } from './data.ts';
 import { countWord, GAMES_WORD, TODAY_GAMES } from '../today.ts';
-import { dayNumber as pubDayNumber, loadStats as loadPubStats, mergeStats as mergePubStats } from '../pub/store.ts';
+import { dayNumber as pubDayNumber, formatScore as formatPubScore, loadStats as loadPubStats, mergeStats as mergePubStats } from '../pub/store.ts';
 import { STATS as PUB_STATS } from '../pub/questions.ts';
-import { STAT_KEYS } from '../pub/types.ts';
+import { ROUND_LABELS as PUB_ROUND_LABELS, ROUND_TYPES as PUB_ROUND_TYPES, STAT_KEYS } from '../pub/types.ts';
 
 const root = document.querySelector<HTMLDivElement>('#app')!;
 const DAY_MS = 86_400_000;
@@ -53,11 +53,14 @@ function trend(sum: Summary, unit: string): Child {
   return h('span', { class: d > 0 ? 'up' : 'down' }, `${d > 0 ? '▲' : '▼'} ${Math.abs(d)} on the 7 before`);
 }
 
+/** Averages to the nearest point, or to a tenth on a ten-point game (Pub Argument scores in halves). */
+const avg = (x: number, max: number): string => max <= 10 ? String(Math.round(x * 10) / 10) : String(Math.round(x));
+
 function tiles(sum: Summary, max: number): HTMLElement {
   return h('div', { class: 'tiles' },
-    tile('Average', String(Math.round(sum.average)), `out of ${max}`),
+    tile('Average', avg(sum.average, max), `out of ${max}`),
     tile('Best', sum.best ? String(sum.best.score) : '–', sum.best ? long(sum.best.date) : 'nothing yet'),
-    tile('Last 7', sum.recent === null ? '–' : String(Math.round(sum.recent)), trend(sum, String(max))),
+    tile('Last 7', sum.recent === null ? '–' : avg(sum.recent, max), trend(sum, String(max))),
     tile('Played', String(sum.played), sum.played === 1 ? 'day' : 'days'),
     tile('Streak', String(sum.streaks.current), `best ${sum.streaks.best}`, sum.streaks.current > 0 ? 'hot' : ''));
 }
@@ -134,33 +137,50 @@ function pubSection(): HTMLElement {
   sum.streaks = streaks(all.map((d) => d.n), pubDayNumber());
   const rounds = days.flatMap((d) => d.rounds);
   const right = rounds.filter((r) => r.correct).length;
+  const points = rounds.reduce((n, r) => n + r.score, 0);
+  // Share of the points available, so half points count as halves.
+  const share = (rs: typeof rounds) => (rs.length ? (rs.reduce((n, r) => n + r.score, 0) / rs.length) * 100 : 0);
+  const byType = PUB_ROUND_TYPES.map((t) => {
+    const asked = rounds.filter((r) => r.type === t);
+    return { label: PUB_ROUND_LABELS[t], asked: asked.length, value: share(asked) };
+  }).filter((b) => b.asked);
   const byStat = STAT_KEYS.map((k) => {
-    const asked = rounds.filter((r) => r.stat === k);
-    return { label: PUB_STATS[k].label, asked: asked.length, value: asked.length ? (asked.filter((r) => r.correct).length / asked.length) * 100 : 0 };
+    // A two-part claim counts towards both of its stats.
+    const asked = rounds.filter((r) => r.stats.includes(k));
+    return { label: PUB_STATS[k].label, asked: asked.length, value: share(asked) };
   }).filter((b) => b.asked);
   // Best and toughest only when there is enough to go on: asked at least
   // PUB_LABEL_MIN times, and a clear leader (no tie) at either end.
-  const eligible = byStat.filter((b) => b.asked >= PUB_LABEL_MIN).sort((a, b) => b.value - a.value);
-  const top = eligible.length > 1 && eligible[0].value > eligible[1].value ? eligible[0] : null;
-  const bottom = eligible.length > 1 && eligible[eligible.length - 1].value < eligible[eligible.length - 2].value ? eligible[eligible.length - 1] : null;
-  const dist = Array.from({ length: PUB_MAX + 1 }, (_, k) => days.filter((d) => d.score === k).length);
-  const lo = Math.min(...days.map((d) => d.score)), hi = Math.max(...days.map((d) => d.score));
+  const ends = (list: typeof byStat) => {
+    const eligible = list.filter((b) => b.asked >= PUB_LABEL_MIN).sort((a, b) => b.value - a.value);
+    const top = eligible.length > 1 && eligible[0].value > eligible[1].value ? eligible[0] : null;
+    const bottom = eligible.length > 1 && eligible[eligible.length - 1].value < eligible[eligible.length - 2].value ? eligible[eligible.length - 1] : null;
+    return (b: (typeof list)[number]) => (b === top ? 'your best' : b === bottom ? 'your toughest' : undefined);
+  };
+  const typeNote = ends(byType), statNote = ends(byStat);
+  // Half-point buckets: index k holds days that scored k / 2.
+  const dist = Array.from({ length: PUB_MAX * 2 + 1 }, (_, k) => days.filter((d) => Math.round(d.score * 2) === k).length);
+  const lo = Math.round(Math.min(...days.map((d) => d.score)) * 2), hi = Math.round(Math.max(...days.map((d) => d.score)) * 2);
   return section('pub', 'Car specs', 'Pub Argument', '../pub-argument/', tiles(sum, PUB_MAX),
     h('div', { class: 'block' },
-      h('h3', {}, 'Daily scores', h('span', { class: 'key' }, h('i', { class: 'k-bar' }), 'right', h('i', { class: 'k-line' }), '7-day average')),
+      h('h3', {}, 'Daily scores', h('span', { class: 'key' }, h('i', { class: 'k-bar' }), 'points', h('i', { class: 'k-line' }), '7-day average')),
       chartFor(days, (d: PubDay) => d.score, PUB_MAX, [0, 5, 10], '/ 10')),
     h('div', { class: 'split' },
       h('div', { class: 'block' },
         h('h3', {}, 'Score distribution', h('span', { class: 'key' }, 'days')),
-        // From your best score down to your worst, so the bars stay few and in order.
-        barList(dist.map((n, k) => ({ label: `${k} right`, value: n })).slice(lo, hi + 1).reverse(), Math.max(1, ...dist))),
+        // From your best score down to your worst, so the bars stay few and in order. A half-point score gets a bar only when you have one.
+        barList(dist.map((n, k) => ({ label: `${formatPubScore(k / 2)} points`, value: n })).slice(lo, hi + 1).filter((b, i) => b.value > 0 || (lo + i) % 2 === 0).reverse(), Math.max(1, ...dist))),
       h('div', { class: 'block' },
-        h('h3', {}, 'Right by question', h('span', { class: 'key' }, '% right')),
-        barList(byStat.map((b) => ({ label: b.label, value: b.value, note: b === top ? 'your best' : b === bottom ? 'your toughest' : undefined })), 100),
+        h('h3', {}, 'Points by round type', h('span', { class: 'key' }, '% of points')),
+        barList(byType.map((b) => ({ label: b.label, value: b.value, note: typeNote(b) })), 100),
         h('dl', { class: 'facts gap' },
-          h('dt', {}, 'Rounds called right'), h('dd', {}, String(right), h('small', {}, ` of ${rounds.length} · ${pct(right / rounds.length)}`)),
+          h('dt', {}, 'Points'), h('dd', {}, formatPubScore(points), h('small', {}, ` of ${rounds.length} · ${pct(points / rounds.length)}`)),
+          h('dt', {}, 'Rounds fully right'), h('dd', {}, String(right), h('small', {}, ` of ${rounds.length}`)),
           h('dt', {}, 'Perfect days'), h('dd', {}, String(days.filter((d) => d.score === PUB_MAX).length)),
-          h('dt', {}, 'Best Keep arguing run'), h('dd', {}, String(record.bestRun), h('small', {}, record.runs ? ` in a row · ${record.runs} ${record.runs === 1 ? 'run' : 'runs'}` : ' · not played yet'))))));
+          h('dt', {}, 'Best Keep arguing run'), h('dd', {}, String(record.bestRun), h('small', {}, record.runs ? ` in a row · ${record.runs} ${record.runs === 1 ? 'run' : 'runs'}` : ' · not played yet'))))),
+    h('div', { class: 'block' },
+      h('h3', {}, 'Points by stat', h('span', { class: 'key' }, '% of points')),
+      barList(byStat.map((b) => ({ label: b.label, value: b.value, note: statNote(b) })), 100)));
 }
 
 function detailSection(): HTMLElement {
@@ -286,8 +306,8 @@ function historySection(): HTMLElement {
         head('In Detail', h('span', { class: 'dg-score mono' }, String(detail.total), h('small', {}, ' / 500'))),
         h('p', { class: 'dg-detail' }, `${detail.correct} of 5 cars named · ${detail.scores.join(' / ')}`)) : null },
       { name: 'Pub Argument', cell: pub ? h('div', { class: 'day-game' },
-        head('Pub Argument', h('span', { class: 'dg-score mono' }, String(pub.score), h('small', {}, ` / ${PUB_MAX}`))),
-        h('p', { class: 'dg-squares', role: 'img', 'aria-label': `${pub.score} of ${PUB_MAX} right` }, ...pub.rounds.map((x) => h('i', { class: x.correct ? 'on' : '' })))) : null },
+        head('Pub Argument', h('span', { class: 'dg-score mono' }, formatPubScore(pub.score), h('small', {}, ` / ${PUB_MAX}`))),
+        h('p', { class: 'dg-squares', role: 'img', 'aria-label': `${formatPubScore(pub.score)} of ${PUB_MAX} points` }, ...pub.rounds.map((x) => h('i', { class: x.score >= 1 ? 'on' : x.score > 0 ? 'half' : '' })))) : null },
     ];
     const missed = games.filter((g) => !g.cell).map((g) => g.name);
     return h('li', { class: 'day' },
