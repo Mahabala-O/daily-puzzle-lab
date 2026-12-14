@@ -4,7 +4,7 @@ import { h } from '../dom.ts';
 import { s } from '../close/ui.ts';
 import bank from './cars.json';
 import modelNames from './vehicles.json';
-import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessVehicle, remainingMs, selectCars, shareText, startRound, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car, type Vehicle } from './game.ts';
+import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessVehicle, normalise, remainingMs, selectCars, shareText, startRound, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car, type Vehicle } from './game.ts';
 import { cropRect } from './clues.ts';
 import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
@@ -77,10 +77,12 @@ let lastSaid = -1;
 function renderStrip() {
   total.textContent = String(progress.rounds.reduce((sum, r) => sum + r.score, 0));
   strip.replaceChildren(...progress.rounds.map((r, i) => h('li', {
-    class: `${i === progress.current ? 'current' : ''} ${r.outcome ? 'finished' : ''} ${r.outcome === 'correct' ? 'solved' : ''}`,
+    class: `${i === progress.current ? 'current' : ''} ${r.outcome ? 'finished' : ''} ${r.outcome === 'correct' ? 'solved' : r.outcome ? 'missed' : ''}`,
     'aria-current': i === progress.current ? 'step' : false,
-    'aria-label': `Round ${i + 1}${r.outcome ? `, ${r.score} points` : i === progress.current ? ', current' : ', upcoming'}`,
-  }, h('span', { class: 'round-number' }, String(i + 1)), h('span', { class: 'round-caption' }, r.outcome ? `${r.score} pts` : i === progress.current ? 'In focus' : 'To come'))));
+    'aria-label': `Round ${i + 1}${r.outcome ? `, ${r.outcome === 'correct' ? 'found' : 'missed'}, ${r.score} points` : i === progress.current ? ', current' : ', upcoming'}`,
+  }, h('span', { class: 'round-number' }, String(i + 1)),
+    r.outcome ? icon(r.outcome === 'correct' ? 'check' : 'cross') : null,
+    h('span', { class: 'round-caption' }, r.outcome ? `${r.score} pts` : i === progress.current ? 'In focus' : 'To come'))));
 }
 
 function cropStyle(car: Car, wider: boolean): string {
@@ -88,7 +90,8 @@ function cropStyle(car: Car, wider: boolean): string {
   return `width:${100 / w}%;height:${100 / ht}%;left:${-100 * x / w}%;top:${-100 * y / ht}%`;
 }
 
-function showRound(feedback = '', animate = '') {
+/** tone: 'error' for a wrong or repeated guess; everything else is neutral guidance. */
+function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info') {
   if (progress.current >= 5) return showSummary();
   const i = progress.current, car = set[i], round = progress.rounds[i];
   expireRound(round); save(); renderStrip();
@@ -151,16 +154,31 @@ function showRound(feedback = '', animate = '') {
   const label = h('label', { for: 'make-input' }, 'Make and model');
   const input = h('input', { id: 'make-input', type: 'text', role: 'combobox', 'aria-autocomplete': 'list', 'aria-expanded': 'false', 'aria-controls': 'make-options', 'aria-describedby': 'make-help make-feedback', placeholder: 'e.g. Golf, MX-5, Porsche 911…', autocomplete: 'off', spellcheck: 'false', maxlength: '100', disabled: !started }) as HTMLInputElement;
   const options = h('div', { id: 'make-options', class: 'make-options', role: 'listbox', 'aria-label': 'Matching cars', hidden: true });
-  const note = h('p', { id: 'make-feedback', class: `make-feedback ${feedback ? 'has-feedback' : ''}`, 'aria-live': 'polite' }, feedback);
+  const note = h('p', { id: 'make-feedback', class: `make-feedback is-${tone}`, 'aria-live': 'polite' }, feedback);
+  // The suggestion list drops over the note, so an open list repeats it as its first row (F1).
+  const listNote = h('p', { class: 'options-note', 'aria-hidden': 'true' });
+  function setNote(text: string, kind: 'info' | 'error' = 'info') {
+    note.textContent = text; note.className = `make-feedback is-${kind}`;
+    listNote.textContent = text; listNote.className = `options-note is-${kind}`;
+  }
   const submit = h('button', { type: 'submit', class: 'primary guess-button', disabled: !started }, 'Guess car') as HTMLButtonElement;
   let suggestions: string[] = [], active = -1;
+  const optionRows = () => Array.from(options.querySelectorAll('[role="option"]'));
   function closeOptions() { options.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1; }
-  function choose(make: string) { input.value = make; input.focus(); closeOptions(); note.textContent = `${make} filled in. Confirm your guess.`; }
+  function choose(make: string) { input.value = make; input.focus(); closeOptions(); setNote(`${make} filled in. Confirm your guess.`); }
   function drawOptions() {
-    suggestions = suggestVehicles(input.value, catalogue).map(vehicleLabel).filter(m => !round.guesses.includes(m));
+    const matches = suggestVehicleMatches(input.value, catalogue).map(m => ({ label: vehicleLabel(m.car), alias: m.alias }))
+      .filter(m => !round.guesses.includes(m.label));
+    // A lone suggestion that only repeats the typed name would just cover the Guess button (F17).
+    const echo = matches.length === 1 && !matches[0].alias && normalise(matches[0].label) === normalise(input.value);
+    const shown = echo ? [] : matches;
+    suggestions = shown.map(m => m.label);
     active = -1;
-    options.replaceChildren(...suggestions.map((make, index) => {
-      const option = h('button', { id: `make-option-${index}`, type: 'button', role: 'option', 'aria-selected': 'false', tabindex: '-1' }, make);
+    listNote.textContent = note.textContent; listNote.className = note.className.replace('make-feedback', 'options-note');
+    listNote.hidden = !note.textContent;
+    options.replaceChildren(listNote, ...shown.map(({ label: make, alias }, index) => {
+      const option = h('button', { id: `make-option-${index}`, type: 'button', role: 'option', 'aria-selected': 'false', tabindex: '-1' },
+        make, alias ? h('span', { class: 'option-alias' }, ` · ${alias}`) : null);
       option.addEventListener('pointerdown', e => e.preventDefault());
       option.addEventListener('click', () => choose(make));
       return option;
@@ -168,7 +186,7 @@ function showRound(feedback = '', animate = '') {
     options.hidden = suggestions.length === 0;
     input.setAttribute('aria-expanded', String(!options.hidden)); input.removeAttribute('aria-activedescendant');
   }
-  input.addEventListener('input', () => { note.textContent = ''; drawOptions(); });
+  input.addEventListener('input', () => { setNote(''); drawOptions(); });
   input.addEventListener('focus', () => {
     if (input.value) drawOptions();
     if (narrowScreen()) main.classList.add('is-typing');
@@ -180,8 +198,9 @@ function showRound(feedback = '', animate = '') {
     if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && suggestions.length) {
       e.preventDefault(); options.hidden = false; input.setAttribute('aria-expanded', 'true');
       active = (active + (e.key === 'ArrowDown' ? 1 : -1) + suggestions.length) % suggestions.length;
-      Array.from(options.children).forEach((el, j) => el.setAttribute('aria-selected', String(j === active)));
+      optionRows().forEach((el, j) => el.setAttribute('aria-selected', String(j === active)));
       input.setAttribute('aria-activedescendant', `make-option-${active}`);
+      optionRows()[active]?.scrollIntoView({ block: 'nearest' });
     } else if (e.key === 'Enter' && !options.hidden && active >= 0) { e.preventDefault(); choose(suggestions[active]); }
   });
   form.addEventListener('submit', e => {
@@ -192,24 +211,28 @@ function showRound(feedback = '', animate = '') {
     const make = matchedCar && vehicleLabel(matchedCar);
     if (!make) {
       const completions = suggestVehicles(input.value, catalogue).map(vehicleLabel);
-      if (exactMake(input.value, makes)) { note.textContent = 'Add the model, then choose the car from the suggestions. A make alone doesn’t use a guess.'; drawOptions(); input.focus(); }
+      if (exactMake(input.value, makes)) { setNote('Add the model, then choose the car from the suggestions. A make alone doesn’t use a guess.'); drawOptions(); input.focus(); }
       else if (completions.length === 1) choose(completions[0]);
-      else { note.textContent = completions.length ? 'Choose the model you mean from the suggestions. Spelling help is free.' : 'Type a model, or the make and model. Spelling help is free.'; input.focus(); drawOptions(); }
+      else { setNote(completions.length ? 'Choose the model you mean from the suggestions. Spelling help is free.' : 'Type a model, or the make and model. Spelling help is free.'); input.focus(); drawOptions(); }
       return;
     }
     const result = guessVehicle(round, matchedCar, car);
     save();
-    if (result === 'duplicate') { note.textContent = `You already tried ${make}. Try another model.`; return; }
+    if (result === 'duplicate') { setNote(`You already tried ${make}. Try another model.`, 'error'); return; }
     if (result === 'closed') return showRound();
     if (result === 'correct') return showRound('', 'celebrate');
     announce(`${make} isn’t the car. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`);
-    showRound(`${make} isn’t the car. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`, 'wrong-guess');
+    showRound(`${make} isn’t the car. ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left.`, 'wrong-guess', 'error');
     focusAnswer(keepTyping);
   });
   form.append(label, h('div', { class: 'make-combobox' }, input, options),
     h('p', { id: 'make-help', class: 'input-help' }, 'Model required. Pick a suggestion—typos are on us.'), note, submit);
-  panel.append(form, h('div', { class: 'guess-history', 'aria-label': 'Cars already guessed' }, ...round.guesses.map(g => h('span', {}, icon('cross'), g))),
+  // Before the clock starts the answer controls hold their space but stay out of sight
+  // and out of the tab order, so the photo's Start button is the only action (F10).
+  const answer = h('div', { class: `answer-area ${started ? '' : 'is-waiting'}`, inert: !started });
+  answer.append(form, h('div', { class: 'guess-history', 'aria-label': 'Cars already guessed' }, ...round.guesses.map(g => h('span', {}, icon('cross'), g))),
     h('p', { class: 'points-note' }, `${availablePoints(round)} points available · ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left`));
+  panel.append(answer);
   const wider = h('button', { class: 'secondary wider-button', type: 'button', disabled: !started || round.wider }, round.wider ? 'Wider crop used' : 'Show a little more (−20 pts)');
   wider.addEventListener('click', event => {
     if (expireRound(round)) { save(); showRound('', 'ran-out'); return; }
@@ -219,7 +242,7 @@ function showRound(feedback = '', animate = '') {
   });
   const skip = h('button', { class: 'skip-button', type: 'button', disabled: !started }, 'Skip this detail');
   skip.addEventListener('click', () => { if (!expireRound(round)) round.outcome = 'skipped'; save(); showRound('', 'ran-out'); });
-  panel.append(wider, skip);
+  answer.append(wider, skip);
 
   if (!started) {
     const ready = h('button', { type: 'button', class: 'primary start-round', disabled: true }, 'Loading photo…') as HTMLButtonElement;
@@ -234,7 +257,7 @@ function showRound(feedback = '', animate = '') {
     image.addEventListener('load', loaded);
     if (image.complete && image.naturalWidth) loaded();
     ready.addEventListener('click', event => {
-      startRound(round); save(); showRound(); announce('Thirty seconds. Name the model.');
+      startRound(round); save(); showRound('', 'just-started'); announce('Thirty seconds. Name the model.');
       if (narrowScreen()) main.scrollIntoView({ block: 'start', behavior: 'instant' });
       focusAnswer(event.detail === 0);
     });

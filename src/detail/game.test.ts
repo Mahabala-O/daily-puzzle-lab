@@ -3,7 +3,7 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import bank from './cars.json';
 import modelNames from './vehicles.json';
-import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round, type Vehicle } from './game.ts';
+import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round, type Vehicle } from './game.ts';
 import { CATEGORIES, clueFor, cropRect } from './clues.ts';
 import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 
@@ -69,6 +69,33 @@ describe('model identification', () => {
     expect(vehicleLabel(suggestVehicles('Testarosa', catalogue)[0])).toBe('Ferrari Testarossa');
     expect(vehicleLabel(suggestVehicles('911 Carrera', catalogue)[0])).toBe('Porsche 911');
     expect(vehicleLabel(suggestVehicles('Toyota Supra Mk4', catalogue)[0])).toBe('Toyota Supra');
+  });
+  it('ranks make and model prefixes before aliases, and names the alias it matched', () => {
+    const labels = (q: string) => suggestVehicleMatches(q, expandedCatalogue).map(m => vehicleLabel(m.car));
+    // "Mor" starts the Morris and Morgan makes; Kia's Picanto is only "Morning" elsewhere.
+    const mor = labels('Mor');
+    expect(mor[0]).toMatch(/^Mor(gan|ris) /);
+    const kia = mor.indexOf('Kia Picanto');
+    if (kia >= 0) expect(mor.slice(0, kia).every(label => label.startsWith('Mor'))).toBe(true);
+    const morn = suggestVehicleMatches('Morni', expandedCatalogue);
+    expect(vehicleLabel(morn[0].car)).toBe('Kia Picanto');
+    expect(morn[0].alias).toBe('Morning');
+    expect(suggestVehicleMatches('Morning', expandedCatalogue)[0]).toMatchObject({ alias: 'Morning' });
+    // Make typed in full, model begun, comes first.
+    expect(labels('Ford Fie')[0]).toBe('Ford Fiesta');
+    expect(suggestVehicleMatches('Ford Fie', expandedCatalogue)[0].alias).toBeUndefined();
+  });
+  it('orders the tiers: make+model prefix, model prefix, make prefix, alias, fuzzy', () => {
+    const v = (id: string, make: string, model: string, aliases: string[] = []): Vehicle => ({ id, make, model, aliases });
+    const pool = [
+      v('alias', 'Zeta', 'Quiet', ['Abacus']),
+      v('make', 'Abacor', 'One'),
+      v('model', 'Other', 'Abacon'),
+      v('full', 'Aba', 'Cab'),
+      v('typo', 'Nine', 'Abxac'),
+    ];
+    expect(suggestVehicleMatches('Abac', pool).map(m => m.car.id)).toEqual(['full', 'model', 'make', 'alias', 'typo']);
+    expect(suggestVehicleMatches('Abac', pool)[3].alias).toBe('Abacus');
   });
   it('keeps different photographs out of the answer list and disambiguates shared names', () => {
     const one = { ...cars[0], model: 'Shared', aliases: ['First'] };

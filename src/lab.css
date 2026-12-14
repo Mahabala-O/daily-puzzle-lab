@@ -99,9 +99,11 @@ button:disabled { cursor: default; opacity: 0.4; }
 
 .frame-rounds { list-style: none; display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 8px; }
 .frame-rounds li { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 10px 12px; border-bottom: 2px solid var(--line); color: var(--ink-2); font-size: 14px; }
-.frame-rounds .current { border-color: var(--accent); color: var(--ink); }
-.frame-rounds .finished { border-color: var(--ink-2); }
+/* Current: ink rule and bold. Done: a neutral rule; a solved round takes the accent (F6). */
+.frame-rounds .current { border-color: var(--ink); color: var(--ink); font-weight: 700; }
+.frame-rounds .finished { border-color: var(--faint); }
 .frame-rounds .solved { border-color: var(--accent); }
+.frame-rounds .solved > svg { color: var(--accent-text); }
 .frame-rounds .sc { margin-left: auto; font-size: 13px; font-variant-numeric: tabular-nums; }
 .icon { width: 20px; height: 20px; flex: none; }
 

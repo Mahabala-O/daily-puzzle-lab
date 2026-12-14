@@ -62,29 +62,78 @@ export function exactVehicle<T extends Vehicle>(query: string, catalogue: T[]): 
   const matches = catalogue.filter(car => vehicleNames(car).includes(q));
   return matches.length === 1 ? matches[0] : undefined;
 }
-export function suggestVehicles<T extends Vehicle>(query: string, catalogue: T[]): T[] {
+export interface VehicleMatch<T extends Vehicle = Vehicle> {
+  car: T;
+  /** The alternative name the query matched, when it wasn't the make or model. */
+  alias?: string;
+}
+interface NameForm { form: string; alias?: string }
+const matchForms = new WeakMap<Vehicle, NameForm[]>();
+function nameForms(car: Vehicle): NameForm[] {
+  const cached = matchForms.get(car);
+  if (cached) return cached;
+  const makes = [car.make, ...(ALIASES[car.make] ?? [])];
+  const seen = new Set<string>(), forms: NameForm[] = [];
+  for (const [name, alias] of [[car.model, undefined], ...car.aliases.map(a => [a, a])] as [string, string | undefined][]) {
+    for (const text of [name, ...makes.flatMap(make => [`${make} ${name}`, `${name} ${make}`])]) {
+      const form = normalise(text);
+      if (form && !seen.has(form)) { seen.add(form); forms.push({ form, alias }); }
+    }
+  }
+  matchForms.set(car, forms);
+  return forms;
+}
+/**
+ * Suggestions in the order a player expects: the make typed in full with the
+ * start of the model, then the start of a model, then the start of a make,
+ * then other names (shown with the alias), then substrings and spelling help.
+ */
+export function suggestVehicleMatches<T extends Vehicle>(query: string, catalogue: T[]): VehicleMatch<T>[] {
   const q = normalise(query);
   if (!q) return [];
   // A completed canonical name needs no spelling scan of thousands of aliases.
   const canonicalMatches = catalogue.filter(car => normalise(car.model) === q || normalise(vehicleLabel(car)) === q);
-  if (canonicalMatches.length) return canonicalMatches.slice(0, 6);
+  if (canonicalMatches.length) return canonicalMatches.slice(0, 6).map(car => ({ car }));
   const limit = q.length >= 7 ? 2 : 1;
+  const left = (name: string) => (name.length - q.length) / 1000;
   return catalogue.map(car => {
-    const forms = vehicleNames(car);
-    const canonical = normalise(car.model) === q || normalise(vehicleLabel(car)) === q;
-    let rank = canonical ? 0 : Math.min(...forms.map(name => name === q ? .25 : name.startsWith(q) ? 1 + (name.length - q.length) / 1000 : q.length >= 2 && name.includes(q) ? 2 : Infinity));
-    const stem = normalise(car.model);
-    if (!Number.isFinite(rank) && stem.length >= 3 &&
-        (q.startsWith(stem) || [car.make, ...(ALIASES[car.make] ?? [])].some(make => q.startsWith(normalise(make) + stem)))) rank = 2.5;
-    if (!Number.isFinite(rank) && q.length >= 3) {
-      const diffs = forms.filter(name => Math.abs(name.length - q.length) <= limit).map(name => distance(q, name));
-      const typo = Math.min(...diffs);
-      if (typo <= limit) rank = 3 + typo;
-      else if (names(car.make).some(name => Math.abs(name.length - q.length) <= limit && distance(q, name) <= limit)) rank = 6;
+    const makes = [car.make, ...(ALIASES[car.make] ?? [])].map(normalise);
+    const model = normalise(car.model);
+    let rank = Infinity, alias: string | undefined;
+    const consider = (value: number, via?: string) => { if (value < rank) { rank = value; alias = via; } };
+    for (const make of makes) {
+      // Make typed in full, model begun ("Ford Fi", "Golf VW").
+      if (q.length > make.length && (make + model).startsWith(q)) consider(1 + left(make + model));
+      if (q.length > model.length && (model + make).startsWith(q)) consider(1 + left(model + make));
     }
-    return { car, rank };
-  }).filter(x => Number.isFinite(x.rank)).sort((a, b) => a.rank - b.rank || vehicleLabel(a.car).localeCompare(vehicleLabel(b.car))).slice(0, 6).map(x => x.car);
+    if (model.startsWith(q)) consider(2 + left(model));
+    if (makes.some(make => make.startsWith(q))) consider(3);
+    const forms = nameForms(car), aliasForms = forms.filter(f => f.alias);
+    for (const { form, alias: via } of aliasForms) {
+      if (form === q) consider(1.5, via); // A whole alias names the car exactly.
+      else if (form.startsWith(q)) consider(4 + left(form), via);
+    }
+    if (Number.isFinite(rank)) return { car, rank, alias };
+    if (q.length >= 2) {
+      const inside = forms.find(f => f.form.includes(q));
+      if (inside) return { car, rank: 5, alias: inside.alias };
+    }
+    if (model.length >= 3 && makes.some(make => q.startsWith(model) || q.startsWith(make + model))) return { car, rank: 5.5, alias };
+    if (q.length >= 3) {
+      for (const { form, alias: via } of forms) {
+        if (Math.abs(form.length - q.length) > limit) continue;
+        const typo = distance(q, form);
+        if (typo <= limit) consider(6 + typo, via);
+      }
+      if (!Number.isFinite(rank) && makes.some(name => Math.abs(name.length - q.length) <= limit && distance(q, name) <= limit)) consider(9);
+    }
+    return { car, rank, alias };
+  }).filter(x => Number.isFinite(x.rank))
+    .sort((a, b) => a.rank - b.rank || vehicleLabel(a.car).localeCompare(vehicleLabel(b.car)))
+    .slice(0, 6).map(({ car, alias }) => alias ? { car, alias } : { car });
 }
+export const suggestVehicles = <T extends Vehicle>(query: string, catalogue: T[]): T[] =>
+  suggestVehicleMatches(query, catalogue).map(match => match.car);
 
 /** Damerau-Levenshtein includes adjacent swapped letters in the spelling help. */
 export function distance(a: string, b: string): number {
