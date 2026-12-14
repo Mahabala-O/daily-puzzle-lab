@@ -20,6 +20,7 @@
   --display: #161616;
   --display-ink: #f7f6f2;
   --display-muted: #b4b2aa;
+  --display-line: #3a3935; /* outlines on the dark result panel */
   --drink: rgba(255, 90, 31, 0.78);
   --drink-top: #ff8a5c;
   --strip: #d9d8d2;
@@ -157,7 +158,23 @@ input[type='range'] { width: 100%; accent-color: var(--accent); height: 28px; cu
 .result .score { font: 500 92px/0.9 'DM Mono', monospace; color: var(--accent); letter-spacing: -0.06em; }
 .result .score small { font-size: 0.26em; letter-spacing: 0; margin-left: 6px; }
 .result .detail { color: var(--display-muted); font: 400 13px/1.55 'DM Mono', monospace; }
-.result .secondary { background: transparent; color: var(--display-ink); box-shadow: inset 0 0 0 1px #3a3935; display: block; }
+.result .secondary { background: transparent; color: var(--display-ink); box-shadow: inset 0 0 0 1px var(--display-line); display: block; }
+
+/* ---------- next puzzle: the end-screen handoff to the rest of today's set (F20) ---------- */
+
+.next-puzzle { display: grid; gap: 3px; padding: 11px 12px 12px; border-radius: 10px; color: var(--ink); text-decoration: none; box-shadow: inset 0 0 0 1px var(--line); }
+.next-puzzle:hover { box-shadow: inset 0 0 0 1px var(--faint); }
+.np-line { display: flex; align-items: center; gap: 7px; font: 400 12px/1.4 'DM Mono', monospace; letter-spacing: -0.02em; color: var(--ink-2); }
+.np-tally { display: inline-flex; gap: 3px; }
+.np-tally i { width: 8px; height: 8px; border-radius: 2px; box-shadow: inset 0 0 0 1.5px var(--faint); }
+.np-tally i.on { background: var(--accent); box-shadow: none; }
+.np-name { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
+.np-go { transition: transform 220ms cubic-bezier(.16, 1, .3, 1); }
+.next-puzzle:hover .np-go, .next-puzzle:focus-visible .np-go { transform: translateX(4px); }
+.panel.done .next-puzzle { color: var(--display-ink); box-shadow: inset 0 0 0 1px var(--display-line); }
+.panel.done .next-puzzle:hover { box-shadow: inset 0 0 0 1px var(--display-muted); }
+.panel.done .np-line { color: var(--display-muted); }
+@media (prefers-reduced-motion: reduce) { .np-go { transition: none; } }
 
 /* ---------- shared bits ---------- */
 

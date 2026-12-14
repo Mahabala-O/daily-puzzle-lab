@@ -8,6 +8,7 @@ import { loadGame, loadRecord as loadHowEarlyRecord, puzzleNumber } from '../how
 import { picks, totalScore } from '../how-early/game.ts';
 import { dayNumber, loadProgress, loadRecord as loadCloseRecord } from '../close/store.ts';
 import { dailyProgress, dayNumber as detailDayNumber, loadStats as loadDetailStats } from '../detail/store.ts';
+import { closeEnoughState, howEarlyState, inDetailState } from '../today.ts';
 
 interface Status {
   /** Short state for the chip: not started, in progress, done. */
@@ -16,15 +17,18 @@ interface Status {
   streak: number;
 }
 
-/** Today's progress in How Early?, read from the game's own saved state. */
+/* The state (new, playing, done) comes from the shared reader in today.ts, so the
+   chips and every game's "Next puzzle" handoff agree; the hub adds the detail. */
+
 function howEarlyStatus(): Status {
   const n = puzzleNumber();
-  const game = loadGame(`day-${n}`);
   const record = loadHowEarlyRecord();
   const streak = record.last >= n - 1 ? record.streak : 0;
-  if (!game || (game.status === 'playing' && game.log.length === 0 && game.revealed === 1)) return { state: 'new', text: 'Play today', streak };
-  if (game.status === 'playing') return { state: 'playing', text: `In progress · ${picks(game).length} of 3 picks`, streak };
-  return { state: 'done', text: `Done · ${totalScore(game)} points`, streak };
+  const state = howEarlyState();
+  const game = loadGame(`day-${n}`);
+  if (state === 'new' || !game) return { state: 'new', text: 'Play today', streak };
+  if (state === 'playing') return { state, text: `In progress · ${picks(game).length} of 3 picks`, streak };
+  return { state, text: `Done · ${totalScore(game)} points`, streak };
 }
 
 function closeEnoughStatus(): Status {
@@ -32,11 +36,10 @@ function closeEnoughStatus(): Status {
   const p = loadProgress(n);
   const record = loadCloseRecord();
   const streak = record.lastDay >= n - 1 ? record.streak : 0;
-  const done = p.results.filter(Boolean).length;
-  if (done === 0 && p.bagDraws === 0) return { state: 'new', text: 'Play today', streak };
-  if (done < 5) return { state: 'playing', text: `In progress · ${done} of 5 rounds`, streak };
-  const total = p.results.reduce((a, r) => a + (r?.score ?? 0), 0);
-  return { state: 'done', text: `Done · ${total}/500`, streak };
+  const state = closeEnoughState();
+  if (state === 'new') return { state, text: 'Play today', streak };
+  if (state === 'playing') return { state, text: `In progress · ${p.results.filter(Boolean).length} of 5 rounds`, streak };
+  return { state, text: `Done · ${p.results.reduce((a, r) => a + (r?.score ?? 0), 0)}/500`, streak };
 }
 
 function inDetailStatus(): Status {
@@ -44,10 +47,10 @@ function inDetailStatus(): Status {
   const progress = dailyProgress(day);
   const stats = loadDetailStats();
   const streak = stats.lastDay >= day - 1 ? stats.streak : 0;
-  const done = progress?.rounds.filter(r => r.outcome).length ?? 0;
-  if (done === 5) return { state: 'done', text: `Done · ${progress!.rounds.reduce((sum, r) => sum + r.score, 0)}/500`, streak };
-  if (done || progress?.rounds.some(r => r.deadline !== null)) return { state: 'playing', text: `In progress · ${done} of 5 details`, streak };
-  return { state: 'new', text: 'Play today', streak };
+  const state = inDetailState();
+  if (state === 'new') return { state, text: 'Play today', streak };
+  if (state === 'playing') return { state, text: `In progress · ${progress?.rounds.filter(r => r.outcome).length ?? 0} of 5 details`, streak };
+  return { state, text: `Done · ${progress!.rounds.reduce((sum, r) => sum + r.score, 0)}/500`, streak };
 }
 
 function inDetailArt(): HTMLImageElement {

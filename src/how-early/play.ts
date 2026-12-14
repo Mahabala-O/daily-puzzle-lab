@@ -11,6 +11,7 @@ import {
   type PlayRecord,
 } from './daily.ts';
 import { h } from '../dom.ts';
+import { nextPuzzleLink } from '../today.ts';
 import { frameDate, frameFooter, frameHeader, frameNav, frameRounds, frameTotal } from '../lab.ts';
 import {
   CLUE_COUNT,
@@ -318,6 +319,8 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       }
     }
 
+    // Hand off to the next unplayed game today, or to stats once all three are done (F20).
+    const handoff = nextPuzzleLink('early');
     const summary =
       count === MAX_PICKS ? 'Three picks, all banked.' : count ? `${count} of ${MAX_PICKS} picks banked.` : 'No picks this time.';
     return h(
@@ -329,8 +332,9 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       record ? h('p', { class: 'detail' }, `Streak ${record.streak} · best ${record.best} · ${record.played} played`) : null,
       h('pre', { class: 'share' }, text),
       copyBtn,
+      handoff,
       next,
-      isPractice ? null : h('a', { class: 'secondary link', href: '../stats/' }, 'Your stats →'),
+      isPractice || handoff.classList.contains('all-done') ? null : h('a', { class: 'secondary link', href: '../stats/' }, 'Your stats →'),
     );
   }
 

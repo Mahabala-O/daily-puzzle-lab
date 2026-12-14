@@ -1,7 +1,8 @@
 import { frameDate, frameFooter, frameHeader, frameNav, frameRounds, frameTotal } from '../lab.ts';
 import './style.css';
 import { h } from '../dom.ts';
-import { s } from '../close/ui.ts';
+import { nextPuzzleLink } from '../today.ts';
+import { reducedMotion, s } from '../close/ui.ts';
 import bank from './cars.json';
 import modelNames from './vehicles.json';
 import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessVehicle, normalise, remainingMs, selectCars, shareText, startRound, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car, type Vehicle } from './game.ts';
@@ -106,9 +107,10 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   if (!typing) typingHeight = null;
   main.dataset.round = String(i);
   main.className = `detail-game ${revealed ? 'is-revealed' : ''} ${typing ? 'is-typing' : ''} ${animate}`;
-  const image = h('img', { src: car.image, alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. Identify the model.`, class: 'detail-image', style: revealed && !animate ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
-  if (revealed && animate) requestAnimationFrame(() => requestAnimationFrame(() => image.removeAttribute('style')));
+  const image = h('img', { src: car.image, alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. Identify the model.`, class: 'detail-image', style: revealed ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
   const frame = h('div', { class: `detail-photo ${!started && !revealed ? 'is-covered' : ''}` }, image);
+  // Where the crop sat on screen, so the reveal can open out from exactly there (F22).
+  const cropBox = revealed && animate ? main.querySelector('.detail-photo')?.getBoundingClientRect() : undefined;
   if (revealed && animate === 'celebrate') {
     frame.append(h('div', { class: 'confetti', 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, n) => h('i', { style: `--n:${n};--dx:${Math.cos(n * 2.4) * 160}px;--dy:${Math.sin(n * 2.4) * 160}px;--rotation:${n * 67}deg` }))));
   }
@@ -124,10 +126,11 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   image.addEventListener('load', () => {
     if (started && !round.outcome && round.deadline === null) { startRound(round, Date.now(), relaxed); save(); }
   });
-  const stage = h('section', { class: 'detail-stage', 'aria-label': revealed ? 'The full photograph' : 'Car detail' }, frame,
+  const stage = h('section', { class: 'detail-stage', style: `--photo-ratio:${(car.width / car.height).toFixed(4)}`, 'aria-label': revealed ? 'The full photograph' : 'Car detail' }, h('div', { class: 'photo-slot' }, frame),
     h('div', { class: 'photo-caption' }, h('span', {}, revealed ? 'The bigger picture' : round.wider ? 'Wider crop' : 'A little piece of the puzzle'), h('span', {}, car.detail)));
   const panel = h('section', { class: 'detail-controls', 'aria-label': revealed ? 'Round result' : 'Your answer' });
   main.replaceChildren(stage, panel);
+  if (cropBox) openOut(frame, image, cropRect(car, round.wider), cropBox);
 
   if (revealed) {
     if (progress.rounds.every(r => r.outcome)) renderStats();
@@ -277,6 +280,22 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   updateClock();
 }
 
+/**
+ * The reveal: the frame grows from the square crop to the photo's own shape
+ * while the picture zooms out from the crop to the whole car. The image keeps
+ * its final pixel size and only scales uniformly, so it never stretches.
+ */
+function openOut(frame: HTMLElement, image: HTMLElement, crop: number[], from: DOMRect) {
+  const to = frame.getBoundingClientRect();
+  const [x, y, w] = crop;
+  if (reducedMotion() || !to.width || !from.width || !w || typeof frame.animate !== 'function') return;
+  const k = from.width / (w * to.width);
+  const timing = { duration: 720, easing: 'cubic-bezier(.16, 1, .3, 1)' };
+  const size = { width: `${to.width}px`, height: `${to.height}px` };
+  frame.animate([{ width: `${from.width}px`, height: `${from.height}px` }, size], timing);
+  image.animate([{ ...size, transform: `translate(${-x * to.width * k}px, ${-y * to.height * k}px) scale(${k})` }, { ...size, transform: 'none' }], timing);
+}
+
 /** "Space or Enter" hint for keyboard players; hidden on touch screens. */
 function keyHint(what: string): HTMLElement {
   return h('p', { class: 'key-hint', 'aria-hidden': 'true' }, 'or press ', h('kbd', {}, 'Space'), ' ', what);
@@ -351,7 +370,9 @@ function showSummary() {
   main.append(
     h('header', { class: 'summary-head' }, h('h2', { tabindex: '-1' }, found === 5 ? 'An eye for every detail.' : found >= 3 ? 'You know your cars.' : 'It’s all in the details.'),
       h('p', { class: 'summary-line' }, `${found} of 5 ${answerNoun} found · ${practice ? 'practice complete' : 'today’s set complete'}`)),
-    h('aside', { class: 'summary-actions' }, h('p', { class: 'summary-score' }, String(score), h('span', {}, '/500')), copy, shared,
+    h('aside', { class: 'summary-actions' }, h('p', { class: 'summary-score' }, String(score), h('span', {}, '/500')), copy,
+      // Hand off to the next unplayed game today, or to stats once all three are done (F20).
+      nextPuzzleLink('detail'), shared,
       h('a', { class: 'secondary link', href: `?practice=${Date.now() % 2_147_483_647}` }, 'Play a practice set'),
       h('a', { class: 'daily-link', href: relaxedLink() }, 'Relaxed practice, no timer'),
       practice ? h('a', { class: 'daily-link', href: './' }, 'Back to today’s game') : dayNumber() !== today

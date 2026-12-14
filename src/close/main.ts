@@ -2,6 +2,7 @@ import { frameDate, frameFooter, frameHeader, frameNav, frameRounds, frameTotal 
 import './style.css';
 
 import { h } from '../dom.ts';
+import { nextPuzzleLink } from '../today.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 import { dayPuzzles, ROUNDS, shareText, type Day } from './puzzles.ts';
 import { dateOf, dayNumber, loadProgress, recordFinish, saveProgress, loadRecord, type Progress } from './store.ts';
@@ -128,6 +129,8 @@ function showSummary() {
     countdown.textContent = formatCountdown(msUntilTomorrow());
   }, 1000);
 
+  // Hand off to the next unplayed game today, or to stats once all three are done (F20).
+  const handoff = nextPuzzleLink('close');
   main.className = 'card summary';
   main.replaceChildren(
     h('header', { class: 'round-head' },
@@ -147,9 +150,10 @@ function showSummary() {
           ? 'Practice rounds don’t count towards your streak.'
           : `Streak ${record.streak} · best ${record.bestStreak} · ${record.played} played · best day ${record.bestScore}`),
         copy,
+        handoff,
         h('p', { class: 'detail' }, 'Next set in ', countdown),
         n > 1 ? h('a', { class: 'secondary link', href: `?day=${n - 1}` }, 'Play yesterday’s set') : null,
-        h('a', { class: 'secondary link', href: '../stats/' }, 'Your stats →'))),
+        handoff.classList.contains('all-done') ? null : h('a', { class: 'secondary link', href: '../stats/' }, 'Your stats →'))),
   );
   (main.querySelector('h2') as HTMLElement).focus({ preventScroll: true });
 }

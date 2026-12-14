@@ -177,7 +177,7 @@ export interface Round {
 }
 export type AnswerMode = 'make' | 'model';
 export interface Progress { ids: string[]; rounds: Round[]; current: number; answerMode?: AnswerMode }
-export const freshRound = (): Round => ({ guesses: [], wider: false, deadline: null, outcome: null, score: 0 });
+export { freshRound } from './store.ts';
 export const availablePoints = (r: Round): number => Math.max(20, 100 - r.guesses.length * 30 - Number(r.wider) * 20);
 export const remainingMs = (r: Round, now = Date.now()): number => r.deadline === null ? ROUND_MS : Math.max(0, r.deadline - now);
 
