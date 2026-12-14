@@ -4,10 +4,14 @@ import { resolve } from 'node:path';
 import bank from './cars.json';
 import modelNames from './vehicles.json';
 import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round, type Vehicle } from './game.ts';
-import { CATEGORIES, clueFor, cropRect } from './clues.ts';
+import clueProfiles from './clues.json';
+import { CATEGORIES, clueFor, cropRect, useClueProfiles } from './clues.ts';
+import { PHOTO_WIDTHS, photoSrcset, photoVariant } from './photos.ts';
 import { dayNumber, firstVisit, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 
 const cars = bank as Car[];
+// main.ts loads clues.json lazily and hands it over the same way.
+useClueProfiles(clueProfiles);
 const makes = [...new Set(cars.map(c => c.make))];
 const catalogue = vehicleCatalogue(cars);
 const expandedCatalogue = vehicleCatalogue<Vehicle>([...cars, ...modelNames]);
@@ -286,6 +290,23 @@ describe('bank and daily sets', () => {
     expect(loadProgress('practice-123', oldIds).answerMode).toBe('model');
     const fresh = loadProgress('practice-new', selectCars(cars, 999).map(c => c.id), cars.map(c => c.id));
     expect(fresh.answerMode).toBe('model');
+  });
+});
+
+describe('responsive photos', () => {
+  it('has every smaller copy that srcset lists, with the photo’s own shape', () => {
+    for (const car of cars) {
+      const set = photoSrcset(car).split(', ');
+      expect(set.at(-1)).toBe(`${car.image} ${car.width}w`);
+      for (const w of PHOTO_WIDTHS.filter(w => w < car.width)) {
+        expect(set).toContain(`${photoVariant(car.image, w)} ${w}w`);
+        expect(existsSync(resolve('public', photoVariant(car.image, w).slice(1)))).toBe(true);
+      }
+    }
+  });
+
+  it('never lists a copy wider than the original', () => {
+    expect(photoSrcset({ image: '/cars/x.webp', width: 600 })).toBe('/cars/x-320w.webp 320w, /cars/x.webp 600w');
   });
 });
 

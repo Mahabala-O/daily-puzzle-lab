@@ -3,13 +3,17 @@ import './style.css';
 import { h } from '../dom.ts';
 import { nextPuzzleLink } from '../today.ts';
 import { reducedMotion, s } from '../close/ui.ts';
-import bank from './cars.json';
-import modelNames from './vehicles.json';
 import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessVehicle, normalise, remainingMs, selectCars, shareText, startRound, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car, type Vehicle } from './game.ts';
-import { cropRect } from './clues.ts';
+import { cropRect, useClueProfiles } from './clues.ts';
+import { photoSrcset } from './photos.ts';
 import { dayNumber, firstVisit, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 
+// The catalogue is most of the page's weight, so it ships as its own chunks.
+// vite.config.ts preloads them beside this script; nothing renders until both
+// arrive, so the first round appears in one step with no placeholder.
+const [{ default: bank }, { default: modelNames }, { default: clueProfiles }] = await Promise.all([import('./cars.json'), import('./vehicles.json'), import('./clues.json')]);
+useClueProfiles(clueProfiles);
 const cars = bank as Car[];
 const makes = [...new Set(cars.map(c => c.make))].sort();
 const photographedModels = vehicleCatalogue(cars);
@@ -91,6 +95,18 @@ function renderStrip() {
     h('span', { class: 'round-caption' }, r.outcome ? `${r.score} pts` : i === progress.current ? 'In focus' : 'To come'))));
 }
 
+/**
+ * The image is drawn at frame width ÷ crop width, so a tight crop needs the
+ * full photo even on a phone; the smaller copies serve the revealed photo on
+ * low-density screens. Set srcset and sizes before src so only one file loads.
+ */
+function setPhotoSource(image: HTMLImageElement, car: Car, frame: HTMLElement, cropWidth: number) {
+  const shown = frame.getBoundingClientRect().width || 600;
+  image.sizes = `${Math.ceil(shown / (cropWidth || 1))}px`;
+  image.srcset = photoSrcset(car);
+  image.src = car.image;
+}
+
 function cropStyle(car: Car, wider: boolean): string {
   const [x, y, w, ht] = cropRect(car, wider);
   return `width:${100 / w}%;height:${100 / ht}%;left:${-100 * x / w}%;top:${-100 * y / ht}%`;
@@ -108,7 +124,8 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   if (!typing) typingHeight = null;
   main.dataset.round = String(i);
   main.className = `detail-game ${revealed ? 'is-revealed' : ''} ${typing ? 'is-typing' : ''} ${animate}`;
-  const image = h('img', { src: car.image, alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. Identify the model.`, class: 'detail-image', style: revealed ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
+  // No src yet: the right size is chosen once the frame is laid out (below).
+  const image = h('img', { alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. Identify the model.`, class: 'detail-image', style: revealed ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
   const frame = h('div', { class: `detail-photo ${!started && !revealed ? 'is-covered' : ''}` }, image);
   // Where the crop sat on screen, so the reveal can open out from exactly there (F22).
   const cropBox = revealed && animate ? main.querySelector('.detail-photo')?.getBoundingClientRect() : undefined;
@@ -117,7 +134,7 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   }
   const imageIssue = h('div', { class: 'image-issue', hidden: true, role: 'alert' }, h('p', {}, 'The photo couldn’t load. Retry to see the detail.'));
   const retry = h('button', { type: 'button', class: 'secondary' }, 'Retry photo');
-  retry.addEventListener('click', () => { imageIssue.hidden = true; image.src = `${car.image}?retry=${Date.now()}`; });
+  retry.addEventListener('click', () => { imageIssue.hidden = true; image.removeAttribute('srcset'); image.src = `${car.image}?retry=${Date.now()}`; });
   imageIssue.append(retry); frame.append(imageIssue);
   image.addEventListener('error', () => {
     imageIssue.hidden = false;
@@ -131,6 +148,7 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
     h('div', { class: 'photo-caption' }, h('span', {}, revealed ? 'The bigger picture' : round.wider ? 'Wider crop' : 'A little piece of the puzzle'), h('span', {}, car.detail)));
   const panel = h('section', { class: 'detail-controls', 'aria-label': revealed ? 'Round result' : 'Your answer' });
   main.replaceChildren(stage, panel);
+  setPhotoSource(image, car, frame, revealed ? 1 : cropRect(car, round.wider)[2]);
   if (cropBox) openOut(frame, image, cropRect(car, round.wider), cropBox);
 
   if (revealed) {
@@ -394,7 +412,7 @@ function showSummary() {
       h('a', { class: 'daily-link', href: relaxedLink() }, 'Relaxed practice, no timer'),
       practice ? h('a', { class: 'daily-link', href: './' }, 'Back to today’s game') : dayNumber() !== today
         ? h('a', { class: 'daily-link', href: './' }, 'A new daily set is ready') : h('p', { class: 'next-set' }, 'Next daily set in ', countdown)),
-    h('ol', { class: 'detail-breakdown', 'aria-label': 'Your five cars' }, ...set.map((car, i) => h('li', {}, h('img', { src: car.image, alt: '', loading: 'lazy' }),
+    h('ol', { class: 'detail-breakdown', 'aria-label': 'Your five cars' }, ...set.map((car, i) => h('li', {}, h('img', { src: car.image, srcset: photoSrcset(car), sizes: `${Math.ceil(Math.max(72, 60 * car.width / car.height))}px`, alt: '', loading: 'lazy' }),
       h('div', {}, h('strong', {}, car.model), h('span', {}, car.make), h('small', {}, progress.rounds[i].outcome === 'correct' ? 'Found it' : progress.rounds[i].outcome === 'timeout' ? 'Time ran out' : progress.rounds[i].outcome === 'skipped' ? 'Skipped' : 'Three guesses used')),
       h('span', { class: 'breakdown-score' }, `${progress.rounds[i].score}`)))));
   (main.querySelector('h2') as HTMLElement).focus({ preventScroll: true });
