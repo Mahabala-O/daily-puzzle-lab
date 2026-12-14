@@ -27,6 +27,12 @@ export function loadProgress(key: string, ids: string[], bankIds?: string[]): Pr
       return { ...value, answerMode: 'model' };
   return { ids, rounds: Array.from({ length: 5 }, freshRound), current: 0, answerMode: 'model' };
 }
+/** First-ever visit: How to play starts open once, then remembers it has been seen (F32). */
+export function firstVisit(): boolean {
+  if (read('help-seen') === true) return false;
+  write('help-seen', true);
+  return true;
+}
 export const saveProgress = (key: string, p: Progress): boolean => write(key, p);
 export function dailyProgress(n: number): Progress | null {
   const value = read(`day-${n}`) as Progress | null;

@@ -6,7 +6,7 @@ import bank from './cars.json';
 import modelNames from './vehicles.json';
 import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessVehicle, normalise, remainingMs, selectCars, shareText, startRound, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car, type Vehicle } from './game.ts';
 import { cropRect } from './clues.ts';
-import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
+import { dayNumber, firstVisit, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 
 const cars = bank as Car[];
@@ -62,9 +62,9 @@ root.append(
   frameNav({ home: '../', stats: '../stats/#detail' }),
   frameHeader('In Detail', practice ? 'Practice · doesn’t affect your stats' : `Nº ${today} · ${frameDate()}`, frameTotal(total, 'of 500 points', 'Score')),
   strip, main, storageNote,
-  h('details', { class: 'detail-help' }, h('summary', {}, 'How to play'),
+  h('details', { class: 'detail-help', open: firstVisit() }, h('summary', {}, 'How to play'),
     h('p', {}, 'Five details, five cars. Name the model, or type the make and model. A unique model name is enough; make-only answers don’t count. Choose a suggestion to complete the name. You have 30 seconds and three guesses per car.'),
-    h('p', {}, 'Start at 100 points. Each wrong answer costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
+    h('p', {}, 'Start at 100 points. Each wrong guess costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
     h('p', {}, `${photographedModels.length} models and ${cars.length} photographed details, from everyday cars old and new to performance and special cars. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
   statsHost,
   frameFooter('Small details. Big giveaways.'),
@@ -128,11 +128,13 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   if (revealed) {
     if (progress.rounds.every(r => r.outcome)) renderStats();
     const won = round.outcome === 'correct';
+    // A miss stays quiet: neutral headline, no big "+0". The photo and the name carry the moment (F7).
+    panel.classList.add(won ? 'is-won' : 'is-miss');
     panel.append(h('div', { class: 'result-mark' }, icon(won ? 'check' : round.outcome === 'timeout' ? 'clock' : 'cross'),
       won ? 'Nice spot.' : round.outcome === 'timeout' ? 'Time’s up.' : round.outcome === 'skipped' ? 'One for next time.' : 'A tricky detail.'),
       h('h2', { class: 'reveal-make', tabindex: '-1' }, car.model),
       h('p', { class: 'reveal-model' }, car.make),
-      h('p', { class: 'earned' }, `+${round.score}`, h('span', {}, ' points')),
+      won ? h('p', { class: 'earned' }, `+${round.score}`, h('span', {}, ' points')) : h('p', { class: 'no-points' }, 'No points this time.'),
       h('p', { class: 'round-note' }, won ? `${round.guesses.length === 1 ? 'First' : round.guesses.length === 2 ? 'Second' : 'Third'} guess${round.wider ? ' · wider crop' : ''}` : 'The full photo gives it away.'),
     );
     const next = h('button', { class: 'primary next-button', type: 'button' }, i === 4 ? 'See your results' : 'Next detail');
@@ -231,7 +233,8 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   // and out of the tab order, so the photo's Start button is the only action (F10).
   const answer = h('div', { class: `answer-area ${started ? '' : 'is-waiting'}`, inert: !started });
   answer.append(form, h('div', { class: 'guess-history', 'aria-label': 'Cars already guessed' }, ...round.guesses.map(g => h('span', {}, icon('cross'), g))),
-    h('p', { class: 'points-note' }, `${availablePoints(round)} points available · ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left`));
+    h('p', { class: 'points-note' }, `${availablePoints(round)} points available · ${3 - round.guesses.length} ${round.guesses.length === 2 ? 'guess' : 'guesses'} left`),
+    h('p', { class: 'points-hint' }, 'Each wrong guess costs 30 points.'));
   panel.append(answer);
   const wider = h('button', { class: 'secondary wider-button', type: 'button', disabled: !started || round.wider }, round.wider ? 'Wider crop used' : 'Show a little more (−20 pts)');
   wider.addEventListener('click', event => {

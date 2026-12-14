@@ -5,7 +5,7 @@ import bank from './cars.json';
 import modelNames from './vehicles.json';
 import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round, type Vehicle } from './game.ts';
 import { CATEGORIES, clueFor, cropRect } from './clues.ts';
-import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
+import { dayNumber, firstVisit, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 
 const cars = bank as Car[];
 const makes = [...new Set(cars.map(c => c.make))];
@@ -281,5 +281,12 @@ describe('statistics', () => {
     expect(loadProgress('day-1', ['a', 'b', 'c', 'd', 'e']).rounds.every(r => r.deadline === null)).toBe(true);
     expect(saveProgress('day-1', loadProgress('day-1', []))).toBe(false);
     expect(() => recordFinish(1, done())).not.toThrow();
+  });
+  it('opens How to play on the first visit only, under the in-detail:v1: prefix', () => {
+    const memory = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
+    expect(firstVisit()).toBe(true);
+    expect(memory.get('in-detail:v1:help-seen')).toBe('true');
+    expect(firstVisit()).toBe(false);
   });
 });

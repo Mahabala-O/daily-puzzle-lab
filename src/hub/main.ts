@@ -116,7 +116,7 @@ const GAMES: Game[] = [
     href: 'in-detail/',
     name: 'In Detail',
     kind: 'Cars',
-    blurb: 'A headlight, a stitch, a familiar shape. Identify the make and model from five tiny details, with 30 seconds for each.',
+    blurb: 'A headlight, a stitch, a familiar shape. Name the model from five tiny details, with 30 seconds for each. The make is optional.',
     length: '3 min',
     art: inDetailArt,
     status: inDetailStatus,
@@ -146,7 +146,7 @@ const done = GAMES.filter((g) => g.status().state === 'done').length;
 root.append(
   frameNav({ stats: 'stats/' }),
   frameHeader('Squint', frameDate(new Date(), true), frameTotal(h('span', {}, `${done}/${GAMES.length}`), 'done today', 'Puzzles done today')),
-  h('p', { class: 'intro' }, 'Small daily puzzles about words, logic and judging by eye. Everyone gets the same puzzles each day, and near misses still count.'),
+  h('p', { class: 'intro' }, 'Three small puzzles a day: one about words, one about judging by eye, one about cars. Everyone gets the same set, and in Close Enough, close counts.'),
   h('main', { class: 'games' }, ...cards),
   h('a', { class: 'stats-link', href: 'stats/' },
     h('span', { class: 'kicker' }, 'Your stats'),
