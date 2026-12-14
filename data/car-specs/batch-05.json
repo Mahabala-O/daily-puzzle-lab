@@ -1,0 +1,1383 @@
+[
+  {
+    "id": "vw-golf-r-mk7",
+    "make": "Volkswagen",
+    "model": "Golf R",
+    "variant": "Golf R Mk7 (2014–2017)",
+    "generation": "Mk7",
+    "years": "2014–2017",
+    "specYear": 2014,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 300,
+        "unit": "PS",
+        "source": {
+          "title": "Volkswagen Golf Mk7",
+          "revid": 1390803975,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk7&oldid=1390803975",
+          "section": "Golf R",
+          "quote": "it produces {{convert|300|PS|kW hp|0|abbr=on}} (or {{convert|280|PS|kW hp|0|abbr=on}} for \"hot climate\" markets",
+          "ref": "Car magazine (carmagazine.co.uk), 'VW Golf R 2014 review', https://www.carmagazine.co.uk/car-reviews/volkswagen/vw-golf-r-2014-review/"
+        },
+        "note": "280 PS in \"hot climate\" markets (Australia, South Africa, Japan, US); facelift (2017) raised output to 228 kW."
+      },
+      "torque": {
+        "value": 380,
+        "unit": "Nm",
+        "source": {
+          "title": "Volkswagen Golf Mk7",
+          "revid": 1390803975,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk7&oldid=1390803975",
+          "section": "Golf R",
+          "quote": "{{cvt|380|Nm|lbft|0|abbr=on}} from 1,800 to 5,500 rpm of [[Torque#Machine torque|torque]]",
+          "ref": "Car magazine (carmagazine.co.uk), 'VW Golf R 2014 review', https://www.carmagazine.co.uk/car-reviews/volkswagen/vw-golf-r-2014-review/"
+        }
+      },
+      "accel": {
+        "value": 5.1,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Volkswagen Golf Mk7",
+          "revid": 1390803975,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk7&oldid=1390803975",
+          "section": "Golf R",
+          "quote": "0-62&nbsp;mph (100&nbsp; km/h) takes 5.1 seconds (versus 5.7 seconds for the previous Golf R) or 4.9 seconds with the optional DSG gearbox",
+          "ref": null
+        },
+        "note": "5.1 s manual; 4.9 s with DSG (spec table also lists 4.9 s)."
+      },
+      "topSpeed": {
+        "value": 155,
+        "unit": "mph",
+        "source": {
+          "title": "Volkswagen Golf Mk7",
+          "revid": 1390803975,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk7&oldid=1390803975",
+          "section": "Golf R",
+          "quote": "The top speed is electronically limited to {{convert|155|mph||0|abbr=on}}",
+          "ref": null
+        },
+        "note": "Spec table row \"R (2014-2016)\" gives 250 km/h."
+      },
+      "displacement": {
+        "value": 1984,
+        "unit": "cc",
+        "source": {
+          "title": "Volkswagen Golf Mk7",
+          "revid": 1390803975,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk7&oldid=1390803975",
+          "section": "Golf R",
+          "quote": "It is powered by a newly developed version of the {{cvt|1984|cc|L CID|1|abbr=on}} [[turbocharged]]",
+          "ref": "Car magazine (carmagazine.co.uk), 'VW Golf R 2014 review', https://www.carmagazine.co.uk/car-reviews/volkswagen/vw-golf-r-2014-review/"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Volkswagen Golf Mk7",
+          "revid": 1390803975,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk7&oldid=1390803975",
+          "section": "Golf R",
+          "quote": "[[Gasoline direct injection|petrol FSI]] [[straight-four engine]] used in the latest Golf GTI",
+          "ref": "Car magazine (carmagazine.co.uk), 'VW Golf R 2014 review', https://www.carmagazine.co.uk/car-reviews/volkswagen/vw-golf-r-2014-review/"
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Figures are for the pre-facelift (2014–2017) European 300 PS car. No Golf R-specific kerb weight on the page."
+  },
+  {
+    "id": "hyundai-i30-n",
+    "make": "Hyundai",
+    "model": "i30 N",
+    "variant": "i30 N Performance (2017–2020)",
+    "generation": "PD",
+    "years": "2017–2020",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "torque": {
+        "value": 36,
+        "unit": "kgm",
+        "source": {
+          "title": "Hyundai i30",
+          "revid": 1391343494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Hyundai_i30&oldid=1391343494",
+          "section": "Engines",
+          "quote": "{{cvt|{{cvt|36|kgm|Nm|0|disp=number}}|Nm}} @ 1500–4000&nbsp;rpm<br />{{cvt|{{cvt|36|kgm|Nm|0|disp=number}}|Nm}} @ 1500–4700&nbsp;rpm",
+          "ref": null
+        },
+        "note": "Stated as 36 kgm (displayed converted to Nm) for both outputs; the second line (1500–4700 rpm) pairs with 275 PS."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "source": {
+          "title": "Hyundai i30",
+          "revid": 1391343494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Hyundai_i30&oldid=1391343494",
+          "section": "Engines",
+          "quote": "6.4&nbsp;s<br />6.1&nbsp;s\n| {{cvt|250|kph|0|abbr=}}",
+          "ref": null
+        },
+        "note": "Shared by both 250 PS and 275 PS versions in the table."
+      },
+      "displacement": {
+        "value": 1999,
+        "unit": "cc",
+        "source": {
+          "title": "Hyundai i30",
+          "revid": 1391343494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Hyundai_i30&oldid=1391343494",
+          "section": "Engines",
+          "quote": "| rowspan=3|{{cvt|1999|cc|L|1|order=flip}} I4",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Hyundai i30",
+          "revid": 1391343494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Hyundai_i30&oldid=1391343494",
+          "section": "Engines",
+          "quote": "| rowspan=3|{{cvt|1999|cc|L|1|order=flip}} I4",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew",
+      "power",
+      "accel"
+    ],
+    "notes": "No separate i30 N article; the \"Hyundai i30 N\" title redirects to \"Hyundai i30\". The engines table does not name the \"N Performance\" trim explicitly; values taken from the 275 PS line of the 2.0 Theta II T-GDi row. Verifier: dropped power - the engines table lists 250 PS and 275 PS for the 2.0 Theta II T-GDi without trim labels; the page never ties 275 PS to \"N Performance\", so the trim mapping cannot be confirmed from the page. Verifier: dropped accel - 6.4 s / 6.1 s are paired with the two outputs only by line order and are not labelled by trim on the page. Verifier: torque, top speed, displacement and cylinders are shared by both outputs on the 2.0 Theta II T-GDi row; that row is linked to the i30 N only implicitly (gallery image \"2018 Hyundai i30 N Performance T-GDi 2.0\")."
+  },
+  {
+    "id": "nissan-gtr-r35-2009",
+    "make": "Nissan",
+    "model": "GT-R",
+    "variant": "GT-R R35 launch model (CBA-R35)",
+    "generation": "R35 (CBA)",
+    "years": "2007–2010",
+    "specYear": 2009,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 480,
+        "unit": "PS",
+        "source": {
+          "title": "Nissan GT-R",
+          "revid": 1389107025,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_GT-R&oldid=1389107025",
+          "section": "Engine",
+          "quote": "| 2007{{ndash}}2009 || {{convert|480|PS|kW PS hp|0|abbr=on|order=out}}<br />at 6,400{{nbsp}}rpm",
+          "ref": "gtrnissan.com, '2009 Nissan GT-R Specs and Standard Features', http://www.gtrnissan.com/specs.en.us.html"
+        },
+        "note": "2009–2010 CBA cars rated 485 PS; infobox lists 2007–2008 as 353 kW."
+      },
+      "torque": {
+        "value": 430,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Nissan GT-R",
+          "revid": 1389107025,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_GT-R&oldid=1389107025",
+          "section": "Engine",
+          "quote": "|| {{convert|430|lbft|Nm lbft|0|abbr=on|order=out}}<br />at 3,200{{ndash}}5,200{{nbsp}}rpm",
+          "ref": "gtrnissan.com, '2009 Nissan GT-R Specs and Standard Features', http://www.gtrnissan.com/specs.en.us.html"
+        }
+      },
+      "accel": {
+        "value": 3.2,
+        "unit": "0-60 mph",
+        "note": "Motor Trend test (CBA-R35 2007–2010 column of the Performance table); no manufacturer 0-60 figure on the page. Edmunds tested a Japanese customer-spec car at 3.3 s (cited to YouTube).",
+        "source": {
+          "title": "Nissan GT-R",
+          "revid": 1389107025,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_GT-R&oldid=1389107025",
+          "section": "Performance table",
+          "quote": "! style=\"text-align:center;\" | 0-{{convert|60|mph|km/h|abbr=on|order=flip}}\n|3.2 sec<ref name=\"MTCompare\" />",
+          "ref": "Motor Trend, 'War of the Worlds: ZR1 vs GT2 vs 599 vs GT-R' (27 Oct 2008), https://www.motortrend.com/cars/nissan/gt-r/2009/2009-corvette-zr1-vs-porsche-gt2-vs-ferrari-599-vs-nissan-gtr/"
+        }
+      },
+      "topSpeed": {
+        "value": 196,
+        "unit": "mph",
+        "source": {
+          "title": "Nissan GT-R",
+          "revid": 1389107025,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_GT-R&oldid=1389107025",
+          "section": "Performance",
+          "quote": "Originally, Nissan claimed the GT-R can attain a top speed of {{convert|196|mi/h|km/h|abbr=on|order=flip}}",
+          "ref": "Edmunds Inside Line, 'Breaking News: Undisguised 2009 Nissan GT-R', http://www.edmunds.com/insideline/do/News/articleId=123047"
+        },
+        "note": "Motor Trend recorded 195.0 mph; performance table lists 318 km/h (YouTube-sourced)."
+      },
+      "curbWeight": {
+        "value": 1740,
+        "unit": "kg",
+        "source": {
+          "title": "Nissan GT-R",
+          "revid": 1389107025,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_GT-R&oldid=1389107025",
+          "section": "infobox",
+          "quote": "| '''2007–2009:''' {{convert|1740|kg|lb|0|abbr=on}}",
+          "ref": null
+        },
+        "note": "Technical specifications table gives 3836 lb for CBA-R35 (2007–2010)."
+      },
+      "displacement": {
+        "value": 3799,
+        "unit": "cc",
+        "source": {
+          "title": "Nissan GT-R",
+          "revid": 1389107025,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_GT-R&oldid=1389107025",
+          "section": "Engine",
+          "quote": "the [[Nissan VR engine#VR38DETT|''VR38DETT'']] engine, a {{convert|3799|cc|L cuin|1|abbr=on}} 60° [[DOHC]] [[V6 engine|V6]] engine",
+          "ref": "gtrnissan.com, '2009 Nissan GT-R Specs and Standard Features', http://www.gtrnissan.com/specs.en.us.html"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Nissan GT-R",
+          "revid": 1389107025,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_GT-R&oldid=1389107025",
+          "section": "Engine",
+          "quote": "a {{convert|3799|cc|L cuin|1|abbr=on}} 60° [[DOHC]] [[V6 engine|V6]] engine",
+          "ref": "gtrnissan.com, '2009 Nissan GT-R Specs and Standard Features', http://www.gtrnissan.com/specs.en.us.html"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Launch-model figures are the CBA-R35 (2007–2009/2010) values; the cited spec source is the US 2009 model-year spec sheet. Verifier: accel changed 3.3 -> 3.2 s (0-60 mph): the Performance table gives 3.2 s for CBA-R35 (2007–2010), cited to Motor Trend; the 3.3 s Edmunds figure was cited only to a YouTube video."
+  },
+  {
+    "id": "lexus-lfa",
+    "make": "Lexus",
+    "model": "LFA",
+    "variant": "LFA (2010–2012)",
+    "generation": "LFA10",
+    "years": "December 2010 – December 2012",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 412,
+        "unit": "kW",
+        "source": {
+          "title": "Lexus LFA",
+          "revid": 1391049070,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lexus_LFA&oldid=1391049070",
+          "section": "Engine",
+          "quote": "with a maximum output of {{convert|412|kW|PS hp|0|abbr=on}} delivered at 8,700&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 354,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Lexus LFA",
+          "revid": 1391049070,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lexus_LFA&oldid=1391049070",
+          "section": "Engine",
+          "quote": "Its maximum torque output of {{convert|354|lbft|Nm|0|abbr=on|order=flip}} arrives at 6,800&nbsp;rpm",
+          "ref": null
+        },
+        "note": "Lead section states {{convert|480|Nm}}."
+      },
+      "accel": {
+        "value": 3.6,
+        "unit": "0-60 mph",
+        "note": "Official figure (without launch control) from the Specifications table, cited to Lexus USA; same table gives 3.7 s 0-100 km/h. Lead gives 0–97 km/h 3.6 s; Car and Driver also measured 3.6 s with launch control.",
+        "source": {
+          "title": "Lexus LFA",
+          "revid": 1391049070,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lexus_LFA&oldid=1391049070",
+          "section": "Specifications",
+          "quote": "!0-{{convert|60|mph|km/h|abbr=on|order=flip}}\n|3.6 sec.<ref name=lfaus>{{cite web |url=http://www.lexus.com/LFA/ |title=Lexus USA LFA official site",
+          "ref": "Lexus.com, 'Lexus USA LFA official site', http://www.lexus.com/LFA/"
+        }
+      },
+      "topSpeed": {
+        "value": 325,
+        "unit": "km/h",
+        "source": {
+          "title": "Lexus LFA",
+          "revid": 1391049070,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lexus_LFA&oldid=1391049070",
+          "section": "lead",
+          "quote": "and a maximum speed of {{convert|325|kph}}",
+          "ref": null
+        },
+        "note": "Lead states 325 km/h (uncited); Specifications table gives 326 km/h; Engine section says \"around 202 mph\" (Auto Express, 2008)."
+      },
+      "displacement": {
+        "value": 4805,
+        "unit": "cc",
+        "source": {
+          "title": "Lexus LFA",
+          "revid": 1391049070,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lexus_LFA&oldid=1391049070",
+          "section": "Engine",
+          "quote": "powered by a 72-degree bank angle {{cvt|4805|cc|L CID|1|abbr=on}} [[V10 engine]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 10,
+        "unit": "count",
+        "source": {
+          "title": "Lexus LFA",
+          "revid": 1391049070,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lexus_LFA&oldid=1391049070",
+          "section": "Engine",
+          "quote": "powered by a 72-degree bank angle {{cvt|4805|cc|L CID|1|abbr=on}} [[V10 engine]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 500,
+        "unit": "units",
+        "source": {
+          "title": "Lexus LFA",
+          "revid": 1391049070,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lexus_LFA&oldid=1391049070",
+          "section": "infobox",
+          "quote": "| production = December 2010 – December 2012<br />500 units",
+          "ref": null
+        }
+      },
+      "priceNew": {
+        "value": 375000,
+        "unit": "USD",
+        "year": 2009,
+        "market": "United States",
+        "source": {
+          "title": "Lexus LFA",
+          "revid": 1391049070,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lexus_LFA&oldid=1391049070",
+          "section": "Production",
+          "quote": "with only 20 produced each month with a base price of $375,000 (£340,000)",
+          "ref": "Worldcarfans.com, 'Lexus to lease, not sell, LFAs to foil speculators' (24 Nov 2009), http://www.worldcarfans.com/109112423203/lexus-to-lease-not-sell-lfas-to-foil-speculators"
+        },
+        "note": "Also given as £340,000. Orders opened October 2009; price year taken as 2009."
+      }
+    },
+    "missing": [
+      "curbWeight"
+    ],
+    "notes": "Verifier: dropped curbWeight - the page conflicts: the infobox gives 3483 lb (Car and Driver) while the Specifications table gives 1480 kg (about 3263 lb); neither can be confirmed as the factory kerb weight."
+  },
+  {
+    "id": "mercedes-c63-w204",
+    "make": "Mercedes-Benz",
+    "model": "C 63 AMG",
+    "variant": "C 63 AMG W204 (2007–2014), 6.2 V8",
+    "generation": "W204",
+    "years": "2007–2014",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 457,
+        "unit": "PS",
+        "source": {
+          "title": "Mercedes-Benz C-Class (W204)",
+          "revid": 1380871711,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_C-Class_(W204)&oldid=1380871711",
+          "section": "Engines",
+          "quote": "|{{convert|457|PS|kW hp|0|abbr=on}} at 6,800 rpm, {{convert|600|Nm|lbft|0|abbr=on}} at 5,000 rpm",
+          "ref": null
+        },
+        "note": "Standard output; Performance Package Plus / P31 Development Package: 487 PS."
+      },
+      "torque": {
+        "value": 600,
+        "unit": "Nm",
+        "source": {
+          "title": "Mercedes-Benz C-Class (W204)",
+          "revid": 1380871711,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_C-Class_(W204)&oldid=1380871711",
+          "section": "Engines",
+          "quote": "|{{convert|457|PS|kW hp|0|abbr=on}} at 6,800 rpm, {{convert|600|Nm|lbft|0|abbr=on}} at 5,000 rpm",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 6208,
+        "unit": "cc",
+        "source": {
+          "title": "Mercedes-Benz C-Class (W204)",
+          "revid": 1380871711,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_C-Class_(W204)&oldid=1380871711",
+          "section": "Engines",
+          "quote": "| C 63 AMG || 2007–2011|| {{convert|6208|cc|cuin|0|abbr=on}} 32V V8",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Mercedes-Benz C-Class (W204)",
+          "revid": 1380871711,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_C-Class_(W204)&oldid=1380871711",
+          "section": "Engines",
+          "quote": "| C 63 AMG || 2007–2011|| {{convert|6208|cc|cuin|0|abbr=on}} 32V V8",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Accel omitted: only figure for the standard car is a Car and Driver test \"0–97 km/h in 3.9 s\" cited to a generic \"Best in Test\" PDF; 4.4 s is for the facelift Performance package. Standard-car top speed not stated (P31 package raised it to 280 km/h). No kerb weight."
+  },
+  {
+    "id": "porsche-930-33",
+    "make": "Porsche",
+    "model": "911 Turbo",
+    "variant": "911 Turbo (930) 3.3 (1978–1989)",
+    "generation": "930",
+    "years": "1978–1989",
+    "specYear": 1978,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 300,
+        "unit": "PS",
+        "source": {
+          "title": "Porsche 911 (930)",
+          "revid": 1390234276,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(930)&oldid=1390234276",
+          "section": "Model history",
+          "quote": "increase power output to {{cvt|300|PS|kW hp|0}} at 5,500&nbsp;rpm and {{cvt|412|Nm|lbft|0}} of torque at 4,000&nbsp;rpm",
+          "ref": null
+        },
+        "note": "DIN rating, European car. US/Japan 1986+ emission-controlled engine: 282 hp; 1983+ WLS option: 330 PS."
+      },
+      "torque": {
+        "value": 412,
+        "unit": "Nm",
+        "source": {
+          "title": "Porsche 911 (930)",
+          "revid": 1390234276,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(930)&oldid=1390234276",
+          "section": "Model history",
+          "quote": "increase power output to {{cvt|300|PS|kW hp|0}} at 5,500&nbsp;rpm and {{cvt|412|Nm|lbft|0}} of torque at 4,000&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 5.4,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Porsche 911 (930)",
+          "revid": 1390234276,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(930)&oldid=1390234276",
+          "section": "Independently tested performance data",
+          "quote": "|1978 930 (300&nbsp;PS)||5.0 s<ref name=\"RT84\"/>||5.4 s<ref name=\"AMS1978\"/>",
+          "ref": "Auto, Motor und Sport 9/1978"
+        },
+        "note": "Magazine test (Auto, Motor und Sport); Road & Track 9/1984 measured 0–97 km/h (0–60 mph) in 5.0 s. 1989 G50 car: 5.1 s."
+      },
+      "topSpeed": {
+        "value": 260.9,
+        "unit": "km/h",
+        "source": {
+          "title": "Porsche 911 (930)",
+          "revid": 1390234276,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(930)&oldid=1390234276",
+          "section": "Independently tested performance data",
+          "quote": "||24.4 s<ref name=\"AMS1978\"/>|| {{cvt|260.9|km/h|mph|0}}",
+          "ref": "Auto, Motor und Sport 9/1978"
+        },
+        "note": "Measured by Auto, Motor und Sport (1978 930, 300 PS)."
+      },
+      "displacement": {
+        "value": 3299,
+        "unit": "cc",
+        "source": {
+          "title": "Porsche 911 (930)",
+          "revid": 1390234276,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(930)&oldid=1390234276",
+          "section": "Model history",
+          "quote": "to a total displacement of {{cvt|3299|cc|L cuin|1}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Porsche 911 (930)",
+          "revid": 1390234276,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(930)&oldid=1390234276",
+          "section": "infobox",
+          "quote": "| 3.3&nbsp;L ''[[List of Porsche engines#930|930/60]]'' air-cooled turbo H6",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 18770,
+        "unit": "units",
+        "source": {
+          "title": "Porsche 911 (930)",
+          "revid": 1390234276,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(930)&oldid=1390234276",
+          "section": "infobox",
+          "quote": "|1978–1989 (3.3-litre)<br >18,770 produced",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "Infobox weight is a range (2668–3040 lb) covering all 930s, so omitted."
+  },
+  {
+    "id": "vw-corrado-vr6",
+    "make": "Volkswagen",
+    "model": "Corrado",
+    "variant": "Corrado VR6 (1992–1995)",
+    "generation": null,
+    "years": "1991–1995",
+    "specYear": null,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 190,
+        "unit": "PS",
+        "source": {
+          "title": "Volkswagen Corrado",
+          "revid": 1389836704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Corrado&oldid=1389836704",
+          "section": "Variants",
+          "quote": "a {{convert|2861|cc|L CID|1|abbr=on}} producing {{convert|190|PS|bhp kW|0|abbr=on}} at 5,800 rpm",
+          "ref": "carfolio.com, '1992 Volkswagen Corrado VR6', https://www.carfolio.com/specifications/models/car/?car=17545"
+        },
+        "note": "European 2.9 VR6. US/Canada 2.8 VR6 (\"Corrado SLC\"): 178 hp; other export markets 174 hp."
+      },
+      "torque": {
+        "value": 245,
+        "unit": "Nm",
+        "source": {
+          "title": "Volkswagen Corrado",
+          "revid": 1389836704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Corrado&oldid=1389836704",
+          "section": "Variants",
+          "quote": "{{convert|190|PS|bhp kW|0|abbr=on}} at 5,800 rpm and {{convert|245|Nm|0|abbr=on}} at 4,200 rpm",
+          "ref": "carfolio.com, '1992 Volkswagen Corrado VR6', https://www.carfolio.com/specifications/models/car/?car=17545"
+        }
+      },
+      "accel": {
+        "value": 6.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Volkswagen Corrado",
+          "revid": 1389836704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Corrado&oldid=1389836704",
+          "section": "Specifications",
+          "quote": "{{convert|230|km/h|mph|0|abbr=on}} (auto) || 6.9&nbsp;s (manual)<br/>7.9&nbsp;s (automatic)",
+          "ref": null
+        },
+        "note": "Manual; automatic 7.9 s."
+      },
+      "topSpeed": {
+        "value": 233,
+        "unit": "km/h",
+        "source": {
+          "title": "Volkswagen Corrado",
+          "revid": 1389836704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Corrado&oldid=1389836704",
+          "section": "Specifications",
+          "quote": "{{convert|245|Nm|lbft|0|abbr=on}} at 4200&nbsp;rpm || {{convert|233|km/h|mph|0|abbr=on}} (manual)",
+          "ref": null
+        },
+        "note": "Manual; automatic 230 km/h."
+      },
+      "displacement": {
+        "value": 2861,
+        "unit": "cc",
+        "source": {
+          "title": "Volkswagen Corrado",
+          "revid": 1389836704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Corrado&oldid=1389836704",
+          "section": "Variants",
+          "quote": "a {{convert|2861|cc|L CID|1|abbr=on}} producing {{convert|190|PS|bhp kW|0|abbr=on}} at 5,800 rpm",
+          "ref": "carfolio.com, '1992 Volkswagen Corrado VR6', https://www.carfolio.com/specifications/models/car/?car=17545"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Volkswagen Corrado",
+          "revid": 1389836704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Corrado&oldid=1389836704",
+          "section": "Variants",
+          "quote": "This design allowed engineers to fit a [[VR6 engine|six cylinder engine]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Spec table lists the European 2.9 12V VR6 as 1991–1995. Infobox weight is a whole-range span (1210–1274 kg), omitted. Only total Corrado production (97,521) is given, not VR6-specific. Verifier: the variant label says 1992–1995 but the spec table dates the 2.9 VR6 1991–1995."
+  },
+  {
+    "id": "lambo-diablo",
+    "make": "Lamborghini",
+    "model": "Diablo",
+    "variant": "Diablo launch model (1990–1998)",
+    "generation": null,
+    "years": "1990–1998",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 492,
+        "unit": "PS",
+        "source": {
+          "title": "Lamborghini Diablo",
+          "revid": 1391324391,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Diablo&oldid=1391324391",
+          "section": "Diablo",
+          "quote": "producing a maximum output of {{convert|492|PS|kW hp|0|abbr=on}} and {{convert|580|Nm|0|abbr=on}} of torque",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 580,
+        "unit": "Nm",
+        "source": {
+          "title": "Lamborghini Diablo",
+          "revid": 1391324391,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Diablo&oldid=1391324391",
+          "section": "Diablo",
+          "quote": "producing a maximum output of {{convert|492|PS|kW hp|0|abbr=on}} and {{convert|580|Nm|0|abbr=on}} of torque",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 4.5,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Lamborghini Diablo",
+          "revid": 1391324391,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Diablo&oldid=1391324391",
+          "section": "Diablo",
+          "quote": "[[Auto Motor und Sport]] measured 0-{{convert|100|kph|abbr=on}} in 4.5 seconds",
+          "ref": "auto-motor-und-sport.de, '75 Jahre AMS: Historischer Test: Lamborghini Diablo' (3 June 2021), https://www.auto-motor-und-sport.de/oldtimer/75-jahre-ams-lamborghini-diablo/"
+        },
+        "note": "Magazine-measured (Auto Motor und Sport); no manufacturer figure on the page."
+      },
+      "topSpeed": {
+        "value": 325,
+        "unit": "km/h",
+        "source": {
+          "title": "Lamborghini Diablo",
+          "revid": 1391324391,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Diablo&oldid=1391324391",
+          "section": "Diablo",
+          "quote": "of torque to reach a top speed of {{convert|325|kph|abbr=on}}",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 1576,
+        "unit": "kg",
+        "source": {
+          "title": "Lamborghini Diablo",
+          "revid": 1391324391,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Diablo&oldid=1391324391",
+          "section": "infobox",
+          "quote": " |{{cvt|1576|kg|lb|0|abbr=on}} (Diablo)",
+          "ref": null
+        },
+        "note": "Spec table (Curb weight column) also gives 1576 kg for the Diablo."
+      },
+      "displacement": {
+        "value": 5.7,
+        "unit": "L",
+        "source": {
+          "title": "Lamborghini Diablo",
+          "revid": 1391324391,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Diablo&oldid=1391324391",
+          "section": "Diablo",
+          "quote": "Its power came from a 5.7&nbsp;L (348&nbsp;cu in)",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Lamborghini Diablo",
+          "revid": 1391324391,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Diablo&oldid=1391324391",
+          "section": "Diablo",
+          "quote": "version of the existing [[Lamborghini V12#First Generation|V12]] engine",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Production given only as \"~900 built\" (approximate, lambocars.com) so omitted."
+  },
+  {
+    "id": "pagani-zonda-c12s",
+    "make": "Pagani",
+    "model": "Zonda",
+    "variant": "Zonda C12 S 7.0 (2000–2002)",
+    "generation": null,
+    "years": "2000–2002",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 550,
+        "unit": "PS",
+        "source": {
+          "title": "Pagani Zonda",
+          "revid": 1390396173,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pagani_Zonda&oldid=1390396173",
+          "section": "Zonda C12-S",
+          "quote": "Tuned by [[Mercedes-AMG]], the engine has a power output of {{convert|550|PS|kW hp|0|abbr=on}}",
+          "ref": "Motor Trend, 'First Drive: Pagani Zonda C12 S' (13 Jan 2003), https://www.motortrend.com/news/pagani-zonda-c12s/"
+        }
+      },
+      "torque": {
+        "value": 750,
+        "unit": "Nm",
+        "source": {
+          "title": "Pagani Zonda",
+          "revid": 1390396173,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pagani_Zonda&oldid=1390396173",
+          "section": "Technical data (all production variants)",
+          "quote": "{{convert|550|PS|kW hp|0|abbr=on}} at 5,500&nbsp;rpm || {{convert|750|Nm|lbft|0|abbr=on}} at 4,100&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 3.7,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Pagani Zonda",
+          "revid": 1390396173,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pagani_Zonda&oldid=1390396173",
+          "section": "Zonda C12-S",
+          "quote": "The C12-S can accelerate to {{convert|62|mph|km/h|abbr=on|order=flip}} in 3.7 seconds",
+          "ref": null
+        },
+        "note": "Stated as 0–62 mph; technical-data table also gives 3.7 s 0–100 km/h."
+      },
+      "topSpeed": {
+        "value": 335,
+        "unit": "km/h",
+        "source": {
+          "title": "Pagani Zonda",
+          "revid": 1390396173,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pagani_Zonda&oldid=1390396173",
+          "section": "Technical data (all production variants)",
+          "quote": "{{convert|750|Nm|lbft|0|abbr=on}} at 4,100&nbsp;rpm || {{convert|335|km/h|mph|0|abbr=on}} || 3.7",
+          "ref": null
+        },
+        "note": "Prose states 208 mph."
+      },
+      "displacement": {
+        "value": 7010,
+        "unit": "cc",
+        "source": {
+          "title": "Pagani Zonda",
+          "revid": 1390396173,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pagani_Zonda&oldid=1390396173",
+          "section": "Zonda C12-S",
+          "quote": "used in the C12 enlarged to {{convert|7010|cc|L cuin|1|abbr=on}}",
+          "ref": "supercars.net, '1999 Pagani Zonda C12-S', https://www.supercars.net/blog/1999-pagani-zonda-c12-s/"
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Pagani Zonda",
+          "revid": 1390396173,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pagani_Zonda&oldid=1390396173",
+          "section": "Zonda C12-S",
+          "quote": "uses a modified version of the ''M120'' V12 engine used in the C12",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Infobox dry weights cover C12 and S but not C12 S. Table lists C12-S year as 2000."
+  },
+  {
+    "id": "lotus-elise-s1",
+    "make": "Lotus",
+    "model": "Elise",
+    "variant": "Elise S1 1.8 (1996–2001)",
+    "generation": "Series 1",
+    "years": "1996–2001",
+    "specYear": 1996,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 118,
+        "unit": "bhp",
+        "source": {
+          "title": "Lotus Elise",
+          "revid": 1390874981,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Elise&oldid=1390874981",
+          "section": "Series 1",
+          "quote": "despite its relatively low power output of {{convert|118|bhp|kW PS|0|abbr=on}}",
+          "ref": "qv500.com, 'Lotus Elise S1 1995 - 2001 Series 1 1.8', http://www.qv500.com/lotuselises1p1.php"
+        },
+        "note": "111S (1999) VVC: 143 bhp."
+      },
+      "accel": {
+        "value": 5.8,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Lotus Elise",
+          "revid": 1390874981,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Elise&oldid=1390874981",
+          "section": "Series 1",
+          "quote": "it was able to accelerate {{convert|0-60|mph|km/h|abbr=on}} in 5.8 seconds",
+          "ref": "qv500.com, 'Lotus Elise S1 1995 - 2001 Series 1 1.8', http://www.qv500.com/lotuselises1p1.php"
+        }
+      },
+      "curbWeight": {
+        "value": 725,
+        "unit": "kg",
+        "source": {
+          "title": "Lotus Elise",
+          "revid": 1390874981,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Elise&oldid=1390874981",
+          "section": "Series 1",
+          "quote": "The 1996 Lotus Elise weighed {{convert|725|kg|lb|abbr=on}}.",
+          "ref": "Sands Mechanical Museum, 'Lotus Elise Model Comparison, Handling, Power', http://www.sandsmuseum.com/cars/elise/thecar/performance/performance.html"
+        },
+        "note": "Page does not say kerb vs dry; infobox gives 725 ~ 755 kg."
+      },
+      "displacement": {
+        "value": 1.8,
+        "unit": "L",
+        "source": {
+          "title": "Lotus Elise",
+          "revid": 1390874981,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Elise&oldid=1390874981",
+          "section": "infobox",
+          "quote": "| engine       = 1.8 L [[Rover K-series engine#1800|Rover ''K-series'']] [[Straight-four engine|I4]]",
+          "ref": "qv500.com, 'Lotus Elise S1 1995 - 2001 Series 1 1.8', http://www.qv500.com/lotuselises1p1.php"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Lotus Elise",
+          "revid": 1390874981,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Elise&oldid=1390874981",
+          "section": "infobox",
+          "quote": "| engine       = 1.8 L [[Rover K-series engine#1800|Rover ''K-series'']] [[Straight-four engine|I4]]",
+          "ref": "qv500.com, 'Lotus Elise S1 1995 - 2001 Series 1 1.8', http://www.qv500.com/lotuselises1p1.php"
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Only total Elise production (35,124, all series) is given."
+  },
+  {
+    "id": "rolls-phantom-vii",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "variant": "Phantom VII (2003–2017)",
+    "generation": "VII",
+    "years": "2003–2017",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 460,
+        "unit": "PS",
+        "source": {
+          "title": "Rolls-Royce Phantom VII",
+          "revid": 1389777414,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rolls-Royce_Phantom_VII&oldid=1389777414",
+          "section": "Engines",
+          "quote": "|Phantom||2003–2012||{{convert|6749|cc|abbr=on}} V12 ([[BMW N73|N73B68]])|| {{convert|460|PS|kW hp|0|abbr=on}}@5350, {{convert|720|Nm|lbft|0|abbr=on}}@3500",
+          "ref": null
+        },
+        "note": "Same output for Series II (2012–2017)."
+      },
+      "torque": {
+        "value": 720,
+        "unit": "Nm",
+        "source": {
+          "title": "Rolls-Royce Phantom VII",
+          "revid": 1389777414,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rolls-Royce_Phantom_VII&oldid=1389777414",
+          "section": "Engines",
+          "quote": "|Phantom||2003–2012||{{convert|6749|cc|abbr=on}} V12 ([[BMW N73|N73B68]])|| {{convert|460|PS|kW hp|0|abbr=on}}@5350, {{convert|720|Nm|lbft|0|abbr=on}}@3500",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 5.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Rolls-Royce Phantom VII",
+          "revid": 1389777414,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rolls-Royce_Phantom_VII&oldid=1389777414",
+          "section": "Construction",
+          "quote": "weighs, {{Convert|2485|kg|lb|0|abbr=on}} and can accelerate to 100 km/h (62&nbsp;mph) in 5.9 seconds",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 6749,
+        "unit": "cc",
+        "source": {
+          "title": "Rolls-Royce Phantom VII",
+          "revid": 1389777414,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rolls-Royce_Phantom_VII&oldid=1389777414",
+          "section": "Engines",
+          "quote": "|Phantom||2003–2012||{{convert|6749|cc|abbr=on}} V12 ([[BMW N73|N73B68]])",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Rolls-Royce Phantom VII",
+          "revid": 1389777414,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rolls-Royce_Phantom_VII&oldid=1389777414",
+          "section": "Engines",
+          "quote": "|Phantom||2003–2012||{{convert|6749|cc|abbr=on}} V12 ([[BMW N73|N73B68]])",
+          "ref": null
+        }
+      },
+      "priceNew": {
+        "value": 250000,
+        "unit": "GBP",
+        "year": 2003,
+        "market": "United Kingdom",
+        "source": {
+          "title": "Rolls-Royce Phantom VII",
+          "revid": 1389777414,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rolls-Royce_Phantom_VII&oldid=1389777414",
+          "section": "Production and sales",
+          "quote": "* The introductory base price was £250,000 in the United Kingdom and $300,000 in the United States.",
+          "ref": null
+        },
+        "note": "US introductory price $300,000."
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "curbWeight",
+      "produced"
+    ],
+    "notes": "Saloon (SWB) figures. Verifier: dropped curbWeight - the 2485 kg in the Construction prose is uncited and conflicts with the infobox 2550–2560 kg (SWB), cited to Rolls-Royce Series I/II technical specifications; the infobox value is a range, so neither can be recorded. Verifier: dropped produced - 10,327 is the total of all Phantom VII variants including EWB, Coupé and Drophead Coupé, not the saloon these figures describe."
+  },
+  {
+    "id": "dodge-challenger-hellcat",
+    "make": "Dodge",
+    "model": "Challenger",
+    "variant": "Challenger SRT Hellcat (2015)",
+    "generation": "LC (third generation)",
+    "years": "2015",
+    "specYear": 2015,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 707,
+        "unit": "hp",
+        "source": {
+          "title": "Dodge Challenger (2008)",
+          "revid": 1386855053,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Challenger_(2008)&oldid=1386855053",
+          "section": "SRT Hellcat",
+          "quote": "[[Chrysler Hemi engine#Hellcat|6.2-liter Hemi engine]] rated at {{convert|707|hp|kW|0|abbr=on}} and {{convert|650|lbft|Nm kgm|0|abbr=on}} of torque",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 650,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Dodge Challenger (2008)",
+          "revid": 1386855053,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Challenger_(2008)&oldid=1386855053",
+          "section": "SRT Hellcat",
+          "quote": "[[Chrysler Hemi engine#Hellcat|6.2-liter Hemi engine]] rated at {{convert|707|hp|kW|0|abbr=on}} and {{convert|650|lbft|Nm kgm|0|abbr=on}} of torque",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 3.6,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Dodge Challenger (2008)",
+          "revid": 1386855053,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Challenger_(2008)&oldid=1386855053",
+          "section": "SRT Hellcat",
+          "quote": "The Challenger SRT Hellcat can accelerate from {{convert|0|-|60|mph|abbr=on}} in 3.6 seconds",
+          "ref": "Car and Driver, '2015 Dodge Challenger SRT Hellcat' (2014-08-19), https://www.caranddriver.com/reviews/a15110580/2015-dodge-challenger-srt-hellcat-test-review/"
+        },
+        "note": "Cited to a Car and Driver test; European-spec 0–62 mph 3.9 s (Auto Bild)."
+      },
+      "topSpeed": {
+        "value": 199,
+        "unit": "mph",
+        "source": {
+          "title": "Dodge Challenger (2008)",
+          "revid": 1386855053,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Challenger_(2008)&oldid=1386855053",
+          "section": "SRT Hellcat",
+          "quote": "Top speed is {{convert|199|mph|abbr=on}}.",
+          "ref": "Car and Driver, '2015 Dodge Challenger SRT Hellcat' (2014-08-19), https://www.caranddriver.com/reviews/a15110580/2015-dodge-challenger-srt-hellcat-test-review/"
+        }
+      },
+      "displacement": {
+        "value": 6.2,
+        "unit": "L",
+        "source": {
+          "title": "Dodge Challenger (2008)",
+          "revid": 1386855053,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Challenger_(2008)&oldid=1386855053",
+          "section": "SRT Hellcat",
+          "quote": "supercharged [[Chrysler Hemi engine#Hellcat|6.2-liter Hemi engine]]",
+          "ref": null
+        },
+        "note": "Infobox states {{convert|376|cuin|L}}."
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Dodge Challenger (2008)",
+          "revid": 1386855053,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Challenger_(2008)&oldid=1386855053",
+          "section": "infobox",
+          "quote": "''[[Chrysler Hemi engine#6.2 Hellcat|Hellcat]]'' [[supercharged]] [[V8 engine|V8]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Hellcat weight only implied (Demon is 215 lb lighter at 4254 lb), not stated, so omitted. Verifier: the Demon section states a 2027 kg curb weight for the SRT Hellcat, but in comparison with the 2018 Demon (a 2018 Hellcat), so it was not recorded for the 2015 car."
+  },
+  {
+    "id": "cadillac-cts-v-gen2",
+    "make": "Cadillac",
+    "model": "CTS-V",
+    "variant": "CTS-V second generation (2009–2015)",
+    "generation": "second generation",
+    "years": "2009–2014",
+    "specYear": 2009,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 556,
+        "unit": "hp",
+        "source": {
+          "title": "Cadillac CTS",
+          "revid": 1387875999,
+          "url": "https://en.wikipedia.org/w/index.php?title=Cadillac_CTS&oldid=1387875999",
+          "section": "Engine",
+          "quote": "producing {{Convert|556|hp|kW|0|abbr=on}} and {{convert|551|lbft|Nm|0|abbr=on}} of torque.",
+          "ref": "General Motors, '2009 Cadillac CTS-V Press Release', http://www.cadillac.com/cadillacjsp/experience/news_ctsv.jsp"
+        }
+      },
+      "torque": {
+        "value": 551,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Cadillac CTS",
+          "revid": 1387875999,
+          "url": "https://en.wikipedia.org/w/index.php?title=Cadillac_CTS&oldid=1387875999",
+          "section": "Engine",
+          "quote": "producing {{Convert|556|hp|kW|0|abbr=on}} and {{convert|551|lbft|Nm|0|abbr=on}} of torque.",
+          "ref": "General Motors, '2009 Cadillac CTS-V Press Release', http://www.cadillac.com/cadillacjsp/experience/news_ctsv.jsp"
+        }
+      },
+      "accel": {
+        "value": 3.9,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Cadillac CTS",
+          "revid": 1387875999,
+          "url": "https://en.wikipedia.org/w/index.php?title=Cadillac_CTS&oldid=1387875999",
+          "section": "CTS-V sedan",
+          "quote": "The official 0-{{convert|60|mph|km/h|0|abbr=on}} time for the second-generation CTS-V is 3.9 seconds",
+          "ref": "Autoblog, '2009 Cadillac CTS-V will officially make 556 horsepower' (9 June 2008), http://www.autoblog.com/2008/06/09/2009-cadillac-cts-v-will-officially-make-556-horsepower/"
+        },
+        "note": "Sedan; GM states 4.0 s for Coupe and Wagon."
+      },
+      "displacement": {
+        "value": 6162,
+        "unit": "cc",
+        "source": {
+          "title": "Cadillac CTS",
+          "revid": 1387875999,
+          "url": "https://en.wikipedia.org/w/index.php?title=Cadillac_CTS&oldid=1387875999",
+          "section": "Engine",
+          "quote": "The powerplant in the 2009 CTS-V is a [[supercharged]] {{cvt|6162|cc|L CID|1|abbr=on}} [[LS based GM small-block engine#LSA|LSA V-8]]",
+          "ref": "General Motors, '2009 Cadillac CTS-V Press Release', http://www.cadillac.com/cadillacjsp/experience/news_ctsv.jsp"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Cadillac CTS",
+          "revid": 1387875999,
+          "url": "https://en.wikipedia.org/w/index.php?title=Cadillac_CTS&oldid=1387875999",
+          "section": "Engine",
+          "quote": "{{cvt|6162|cc|L CID|1|abbr=on}} [[LS based GM small-block engine#LSA|LSA V-8]]",
+          "ref": "General Motors, '2009 Cadillac CTS-V Press Release', http://www.cadillac.com/cadillacjsp/experience/news_ctsv.jsp"
+        }
+      },
+      "priceNew": {
+        "value": 59995,
+        "unit": "USD",
+        "year": 2009,
+        "market": "United States",
+        "source": {
+          "title": "Cadillac CTS",
+          "revid": 1387875999,
+          "url": "https://en.wikipedia.org/w/index.php?title=Cadillac_CTS&oldid=1387875999",
+          "section": "CTS-V sedan",
+          "quote": "The 2009 CTS-V had a base price of US$59,995",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "curbWeight",
+      "produced"
+    ],
+    "notes": "No separate CTS-V article (\"Cadillac CTS-V\" redirects to \"Cadillac CTS\"). Section heading gives 2009–2014; sedan figures. Infobox weight (3860 lb) is for the regular CTS sedan, not the V. Only MY2009 production (~3,500, approximate) is given."
+  },
+  {
+    "id": "toyota-corolla-e210-18",
+    "make": "Toyota",
+    "model": "Corolla",
+    "variant": "Corolla (E210) 1.8 2ZR-FAE petrol, North America (2019–2023)",
+    "generation": "E210",
+    "years": "2019–2023",
+    "specYear": 2020,
+    "market": "North America",
+    "stats": {
+      "power": {
+        "value": 139,
+        "unit": "hp",
+        "source": {
+          "title": "Toyota Corolla (E210)",
+          "revid": 1390246048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Corolla_(E210)&oldid=1390246048",
+          "section": "North America",
+          "quote": "* 1.8&nbsp;L, ''[[Toyota ZR engine#2ZR-FAE|2ZR-FAE]]'' straight four-cylinder, {{cvt|139|hp|kW|0}}, {{cvt|126|lbft|0}}",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 126,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Toyota Corolla (E210)",
+          "revid": 1390246048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Corolla_(E210)&oldid=1390246048",
+          "section": "North America",
+          "quote": "* 1.8&nbsp;L, ''[[Toyota ZR engine#2ZR-FAE|2ZR-FAE]]'' straight four-cylinder, {{cvt|139|hp|kW|0}}, {{cvt|126|lbft|0}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 1.8,
+        "unit": "L",
+        "source": {
+          "title": "Toyota Corolla (E210)",
+          "revid": 1390246048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Corolla_(E210)&oldid=1390246048",
+          "section": "North America",
+          "quote": "* 1.8&nbsp;L, ''[[Toyota ZR engine#2ZR-FAE|2ZR-FAE]]'' straight four-cylinder, {{cvt|139|hp|kW|0}}, {{cvt|126|lbft|0}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Toyota Corolla (E210)",
+          "revid": 1390246048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Corolla_(E210)&oldid=1390246048",
+          "section": "North America",
+          "quote": "* 1.8&nbsp;L, ''[[Toyota ZR engine#2ZR-FAE|2ZR-FAE]]'' straight four-cylinder, {{cvt|139|hp|kW|0}}, {{cvt|126|lbft|0}}",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Figures are the North American non-hybrid 1.8 L 2ZR-FAE (Base/L, LE, XLE, 2019–2023). Other markets have 1.8 hybrids (2ZR-FXE/8ZR-FXE) and a 2ZR-FE petrol with different outputs. No per-variant performance or weight on the page. Verifier: variant label narrowed to the North American 2ZR-FAE petrol car because \"1.8\" alone also matches 1.8 hybrids with different outputs."
+  },
+  {
+    "id": "koenigsegg-agera-rs",
+    "make": "Koenigsegg",
+    "model": "Agera",
+    "variant": "Agera RS (2015–2018)",
+    "generation": null,
+    "years": "2015–2018",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 1176,
+        "unit": "PS",
+        "source": {
+          "title": "Koenigsegg Agera",
+          "revid": 1390889402,
+          "url": "https://en.wikipedia.org/w/index.php?title=Koenigsegg_Agera&oldid=1390889402",
+          "section": "Koenigsegg Agera RS (2015–2018)",
+          "quote": "The 5.0-litre V8 engine now has a power output of {{convert|1176|PS|kW hp|abbr=on|0}} on regular pump gasoline",
+          "ref": null
+        },
+        "note": "Optional 1 MW package: 1360 PS."
+      },
+      "torque": {
+        "value": 1280,
+        "unit": "Nm",
+        "source": {
+          "title": "Koenigsegg Agera",
+          "revid": 1390889402,
+          "url": "https://en.wikipedia.org/w/index.php?title=Koenigsegg_Agera&oldid=1390889402",
+          "section": "Technical data",
+          "quote": "{{convert|1280|Nm|0|abbr=on|sigfig=2}} at 4,100 <br>{{convert|1371|Nm|0|abbr=on|sigfig=2}} at 6,000 (1 MW upgrade)",
+          "ref": null
+        },
+        "note": "Technical data table Agera RS column: 1000 Nm at 2700–6170 rpm, 1280 Nm at 4,100 rpm, 1371 Nm with 1 MW upgrade."
+      },
+      "topSpeed": {
+        "value": 447,
+        "unit": "km/h",
+        "source": {
+          "title": "Koenigsegg Agera",
+          "revid": 1390889402,
+          "url": "https://en.wikipedia.org/w/index.php?title=Koenigsegg_Agera&oldid=1390889402",
+          "section": "lead",
+          "quote": "setting a record with a GPS-verified two-way average top speed of {{cvt|447|km/h|mph|0|abbr=on}}",
+          "ref": "Road & Track, 'Koenigsegg's Top Speed Was 285 MPH on the Nevada Highway', http://www.roadandtrack.com/new-cars/car-technology/amp13303039/koenigseggs-top-speed-was-285-mph-on-the-nevada-highway/"
+        },
+        "note": "2017 record-run two-way average (fastest one-way 458 km/h), not a manufacturer rated top speed."
+      },
+      "curbWeight": {
+        "value": 1395,
+        "unit": "kg",
+        "source": {
+          "title": "Koenigsegg Agera",
+          "revid": 1390889402,
+          "url": "https://en.wikipedia.org/w/index.php?title=Koenigsegg_Agera&oldid=1390889402",
+          "section": "Technical data",
+          "quote": "|align=\"center\"|1,360 / 2,998\n|align=\"center\"|1,395 / 3,075",
+          "ref": null
+        },
+        "note": "Technical data table, \"all fluids, 50% fuel\"; 5th column is Agera RS. Infobox gives 1295 kg dry."
+      },
+      "displacement": {
+        "value": 5,
+        "unit": "L",
+        "source": {
+          "title": "Koenigsegg Agera",
+          "revid": 1390889402,
+          "url": "https://en.wikipedia.org/w/index.php?title=Koenigsegg_Agera&oldid=1390889402",
+          "section": "Koenigsegg Agera RS (2015–2018)",
+          "quote": "The 5.0-litre V8 engine now has a power output of",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Koenigsegg Agera",
+          "revid": 1390889402,
+          "url": "https://en.wikipedia.org/w/index.php?title=Koenigsegg_Agera&oldid=1390889402",
+          "section": "Koenigsegg Agera RS (2015–2018)",
+          "quote": "The 5.0-litre V8 engine now has a power output of",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 27,
+        "unit": "units",
+        "source": {
+          "title": "Koenigsegg Agera",
+          "revid": 1390889402,
+          "url": "https://en.wikipedia.org/w/index.php?title=Koenigsegg_Agera&oldid=1390889402",
+          "section": "Koenigsegg Agera RS (2015–2018)",
+          "quote": "27 units of the Agera RS were built.",
+          "ref": "Koenigsegg, 'Agera RS Production is Complete' (4 April 2018), https://dev.koenigsegg.com/the-last-agera-rs/"
+        },
+        "note": "Initially limited to 25; two extra cars built."
+      }
+    },
+    "missing": [
+      "accel",
+      "priceNew"
+    ],
+    "notes": "Only 0–100 km/h figure for the RS (~2.9 s) is for the 1 MW upgrade, so omitted."
+  }
+]

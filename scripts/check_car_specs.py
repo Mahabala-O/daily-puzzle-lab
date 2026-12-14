@@ -54,6 +54,15 @@ def fetch(revid, cache):
     raise RuntimeError(f"rate limited fetching {revid}")
 
 
+CYL_WORDS = {
+    2: ["twin", "two-cylinder"], 3: ["three-cylinder", "straight-three", "inline-three"],
+    4: ["four-cylinder", "straight-four", "inline-four", "flat-four"],
+    5: ["five-cylinder", "straight-five", "inline-five"],
+    6: ["six-cylinder", "straight-six", "inline-six", "flat-six"],
+    8: ["eight-cylinder"], 10: ["ten-cylinder"], 12: ["twelve-cylinder", "flat-twelve"],
+}
+
+
 def number_forms(v):
     """Ways a number may be written in wikitext: 1300, 1,300, 1 300, 3.0, 3."""
     forms = set()
@@ -117,7 +126,10 @@ def main():
                 continue
             if stat == "cylinders" and value == 0:
                 continue
-            if not any(f in quote for f in number_forms(value)):
+            forms = list(number_forms(value))
+            if stat == "cylinders":
+                forms += CYL_WORDS.get(int(value), [])
+            if not any(f in quote.lower() if f.isalpha() or "-" in f else f in quote for f in forms):
                 problems.append(f"{tag}: value {value} not present in quote {quote[:80]!r}")
 
     print(f"{len(cars)} cars, {checked} sourced stats checked, {len(problems)} problems")

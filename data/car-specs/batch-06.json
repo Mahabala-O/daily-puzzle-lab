@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "honda-civic-type-r-ek9",
+    "make": "Honda",
+    "model": "Civic Type R",
+    "variant": "Civic Type R (EK9)",
+    "generation": "EK9",
+    "years": "September 1997 – 2000",
+    "specYear": null,
+    "market": "Japan",
+    "stats": {
+      "power": {
+        "value": 185,
+        "unit": "PS",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "EK9 (1997; based on sixth generation Civic)",
+          "quote": "{{convert|185|PS|kW hp|0|abbr=on}} at 8,200 rpm and {{convert|160|Nm|lbft|0|abbr=on}} at 7,500 rpm",
+          "ref": "Jalopnik, 'Driving This JDM Honda Civic Type R Was As Perfect As I Imagined' (2016), https://jalopnik.com/driving-this-jdm-honda-civic-type-r-was-as-perfect-as-i-1789197385; Auto Express, 'Honda Civic Type R 1997-2000', https://www.autoexpress.co.uk/honda/93012/honda-civic-type-r-1997-2000"
+        }
+      },
+      "torque": {
+        "value": 160,
+        "unit": "Nm",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "EK9 (1997; based on sixth generation Civic)",
+          "quote": "{{convert|160|Nm|lbft|0|abbr=on}} at 7,500 rpm of torque from {{convert|1595|cc|L|1|abbr=on|order=flip}} of displacement",
+          "ref": "Jalopnik, 'Driving This JDM Honda Civic Type R Was As Perfect As I Imagined' (2016), https://jalopnik.com/driving-this-jdm-honda-civic-type-r-was-as-perfect-as-i-1789197385; Auto Express, 'Honda Civic Type R 1997-2000', https://www.autoexpress.co.uk/honda/93012/honda-civic-type-r-1997-2000"
+        }
+      },
+      "accel": {
+        "value": 6.7,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "EK9 (1997; based on sixth generation Civic)",
+          "quote": "Performance figures include a {{cvt|0-60|mph|kph|0|abbr=on|order=flip}} acceleration time of 6.7 seconds",
+          "ref": "PistonHeads, 'Honda Civic Type R (EK9): PH Heroes', https://www.pistonheads.com/features/ph-features-heroes/honda-civic-type-r-ek9--ph-heroes/35148"
+        },
+        "note": "Magazine/enthusiast-site figure (PistonHeads), not a manufacturer claim."
+      },
+      "topSpeed": {
+        "value": 140,
+        "unit": "mph",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "EK9 (1997; based on sixth generation Civic)",
+          "quote": "The EK9 could reach a top speed of {{cvt|140|mph|kph|0|abbr=on|order=flip}}.",
+          "ref": "PistonHeads, 'Honda Civic Type R (EK9): PH Heroes', https://www.pistonheads.com/features/ph-features-heroes/honda-civic-type-r-ek9--ph-heroes/35148"
+        }
+      },
+      "displacement": {
+        "value": 1595,
+        "unit": "cc",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "EK9 (1997; based on sixth generation Civic)",
+          "quote": "{{convert|160|Nm|lbft|0|abbr=on}} at 7,500 rpm of torque from {{convert|1595|cc|L|1|abbr=on|order=flip}} of displacement",
+          "ref": "Jalopnik, 'Driving This JDM Honda Civic Type R Was As Perfect As I Imagined' (2016), https://jalopnik.com/driving-this-jdm-honda-civic-type-r-was-as-perfect-as-i-1789197385; Auto Express, 'Honda Civic Type R 1997-2000', https://www.autoexpress.co.uk/honda/93012/honda-civic-type-r-1997-2000"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "EK9 (1997; based on sixth generation Civic)",
+          "quote": "a hand-ported 1.6-litre DOHC VTEC [[Honda B engine#B16B (Type R)|B16B]] 4-cylinder engine",
+          "ref": "Jalopnik, 'Driving This JDM Honda Civic Type R Was As Perfect As I Imagined' (2016), https://jalopnik.com/driving-this-jdm-honda-civic-type-r-was-as-perfect-as-i-1789197385; Auto Express, 'Honda Civic Type R 1997-2000', https://www.autoexpress.co.uk/honda/93012/honda-civic-type-r-1997-2000"
+        }
+      },
+      "produced": {
+        "value": 16000,
+        "unit": "units",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "Facelift",
+          "quote": "Production of the EK9 Civic Type R totalled 16,000 units.",
+          "ref": "PistonHeads, 'Honda Civic Type R (EK9): PH Heroes', https://www.pistonheads.com/news/ph-features-heroes/honda-civic-type-r-ek9--ph-heroes/35148 (2019)"
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "Infobox weight is a range (1050–1070 kg) so curb weight was omitted. JDM-only car."
+  },
+  {
+    "id": "subaru-impreza-22b",
+    "make": "Subaru",
+    "model": "Impreza",
+    "variant": "Impreza 22B STi",
+    "generation": "GC8 (GC8E, Version IV)",
+    "years": "March – August 1998",
+    "specYear": 1998,
+    "market": "Japan",
+    "stats": {
+      "power": {
+        "value": 280,
+        "unit": "PS",
+        "source": {
+          "title": "Subaru Impreza",
+          "revid": 1386978203,
+          "url": "https://en.wikipedia.org/w/index.php?title=Subaru_Impreza&oldid=1386978203",
+          "section": "GC8E (September 1997 – August 1998) - Version IV",
+          "quote": "Officially, it produced {{cvt|280|PS|kW hp|0}} at 6,000 rpm",
+          "ref": "carfolio.com, '1998 Subaru Impreza 22B STi GC8E2SD', https://www.carfolio.com/specifications/models/car/?car=115016"
+        }
+      },
+      "torque": {
+        "value": 37,
+        "unit": "kgm",
+        "source": {
+          "title": "Subaru Impreza",
+          "revid": 1386978203,
+          "url": "https://en.wikipedia.org/w/index.php?title=Subaru_Impreza&oldid=1386978203",
+          "section": "GC8E (September 1997 – August 1998) - Version IV",
+          "quote": "{{convert|37|kgm|0|abbr=on|order=flip}} at 3,200 rpm of [[Torque#Machine torque|torque]]",
+          "ref": "carfolio.com, '1998 Subaru Impreza 22B STi GC8E2SD', https://www.carfolio.com/specifications/models/car/?car=115016"
+        }
+      },
+      "curbWeight": {
+        "value": 1270,
+        "unit": "kg",
+        "source": {
+          "title": "Subaru Impreza",
+          "revid": 1386978203,
+          "url": "https://en.wikipedia.org/w/index.php?title=Subaru_Impreza&oldid=1386978203",
+          "section": "GC8E (September 1997 – August 1998) - Version IV",
+          "quote": "The car's curb weight is {{convert|1270|kg|lb|0}}.",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 2212,
+        "unit": "cc",
+        "source": {
+          "title": "Subaru Impreza",
+          "revid": 1386978203,
+          "url": "https://en.wikipedia.org/w/index.php?title=Subaru_Impreza&oldid=1386978203",
+          "section": "GC8E (September 1997 – August 1998) - Version IV",
+          "quote": "the [[Engine displacement|displacement]] was increased from {{cvt|1994|cc|L|1|abbr=on|order=flip}} to {{cvt|2212|cc|L|1|abbr=on|order=flip}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Subaru Impreza",
+          "revid": 1386978203,
+          "url": "https://en.wikipedia.org/w/index.php?title=Subaru_Impreza&oldid=1386978203",
+          "section": "infobox (first generation)",
+          "quote": "2.2&nbsp;L ''[[Subaru EJ engine#EJ22G|EJ22G]]'' turbo H4 (22B STI)",
+          "ref": null
+        },
+        "note": "Flat-four (H4, boxer)."
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "No dedicated 22B article exists (title redirects to Subaru Impreza). Production not recorded: page gives 400 Japanese units plus 24 for export (16 UK, 5 Australia, 3 prototypes) but no single total figure."
+  },
+  {
+    "id": "mazda-rx7-fd",
+    "make": "Mazda",
+    "model": "RX-7",
+    "variant": "RX-7 (FD3S)",
+    "generation": "FD",
+    "years": "October 1991 – August 2002",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 255,
+        "unit": "PS",
+        "source": {
+          "title": "Mazda RX-7",
+          "revid": 1390582955,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_RX-7&oldid=1390582955",
+          "section": "Series 6 (1992–1995)",
+          "quote": "The Series 6 was rated at {{Convert|255|PS|kW hp|0|abbr=on}} and {{Convert|294|Nm|lb·ft|0|abbr=on}}.",
+          "ref": null
+        },
+        "note": "Launch (Series 6) rating. Later JDM Series 8 sporting models reached 280 PS; EU-spec was 239 PS; Series 6 A-Spec 265 PS."
+      },
+      "torque": {
+        "value": 294,
+        "unit": "Nm",
+        "source": {
+          "title": "Mazda RX-7",
+          "revid": 1390582955,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_RX-7&oldid=1390582955",
+          "section": "Series 6 (1992–1995)",
+          "quote": "The Series 6 was rated at {{Convert|255|PS|kW hp|0|abbr=on}} and {{Convert|294|Nm|lb·ft|0|abbr=on}}.",
+          "ref": null
+        },
+        "note": "Series 8 280 PS models: 314 Nm."
+      },
+      "displacement": {
+        "value": 1308,
+        "unit": "cc",
+        "source": {
+          "title": "Mazda RX-7",
+          "revid": 1390582955,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_RX-7&oldid=1390582955",
+          "section": "infobox (Third generation)",
+          "quote": "1308&nbsp;cc ''[[Mazda Wankel engine#13B-REW|13B-REW]]'' [[Twin-turbo#Sequential|twin-turbo]] [[Pistonless rotary engine|twin-rotor]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 68589,
+        "unit": "units",
+        "source": {
+          "title": "Mazda RX-7",
+          "revid": 1390582955,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_RX-7&oldid=1390582955",
+          "section": "infobox (Third generation)",
+          "quote": "October 1991– August 2002<br />68,589 produced<ref name=\"Long\" />",
+          "ref": "Brian Long, 'RX-7' (Veloce Publishing, 2004), p. 206, ISBN 978-1-904788-03-4"
+        },
+        "note": "Whole FD generation, all markets and series."
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "Rotary engine: 13B-REW twin-rotor (2 rotors), so cylinders omitted. Power/torque are the Series 6 (1992–1995) launch rating. Curb weight omitted: infobox gives a 1218–1340 kg range and per-trim table values only. No accel/top speed figures on page. Verifier: power/torque are the Series 6 (1992–1995) figures stated on the page (Japan Type R/RZ/RB and Touring X rows of the Series 6 table also show 255 PS / 294 Nm); the variant label covers the whole FD, so these are the launch-series values, not the 280 PS Series 8 Type RS or the 239 PS EU-spec car. produced covers the whole FD generation."
+  },
+  {
+    "id": "bmw-m3-e30",
+    "make": "BMW",
+    "model": "M3",
+    "variant": "M3 (E30) 2.3, catalytic-converter version (launch spec)",
+    "generation": "E30",
+    "years": "March 1986 – June 1991",
+    "specYear": 1986,
+    "market": "Markets with catalytic converter (Euro \"M3 Cat.\")",
+    "stats": {
+      "power": {
+        "value": 195,
+        "unit": "PS",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "Engine (E30 generation)",
+          "quote": "In countries where the M3 was sold with a [[catalytic converter]], the initial versions were rated at {{convert|195|PS|kW PS hp|0|abbr=on|order=out}}",
+          "ref": "Eberhard Kittler, 'Deutsche Autos seit 1990, vol.5' (Motorbuch, 2001), p. 130, ISBN 3-613-02128-5"
+        },
+        "note": "Non-catalyst launch version: 200 PS (147 kW). Later 2.3 Cat. versions rose to 215 PS."
+      },
+      "torque": {
+        "value": 230,
+        "unit": "Nm",
+        "source": {
+          "title": "BMW S14",
+          "revid": 1378732100,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_S14&oldid=1378732100",
+          "section": "S14B23",
+          "quote": "Versions equipped with a [[catalytic converter]] produced {{convert|143|kW|bhp|0|abbr=on}} and 230&nbsp;Nm.",
+          "ref": "BMW Heaven Specification Database, 'Engine specifications for Motorsport engines', http://www.bmwheaven.com/database/engine.php?type=Motorsport#/61"
+        },
+        "note": "From the BMW S14 engine article. Non-cat 147 kW version: 240 Nm (S14 versions table)."
+      },
+      "topSpeed": {
+        "value": 146,
+        "unit": "mph",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "Engine (E30 generation)",
+          "quote": "the initial versions were rated at {{convert|195|PS|kW PS hp|0|abbr=on|order=out}} and had a top speed of {{convert|146|mph|km/h|abbr=on|order=flip}}.",
+          "ref": "Eberhard Kittler, 'Deutsche Autos seit 1990, vol.5' (Motorbuch, 2001), p. 130, ISBN 3-613-02128-5"
+        }
+      },
+      "displacement": {
+        "value": 2302,
+        "unit": "cc",
+        "source": {
+          "title": "BMW S14",
+          "revid": 1378732100,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_S14&oldid=1378732100",
+          "section": "Versions",
+          "quote": "[[#S14B23|S14B23]] || rowspan=\"4\" align=\"center\" |{{convert|2302|cc|cuin|1|abbr=on}}",
+          "ref": null
+        },
+        "note": "From the BMW S14 engine article versions table."
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "Engine (E30 generation)",
+          "quote": "The E30 M3 used the [[BMW S14]] four-cylinder engine",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Picked the catalytic-converter launch 2.3 (195 PS) because the cited top speed refers to it; the non-cat launch car was 200 PS/240 Nm. Curb weight omitted (infobox range 1165–1360 kg). Production not recorded: whole E30 M3 total is 17,970; production table splits by market/power (e.g. Euro coupé M3 Cat. AK05 4,591, non-cat AK01 4,181, US 5,300)."
+  },
+  {
+    "id": "mercedes-sls-amg",
+    "make": "Mercedes-Benz",
+    "model": "SLS AMG",
+    "variant": "SLS AMG coupé (C197)",
+    "generation": "C197",
+    "years": "January 2010–2014",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 571,
+        "unit": "PS",
+        "source": {
+          "title": "Mercedes-Benz SLS AMG",
+          "revid": 1390626823,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_SLS_AMG&oldid=1390626823",
+          "section": "Specifications > Engine (table)",
+          "quote": "{{cvt|571|PS|kW hp|order=flip}} at 6,800&nbsp;rpm|| {{convert|650|Nm|0|abbr=on}} at 4,750&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 650,
+        "unit": "Nm",
+        "source": {
+          "title": "Mercedes-Benz SLS AMG",
+          "revid": 1390626823,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_SLS_AMG&oldid=1390626823",
+          "section": "Specifications > Engine (table)",
+          "quote": "{{cvt|571|PS|kW hp|order=flip}} at 6,800&nbsp;rpm|| {{convert|650|Nm|0|abbr=on}} at 4,750&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 3.8,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Mercedes-Benz SLS AMG",
+          "revid": 1390626823,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_SLS_AMG&oldid=1390626823",
+          "section": "Specifications > Performance",
+          "quote": "The SLS AMG is capable of accelerating from 0 to {{Convert|100|kph|mph|0|abbr=on}} in 3.8 seconds (manufacturer claimed)",
+          "ref": "Automoblog, 'Mercedes-Benz SLS AMG: The New Gullwing' (2009), http://www.automoblog.net/2009/09/29/mercedes-benz-sls-amg-the-new-gullwing/; TopSpeed, '2010 – 2012 Mercedes-Benz SLS AMG'"
+        }
+      },
+      "topSpeed": {
+        "value": 315,
+        "unit": "km/h",
+        "source": {
+          "title": "Mercedes-Benz SLS AMG",
+          "revid": 1390626823,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_SLS_AMG&oldid=1390626823",
+          "section": "Specifications > Performance",
+          "quote": "can reach a top speed of {{Convert|315|kph|mph|0|abbr=on}}.",
+          "ref": "Automoblog, 'Mercedes-Benz SLS AMG: The New Gullwing' (2009), http://www.automoblog.net/2009/09/29/mercedes-benz-sls-amg-the-new-gullwing/; TopSpeed, '2010 – 2012 Mercedes-Benz SLS AMG'"
+        }
+      },
+      "curbWeight": {
+        "value": 1619,
+        "unit": "kg",
+        "source": {
+          "title": "Mercedes-Benz SLS AMG",
+          "revid": 1390626823,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_SLS_AMG&oldid=1390626823",
+          "section": "infobox",
+          "quote": "{{convert|1619|kg|lb|0|abbr=on}}<ref>Edmunds@ www.edmunds.com/mercedes-benz/sls-amg/2011/road-tesdt-specs/</ref>",
+          "ref": "Edmunds, 2011 SLS AMG road test specs, www.edmunds.com/mercedes-benz/sls-amg/2011/road-tesdt-specs/"
+        },
+        "note": "Lead text: 1619 kg with standard wheels."
+      },
+      "displacement": {
+        "value": 6208,
+        "unit": "cc",
+        "source": {
+          "title": "Mercedes-Benz SLS AMG",
+          "revid": 1390626823,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_SLS_AMG&oldid=1390626823",
+          "section": "Specifications > Engine (table)",
+          "quote": "|SLS AMG||2010–2015||{{convert|6208|cc|abbr=on}} V8 ([[Mercedes-Benz M159 engine|M 159 E 63]])",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Mercedes-Benz SLS AMG",
+          "revid": 1390626823,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_SLS_AMG&oldid=1390626823",
+          "section": "Specifications > Engine (table)",
+          "quote": "|SLS AMG||2010–2015||{{convert|6208|cc|abbr=on}} V8 ([[Mercedes-Benz M159 engine|M 159 E 63]])",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Base SLS AMG row (not GT/Black Series). No coupé-only production total on page (US sales: 1,837 coupés per an mbworld post, not recorded). No new price."
+  },
+  {
+    "id": "porsche-996-gt3",
+    "make": "Porsche",
+    "model": "911 GT3",
+    "variant": "911 GT3 (996.1, Mk.I)",
+    "generation": "996",
+    "years": "1999–2001",
+    "specYear": null,
+    "market": "All markets except North America",
+    "stats": {
+      "power": {
+        "value": 265,
+        "unit": "kW",
+        "source": {
+          "title": "Porsche 911 (996)",
+          "revid": 1390234285,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(996)&oldid=1390234285",
+          "section": "GT variants",
+          "quote": "It featured a naturally aspirated 3.6-litre flat-six engine generating a maximum power output of {{cvt|265|kW|PS hp|0}}.",
+          "ref": "Auto Motor und Sport, 1999, edition 23, p. 19, https://www.zwischengas.com/faksimile/auto-motor-und-sport-Nr-23-1999-Seite-19/0ca6e132-502d-4939-a0a9-3c6f86f3ffbc"
+        },
+        "note": "Porsche 911 GT3 article states 360 PS (uncited) for the 996 GT3. Mk.II (996.2) is 280 kW."
+      },
+      "displacement": {
+        "value": 3596,
+        "unit": "cc",
+        "source": {
+          "title": "Porsche 911 GT3",
+          "revid": 1389267508,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_GT3&oldid=1389267508",
+          "section": "996 GT3 (infobox)",
+          "quote": "3.6L (3,596cc) [[Porsche flat-six engine|Porsche M96.79]]",
+          "ref": null
+        },
+        "note": "Infobox covers both 996 GT3 generations; displacement is the same for both."
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Porsche 911 (996)",
+          "revid": 1390234285,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(996)&oldid=1390234285",
+          "section": "GT variants",
+          "quote": "It featured a naturally aspirated 3.6-litre flat-six engine",
+          "ref": "Auto Motor und Sport, 1999, edition 23, p. 19, https://www.zwischengas.com/faksimile/auto-motor-und-sport-Nr-23-1999-Seite-19/0ca6e132-502d-4939-a0a9-3c6f86f3ffbc"
+        },
+        "note": "Flat-six."
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Porsche 911 (996) article's 'MkII' statistics table lists the GT3 at 360 PS/4.5 s/190 mph, which mixes Mk.I and Mk.II figures, so it was not used. GT3 infobox weight (3,043 lb) and production (1,868) cover 1999–2005 (both Mk.I and Mk.II), so not recorded."
+  },
+  {
+    "id": "ferrari-f40",
+    "make": "Ferrari",
+    "model": "F40",
+    "variant": "F40",
+    "generation": "F120",
+    "years": "1987–1992",
+    "specYear": null,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 478,
+        "unit": "PS",
+        "source": {
+          "title": "Ferrari F40",
+          "revid": 1381977102,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F40&oldid=1381977102",
+          "section": "Development > Power, torque, and suspension",
+          "quote": "generating a peak power output of {{cvt|478|PS|hp kW|0}} at {{val|7000|u=rpm|fmt=commas}}",
+          "ref": "Ferrari, 'Ferrari F40 (1987)', https://www.ferrari.com/en-US/auto/f40"
+        },
+        "note": "US-spec: 477 hp per F40 manual data."
+      },
+      "torque": {
+        "value": 577,
+        "unit": "Nm",
+        "source": {
+          "title": "Ferrari F40",
+          "revid": 1381977102,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F40&oldid=1381977102",
+          "section": "Development > Power, torque, and suspension",
+          "quote": "{{cvt|577|Nm|lbft|0}} of torque at {{val|4000|u=rpm|fmt=commas}} as stated by the manufacturer.",
+          "ref": "Ferrari, 'Ferrari F40 (1987)', https://www.ferrari.com/en-US/auto/f40"
+        }
+      },
+      "accel": {
+        "value": 4.7,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Ferrari F40",
+          "revid": 1381977102,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F40&oldid=1381977102",
+          "section": "Performance",
+          "quote": "The first independent measurements yielded {{cvt|0|-|100|km/h|mph|0}} in 4.7&nbsp;seconds",
+          "ref": null
+        },
+        "note": "Independent test (Sport Auto, September 1988), not a manufacturer figure."
+      },
+      "topSpeed": {
+        "value": 196,
+        "unit": "mph",
+        "source": {
+          "title": "Ferrari F40",
+          "revid": 1381977102,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F40&oldid=1381977102",
+          "section": "Performance",
+          "quote": "''[[Road & Track]]'' measured a top speed of {{cvt|196|mph|km/h|order=flip}} for both the European and US spec cars",
+          "ref": "Car and Driver, 'Ferrari F40' (February 1991), https://www.caranddriver.com/reviews/a32983963/tested-1991-ferrari-f40/; Road & Track, September and October 1991"
+        },
+        "note": "Measured. Car and Driver measured 197 mph; Sport Auto and Auto Motor und Sport (Nardò) measured 321 km/h."
+      },
+      "curbWeight": {
+        "value": 1254,
+        "unit": "kg",
+        "source": {
+          "title": "Ferrari F40",
+          "revid": 1381977102,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F40&oldid=1381977102",
+          "section": "infobox",
+          "quote": "{{cvt|1254|kg|lb|0}} (Europe)",
+          "ref": "auto motor und sport, 'Test Ferrari 488 GTB und Treffen mit F40' (2016), https://www.auto-motor-und-sport.de/test/ferrari-488-gtb-im-test-plus-treffen-mit-ferrari-f40/"
+        },
+        "note": "US-spec: 1369 kg (Car and Driver)."
+      },
+      "displacement": {
+        "value": 2936,
+        "unit": "cc",
+        "source": {
+          "title": "Ferrari F40",
+          "revid": 1381977102,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F40&oldid=1381977102",
+          "section": "Development > Power, torque, and suspension",
+          "quote": "Power came from an enlarged, high-revving {{cvt|2936|cc|L CID|1}} version",
+          "ref": "Ferrari, 'Ferrari F40 (1987)', https://www.ferrari.com/en-US/auto/f40"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Ferrari F40",
+          "revid": 1381977102,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F40&oldid=1381977102",
+          "section": "Development > Power, torque, and suspension",
+          "quote": "twin turbocharged]] and [[intercooler|intercooled]] [[V8 engine]] generating a peak power output",
+          "ref": "Ferrari, 'Ferrari F40 (1987)', https://www.ferrari.com/en-US/auto/f40"
+        }
+      },
+      "priceNew": {
+        "value": 400000,
+        "unit": "USD",
+        "year": 1987,
+        "market": null,
+        "source": {
+          "title": "Ferrari F40",
+          "revid": 1381977102,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F40&oldid=1381977102",
+          "section": "lead",
+          "quote": "a factory [[suggested retail price]] of approximately [[United States dollar|US$]]400,000",
+          "ref": "Evo, 'Ferrari F40 buying guide' (2013), http://www.evo.co.uk/ferrari/f40/6214/ferrari-f40-buying-guide"
+        },
+        "note": "Stated as approximate; market not specified on the page (quoted in US dollars)."
+      }
+    },
+    "missing": [
+      "produced"
+    ],
+    "notes": "Production not recorded: infobox 1,311 includes LM, Competizione and GTE race versions; lead says up to 1,315 manufactured. Article short description says 1987–1996 including race versions; road car built until 1992/1993."
+  },
+  {
+    "id": "lambo-murcielago-lp640",
+    "make": "Lamborghini",
+    "model": "Murciélago",
+    "variant": "Murciélago LP 640 coupé",
+    "generation": "LP 640-4",
+    "years": "2006–2010",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 640,
+        "unit": "PS",
+        "source": {
+          "title": "Lamborghini Murciélago",
+          "revid": 1387394097,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Murciélago&oldid=1387394097",
+          "section": "Specifications > Engines (table)",
+          "quote": "{{convert|640|PS|kW hp|0|abbr=on}} at 8,000 rpm, {{convert|660|Nm|lbft|0|abbr=on}} at 6,000 rpm",
+          "ref": "Road and Track, '600-bhp Club: Lamborghini Murcielago LP 640' (March 2009), http://www.roadandtrack.com/article.asp?section_id=7&article_id=7448; lambocars.com, 'Lamborghini Murciélago LP640 specifications', http://www.lambocars.com/murcielago/murcielago_lp640_specifications.html"
+        }
+      },
+      "torque": {
+        "value": 660,
+        "unit": "Nm",
+        "source": {
+          "title": "Lamborghini Murciélago",
+          "revid": 1387394097,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Murciélago&oldid=1387394097",
+          "section": "Specifications > Engines (table)",
+          "quote": "{{convert|640|PS|kW hp|0|abbr=on}} at 8,000 rpm, {{convert|660|Nm|lbft|0|abbr=on}} at 6,000 rpm",
+          "ref": "Road and Track, '600-bhp Club: Lamborghini Murcielago LP 640' (March 2009), http://www.roadandtrack.com/article.asp?section_id=7&article_id=7448; lambocars.com, 'Lamborghini Murciélago LP640 specifications', http://www.lambocars.com/murcielago/murcielago_lp640_specifications.html"
+        }
+      },
+      "accel": {
+        "value": 3.4,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Lamborghini Murciélago",
+          "revid": 1387394097,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Murciélago&oldid=1387394097",
+          "section": "Specifications > Engines (table)",
+          "quote": "at 6,000 rpm ||<!--DO NOT CHANGE THESE WITHOUT CITATION-->3.4||7.5",
+          "ref": "Road and Track, '600-bhp Club: Lamborghini Murcielago LP 640' (March 2009), http://www.roadandtrack.com/article.asp?section_id=7&article_id=7448; lambocars.com, 'Lamborghini Murciélago LP640 specifications', http://www.lambocars.com/murcielago/murcielago_lp640_specifications.html"
+        },
+        "note": "Table column is 0–97 km/h (0–60 mph); appears to be a Road & Track test figure."
+      },
+      "topSpeed": {
+        "value": 340,
+        "unit": "km/h",
+        "source": {
+          "title": "Lamborghini Murciélago",
+          "revid": 1387394097,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Murciélago&oldid=1387394097",
+          "section": "Specifications > Engines (table)",
+          "quote": "11.2 seconds at {{convert|204|km/h|mph|0|abbr=on}}||official: {{convert|340|km/h|mph|0|abbr=on}}",
+          "ref": "Road and Track, '600-bhp Club: Lamborghini Murcielago LP 640' (March 2009), http://www.roadandtrack.com/article.asp?section_id=7&article_id=7448; lambocars.com, 'Lamborghini Murciélago LP640 specifications', http://www.lambocars.com/murcielago/murcielago_lp640_specifications.html"
+        },
+        "note": "Official figure."
+      },
+      "displacement": {
+        "value": 6496,
+        "unit": "cc",
+        "source": {
+          "title": "Lamborghini Murciélago",
+          "revid": 1387394097,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Murciélago&oldid=1387394097",
+          "section": "Specifications > Engines (table)",
+          "quote": "|rowspan=4|{{convert|6496|cc|L|1|abbr=on}} V12",
+          "ref": "Road and Track, '600-bhp Club: Lamborghini Murcielago LP 640' (March 2009), http://www.roadandtrack.com/article.asp?section_id=7&article_id=7448; lambocars.com, 'Lamborghini Murciélago LP640 specifications', http://www.lambocars.com/murcielago/murcielago_lp640_specifications.html"
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Lamborghini Murciélago",
+          "revid": 1387394097,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Murciélago&oldid=1387394097",
+          "section": "Specifications > Engines (table)",
+          "quote": "|rowspan=4|{{convert|6496|cc|L|1|abbr=on}} V12",
+          "ref": "Road and Track, '600-bhp Club: Lamborghini Murcielago LP 640' (March 2009), http://www.roadandtrack.com/article.asp?section_id=7&article_id=7448; lambocars.com, 'Lamborghini Murciélago LP640 specifications', http://www.lambocars.com/murcielago/murcielago_lp640_specifications.html"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew",
+      "curbWeight"
+    ],
+    "notes": "Production table splits only coupé vs roadster by year for all Murciélago versions; no LP 640 coupé total. Verifier dropped curbWeight: the infobox gives 3,850 lb for the LP 640 (Car and Driver first drive, Aug 2006) and the identical 3,850 lb for the LP 670-4 SV, which the same article says is about 100 kg lighter than the LP 640; the figure is likely a pre-test estimate and is internally inconsistent, so it was not kept."
+  },
+  {
+    "id": "maserati-mc20",
+    "make": "Maserati",
+    "model": "MC20",
+    "variant": "MC20 coupé",
+    "generation": "M240",
+    "years": "2020–present",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 630,
+        "unit": "PS",
+        "source": {
+          "title": "Maserati MC20",
+          "revid": 1390548352,
+          "url": "https://en.wikipedia.org/w/index.php?title=Maserati_MC20&oldid=1390548352",
+          "section": "Specifications > Engine",
+          "quote": "The {{cvt|220|kg|lb|0}} engine can generate a power output of {{cvt|630|PS|kW hp|0}} at 7,500&nbsp;rpm",
+          "ref": "Autoblog, 'Maserati details 630-hp Nettuno V6 engine' (2020), https://www.autoblog.com/2020/07/01/maserati-new-630-horsepower-v6-engine-revealed"
+        },
+        "note": "Infobox: 463 kW."
+      },
+      "torque": {
+        "value": 730,
+        "unit": "Nm",
+        "source": {
+          "title": "Maserati MC20",
+          "revid": 1390548352,
+          "url": "https://en.wikipedia.org/w/index.php?title=Maserati_MC20&oldid=1390548352",
+          "section": "Specifications > Engine",
+          "quote": "{{cvt|730|Nm|0}} of torque from 3,000 to 5,500&nbsp;rpm",
+          "ref": "Autoblog, 'Maserati details 630-hp Nettuno V6 engine' (2020), https://www.autoblog.com/2020/07/01/maserati-new-630-horsepower-v6-engine-revealed"
+        }
+      },
+      "curbWeight": {
+        "value": 3757,
+        "unit": "lb",
+        "source": {
+          "title": "Maserati MC20",
+          "revid": 1390548352,
+          "url": "https://en.wikipedia.org/w/index.php?title=Maserati_MC20&oldid=1390548352",
+          "section": "infobox",
+          "quote": "{{cvt|3757|lb|kg|0|order=flip}}<ref name=\"CD_Dyer\">",
+          "ref": "Car and Driver, 'Tested: 2022 Maserati MC20 Marks a Return to Glory' (2022), https://www.caranddriver.com/reviews/a39538831/2022-maserati-mc20-by-the-numbers/"
+        },
+        "note": "Car and Driver test weight."
+      },
+      "displacement": {
+        "value": 2992,
+        "unit": "cc",
+        "source": {
+          "title": "Maserati MC20",
+          "revid": 1390548352,
+          "url": "https://en.wikipedia.org/w/index.php?title=Maserati_MC20&oldid=1390548352",
+          "section": "Specifications > Engine",
+          "quote": "The engine was described as a 90-degree, {{convert|2992|cc|L cuin|1|abbr=on}} V6",
+          "ref": "Autoblog, 'Maserati details 630-hp Nettuno V6 engine' (2020), https://www.autoblog.com/2020/07/01/maserati-new-630-horsepower-v6-engine-revealed"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Maserati MC20",
+          "revid": 1390548352,
+          "url": "https://en.wikipedia.org/w/index.php?title=Maserati_MC20&oldid=1390548352",
+          "section": "Specifications > Engine",
+          "quote": "The engine was described as a 90-degree, {{convert|2992|cc|L cuin|1|abbr=on}} V6",
+          "ref": "Autoblog, 'Maserati details 630-hp Nettuno V6 engine' (2020), https://www.autoblog.com/2020/07/01/maserati-new-630-horsepower-v6-engine-revealed"
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Rebranded MCPura from 2025. No 0-100/top speed or price on page."
+  },
+  {
+    "id": "lotus-esprit-v8",
+    "make": "Lotus",
+    "model": "Esprit",
+    "variant": "Esprit V8",
+    "generation": "S4 derivative (Type 918 engine)",
+    "years": "1996–2004",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 355,
+        "unit": "PS",
+        "source": {
+          "title": "Lotus Esprit",
+          "revid": 1390874922,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Esprit&oldid=1390874922",
+          "section": "S4 (1994) and derivatives > V8 (1996)",
+          "quote": "the Type 918 engine was detuned from a potential {{cvt|507|PS|kW hp|0}} to {{cvt|355|PS|kW hp|0}} to prevent gearbox damage.",
+          "ref": "Espritfactfile.com, 'Esprit', http://www.espritfactfile.com/Mod_Info.html#2004"
+        }
+      },
+      "accel": {
+        "value": 4.1,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Lotus Esprit",
+          "revid": 1390874922,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Esprit&oldid=1390874922",
+          "section": "S4 (1994) and derivatives > V8 (1996)",
+          "quote": "In period tests, acceleration from 0&ndash;97&nbsp;km/h (60 mph) was achieved in 4.1 seconds",
+          "ref": "Car and Driver, '1998 Lotus Esprit V-8: About Darn Time', https://www.caranddriver.com/reviews/a44702420/1998-lotus-esprit-v-8-by-the-numbers"
+        },
+        "note": "Period magazine test (Car and Driver, 1998 car)."
+      },
+      "topSpeed": {
+        "value": 174,
+        "unit": "mph",
+        "source": {
+          "title": "Lotus Esprit",
+          "revid": 1390874922,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Esprit&oldid=1390874922",
+          "section": "S4 (1994) and derivatives > V8 (1996)",
+          "quote": "The top speed is {{cvt|174|mph|kph|order=flip}}.",
+          "ref": "Motor Trend, 'Lotus Esprit V8 - Specifications', http://www.motortrend.com/roadtests/112_9611_lotus_esprit_v8/specifications.html; Road & Track, 'Ferrari F355 Berlinetta vs. Lotus Esprit V8' (November 1997), p. 73"
+        }
+      },
+      "displacement": {
+        "value": 3506,
+        "unit": "cc",
+        "source": {
+          "title": "Lotus Esprit",
+          "revid": 1390874922,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Esprit&oldid=1390874922",
+          "section": "S4 (1994) and derivatives (infobox)",
+          "quote": "{{cvt|3506|cc|L|1|disp=flip}} ''[[Lotus 900 series#Type 918|type 918]]'' [[twin-turbo]] [[V8 engine|V8]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Lotus Esprit",
+          "revid": 1390874922,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Esprit&oldid=1390874922",
+          "section": "S4 (1994) and derivatives (infobox)",
+          "quote": "{{cvt|3506|cc|L|1|disp=flip}} ''[[Lotus 900 series#Type 918|type 918]]'' [[twin-turbo]] [[V8 engine|V8]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 1237,
+        "unit": "units",
+        "source": {
+          "title": "Lotus Esprit",
+          "revid": 1390874922,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lotus_Esprit&oldid=1390874922",
+          "section": "Esprit type numbers and production numbers",
+          "quote": "| V8 | 1994–2004 | 1237",
+          "ref": "lotusespritturbo.com, 'Lotus Models: Part 2', https://www.lotusespritturbo.com/Lotus_Models_Part_2.htm; lotusdriversguide.com, 'Lotus Esprit', http://www.lotusdriversguide.com/Genealogy/Esprit.php"
+        },
+        "note": "Table row \"V8\" (years given as 1994–2004); V8 GT (204) and Sport 350 (42) are listed separately and not included."
+      }
+    },
+    "missing": [
+      "torque",
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "No V8-specific torque or weight on page (S4 infobox weight is a 1300–1338 kg range). Production row years (1994–2004) differ from the V8 launch year 1996; doubt whether SE cars are inside the 1,237."
+  },
+  {
+    "id": "ford-mustang-boss-302",
+    "make": "Ford",
+    "model": "Mustang",
+    "variant": "Mustang Boss 302",
+    "generation": "First generation (1969–1970)",
+    "years": "1969–1970",
+    "specYear": null,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 290,
+        "unit": "hp",
+        "source": {
+          "title": "Boss 302 Mustang",
+          "revid": 1381446152,
+          "url": "https://en.wikipedia.org/w/index.php?title=Boss_302_Mustang&oldid=1381446152",
+          "section": "First generation (1969–1970)",
+          "quote": "This \"G Code\" engine was rated at {{convert|290|hp|kW|0|abbr=on}}.",
+          "ref": null
+        },
+        "note": "SAE gross rating."
+      },
+      "torque": {
+        "value": 290,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Ford Boss 302 engine",
+          "revid": 1329345794,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Boss_302_engine&oldid=1329345794",
+          "section": "Design",
+          "quote": "with maximum [[torque]] of {{cvt|290|lbft|Nm|0}} at 4300&nbsp;rpm",
+          "ref": "302w.com, 'Boss 302 Engine and Boss 302 Mustang History and Specifications', http://www.302w.com/boss-302/boss-302-engine-history-and-technical-specifcations.aspx"
+        },
+        "note": "From the Ford Boss 302 engine article."
+      },
+      "accel": {
+        "value": 6.9,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Boss 302 Mustang",
+          "revid": 1381446152,
+          "url": "https://en.wikipedia.org/w/index.php?title=Boss_302_Mustang&oldid=1381446152",
+          "section": "First generation (1969–1970)",
+          "quote": "The 1970 model could accelerate from 0 to {{convert|60|mph|km/h|abbr=on}} in 6.9 seconds",
+          "ref": "Mustangspecs.com, '1970 Boss 302', http://www.mustangspecs.com/boss/70boss.shtml"
+        },
+        "note": "1970 model."
+      },
+      "displacement": {
+        "value": 302,
+        "unit": "cu in",
+        "source": {
+          "title": "Boss 302 Mustang",
+          "revid": 1381446152,
+          "url": "https://en.wikipedia.org/w/index.php?title=Boss_302_Mustang&oldid=1381446152",
+          "section": "lead",
+          "quote": "The '''Mustang Boss 302 '''is a high-performance {{convert|302|cuin|l|1|abbr=on}} [[Ford Boss 302 engine|H.O. V8]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Boss 302 Mustang",
+          "revid": 1381446152,
+          "url": "https://en.wikipedia.org/w/index.php?title=Boss_302_Mustang&oldid=1381446152",
+          "section": "lead",
+          "quote": "{{convert|302|cuin|l|1|abbr=on}} [[Ford Boss 302 engine|H.O. V8]]-powered",
+          "ref": null
+        }
+      },
+      "priceNew": {
+        "value": 3720,
+        "unit": "USD",
+        "year": 1970,
+        "market": "United States",
+        "source": {
+          "title": "Boss 302 Mustang",
+          "revid": 1381446152,
+          "url": "https://en.wikipedia.org/w/index.php?title=Boss_302_Mustang&oldid=1381446152",
+          "section": "First generation (1969–1970)",
+          "quote": "With a suggested price of $3,720, a total of 7,013 were sold.",
+          "ref": null
+        },
+        "note": "1970 model year suggested price."
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "curbWeight",
+      "produced"
+    ],
+    "notes": "The page's '98 mph' is the quarter-mile trap speed, not a top speed, so topSpeed was not recorded. 'A total of 7,013 were sold' refers to the 1970 model only, so 1969–70 production was not recorded. Accel (6.9 s) and priceNew ($3,720) are stated for the 1970 model year; power/torque/displacement apply to both 1969 and 1970."
+  },
+  {
+    "id": "dodge-charger-426-hemi",
+    "make": "Dodge",
+    "model": "Charger",
+    "variant": "Charger R/T 426 Hemi",
+    "generation": "Second generation",
+    "years": "1968",
+    "specYear": 1968,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 425,
+        "unit": "bhp",
+        "source": {
+          "title": "Chrysler Hemi engine",
+          "revid": 1391110587,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chrysler_Hemi_engine&oldid=1391110587",
+          "section": "Second generation: 426 1964–1971 > Specifications",
+          "quote": "The \"Street Hemi\" version was rated at {{cvt|425|bhp|PS kW|0}} at 5000&nbsp;rpm [[Horsepower#SAE gross power|SAE gross]]",
+          "ref": "automobile-catalog.com, '1969 Dodge Charger R/T 426 V-8 Hemi 4-speed Super Track Pak', http://www.automobile-catalog.com/car/1969/635900/dodge_charger_rt_426_v-8_hemi_4-speed_super_track_pack.html"
+        },
+        "note": "SAE gross rating of the 426 Street Hemi engine (Chrysler Hemi engine article); the Charger article also gives 425 bhp for the 426 Street Hemi in 1967 and 425 hp/490 lb-ft for the 1969 Charger Daytona Hemi option."
+      },
+      "torque": {
+        "value": 490,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Chrysler Hemi engine",
+          "revid": 1391110587,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chrysler_Hemi_engine&oldid=1391110587",
+          "section": "Second generation: 426 1964–1971 > Specifications",
+          "quote": "{{cvt|490|lbft|Nm|0}} at 4000&nbsp;rpm of torque.",
+          "ref": "automobile-catalog.com, '1969 Dodge Charger R/T 426 V-8 Hemi 4-speed Super Track Pak', http://www.automobile-catalog.com/car/1969/635900/dodge_charger_rt_426_v-8_hemi_4-speed_super_track_pack.html"
+        },
+        "note": "Engine rating from the Chrysler Hemi engine article."
+      },
+      "displacement": {
+        "value": 426,
+        "unit": "cu in",
+        "source": {
+          "title": "Dodge Charger (1966)",
+          "revid": 1390233958,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Charger_(1966)&oldid=1390233958",
+          "section": "infobox (Second generation)",
+          "quote": "{{convert|426|CID|L|1|abbr=on}} 2×4bbl [[Chrysler Hemi engine#Second Generation: 426|Hemi]] V8",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Dodge Charger (1966)",
+          "revid": 1390233958,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Charger_(1966)&oldid=1390233958",
+          "section": "infobox (Second generation)",
+          "quote": "{{convert|426|CID|L|1|abbr=on}} 2×4bbl [[Chrysler Hemi engine#Second Generation: 426|Hemi]] V8",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Charger article has no 1968 R/T Hemi-specific figures; power/torque are the 426 Street Hemi engine's rating (same engine across 1966–1971 applications) from the Chrysler Hemi engine article. 1968 Hemi production count not on page (only 'over 17,000 Charger R/Ts' in total)."
+  },
+  {
+    "id": "gmc-syclone",
+    "make": "GMC",
+    "model": "Syclone",
+    "variant": "Syclone",
+    "generation": null,
+    "years": "1991 (3 more built in 1992)",
+    "specYear": 1991,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 280,
+        "unit": "hp",
+        "source": {
+          "title": "GMC Syclone",
+          "revid": 1389338505,
+          "url": "https://en.wikipedia.org/w/index.php?title=GMC_Syclone&oldid=1389338505",
+          "section": "Production run",
+          "quote": "With this engine, the Syclone produces {{Convert|280|hp|kW|0|abbr=on}} and {{convert|350|lbft|Nm|0|abbr=on}} of torque.",
+          "ref": "Hemmings Motor News, 'Smokin' Syclone' (Jeff Koch), http://www.hemmings.com"
+        }
+      },
+      "torque": {
+        "value": 350,
+        "unit": "lb-ft",
+        "source": {
+          "title": "GMC Syclone",
+          "revid": 1389338505,
+          "url": "https://en.wikipedia.org/w/index.php?title=GMC_Syclone&oldid=1389338505",
+          "section": "Production run",
+          "quote": "With this engine, the Syclone produces {{Convert|280|hp|kW|0|abbr=on}} and {{convert|350|lbft|Nm|0|abbr=on}} of torque.",
+          "ref": "Hemmings Motor News, 'Smokin' Syclone' (Jeff Koch), http://www.hemmings.com"
+        }
+      },
+      "accel": {
+        "value": 5.3,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "GMC Syclone",
+          "revid": 1389338505,
+          "url": "https://en.wikipedia.org/w/index.php?title=GMC_Syclone&oldid=1389338505",
+          "section": "Production run",
+          "quote": "The Syclone, when new, was capable of accelerating from 0–60 mph (0–97 km/h) in 5.3 seconds",
+          "ref": null
+        },
+        "note": "Car and Driver comparison test figure (attributed in text, no ref tag)."
+      },
+      "curbWeight": {
+        "value": 3521,
+        "unit": "lb",
+        "source": {
+          "title": "GMC Syclone",
+          "revid": 1389338505,
+          "url": "https://en.wikipedia.org/w/index.php?title=GMC_Syclone&oldid=1389338505",
+          "section": "infobox",
+          "quote": "| weight = 3521&nbsp;lb (1597&nbsp;kg)",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 4.3,
+        "unit": "L",
+        "source": {
+          "title": "GMC Syclone",
+          "revid": 1389338505,
+          "url": "https://en.wikipedia.org/w/index.php?title=GMC_Syclone&oldid=1389338505",
+          "section": "infobox",
+          "quote": "4.3&nbsp;L ''[[Chevrolet 90° V6 engine#Turbocharged LB4 4.3L V6|LB4]]'' [[turbocharger|turbo]] [[V6]]",
+          "ref": "Hemmings Motor News, 'Smokin' Syclone' (Jeff Koch), http://www.hemmings.com"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "GMC Syclone",
+          "revid": 1389338505,
+          "url": "https://en.wikipedia.org/w/index.php?title=GMC_Syclone&oldid=1389338505",
+          "section": "infobox",
+          "quote": "4.3&nbsp;L ''[[Chevrolet 90° V6 engine#Turbocharged LB4 4.3L V6|LB4]]'' [[turbocharger|turbo]] [[V6]]",
+          "ref": "Hemmings Motor News, 'Smokin' Syclone' (Jeff Koch), http://www.hemmings.com"
+        }
+      },
+      "produced": {
+        "value": 2998,
+        "unit": "units",
+        "source": {
+          "title": "GMC Syclone",
+          "revid": 1389338505,
+          "url": "https://en.wikipedia.org/w/index.php?title=GMC_Syclone&oldid=1389338505",
+          "section": "Production run",
+          "quote": "In total, 2,998 Syclones were built.",
+          "ref": "Hemmings Daily, 'Faster than a Corvette? GMC's Syclone sport truck celebrates a quarter-century' (2016), https://www.hemmings.com/blog/2016/03/07/faster-than-a-corvette-gmcs-syclone-sport-truck-celebrates-a-quarter-century/"
+        },
+        "note": "2,995 built in 1991 plus 3 in 1992 (infobox)."
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "priceNew"
+    ],
+    "notes": "'Generation' label is not from the page (page only says it is based on the GMC Sonoma); treat as informal. Quarter-mile trap 98 mph is not a top speed."
+  },
+  {
+    "id": "vw-beetle-1200",
+    "make": "Volkswagen",
+    "model": "Beetle",
+    "variant": "Beetle 1200",
+    "generation": "Type 1",
+    "years": "1960s",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "displacement": {
+        "value": 1192,
+        "unit": "cc",
+        "source": {
+          "title": "Volkswagen Beetle",
+          "revid": 1390449581,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Beetle&oldid=1390449581",
+          "section": "Models and history of design > Initial and successful models: 1946–1974",
+          "quote": "an [[engine displacement]] of {{cvt|1192|cc|L|1}}, surpassing the previous {{cvt|1131|cc|L|1}}.",
+          "ref": "Riegler (2019), p. 147; Practical Motorist, vol. 7 no. 81, 'Knowing your Volkswagen' (May 1961), p. 943"
+        },
+        "note": "Displacement of the Type 122 engine introduced in 1954; 1200 designation correlates with this displacement."
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Volkswagen Beetle",
+          "revid": 1390449581,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Beetle&oldid=1390449581",
+          "section": "Models and history of design > Initial and successful models: 1946–1974",
+          "quote": "[[straight-four engine|four-cylinder]] [[air-cooled engine]]",
+          "ref": "Weertman (2007), p. 207"
+        },
+        "note": "Air-cooled flat-four (infobox: H4)."
+      }
+    },
+    "missing": [
+      "power",
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Power/torque omitted deliberately: the page's 1961 sentence gives '40 kW' and 83 Nm for the 1200 engine, which conflicts with its own 1954 figure (30 PS) and 1965 '1200A' figure (22 kW) and looks wrong; no trustworthy single 1960s 1200 figure. Weight is a whole-life range (730–930 kg). 21,529,464 produced is all Beetles."
+  },
+  {
+    "id": "rimac-nevera",
+    "make": "Rimac",
+    "model": "Nevera",
+    "variant": "Nevera",
+    "generation": "C_Two (production)",
+    "years": "2022–2026 (first production prototype 2021)",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 1914,
+        "unit": "PS",
+        "source": {
+          "title": "Rimac Nevera",
+          "revid": 1388052631,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rimac_Nevera&oldid=1388052631",
+          "section": "Performance",
+          "quote": "Combined, they produce a total of {{cvt|1914|PS|kW hp|0}} and {{cvt|2360|Nm|lbft|0}} of torque.",
+          "ref": "evo, 'Rimac Nevera 2023 review' (2022), https://www.evo.co.uk/rimac/nevera; The Verge, 'Rimac Nevera hits top speed of 256 mph...' (2022), https://www.theverge.com/2022/11/15/23460105/rimac-nevera-world-record-top-speed-ev-production; carwow video (2021), https://www.youtube.com/watch?v=A4orCB71BgY"
+        },
+        "note": "Infobox: 1407.7 kW."
+      },
+      "torque": {
+        "value": 2360,
+        "unit": "Nm",
+        "source": {
+          "title": "Rimac Nevera",
+          "revid": 1388052631,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rimac_Nevera&oldid=1388052631",
+          "section": "Performance",
+          "quote": "Combined, they produce a total of {{cvt|1914|PS|kW hp|0}} and {{cvt|2360|Nm|lbft|0}} of torque.",
+          "ref": "evo, 'Rimac Nevera 2023 review' (2022), https://www.evo.co.uk/rimac/nevera; The Verge, 'Rimac Nevera hits top speed of 256 mph...' (2022), https://www.theverge.com/2022/11/15/23460105/rimac-nevera-world-record-top-speed-ev-production; carwow video (2021), https://www.youtube.com/watch?v=A4orCB71BgY"
+        }
+      },
+      "accel": {
+        "value": 1.82,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Rimac Nevera",
+          "revid": 1388052631,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rimac_Nevera&oldid=1388052631",
+          "section": "Performance",
+          "quote": "{{cvt|0–100|km/h|mph|0}} in 1.82&nbsp;s",
+          "ref": "Rimac Newsroom, 'Rimac Nevera Sets 23 Performance Records in a Single Day' (May 17, 2023), https://www.rimac-newsroom.com/press-releases/rimac-automobili/rimac-nevera-sets-23-performance-records-in-a-single-day"
+        },
+        "note": "Manufacturer-announced record run; 0–60 mph 1.74 s in the same set."
+      },
+      "topSpeed": {
+        "value": 256,
+        "unit": "mph",
+        "source": {
+          "title": "Rimac Nevera",
+          "revid": 1388052631,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rimac_Nevera&oldid=1388052631",
+          "section": "Performance",
+          "quote": "showing the car reaching {{cvt|256|mph|km/h|0|order=flip}} on the Automotive Testing [[Papenburg]] track",
+          "ref": "Jalopnik, 'Rimac Nevera Is the World's Fastest Electric Car After Hitting 256 MPH' (2022), https://jalopnik.com/rimac-nevera-is-the-worlds-fastest-electric-car-after-h-1849784204"
+        },
+        "note": "Achieved top-speed run, not a rated figure."
+      },
+      "curbWeight": {
+        "value": 2300,
+        "unit": "kg",
+        "source": {
+          "title": "Rimac Nevera",
+          "revid": 1388052631,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rimac_Nevera&oldid=1388052631",
+          "section": "infobox",
+          "quote": "| weight = {{convert|2300|kg|abbr=on}}<ref name=\"Nevera - Rimac Automobili\">",
+          "ref": "Rimac Automobili, 'Nevera', https://www.rimac-automobili.com/nevera/"
+        }
+      },
+      "cylinders": {
+        "value": 0,
+        "unit": "count",
+        "source": {
+          "title": "Rimac Nevera",
+          "revid": 1388052631,
+          "url": "https://en.wikipedia.org/w/index.php?title=Rimac_Nevera&oldid=1388052631",
+          "section": "lead",
+          "quote": "is an [[Battery electric vehicle|all-electric]] [[sports car]] designed and manufactured by the Croatian automotive manufacturer [[Rimac Automobili]].",
+          "ref": null
+        },
+        "note": "Battery electric (four motors, one per wheel); no cylinders."
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Production not recorded: 71 built is the combined total of Nevera and Nevera R (plan was 150 + 40). Displacement not applicable (EV). No price on page."
+  }
+]

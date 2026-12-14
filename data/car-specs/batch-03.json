@@ -1,0 +1,1401 @@
+[
+  {
+    "id": "vw-golf-gti-mk5",
+    "make": "Volkswagen",
+    "model": "Golf GTI",
+    "variant": "Golf GTI Mk5 2.0 TFSI",
+    "generation": "Mk5 (Typ 1K)",
+    "years": "2004–2008",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 200,
+        "unit": "PS",
+        "source": {
+          "title": "Volkswagen Golf Mk5",
+          "revid": 1387611166,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk5&oldid=1387611166",
+          "section": "Engines",
+          "quote": "'''2.0 [[Turbo fuel stratified injection|TFSI GTI]]'''||1984 cc||4cyl||Petrol||{{convert|200|PS|kW hp|0|abbr=on}} at 5,100–6,000 rpm",
+          "ref": null
+        },
+        "note": "Prose (GTI section) also gives 200 PS at 5100–6000 rpm. Edition 30 / Pirelli variants have 230 PS."
+      },
+      "torque": {
+        "value": 280,
+        "unit": "Nm",
+        "source": {
+          "title": "Volkswagen Golf Mk5",
+          "revid": 1387611166,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk5&oldid=1387611166",
+          "section": "Engines",
+          "quote": "{{convert|280|Nm|lbft|0|abbr=on}} at 1,800–5,000 rpm||6.9||{{convert|234|km/h|mph|abbr=on}}",
+          "ref": null
+        },
+        "note": "GTI section prose gives the torque band as 1700–5000 rpm."
+      },
+      "accel": {
+        "value": 6.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Volkswagen Golf Mk5",
+          "revid": 1387611166,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk5&oldid=1387611166",
+          "section": "Engines",
+          "quote": "{{convert|280|Nm|lbft|0|abbr=on}} at 1,800–5,000 rpm||6.9||{{convert|234|km/h|mph|abbr=on}}",
+          "ref": null
+        },
+        "note": "Table does not state transmission (manual or DSG)."
+      },
+      "topSpeed": {
+        "value": 234,
+        "unit": "km/h",
+        "source": {
+          "title": "Volkswagen Golf Mk5",
+          "revid": 1387611166,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk5&oldid=1387611166",
+          "section": "Engines",
+          "quote": "at 1,800–5,000 rpm||6.9||{{convert|234|km/h|mph|abbr=on}}||189 g/km||2004–2008",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 1984,
+        "unit": "cc",
+        "source": {
+          "title": "Volkswagen Golf Mk5",
+          "revid": 1387611166,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk5&oldid=1387611166",
+          "section": "Engines",
+          "quote": "'''2.0 [[Turbo fuel stratified injection|TFSI GTI]]'''||1984 cc||4cyl||Petrol||{{convert|200|PS|kW hp|0|abbr=on}} at 5,100–6,000 rpm",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Volkswagen Golf Mk5",
+          "revid": 1387611166,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk5&oldid=1387611166",
+          "section": "Engines",
+          "quote": "'''2.0 [[Turbo fuel stratified injection|TFSI GTI]]'''||1984 cc||4cyl||Petrol||{{convert|200|PS|kW hp|0|abbr=on}} at 5,100–6,000 rpm",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "All figures from the uncited Engines table row \"2.0 TFSI GTI\" (years 2004–2008 in table; page hint says 2004–2009). Infobox weight is a whole-generation range (1164–1617 kg), so curb weight omitted. Some late-2008/2009 North American cars used the EA888 engine."
+  },
+  {
+    "id": "mini-cooper-s-r53",
+    "make": "Mini",
+    "model": "Cooper S",
+    "variant": "Cooper S (R53) hatch",
+    "generation": "R53",
+    "years": "April 2001 – August 2006",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 120,
+        "unit": "kW",
+        "source": {
+          "title": "Tritec engine",
+          "revid": 1351675768,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tritec_engine&oldid=1351675768",
+          "section": "1.6 SC (supercharged)",
+          "quote": "Output was initially rated at {{cvt|120|kW|PS hp}} and {{cvt|210|Nm|lbft}} of [[Torque#Machine torque|torque]] and increased to {{cvt|125|kW|PS hp}} and {{cvt|220|Nm|lbft}}.",
+          "ref": null
+        },
+        "note": "Initial rating; later increased to 125 kW (facelift era, per same sentence). Source is the Tritec engine article, not the Mini Hatch article (which gives no Cooper S output). JCW GP Kit: 160 kW."
+      },
+      "torque": {
+        "value": 210,
+        "unit": "Nm",
+        "source": {
+          "title": "Tritec engine",
+          "revid": 1351675768,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tritec_engine&oldid=1351675768",
+          "section": "1.6 SC (supercharged)",
+          "quote": "Output was initially rated at {{cvt|120|kW|PS hp}} and {{cvt|210|Nm|lbft}} of [[Torque#Machine torque|torque]] and increased to {{cvt|125|kW|PS hp}} and {{cvt|220|Nm|lbft}}.",
+          "ref": null
+        },
+        "note": "Initial rating; later increased to 220 Nm."
+      },
+      "curbWeight": {
+        "value": 2678,
+        "unit": "lb",
+        "source": {
+          "title": "Mini Hatch",
+          "revid": 1391431747,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mini_Hatch&oldid=1391431747",
+          "section": "First generation (R50/52/53; 2001) infobox",
+          "quote": "{{convert|2678|lb|abbr=on|order=flip}} (Cooper S)<ref name=MotorTrend2003/>",
+          "ref": "Motor Trend, '2003 Mini Cooper S: instant fun—just add driver and premium fuel', April 2005, p. 148"
+        }
+      },
+      "displacement": {
+        "value": 1598,
+        "unit": "cc",
+        "source": {
+          "title": "Tritec engine",
+          "revid": 1351675768,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tritec_engine&oldid=1351675768",
+          "section": "Overview",
+          "quote": "There are three versions of the engine, {{cvt|1397|cc|L|1|order=flip}}, {{cvt|1598|cc|L|1|order=flip}} and [[supercharged]] {{cvt|1598|cc|L|1|order=flip}}.",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Mini Hatch",
+          "revid": 1391431747,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mini_Hatch&oldid=1391431747",
+          "section": "First generation (R50/52/53; 2001) infobox",
+          "quote": "''[[Tritec engine#1.6 SC (w11b16a)|Tritec]]'' [[Supercharger|supercharged]] I4 (Cooper S)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Mini Hatch article lists production as April 2001 – August 2006 for R50/53 (Cooper S launched 2002 per hint). Power/torque are engine-article figures for the supercharged Tritec as fitted to the Cooper S; uncited there. Pre-facelift vs facelift ratings differ (120→125 kW, 210→220 Nm). VERIFIER: power/torque are the INITIAL Tritec SC rating (120 kW / 210 Nm); the article does not say when it rose to 125 kW / 220 Nm, so these apply to early R53 cars. Curb weight is the 2003 Cooper S (Motor Trend)."
+  },
+  {
+    "id": "nissan-skyline-gtr-r32",
+    "make": "Nissan",
+    "model": "Skyline GT-R",
+    "variant": "Skyline GT-R (BNR32)",
+    "generation": "R32",
+    "years": "August 1989 – November 1994",
+    "specYear": null,
+    "market": "Japan",
+    "stats": {
+      "power": {
+        "value": 206,
+        "unit": "kW",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "Third generation (R32) – Production",
+          "quote": "The R32 developed {{convert|206|kW|PS hp|0|abbr=on}} at 6,800 rpm and {{convert|260|lbft|0|abbr=on}} of torque at 4,400 rpm",
+          "ref": "Evo, 'Nissan Skyline GT-R R32 – review, history, prices and specs', 28 April 2018, https://www.evo.co.uk/nissan/skyline/gt-r-r32; automobile-catalog.com, '1990 Nissan Skyline GT-R R32 Nismo'; CAR magazine, 'The world's most advanced road car: Nissan Skyline R32 GT-R driven (CAR+ archive, 1990)', 2016"
+        }
+      },
+      "torque": {
+        "value": 260,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "Third generation (R32) – Production",
+          "quote": "The R32 developed {{convert|206|kW|PS hp|0|abbr=on}} at 6,800 rpm and {{convert|260|lbft|0|abbr=on}} of torque at 4,400 rpm",
+          "ref": "Evo, 'Nissan Skyline GT-R R32 – review, history, prices and specs', 28 April 2018, https://www.evo.co.uk/nissan/skyline/gt-r-r32; automobile-catalog.com, '1990 Nissan Skyline GT-R R32 Nismo'; CAR magazine, 'The world's most advanced road car: Nissan Skyline R32 GT-R driven (CAR+ archive, 1990)', 2016"
+        }
+      },
+      "curbWeight": {
+        "value": 1430,
+        "unit": "kg",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "Third generation (R32) infobox",
+          "quote": "|weight       = {{cvt|1430|kg|lb|0}}<ref name=\"Evo\">",
+          "ref": "Evo, 'Nissan Skyline GT-R R32 – review, history, prices and specs', 28 April 2018, https://www.evo.co.uk/nissan/skyline/gt-r-r32"
+        },
+        "note": "Standard GT-R; prose (cited JLImports) says V·spec/V·spec II curb weight 1480 kg is 50 kg more than the standard GT-R."
+      },
+      "displacement": {
+        "value": 2568,
+        "unit": "cc",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "Third generation (R32) – Production",
+          "quote": "This new {{cvt|2568|cc|L|1|abbr=on}} [[RB26DETT]]-powered all wheel drive concept was put into production as the R32 Nissan Skyline GT-R.",
+          "ref": "Evo, 'Nissan Skyline GT-R R32 – review, history, prices and specs', 28 April 2018, https://www.evo.co.uk/nissan/skyline/gt-r-r32; automobile-catalog.com, '1990 Nissan Skyline GT-R R32 Nismo'; CAR magazine, 'The world's most advanced road car: Nissan Skyline R32 GT-R driven (CAR+ archive, 1990)', 2016"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "Third generation (R32) infobox",
+          "quote": "2.6&nbsp;L [[twin-turbocharged]] [[Nissan RB engine#RB26DETT|''RB26DETT'' I6]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 43937,
+        "unit": "units",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "Third generation (R32) – Production figures",
+          "quote": "* Total = 43,937<ref name=en-bnr32-production/>",
+          "ref": "GTR-Registry, 'Nissan Skyline R32 GT-R Production Details', http://gtr-registry.com/en-bnr32-production.php"
+        },
+        "note": "Total for all R32 GT-R sub-variants (Series 1-3, Nismo, Australia, V·spec, V·spec II, N1). Prose (uncited) gives the same 43,937."
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "priceNew"
+    ],
+    "notes": "Standard GT-R figures. Nismo homologation model weighs 1400 kg; V·spec/V·spec II 1480 kg. Production total 43,937 includes all R32 GT-R sub-variants (Nismo 560, N1 245, V·spec 1,396, V·spec II 1,306, etc.). The Nissan Skyline article lists the BNR32 as 280 PS / 368 Nm (uncited); 280 PS ≈ 206 kW."
+  },
+  {
+    "id": "mazda-rx8",
+    "make": "Mazda",
+    "model": "RX-8",
+    "variant": "RX-8 high-power (6-port) 6-speed manual",
+    "generation": "SE3P",
+    "years": "2003–2012",
+    "specYear": null,
+    "market": "North America",
+    "stats": {
+      "torque": {
+        "value": 159,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Mazda RX-8",
+          "revid": 1386804514,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_RX-8&oldid=1386804514",
+          "section": "Pre-facelift release (2003–2008)",
+          "quote": "6-speed manual with a claimed output of {{cvt|232|hp|PS kW|0|abbr=on}} at 8,250 rpm and {{cvt|159|lbft|0|abbr=on}} of torque at 5,500 rpm",
+          "ref": null
+        },
+        "note": "North American 6-speed manual figure; line 43 prose also gives 159 lb-ft for the high-power engine. Engines table (no market stated) gives 212 Nm (pre-facelift 6-Port) / 216 Nm (Renesis II 6-Port)."
+      },
+      "displacement": {
+        "value": 1308,
+        "unit": "cc",
+        "source": {
+          "title": "Mazda RX-8",
+          "revid": 1386804514,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_RX-8&oldid=1386804514",
+          "section": "Pre-facelift release (2003–2008)",
+          "quote": "It is powered by the [[Mazda Wankel engine#13B-MSP Renesis|RENESIS 13B-MSP]] (2-rotor, multi-side-port) [[Wankel engine]] displacing {{cvt|1308|cc|L|1|order=flip}}.",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "cylinders",
+      "produced",
+      "priceNew",
+      "power",
+      "accel",
+      "topSpeed"
+    ],
+    "notes": "Rotary engine: 2 rotors (13B-MSP Renesis); cylinders omitted per rules. Power/torque are the North American claimed 6-speed-manual figures (uncited bullet); accel/top speed come from the uncited Engines table and may describe a different market. Infobox weight is a range (manual 1309–1373 kg), so omitted. 192,094 total RX-8s produced (all variants) — not variant-specific. Spirit R manual priced ¥3,250,000 — special edition only. VERIFIER: dropped power - the page gives four conflicting ratings for the 6-port manual (238 hp prose, 237 hp cited NA revised rating, 232 hp \"claimed\" NA bullet, 231 HP Engines table) with no way to tell which is the factory figure for this market. VERIFIER: dropped accel - 6.4 s comes from the Engines-table \"Renesis 6-Port\" row whose own power/torque (231 HP / 212 Nm) disagree with the North American variant labelled here, the table gives no market or transmission, and the page says the 6-port was not sold in Europe. VERIFIER: dropped topSpeed - same Engines-table row as accel; market/transmission not stated and row conflicts with the labelled North American variant."
+  },
+  {
+    "id": "bmw-m2-comp-f87",
+    "make": "BMW",
+    "model": "M2",
+    "variant": "M2 Competition",
+    "generation": "F87",
+    "years": "2018–2021",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 302,
+        "unit": "kW",
+        "source": {
+          "title": "BMW M2",
+          "revid": 1386951340,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M2&oldid=1386951340",
+          "section": "BMW M2 Competition",
+          "quote": "resulting in a larger and more sustained power output of {{cvt|302|kW|PS hp|0}} between 5,250 and 7,000 rpm, and {{convert|550|Nm|lbft|0|abbr=on}} at 2,350–5,200 rpm.",
+          "ref": "BMW Group PressClub, 'The new BMW M2 Competition.', https://www.press.bmwgroup.com/global/article/detail/T0279885EN/the-new-bmw-m2-competition; bmw-m.com, 'BMW M2 Competition - the ultimate sports car'; Digital Trends, '2019 BMW M2 Competition review'"
+        }
+      },
+      "torque": {
+        "value": 550,
+        "unit": "Nm",
+        "source": {
+          "title": "BMW M2",
+          "revid": 1386951340,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M2&oldid=1386951340",
+          "section": "BMW M2 Competition",
+          "quote": "resulting in a larger and more sustained power output of {{cvt|302|kW|PS hp|0}} between 5,250 and 7,000 rpm, and {{convert|550|Nm|lbft|0|abbr=on}} at 2,350–5,200 rpm.",
+          "ref": "BMW Group PressClub, 'The new BMW M2 Competition.', https://www.press.bmwgroup.com/global/article/detail/T0279885EN/the-new-bmw-m2-competition; bmw-m.com, 'BMW M2 Competition - the ultimate sports car'; Digital Trends, '2019 BMW M2 Competition review'"
+        }
+      },
+      "accel": {
+        "value": 4.4,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "BMW M2",
+          "revid": 1386951340,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M2&oldid=1386951340",
+          "section": "BMW M2 Competition",
+          "quote": "The 0–100&nbsp;km/h acceleration time is 4.4 seconds for 6-speed manual transmission models, and 4.2 seconds for models with the 7-speed dual-clutch transmission.",
+          "ref": "Top Gear, 'BMW M2 Competition', 2018-07-29, https://www.topgear.com/car-reviews/bmw/m2-competition"
+        },
+        "note": "6-speed manual; DCT: 4.2 s."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "source": {
+          "title": "BMW M2",
+          "revid": 1386951340,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M2&oldid=1386951340",
+          "section": "BMW M2 Competition",
+          "quote": "Top speed is electronically limited to {{convert|250|kph|mph|0|abbr=on}}, but the M Driver's package can extend the limit to {{convert|280|kph|mph|0|abbr=on}}",
+          "ref": "Motor1.com, 'BMW M2 Competition Arrives In China And Poses For The Camera', https://www.motor1.com/news/240057/bmw-m2-competition-real-photos/"
+        },
+        "note": "Electronically limited; 280 km/h with M Driver's package."
+      },
+      "curbWeight": {
+        "value": 1650,
+        "unit": "kg",
+        "source": {
+          "title": "BMW M2",
+          "revid": 1386951340,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M2&oldid=1386951340",
+          "section": "First generation (F87) infobox",
+          "quote": "{{convert|1650|kg|lb|abbr=on}} (Competition DCT)",
+          "ref": null
+        },
+        "note": "DCT model; infobox uncited. Consistent with cited prose (Bangkok Post): Competition is 75 kg heavier than standard M2 (1550 kg manual / 1575 kg DCT), i.e. 1625 kg manual. Accel figure recorded is the manual one (DCT 4.2 s)."
+      },
+      "displacement": {
+        "value": 3.0,
+        "unit": "L",
+        "source": {
+          "title": "BMW M2",
+          "revid": 1386951340,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M2&oldid=1386951340",
+          "section": "First generation (F87) infobox",
+          "quote": "| 3.0 L ''[[BMW N55#S55B30T0 (302 & 331 kW)|S55B30T0]]'' [[twin-turbo]] I6 (Competition & CS)",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "BMW M2",
+          "revid": 1386951340,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M2&oldid=1386951340",
+          "section": "First generation (F87) infobox",
+          "quote": "| 3.0 L ''[[BMW N55#S55B30T0 (302 & 331 kW)|S55B30T0]]'' [[twin-turbo]] I6 (Competition & CS)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Production began July 2018 per article. Curb weight is the DCT figure while accel is the manual figure."
+  },
+  {
+    "id": "audi-rs6-c7",
+    "make": "Audi",
+    "model": "RS 6",
+    "variant": "RS 6 Avant (C7)",
+    "generation": "C7 (Typ 4G)",
+    "years": "2013–2018",
+    "specYear": 2014,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 412,
+        "unit": "kW",
+        "source": {
+          "title": "Audi RS 6",
+          "revid": 1373603575,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_6&oldid=1373603575",
+          "section": "C7 (Typ 4G, 2013–2018)",
+          "quote": "[[V8 engine]] develops {{convert|412|kW|PS bhp|0|abbr=on|}} at 5700-6600 rpm and {{convert|700|Nm|abbr=on|0|}} of torque at 1750-5500 rpm.",
+          "ref": "Carfolio.com, '2014 Audi RS 6 Avant', https://www.carfolio.com/specifications/models/car/?car=371558"
+        },
+        "note": "RS6 Avant Performance: 605 PS."
+      },
+      "torque": {
+        "value": 700,
+        "unit": "Nm",
+        "source": {
+          "title": "Audi RS 6",
+          "revid": 1373603575,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_6&oldid=1373603575",
+          "section": "C7 (Typ 4G, 2013–2018)",
+          "quote": "[[V8 engine]] develops {{convert|412|kW|PS bhp|0|abbr=on|}} at 5700-6600 rpm and {{convert|700|Nm|abbr=on|0|}} of torque at 1750-5500 rpm.",
+          "ref": "Carfolio.com, '2014 Audi RS 6 Avant', https://www.carfolio.com/specifications/models/car/?car=371558"
+        },
+        "note": "Performance: 750 Nm."
+      },
+      "accel": {
+        "value": 3.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Audi RS 6",
+          "revid": 1373603575,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_6&oldid=1373603575",
+          "section": "C7 (Typ 4G, 2013–2018)",
+          "quote": "This will enable the RS 6 Avant to accelerate from 0 to {{convert|100|km/h|abbr=on|1}} in 3.9 seconds.",
+          "ref": null
+        },
+        "note": "Performance: 3.7 s."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "source": {
+          "title": "Audi RS 6",
+          "revid": 1373603575,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_6&oldid=1373603575",
+          "section": "C7 (Typ 4G, 2013–2018)",
+          "quote": "The top speed is limited to {{convert|250|km/h|abbr=on|1}} by default.",
+          "ref": null
+        },
+        "note": "Limited; 280 km/h with Dynamic package, 305 km/h with Dynamic Plus."
+      },
+      "curbWeight": {
+        "value": 1950,
+        "unit": "kg",
+        "source": {
+          "title": "Audi RS 6",
+          "revid": 1373603575,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_6&oldid=1373603575",
+          "section": "C7 infobox",
+          "quote": "| weight = {{convert|1950|kg|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 3993,
+        "unit": "cc",
+        "source": {
+          "title": "Audi RS 6",
+          "revid": 1373603575,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_6&oldid=1373603575",
+          "section": "C7 (Typ 4G, 2013–2018)",
+          "quote": "Its [[twin-turbo]] {{cvt|3993|cc|L|1|abbr=on|order=flip}} [[Turbo fuel stratified injection|TFSI]] [[V8 engine]] develops",
+          "ref": "Carfolio.com, '2014 Audi RS 6 Avant', https://www.carfolio.com/specifications/models/car/?car=371558"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Audi RS 6",
+          "revid": 1373603575,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_6&oldid=1373603575",
+          "section": "C7 (Typ 4G, 2013–2018)",
+          "quote": "Its [[twin-turbo]] {{cvt|3993|cc|L|1|abbr=on|order=flip}} [[Turbo fuel stratified injection|TFSI]] [[V8 engine]] develops",
+          "ref": "Carfolio.com, '2014 Audi RS 6 Avant', https://www.carfolio.com/specifications/models/car/?car=371558"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "specYear 2014 taken from the Carfolio citation title (\"2014 Audi RS 6 Avant\"). Accel/top-speed sentences have no inline ref (fuel/CO2 sentences cite Carfolio). Not sold in North America."
+  },
+  {
+    "id": "porsche-cayman-gt4-981",
+    "make": "Porsche",
+    "model": "Cayman GT4",
+    "variant": "Cayman GT4 (981)",
+    "generation": "981",
+    "years": "2015–2016",
+    "specYear": 2015,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 385,
+        "unit": "PS",
+        "source": {
+          "title": "Porsche Boxster and Cayman (981)",
+          "revid": 1383200030,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_and_Cayman_(981)&oldid=1383200030",
+          "section": "Specifications",
+          "quote": "| 3.8&nbsp;L\n| Manual (6)\n| {{cvt|385|PS|kW hp|0|abbr=}} at 7400&nbsp;rpm\n| {{cvt|310|lb.ft}}\n| 4.4&nbsp;s",
+          "ref": "kurumacatalog.com, '2015_Porsche_Cayman_GT4_catalog' (Porsche catalogue PDF), https://kurumacatalog.com/wp-content/uploads/2021/06/2015_Porsche_Cayman_GT4_catalog.pdf"
+        }
+      },
+      "torque": {
+        "value": 310,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Porsche Boxster and Cayman (981)",
+          "revid": 1383200030,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_and_Cayman_(981)&oldid=1383200030",
+          "section": "Specifications",
+          "quote": "| 3.8&nbsp;L\n| Manual (6)\n| {{cvt|385|PS|kW hp|0|abbr=}} at 7400&nbsp;rpm\n| {{cvt|310|lb.ft}}\n| 4.4&nbsp;s",
+          "ref": "kurumacatalog.com, '2015_Porsche_Cayman_GT4_catalog' (Porsche catalogue PDF), https://kurumacatalog.com/wp-content/uploads/2021/06/2015_Porsche_Cayman_GT4_catalog.pdf"
+        },
+        "note": "Clubsport paragraph (uncited) gives the shared engine as 420 Nm at 4,750 rpm."
+      },
+      "accel": {
+        "value": 4.4,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Porsche Boxster and Cayman (981)",
+          "revid": 1383200030,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_and_Cayman_(981)&oldid=1383200030",
+          "section": "Specifications",
+          "quote": "| 3.8&nbsp;L\n| Manual (6)\n| {{cvt|385|PS|kW hp|0|abbr=}} at 7400&nbsp;rpm\n| {{cvt|310|lb.ft}}\n| 4.4&nbsp;s",
+          "ref": "kurumacatalog.com, '2015_Porsche_Cayman_GT4_catalog' (Porsche catalogue PDF), https://kurumacatalog.com/wp-content/uploads/2021/06/2015_Porsche_Cayman_GT4_catalog.pdf"
+        }
+      },
+      "topSpeed": {
+        "value": 295,
+        "unit": "km/h",
+        "source": {
+          "title": "Porsche Boxster and Cayman (981)",
+          "revid": 1383200030,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_and_Cayman_(981)&oldid=1383200030",
+          "section": "Specifications",
+          "quote": "| 14.5&nbsp;s\n| {{cvt|295|kph}}",
+          "ref": "kurumacatalog.com, '2015_Porsche_Cayman_GT4_catalog' (Porsche catalogue PDF), https://kurumacatalog.com/wp-content/uploads/2021/06/2015_Porsche_Cayman_GT4_catalog.pdf"
+        },
+        "note": "Prose gives 183 mph (Road & Track, June 2015)."
+      },
+      "curbWeight": {
+        "value": 2955,
+        "unit": "lb",
+        "source": {
+          "title": "Porsche Boxster and Cayman (981)",
+          "revid": 1383200030,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_and_Cayman_(981)&oldid=1383200030",
+          "section": "Infobox",
+          "quote": "|Cayman GT4: {{cvt|2955|lb|kg|order=flip}}<ref>",
+          "ref": "Porsche (US brochure via stuttcars.com), 'The new Cayman GT4: Rebels, race on', https://www.stuttcars.com/wp-content/uploads/2021/05/Porsche_US-Cayman-GT4_2015-2-1.pdf"
+        },
+        "note": "Cayman GT4 section prose (uncited) says 1340 kg."
+      },
+      "displacement": {
+        "value": 3.8,
+        "unit": "L",
+        "source": {
+          "title": "Porsche Boxster and Cayman (981)",
+          "revid": 1383200030,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_and_Cayman_(981)&oldid=1383200030",
+          "section": "Specifications",
+          "quote": "| 3.8&nbsp;L\n| Manual (6)\n| {{cvt|385|PS|kW hp|0|abbr=}} at 7400&nbsp;rpm\n| {{cvt|310|lb.ft}}\n| 4.4&nbsp;s",
+          "ref": "kurumacatalog.com, '2015_Porsche_Cayman_GT4_catalog' (Porsche catalogue PDF), https://kurumacatalog.com/wp-content/uploads/2021/06/2015_Porsche_Cayman_GT4_catalog.pdf"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Porsche Boxster and Cayman (981)",
+          "revid": 1383200030,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_and_Cayman_(981)&oldid=1383200030",
+          "section": "Cayman GT4 Clubsport",
+          "quote": "It is powered by the same 3.8-litre boxer 6 cylinder engine rated at {{cvt|283|kW|hp|0}} at 7,400&nbsp;rpm and {{cvt|420|Nm|lbft|0}} of torque at 4,750&nbsp;rpm found on the production Cayman GT4.",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Spec table row \"Cayman GT4\" (6-speed manual only). Torque stated as 310 lb-ft in table; Clubsport paragraph gives 420 Nm for the same engine. Source article: Porsche Boxster and Cayman (981) (more specific than the hint \"Porsche Cayman\", which redirects to the Boxster and Cayman overview)."
+  },
+  {
+    "id": "lambo-countach-lp400",
+    "make": "Lamborghini",
+    "model": "Countach",
+    "variant": "Countach LP400",
+    "generation": null,
+    "years": "1974–1978",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 276,
+        "unit": "kW",
+        "source": {
+          "title": "Lamborghini Countach",
+          "revid": 1389160299,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Countach&oldid=1389160299",
+          "section": "LP400 (1974–1978)",
+          "quote": "The LP400 was equipped with a {{convert|3929|cc|L|1|abbr=on}} engine delivering {{convert|276|kW|PS hp|0|abbr=on}} at 8,000rpm and 266&nbsp;lb⋅ft torque at 5,500 rpm.",
+          "ref": "Francesco Patti, 'Supercars: Lamborghini Countach', Giorgio Nada Editore, 2022 (pp. 73–103)"
+        }
+      },
+      "torque": {
+        "value": 266,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Lamborghini Countach",
+          "revid": 1389160299,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Countach&oldid=1389160299",
+          "section": "LP400 (1974–1978)",
+          "quote": "The LP400 was equipped with a {{convert|3929|cc|L|1|abbr=on}} engine delivering {{convert|276|kW|PS hp|0|abbr=on}} at 8,000rpm and 266&nbsp;lb⋅ft torque at 5,500 rpm.",
+          "ref": "Francesco Patti, 'Supercars: Lamborghini Countach', Giorgio Nada Editore, 2022 (pp. 73–103)"
+        },
+        "note": "Engine data table (uncited) gives 361 Nm at 5,000 rpm (≈266 lb-ft) — rpm differs."
+      },
+      "accel": {
+        "value": 5.4,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Lamborghini Countach",
+          "revid": 1389160299,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Countach&oldid=1389160299",
+          "section": "Performance and weight",
+          "quote": "| 5.4 s<ref name=\"AMS91978\"/>",
+          "ref": "Auto, Motor und Sport 9/1978, p. 54"
+        },
+        "note": "Magazine test; no manufacturer figure on the page."
+      },
+      "topSpeed": {
+        "value": 288,
+        "unit": "km/h",
+        "source": {
+          "title": "Lamborghini Countach",
+          "revid": 1389160299,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Countach&oldid=1389160299",
+          "section": "Performance and weight",
+          "quote": "| {{convert|288|km/h|mi/h|0|abbr=on}},<ref name=\"AMS91978\">[[Auto, Motor und Sport]] 9/1978 p.54</ref> 315&nbsp;km/h (196&nbsp;mph) claimed",
+          "ref": "Auto, Motor und Sport 9/1978, p. 54"
+        },
+        "note": "Measured by Auto, Motor und Sport. Same cell: 315 km/h (196 mph) \"claimed\" (Guinness Book of Car Facts and Feats, 1976). Chose the measured value because the claim is attributed only via Guinness, not the factory."
+      },
+      "curbWeight": {
+        "value": 1065,
+        "unit": "kg",
+        "basis": "dry",
+        "source": {
+          "title": "Lamborghini Countach",
+          "revid": 1389160299,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Countach&oldid=1389160299",
+          "section": "Performance and weight",
+          "quote": "| 5.4 s<ref name=\"AMS91978\"/>\n  | {{convert|1065|kg|lb|0|abbr=on}}",
+          "ref": null
+        },
+        "note": "Dry weight from the uncited Performance and weight table. Infobox (uncited) gives 1300.5 kg for the LP400 without stating basis."
+      },
+      "displacement": {
+        "value": 3929,
+        "unit": "cc",
+        "source": {
+          "title": "Lamborghini Countach",
+          "revid": 1389160299,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Countach&oldid=1389160299",
+          "section": "LP400 (1974–1978)",
+          "quote": "The LP400 was equipped with a {{convert|3929|cc|L|1|abbr=on}} engine delivering {{convert|276|kW|PS hp|0|abbr=on}} at 8,000rpm and 266&nbsp;lb⋅ft torque at 5,500 rpm.",
+          "ref": "Francesco Patti, 'Supercars: Lamborghini Countach', Giorgio Nada Editore, 2022 (pp. 73–103)"
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Lamborghini Countach",
+          "revid": 1389160299,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Countach&oldid=1389160299",
+          "section": "Infobox",
+          "quote": "| engine = [[Lamborghini V12]]<br>{{ubl\n|'''LP400, LP400 S:''' {{cvt|3929|cc|L|1|disp=flip}}",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 157,
+        "unit": "units",
+        "source": {
+          "title": "Lamborghini Countach",
+          "revid": 1389160299,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Countach&oldid=1389160299",
+          "section": "Production figures",
+          "quote": " | align=\"center\" | 157<ref>{{Cite web|url=http://www.lamborghiniregistry.com/Forums/CountachLP400.php",
+          "ref": "International Lamborghini Registry, 'Lamborghini Countaach LP400', http://www.lamborghiniregistry.com/Forums/CountachLP400.php"
+        },
+        "note": "Production table columns: LP500 Prototype, LP400, LP400 S, ...; 157 is the LP400 column."
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "Top speed: measured 288 km/h recorded; 315 km/h claimed figure noted. Curb weight recorded as dry weight (basis \"dry\") rather than the ambiguous infobox 1300.5 kg. VERIFIER: top speed 288 km/h is the Auto Motor und Sport measurement; \"315 km/h claimed\" in the same cell is attributed to Guinness, not explicitly to Lamborghini. Accel 5.4 s is the same AMS test; no factory figure on page."
+  },
+  {
+    "id": "abarth-500",
+    "make": "Abarth",
+    "model": "500",
+    "variant": "Abarth 500 1.4 T-Jet 135 hp",
+    "generation": null,
+    "years": "2008–2024",
+    "specYear": 2008,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 135,
+        "unit": "PS",
+        "source": {
+          "title": "Fiat 500 (2007)",
+          "revid": 1388655835,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500_(2007)&oldid=1388655835",
+          "section": "Engines (Abarth Version)",
+          "quote": "!1.4 Abarth\n|{{convert|1368|cc|L cuin|abbr=on}} I4 turbo||{{convert|135|PS|kW hp|abbr=on}} at 5,500",
+          "ref": "italiaspeed.com, '500 ABARTH 1.4 16V TURBO T-JET (135 BHP)', http://www.italiaspeed.com/2008/cars/abarth/07/500_abarth/detail.html"
+        }
+      },
+      "torque": {
+        "value": 180,
+        "unit": "Nm",
+        "source": {
+          "title": "Fiat 500 (2007)",
+          "revid": 1388655835,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500_(2007)&oldid=1388655835",
+          "section": "Engines (Abarth Version)",
+          "quote": "{{convert|180|Nm|lbft|0|abbr=on}} normal, {{convert|206|Nm|lbft|abbr=on}} sport at 3,000||7.9||{{convert|205|km/h|mph|abbr=on}}||155",
+          "ref": "italiaspeed.com, '500 ABARTH 1.4 16V TURBO T-JET (135 BHP)', http://www.italiaspeed.com/2008/cars/abarth/07/500_abarth/detail.html"
+        },
+        "note": "Normal-mode rating; 206 Nm in Sport mode (same table cell and prose)."
+      },
+      "accel": {
+        "value": 7.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Fiat 500 (2007)",
+          "revid": 1388655835,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500_(2007)&oldid=1388655835",
+          "section": "Engines (Abarth Version)",
+          "quote": "{{convert|180|Nm|lbft|0|abbr=on}} normal, {{convert|206|Nm|lbft|abbr=on}} sport at 3,000||7.9||{{convert|205|km/h|mph|abbr=on}}||155",
+          "ref": "italiaspeed.com, '500 ABARTH 1.4 16V TURBO T-JET (135 BHP)', http://www.italiaspeed.com/2008/cars/abarth/07/500_abarth/detail.html"
+        },
+        "note": "Table column is 0–100 km/h (s)."
+      },
+      "topSpeed": {
+        "value": 205,
+        "unit": "km/h",
+        "source": {
+          "title": "Fiat 500 (2007)",
+          "revid": 1388655835,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500_(2007)&oldid=1388655835",
+          "section": "Engines (Abarth Version)",
+          "quote": "{{convert|180|Nm|lbft|0|abbr=on}} normal, {{convert|206|Nm|lbft|abbr=on}} sport at 3,000||7.9||{{convert|205|km/h|mph|abbr=on}}||155",
+          "ref": "italiaspeed.com, '500 ABARTH 1.4 16V TURBO T-JET (135 BHP)', http://www.italiaspeed.com/2008/cars/abarth/07/500_abarth/detail.html"
+        }
+      },
+      "displacement": {
+        "value": 1368,
+        "unit": "cc",
+        "source": {
+          "title": "Fiat 500 (2007)",
+          "revid": 1388655835,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500_(2007)&oldid=1388655835",
+          "section": "Engines (Abarth Version)",
+          "quote": "!1.4 Abarth\n|{{convert|1368|cc|L cuin|abbr=on}} I4 turbo||{{convert|135|PS|kW hp|abbr=on}} at 5,500",
+          "ref": "italiaspeed.com, '500 ABARTH 1.4 16V TURBO T-JET (135 BHP)', http://www.italiaspeed.com/2008/cars/abarth/07/500_abarth/detail.html"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Fiat 500 (2007)",
+          "revid": 1388655835,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500_(2007)&oldid=1388655835",
+          "section": "Engines (Abarth Version)",
+          "quote": "!1.4 Abarth\n|{{convert|1368|cc|L cuin|abbr=on}} I4 turbo||{{convert|135|PS|kW hp|abbr=on}} at 5,500",
+          "ref": "italiaspeed.com, '500 ABARTH 1.4 16V TURBO T-JET (135 BHP)', http://www.italiaspeed.com/2008/cars/abarth/07/500_abarth/detail.html"
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Source article Fiat 500 (2007) — the \"Abarth 500\" title is a disambiguation page. Years 2008–2024 is the whole Abarth 500 line; the 135 PS version is the 2008 launch model. specYear 2008 from the cited italiaspeed 2008 spec page. priceNew year not stated on page. VERIFIER: dropped priceNew - \"£13,600 in the UK\" is uncited and the page gives no price year."
+  },
+  {
+    "id": "aston-db5",
+    "make": "Aston Martin",
+    "model": "DB5",
+    "variant": "DB5 standard coupé",
+    "generation": null,
+    "years": "1963–1965",
+    "specYear": null,
+    "market": "United Kingdom",
+    "stats": {
+      "power": {
+        "value": 282,
+        "unit": "bhp",
+        "source": {
+          "title": "Aston Martin DB5",
+          "revid": 1386567544,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_DB5&oldid=1386567544",
+          "section": "Specifications",
+          "quote": "* Power: {{convert|282|bhp|PS kW|0|abbr=on}} at 5,500&nbsp;rpm",
+          "ref": null
+        },
+        "note": "Gross; 210 bhp SAE net also listed. DB5 Vantage: 325 bhp."
+      },
+      "torque": {
+        "value": 288,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Aston Martin DB5",
+          "revid": 1386567544,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_DB5&oldid=1386567544",
+          "section": "Specifications",
+          "quote": "* [[Torque#Machine torque|Torque]]: {{convert|288|lbft|Nm|0|abbr=on}} at 3,850&nbsp;rpm",
+          "ref": null
+        },
+        "note": "Infobox gives a range 280–288 lb-ft."
+      },
+      "accel": {
+        "value": 8,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Aston Martin DB5",
+          "revid": 1386567544,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_DB5&oldid=1386567544",
+          "section": "Specifications",
+          "quote": "* 0–{{convert|60|mph|km/h|abbr=on}} acceleration: 8 seconds.<ref name=\"Autocar64\"/>",
+          "ref": "Autocar, 'Road Test #1992: Aston Martin DB5', 18 September 1964"
+        },
+        "note": "Magazine road test (Autocar 1964); second ref is Carfolio \"1964 Aston Martin DB5 Vantage\"."
+      },
+      "topSpeed": {
+        "value": 145,
+        "unit": "mph",
+        "source": {
+          "title": "Aston Martin DB5",
+          "revid": 1386567544,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_DB5&oldid=1386567544",
+          "section": "Specifications",
+          "quote": "* Top speed: {{convert|145|mph|km/h|abbr=on}}<ref name=\"Autocar64\">",
+          "ref": "Autocar, 'Road Test #1992: Aston Martin DB5', 18 September 1964"
+        }
+      },
+      "curbWeight": {
+        "value": 1502,
+        "unit": "kg",
+        "source": {
+          "title": "Aston Martin DB5",
+          "revid": 1386567544,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_DB5&oldid=1386567544",
+          "section": "Specifications",
+          "quote": "* Weight: {{convert|1502|kg|abbr=on}}",
+          "ref": null
+        },
+        "note": "Basis not stated; infobox gives 3311 lb (≈1502 kg)."
+      },
+      "displacement": {
+        "value": 3995,
+        "unit": "cc",
+        "source": {
+          "title": "Aston Martin DB5",
+          "revid": 1386567544,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_DB5&oldid=1386567544",
+          "section": "Specifications",
+          "quote": "* Engine: {{convert|3995|cc|L|1|order=flip|abbr=on}} [[Straight-six engine|inline-six]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Aston Martin DB5",
+          "revid": 1386567544,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_DB5&oldid=1386567544",
+          "section": "Infobox",
+          "quote": "| engine       = {{convert|3995|cc|L|1|order=flip|abbr=on}} ''Marek'' [[DOHC]] [[Straight-six engine|I6]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "priceNew",
+      "produced"
+    ],
+    "notes": "Figures from the \"Standard coupé\" spec list. Production 1,059 is the 1963–1965 total and appears to include convertibles (123) and shooting brakes; 25 continuation cars (2020) excluded. VERIFIER: dropped produced - 1,059 is the total for all DB5 body styles (incl. 123 convertibles and ~12-13 shooting brakes), not the standard coupé; no coupé-only figure on the page."
+  },
+  {
+    "id": "tvr-griffith-500",
+    "make": "TVR",
+    "model": "Griffith",
+    "variant": "Griffith 500 (5.0)",
+    "generation": "First generation",
+    "years": "1993–2002",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 340,
+        "unit": "hp",
+        "source": {
+          "title": "TVR Griffith",
+          "revid": 1389347614,
+          "url": "https://en.wikipedia.org/w/index.php?title=TVR_Griffith&oldid=1389347614",
+          "section": "Specifications",
+          "quote": "| 5.0 || 4,988 ||{{convert|340|hp|kW PS|0|abbr=on}}||{{Convert|350|lbft|Nm|0|abbr=on}} ({{Convert|320|lbft|Nm|0|abbr=on}} with catalyzer) ||{{convert|169|mph|km/h||abbr=on|order=flip}}|| 4.1 || 10.5",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 350,
+        "unit": "lb-ft",
+        "source": {
+          "title": "TVR Griffith",
+          "revid": 1389347614,
+          "url": "https://en.wikipedia.org/w/index.php?title=TVR_Griffith&oldid=1389347614",
+          "section": "Specifications",
+          "quote": "| 5.0 || 4,988 ||{{convert|340|hp|kW PS|0|abbr=on}}||{{Convert|350|lbft|Nm|0|abbr=on}} ({{Convert|320|lbft|Nm|0|abbr=on}} with catalyzer) ||{{convert|169|mph|km/h||abbr=on|order=flip}}|| 4.1 || 10.5",
+          "ref": null
+        },
+        "note": "320 lb-ft with catalyst."
+      },
+      "accel": {
+        "value": 4.1,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "TVR Griffith",
+          "revid": 1389347614,
+          "url": "https://en.wikipedia.org/w/index.php?title=TVR_Griffith&oldid=1389347614",
+          "section": "Specifications",
+          "quote": "| 5.0 || 4,988 ||{{convert|340|hp|kW PS|0|abbr=on}}||{{Convert|350|lbft|Nm|0|abbr=on}} ({{Convert|320|lbft|Nm|0|abbr=on}} with catalyzer) ||{{convert|169|mph|km/h||abbr=on|order=flip}}|| 4.1 || 10.5",
+          "ref": null
+        }
+      },
+      "topSpeed": {
+        "value": 169,
+        "unit": "mph",
+        "source": {
+          "title": "TVR Griffith",
+          "revid": 1389347614,
+          "url": "https://en.wikipedia.org/w/index.php?title=TVR_Griffith&oldid=1389347614",
+          "section": "Specifications",
+          "quote": "| 5.0 || 4,988 ||{{convert|340|hp|kW PS|0|abbr=on}}||{{Convert|350|lbft|Nm|0|abbr=on}} ({{Convert|320|lbft|Nm|0|abbr=on}} with catalyzer) ||{{convert|169|mph|km/h||abbr=on|order=flip}}|| 4.1 || 10.5",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 4988,
+        "unit": "cc",
+        "source": {
+          "title": "TVR Griffith",
+          "revid": 1389347614,
+          "url": "https://en.wikipedia.org/w/index.php?title=TVR_Griffith&oldid=1389347614",
+          "section": "Specifications",
+          "quote": "| 5.0 || 4,988 ||{{convert|340|hp|kW PS|0|abbr=on}}||{{Convert|350|lbft|Nm|0|abbr=on}} ({{Convert|320|lbft|Nm|0|abbr=on}} with catalyzer) ||{{convert|169|mph|km/h||abbr=on|order=flip}}|| 4.1 || 10.5",
+          "ref": null
+        },
+        "note": "Table column \"Displacement\" gives 4,988 without a unit; cc implied."
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "TVR Griffith",
+          "revid": 1389347614,
+          "url": "https://en.wikipedia.org/w/index.php?title=TVR_Griffith&oldid=1389347614",
+          "section": "First generation infobox",
+          "quote": "| 5.0&nbsp;L Rover V8 (Griffith 500 models only)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "All figures from the uncited Specifications table (5.0 row). Weight (1060 kg dry / 1300 kg) applies to the Griffith family generally, not the 500 specifically — omitted. Production total 2,351 covers all first-generation Griffiths; per-year list does not separate 500s (except 61 in 1993). The years 1993–2002 come from the hint; article says the 5.0 became available in 1993 and production ended 2002."
+  },
+  {
+    "id": "chevy-camaro-zl1-gen6",
+    "make": "Chevrolet",
+    "model": "Camaro ZL1",
+    "variant": "Camaro ZL1 (sixth generation)",
+    "generation": "Sixth generation",
+    "years": "2017–2024",
+    "specYear": 2017,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 650,
+        "unit": "hp",
+        "source": {
+          "title": "Chevrolet Camaro (sixth generation)",
+          "revid": 1380248027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(sixth_generation)&oldid=1380248027",
+          "section": "ZL1",
+          "quote": "The ZL1 is powered by a 6.2 L [[General Motors LS-based small-block engine#LT4|LT4]] [[supercharged]] V8 producing {{convert|650|hp|kW PS|0|abbr=on}} and {{cvt|650|lbft|Nm kgm|0}}.",
+          "ref": "Chevrolet Pressroom, '2017 Chevrolet Camaro ZL1 Specifications', https://media.chevrolet.com/media/ca/en/chevrolet/vehicles/Camaro_ZL1/2017.tab1.html"
+        }
+      },
+      "torque": {
+        "value": 650,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Chevrolet Camaro (sixth generation)",
+          "revid": 1380248027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(sixth_generation)&oldid=1380248027",
+          "section": "ZL1",
+          "quote": "The ZL1 is powered by a 6.2 L [[General Motors LS-based small-block engine#LT4|LT4]] [[supercharged]] V8 producing {{convert|650|hp|kW PS|0|abbr=on}} and {{cvt|650|lbft|Nm kgm|0}}.",
+          "ref": "Chevrolet Pressroom, '2017 Chevrolet Camaro ZL1 Specifications', https://media.chevrolet.com/media/ca/en/chevrolet/vehicles/Camaro_ZL1/2017.tab1.html"
+        }
+      },
+      "accel": {
+        "value": 3.5,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Chevrolet Camaro (sixth generation)",
+          "revid": 1380248027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(sixth_generation)&oldid=1380248027",
+          "section": "ZL1",
+          "quote": "Performance figures include a {{convert|0|to|60|mph|km/h|abbr=on}} acceleration time of 3.5 seconds",
+          "ref": null
+        }
+      },
+      "topSpeed": {
+        "value": 198,
+        "unit": "mph",
+        "source": {
+          "title": "Chevrolet Camaro (sixth generation)",
+          "revid": 1380248027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(sixth_generation)&oldid=1380248027",
+          "section": "ZL1",
+          "quote": "The ZL1's official top speed is {{convert|198|mph|km/h|abbr=on}}.",
+          "ref": "Top Gear, 'The Camaro ZL1 will do over 200mph*', February 20, 2017, http://www.topgear.com/car-news/usa/camaro-zl1-will-do-over-200mph"
+        }
+      },
+      "curbWeight": {
+        "value": 3880,
+        "unit": "lb",
+        "source": {
+          "title": "Chevrolet Camaro (sixth generation)",
+          "revid": 1380248027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(sixth_generation)&oldid=1380248027",
+          "section": "Infobox",
+          "quote": "|{{Convert|3880|lb|kg|abbr=on}} (ZL1)",
+          "ref": null
+        },
+        "note": "ZL1 1LE: 3820 lb."
+      },
+      "displacement": {
+        "value": 6.2,
+        "unit": "L",
+        "source": {
+          "title": "Chevrolet Camaro (sixth generation)",
+          "revid": 1380248027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(sixth_generation)&oldid=1380248027",
+          "section": "ZL1",
+          "quote": "The ZL1 is powered by a 6.2 L [[General Motors LS-based small-block engine#LT4|LT4]] [[supercharged]] V8 producing {{convert|650|hp|kW PS|0|abbr=on}} and {{cvt|650|lbft|Nm kgm|0}}.",
+          "ref": "Chevrolet Pressroom, '2017 Chevrolet Camaro ZL1 Specifications', https://media.chevrolet.com/media/ca/en/chevrolet/vehicles/Camaro_ZL1/2017.tab1.html"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Chevrolet Camaro (sixth generation)",
+          "revid": 1380248027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(sixth_generation)&oldid=1380248027",
+          "section": "ZL1",
+          "quote": "The ZL1 is powered by a 6.2 L [[General Motors LS-based small-block engine#LT4|LT4]] [[supercharged]] V8 producing {{convert|650|hp|kW PS|0|abbr=on}} and {{cvt|650|lbft|Nm kgm|0}}.",
+          "ref": "Chevrolet Pressroom, '2017 Chevrolet Camaro ZL1 Specifications', https://media.chevrolet.com/media/ca/en/chevrolet/vehicles/Camaro_ZL1/2017.tab1.html"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "specYear 2017 from the cited Chevrolet 2017 ZL1 spec sheet. Accel sentence has no own ref (next sentence cites Top Gear); transmission not stated. ZL1 1LE is a separate package (2018+)."
+  },
+  {
+    "id": "ford-f150-raptor-gen2",
+    "make": "Ford",
+    "model": "F-150 Raptor",
+    "variant": "F-150 Raptor (second generation) SuperCab",
+    "generation": "P552",
+    "years": "2017–2020",
+    "specYear": null,
+    "market": "North America",
+    "stats": {
+      "power": {
+        "value": 450,
+        "unit": "hp",
+        "source": {
+          "title": "Ford Raptor",
+          "revid": 1384830930,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Raptor&oldid=1384830930",
+          "section": "Second generation (2017) – Powertrain",
+          "quote": "twin-turbocharged gasoline V6,<ref name=\":3\" /> which is a detuned version of the engine used in the Ford GT, rated at 450 hp and 510 lb-ft of torque",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 510,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Ford Raptor",
+          "revid": 1384830930,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Raptor&oldid=1384830930",
+          "section": "Second generation (2017) – Powertrain",
+          "quote": "twin-turbocharged gasoline V6,<ref name=\":3\" /> which is a detuned version of the engine used in the Ford GT, rated at 450 hp and 510 lb-ft of torque",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 5525,
+        "unit": "lb",
+        "source": {
+          "title": "Ford Raptor",
+          "revid": 1384830930,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Raptor&oldid=1384830930",
+          "section": "Second generation (P552) infobox",
+          "quote": "| weight = SuperCab: {{convert|5525|lb|kg|abbr=on}}<br>SuperCrew: {{convert|5697|lb|kg|abbr=on}}",
+          "ref": null
+        },
+        "note": "SuperCab body; SuperCrew: 5697 lb. Uncited."
+      },
+      "displacement": {
+        "value": 3.5,
+        "unit": "L",
+        "source": {
+          "title": "Ford Raptor",
+          "revid": 1384830930,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Raptor&oldid=1384830930",
+          "section": "Second generation (P552) infobox",
+          "quote": "| engine = 3.5 L ''[[Ford EcoBoost engine#3.5 L (D35; second generation)|EcoBoost D35]]'' [[twin-turbo]] V6",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Ford Raptor",
+          "revid": 1384830930,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Raptor&oldid=1384830930",
+          "section": "Second generation (P552) infobox",
+          "quote": "| engine = 3.5 L ''[[Ford EcoBoost engine#3.5 L (D35; second generation)|EcoBoost D35]]'' [[twin-turbo]] V6",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Power/torque clause is uncited; the preceding ref (\":3\") is a Car and Driver review of the 2010 SVT Raptor 6.2 and does not support these figures, so ref set to null. Curb weight is the SuperCab figure. VERIFIER: variant label narrowed to SuperCab because curbWeight is the SuperCab figure; power/torque/engine apply to both SuperCab and SuperCrew."
+  },
+  {
+    "id": "toyota-prius-xw20",
+    "make": "Toyota",
+    "model": "Prius",
+    "variant": "Prius (XW20)",
+    "generation": "XW20",
+    "years": "2003–2012 (Japan); 2005–2009 (China)",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 110,
+        "unit": "hp",
+        "source": {
+          "title": "Toyota Prius (XW20)",
+          "revid": 1387242428,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Prius_(XW20)&oldid=1387242428",
+          "section": "Infobox",
+          "quote": "| Hybrid system net horsepower: 110 hp (82 kW)",
+          "ref": null
+        },
+        "note": "Combined hybrid system net output. Petrol engine alone: 57 kW (76 hp); electric motor: 50 kW (67 hp)."
+      },
+      "curbWeight": {
+        "value": 1317,
+        "unit": "kg",
+        "source": {
+          "title": "Toyota Prius (XW20)",
+          "revid": 1387242428,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Prius_(XW20)&oldid=1387242428",
+          "section": "Infobox",
+          "quote": "| weight = {{convert|1317|kg|abbr=on}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 1.5,
+        "unit": "L",
+        "source": {
+          "title": "Toyota Prius (XW20)",
+          "revid": 1387242428,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Prius_(XW20)&oldid=1387242428",
+          "section": "Infobox",
+          "quote": "| 1.5 L Atkinson Cycle [[Toyota NZ engine#1NZ-FXE|1NZ-FXE]] [[DOHC]] [[Straight-four engine|I4]] [[VVT-i]]",
+          "ref": "engine-specs.net, '1nz-fxe Specs', https://www.engine-specs.net/toyota/1nz-fxe.html"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Toyota Prius (XW20)",
+          "revid": 1387242428,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Prius_(XW20)&oldid=1387242428",
+          "section": "Infobox",
+          "quote": "| 1.5 L Atkinson Cycle [[Toyota NZ engine#1NZ-FXE|1NZ-FXE]] [[DOHC]] [[Straight-four engine|I4]] [[VVT-i]]",
+          "ref": "engine-specs.net, '1nz-fxe Specs', https://www.engine-specs.net/toyota/1nz-fxe.html"
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Torque deliberately omitted: only separate engine (115 N·m) and motor (400 N·m) figures are given, no system figure. Production listed as 2003–2012 (Japan, incl. fleet EX grade) and 2005–2009 (China); hint years 2003–2009. All infobox values uncited (engine line cites engine-specs.net for the engine identity). VERIFIER: years changed to the infobox production entry (hint said 2003–2009)."
+  },
+  {
+    "id": "bugatti-veyron",
+    "make": "Bugatti",
+    "model": "Veyron",
+    "variant": "Veyron 16.4 (coupé)",
+    "generation": null,
+    "years": "2005–2011",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 1001,
+        "unit": "PS",
+        "source": {
+          "title": "Bugatti Veyron",
+          "revid": 1384125519,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Veyron&oldid=1384125519",
+          "section": "Engine power output",
+          "quote": "the W16 engine utilised by the Veyron has a power output of {{cvt|1001|PS|kW hp PS|0|order=out}}, and generates {{convert|1250|Nm|0|abbr=on}} of torque.",
+          "ref": "Car and Driver, Csaba Csere, 'Bugatti Veyron 16.4 – First Drive Review: The fastest and most expensive production car ever', November 2005; Car and Driver Veyron spec sheet PDF; Bugatti.com acceleration page"
+        },
+        "note": "Car and Driver quote in the ref: 987 hp (1001 PS) Europe, 1001 SAE net hp claimed for the US."
+      },
+      "torque": {
+        "value": 1250,
+        "unit": "Nm",
+        "source": {
+          "title": "Bugatti Veyron",
+          "revid": 1384125519,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Veyron&oldid=1384125519",
+          "section": "Engine power output",
+          "quote": "the W16 engine utilised by the Veyron has a power output of {{cvt|1001|PS|kW hp PS|0|order=out}}, and generates {{convert|1250|Nm|0|abbr=on}} of torque.",
+          "ref": "Car and Driver, Csaba Csere, 'Bugatti Veyron 16.4 – First Drive Review: The fastest and most expensive production car ever', November 2005; Car and Driver Veyron spec sheet PDF; Bugatti.com acceleration page"
+        }
+      },
+      "accel": {
+        "value": 2.5,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Bugatti Veyron",
+          "revid": 1384125519,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Veyron&oldid=1384125519",
+          "section": "Specifications (all variants) – Performance (Bugatti acceleration ref)",
+          "quote": "{{cite web|title=Veyron Acceleration: 2.5&nbsp;– 7.3&nbsp;– 16.7&nbsp;– 55.6|url=http://www.bugatti.com/en/veyron/technology/acceleration.html",
+          "ref": "bugatti.com, 'Veyron Acceleration: 2.5 – 7.3 – 16.7 – 55.6', http://www.bugatti.com/en/veyron/technology/acceleration.html (archived 2015-02-07)"
+        },
+        "note": "Manufacturer figure from the Bugatti ref cited in the Performance table (its 7.3/16.7/55.6 s match the table 0–200/300/400 rows). Table cell itself shows 2.46 s cited to a museum and a dealer (non-manufacturer)."
+      },
+      "topSpeed": {
+        "value": 408.47,
+        "unit": "km/h",
+        "source": {
+          "title": "Bugatti Veyron",
+          "revid": 1384125519,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Veyron&oldid=1384125519",
+          "section": "Top speed",
+          "quote": "German inspection officials recorded an average top speed of the original version at {{convert|408.47|km/h|abbr=on}}",
+          "ref": "bugatti.com, '400 and Beyond', 19 April 2005, http://www.bugatti.com/en/veyron-16.4/technology/speed.html"
+        },
+        "note": "Recorded average at Ehra-Lessien (top-speed mode). Normal-mode limit: 343 km/h."
+      },
+      "curbWeight": {
+        "value": 1888,
+        "unit": "kg",
+        "source": {
+          "title": "Bugatti Veyron",
+          "revid": 1384125519,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Veyron&oldid=1384125519",
+          "section": "Specifications and performance",
+          "quote": "[[Kerb weight]] is {{convert|1888|kg|0|abbr=on}}.",
+          "ref": "bugatti.com, 'Lightweight Construction Concept', 30 November 2011, http://www.bugatti.com/en/veyron-16.4/technology/structure.html"
+        }
+      },
+      "displacement": {
+        "value": 7993,
+        "unit": "cc",
+        "source": {
+          "title": "Bugatti Veyron",
+          "revid": 1384125519,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Veyron&oldid=1384125519",
+          "section": "Specifications and performance",
+          "quote": "The engine is fed by four [[turbocharger]]s and displaces {{convert|7993|cc|cid|1|lk=on|abbr=on}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 16,
+        "unit": "count",
+        "source": {
+          "title": "Bugatti Veyron",
+          "revid": 1384125519,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Veyron&oldid=1384125519",
+          "section": "Specifications and performance",
+          "quote": "The Veyron features an 8.0-litre, quad-turbocharged, [[W16 engine|W16]] cylinder engine",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 252,
+        "unit": "units",
+        "source": {
+          "title": "Bugatti Veyron",
+          "revid": 1384125519,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Veyron&oldid=1384125519",
+          "section": "Production",
+          "quote": "|Veyron 16.4\n|252\n|-\n|Veyron Grand Sport",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "Standard coupé only (Grand Sport, Super Sport, Vitesse excluded). Accel value comes from non-manufacturer sources (museum/dealer) — consider verifying against the 2.5 s factory figure. VERIFIER: dropped priceNew - €1,225,000 base price has no year or market on the page (refs sit on the table header only). VERIFIER: accel switched from 2.46 s (museum/dealer) to the Bugatti 2.5 s figure."
+  }
+]
