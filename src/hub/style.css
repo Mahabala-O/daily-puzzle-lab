@@ -10,7 +10,7 @@
   background: var(--panel); border-radius: 18px; box-shadow: inset 0 0 0 1px var(--line); overflow: hidden;
   transition: box-shadow 0.15s, transform 0.15s;
 }
-.game:hover { box-shadow: inset 0 0 0 1px var(--faint), 0 10px 30px rgba(0, 0, 0, 0.08); transform: translateY(-2px); }
+.game:hover { box-shadow: inset 0 0 0 1px var(--faint), var(--shadow-lift); transform: translateY(-2px); }
 .game:focus-visible { outline-offset: 3px; }
 .art-well { background: var(--well); border-bottom: 1px solid var(--well-line); padding: 18px 22px; }
 .art { display: block; width: 100%; height: auto; max-height: 170px; }
@@ -59,3 +59,10 @@
   .stats-link .kicker { width: 100%; }
   .stats-link .go { margin-left: auto; }
   }
+
+/* Hover lifts and nudges stay still for people who ask for less motion (A4). */
+@media (prefers-reduced-motion: reduce) {
+  .game, .go, .stats-link { transition: none; }
+  .game:hover { transform: none; }
+  .game:hover .go, .stats-link:hover .go { transform: none; }
+}

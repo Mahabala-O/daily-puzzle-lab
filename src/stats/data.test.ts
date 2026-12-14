@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { closeDay, detailDay, earlyDay, mean, streaks, summarize } from './data.ts';
+import { calendarWeeks, closeDay, detailDay, earlyDay, mean, streaks, summarize } from './data.ts';
 import { freshRound } from '../detail/game.ts';
 import { ROUNDS } from '../how-early/rounds.ts';
 import { roundForDay } from '../how-early/schedule.ts';
@@ -62,4 +62,14 @@ describe('reading saved days', () => {
     expect(d.picks).toEqual([{ label: a.label, tier: 'rare', clue: 2, points: 12 }]);
     expect(d.score).toBe(12);
   });
+});
+
+describe('calendar weeks', () => {
+  const today = new Date(2026, 11, 14); // a Monday
+  it('shows a few weeks for a new player', () => expect(calendarWeeks(null, today, 26)).toBe(4));
+  it('starts a couple of weeks before the first saved day', () => {
+    expect(calendarWeeks(new Date(2026, 11, 14), today, 26)).toBe(4);
+    expect(calendarWeeks(new Date(2026, 9, 5), today, 26)).toBe(13);
+  });
+  it('never shows more than the maximum', () => expect(calendarWeeks(new Date(2025, 0, 1), today, 16)).toBe(16));
 });

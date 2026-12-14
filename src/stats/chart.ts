@@ -155,7 +155,9 @@ export function calendar(done: Map<string, number>, to: Date, weeks: number, key
       cells.push(h('i', { class: `cal-cell ${future ? 'future' : `l${n}`}${+date === +end ? ' today' : ''}`, title: future ? false : label, 'aria-label': future ? false : label, role: future ? false : 'img' }));
     }
     const month = new Date(start.getFullYear(), start.getMonth(), start.getDate() + w * 7);
-    const showMonth = month.getDate() <= 7;
+    // Name the month where it starts, and on the first column unless the next one starts a month.
+    const startsMonth = (k: number) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + k * 7).getDate() <= 7;
+    const showMonth = w === 0 ? !(weeks > 1 && startsMonth(1)) : startsMonth(w);
     cols.push(h('div', { class: 'cal-col' }, h('span', { class: 'cal-month' }, showMonth ? month.toLocaleDateString('en-GB', { month: 'short' }) : ''), ...cells));
   }
   return h('div', { class: 'cal' },

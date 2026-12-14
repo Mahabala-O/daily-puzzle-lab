@@ -6,7 +6,7 @@ import { puzzleNumber } from '../how-early/daily.ts';
 import { ROUNDS as CLOSE_ROUNDS } from '../close/puzzles.ts';
 import { dayNumber } from '../close/store.ts';
 import { barList, calendar, columnChart, segmented } from './chart.ts';
-import { CLOSE_MAX, dateKey, EARLY_MAX, DETAIL_MAX, loadHistory, mean, streaks, summarize, type CloseDay, type EarlyDay, type DetailDay, type Summary } from './data.ts';
+import { calendarWeeks, CLOSE_MAX, dateKey, EARLY_MAX, DETAIL_MAX, loadHistory, mean, streaks, summarize, type CloseDay, type EarlyDay, type DetailDay, type Summary } from './data.ts';
 
 const root = document.querySelector<HTMLDivElement>('#app')!;
 const DAY_MS = 86_400_000;
@@ -77,8 +77,9 @@ function section(id: string, kicker: string, title: string, href: string | null,
     ...body);
 }
 
-function empty(text: string, href: string): HTMLElement {
-  return h('p', { class: 'empty' }, text, ' ', h('a', { href }, 'Play now →'));
+/* The card's header already carries the one play link, so the empty note is just words (F27). */
+function empty(text: string): HTMLElement {
+  return h('p', { class: 'empty' }, text);
 }
 
 /* ---------------------------------------------------------------- sections */
@@ -94,6 +95,9 @@ function overview(): HTMLElement {
   const lab = streaks(days, index(todayStart));
   const allThree = [...done.values()].filter((n) => n === 3).length;
   const narrow = matchMedia('(max-width: 600px)').matches;
+  // Start just before the first saved day rather than months of empty weeks (F27).
+  const firstDay = [...history.close, ...history.early, ...history.detail].reduce<Date | null>((a, d) => (a && +a <= +d.date ? a : d.date), null);
+  const weeks = calendarWeeks(firstDay, todayStart, narrow ? 16 : 26);
 
   return section('overview', 'Every game', 'Your days in the lab', null,
     h('div', { class: 'tiles' },
@@ -102,7 +106,7 @@ function overview(): HTMLElement {
       tile('Squint streak', String(lab.current), `best ${lab.best}`, lab.current > 0 ? 'hot' : ''),
       tile('Games finished', String(history.close.length + history.early.length + history.detail.length), 'all time')),
     h('div', { class: 'cal-wrap' },
-      calendar(done, todayStart, narrow ? 16 : 26, dateKey, 3),
+      calendar(done, todayStart, weeks, dateKey, 3),
       h('ul', { class: 'legend cal-legend' },
         h('li', {}, h('i', { class: 'cal-cell l0', 'aria-hidden': 'true' }), 'Nothing'),
         h('li', {}, h('i', { class: 'cal-cell l1', 'aria-hidden': 'true' }), 'One game'),
@@ -113,12 +117,12 @@ function overview(): HTMLElement {
 function detailSection(): HTMLElement {
   const all = history.detail;
   const days = inRange(all);
-  if (!all.length) return section('detail', '', 'In Detail', '../in-detail/', empty('No finished sets yet.', '../in-detail/'));
-  if (!days.length) return section('detail', '', 'In Detail', '../in-detail/', h('p', { class: 'empty' }, 'Nothing in this range. Try “All time”.'));
+  if (!all.length) return section('detail', 'Cars', 'In Detail', '../in-detail/', empty('No finished sets yet.'));
+  if (!days.length) return section('detail', 'Cars', 'In Detail', '../in-detail/', h('p', { class: 'empty' }, 'Nothing in this range. Try “All time”.'));
   const sum = summarize(days, (d: DetailDay) => d.total, dayNumber());
   sum.streaks = streaks(all.map(d => d.n), dayNumber());
   const found = days.reduce((n, d) => n + d.correct, 0);
-  return section('detail', '', 'In Detail', '../in-detail/', tiles(sum, DETAIL_MAX),
+  return section('detail', 'Cars', 'In Detail', '../in-detail/', tiles(sum, DETAIL_MAX),
     h('div', { class: 'block' }, h('h3', {}, 'Daily totals'), chartFor(days, (d: DetailDay) => d.total, DETAIL_MAX, [0, 250, 500], '/ 500')),
     h('div', { class: 'block' }, h('h3', {}, 'An eye for detail'), h('dl', { class: 'facts' },
       h('dt', {}, 'Cars identified'), h('dd', {}, String(found), h('small', {}, ` of ${days.length * 5} · ${pct(found / (days.length * 5))}`)),
@@ -130,7 +134,7 @@ function detailSection(): HTMLElement {
 function closeSection(): HTMLElement {
   const all = history.close;
   const days = inRange(all);
-  if (!all.length) return section('close', 'By eye', 'Close Enough', '../close-enough/', empty('No finished days yet.', '../close-enough/'));
+  if (!all.length) return section('close', 'By eye', 'Close Enough', '../close-enough/', empty('No finished days yet.'));
   if (!days.length) return section('close', 'By eye', 'Close Enough', '../close-enough/', h('p', { class: 'empty' }, 'Nothing in this range. Try “All time”.'));
 
   const sum = summarize(days, (d: CloseDay) => d.total, dayNumber());
@@ -164,7 +168,7 @@ function closeSection(): HTMLElement {
 function earlySection(): HTMLElement {
   const all = history.early;
   const days = inRange(all);
-  if (!all.length) return section('early', 'Words', 'How Early?', '../how-early/', empty('No finished rounds yet.', '../how-early/'));
+  if (!all.length) return section('early', 'Words', 'How Early?', '../how-early/', empty('No finished rounds yet.'));
   if (!days.length) return section('early', 'Words', 'How Early?', '../how-early/', h('p', { class: 'empty' }, 'Nothing in this range. Try “All time”.'));
 
   const sum = summarize(days, (d: EarlyDay) => d.score, puzzleNumber());
@@ -217,20 +221,27 @@ function historySection(): HTMLElement {
 
   function row(r: (typeof list)[number]): HTMLElement {
     const c = r.close, e = r.early, detail = r.detail;
+    const head = (name: string, score: Child) => h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, name), score);
+    // Played games get their own cell; the rest fold into one quiet line (F27).
+    const games: { name: string; cell: HTMLElement | null }[] = [
+      { name: 'How Early?', cell: e ? h('div', { class: 'day-game' },
+        head('How Early?', h('span', { class: 'dg-score mono' }, `${e.score}`, h('small', {}, ' pts'))),
+        h('p', { class: 'dg-detail' }, h('span', { class: 'cat' }, e.category), ' ',
+          ...(e.picks.length ? e.picks.map((p) => h('span', { class: `pick t-${p.tier}` }, p.label, h('small', {}, ` ${p.points}`))) : [h('span', { class: 'dg-none' }, 'no picks')]))) : null },
+      { name: 'Close Enough', cell: c ? h('div', { class: 'day-game' },
+        head('Close Enough', h('span', { class: 'dg-score mono' }, `${c.total}`, h('small', {}, ' / 500'))),
+        h('ol', { class: 'mini', 'aria-label': 'Round scores' }, ...CLOSE_ROUNDS.map((rd, i) =>
+          h('li', { title: `${rd.name}: ${c.scores[i]}` }, h('span', { class: 'mini-nm' }, rd.short), h('span', { class: 'mini-bar' }, h('i', { style: `width:${c.scores[i]}%` })), h('span', { class: 'mono' }, String(c.scores[i])))))) : null },
+      { name: 'In Detail', cell: detail ? h('div', { class: 'day-game' },
+        head('In Detail', h('span', { class: 'dg-score mono' }, String(detail.total), h('small', {}, ' / 500'))),
+        h('p', { class: 'dg-detail' }, `${detail.correct} of 5 cars named · ${detail.scores.join(' / ')}`)) : null },
+    ];
+    const missed = games.filter((g) => !g.cell).map((g) => g.name);
     return h('li', { class: 'day' },
       h('div', { class: 'day-date' }, h('b', {}, r.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })),
         h('span', {}, r.date.toLocaleDateString('en-GB', { weekday: 'long' }))),
-      h('div', { class: 'day-game' },
-        h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, 'How Early?'), e ? h('span', { class: 'dg-score mono' }, `${e.score}`, h('small', {}, ' pts')) : h('span', { class: 'dg-none' }, 'not played')),
-        e ? h('p', { class: 'dg-detail' }, h('span', { class: 'cat' }, e.category), ' ',
-          ...(e.picks.length ? e.picks.map((p) => h('span', { class: `pick t-${p.tier}` }, p.label, h('small', {}, ` ${p.points}`))) : [h('span', { class: 'dg-none' }, 'no picks')])) : null),
-      h('div', { class: 'day-game' },
-        h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, 'Close Enough'), c ? h('span', { class: 'dg-score mono' }, `${c.total}`, h('small', {}, ' / 500')) : h('span', { class: 'dg-none' }, 'not played')),
-        c ? h('ol', { class: 'mini', 'aria-label': 'Round scores' }, ...CLOSE_ROUNDS.map((rd, i) =>
-          h('li', { title: `${rd.name}: ${c.scores[i]}` }, h('span', { class: 'mini-nm' }, rd.short), h('span', { class: 'mini-bar' }, h('i', { style: `width:${c.scores[i]}%` })), h('span', { class: 'mono' }, String(c.scores[i]))))) : null),
-      h('div', { class: 'day-game' }, h('div', { class: 'dg-head' }, h('span', { class: 'dg-name' }, 'In Detail'),
-        detail ? h('span', { class: 'dg-score mono' }, String(detail.total), h('small', {}, ' / 500')) : h('span', { class: 'dg-none' }, 'not played')),
-        detail ? h('p', { class: 'dg-detail' }, `${detail.correct} of 5 cars named · ${detail.scores.join(' / ')}`) : null));
+      ...games.flatMap((g) => (g.cell ? [g.cell] : [])),
+      missed.length ? h('p', { class: 'dg-missed', style: `--span:${missed.length}` }, `Not played: ${missed.join(', ')}`) : null);
   }
 
   function page() {
@@ -334,11 +345,12 @@ root.append(
   frameNav({ home: '../' }),
   frameHeader('Your stats', 'Every game you’ve finished in this browser',
     frameTotal(h('span', {}, String(totalGames)), totalGames === 1 ? 'game finished' : 'games finished', 'Games finished')),
-  overview(),
-  h('div', { class: 'range-row' }, h('span', { class: 'kicker' }, 'Showing'), filter),
-  body,
-  historySection(),
-  backupSection(),
+  h('main', { class: 'stats-main' },
+    overview(),
+    h('div', { class: 'range-row' }, h('span', { class: 'kicker' }, 'Showing'), filter),
+    body,
+    historySection(),
+    backupSection()),
   frameFooter('Stats update as soon as you finish a puzzle.'),
 );
 render();

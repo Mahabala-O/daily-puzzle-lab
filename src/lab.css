@@ -21,11 +21,14 @@
   --display-ink: #f7f6f2;
   --display-muted: #b4b2aa;
   --display-line: #3a3935; /* outlines on the dark result panel */
+  --display-well: #232320; /* a sunken box on the dark result panel */
   --drink: rgba(255, 90, 31, 0.78);
   --drink-top: #ff8a5c;
   --strip: #d9d8d2;
   --chip: #ffffff;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  --shadow-lift: 0 10px 30px rgba(0, 0, 0, 0.08); /* a card lifting on hover */
+  --shadow-pop: 0 8px 20px rgba(0, 0, 0, 0.16); /* tooltips and menus over content */
   color-scheme: light;
 }
 
@@ -48,11 +51,15 @@
     --display: #0b0b0a;
     --display-ink: #efeee9;
     --display-muted: #9b998f;
+    --display-line: #33322e;
+    --display-well: #1a1a18;
     --drink: rgba(255, 106, 51, 0.75);
     --drink-top: #ff8d63;
     --strip: #252522;
     --chip: #33322e;
     --shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+    --shadow-lift: 0 10px 30px rgba(0, 0, 0, 0.4);
+    --shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.5);
     color-scheme: dark;
   }
 }

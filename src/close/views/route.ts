@@ -14,7 +14,7 @@ const house = (x: number, y: number) => `M${x - 13} ${y + 12} V${y - 2} L${x} ${
 
 export function routeView(p: RoutePuzzle): RoundView {
   return {
-    ask: 'Collect each parcel and drop it at the house with the same letter, then return to the depot. Your van holds two parcels at a time, and every move is final.',
+    ask: 'Collect each parcel and drop it at the house with the same letter, then return to the depot. Your van holds two parcels at a time. You can take back your last stop until the final drop sends the van home.',
     scoring: '3 points off per percent longer than the best',
     mount(ctx) {
       // On narrow screens, draw the map in portrait: swapping x and y keeps
@@ -22,7 +22,8 @@ export function routeView(p: RoutePuzzle): RoundView {
       const flip = matchMedia('(max-width: 600px)').matches;
       const at = ([x, y]: Pt): Pt => (flip ? [y, x] : [x, y]);
       const [VW, VH] = flip ? [ROUTE_H, ROUTE_W] : [ROUTE_W, ROUTE_H];
-      // Moves are final: pick up where today's route left off, if it's valid.
+      // Pick up where today's route left off, if it's valid. Stops can be taken
+      // back one at a time until the last drop-off closes the route (F29).
       const order: number[] = [];
       for (const i of ctx.routeSoFar) {
         if (!canVisit(order, i).ok) break;
@@ -99,10 +100,20 @@ export function routeView(p: RoutePuzzle): RoundView {
       const len = readout('Route length', '0');
       const van = h('div', { class: 'van', 'aria-live': 'polite' });
       const message = h('p', { class: 'route-msg', role: 'status' });
+      const undo = h('button', { type: 'button', class: 'secondary route-undo' }, 'Undo last stop') as HTMLButtonElement;
+      undo.addEventListener('click', () => {
+        if (done || !order.length) return;
+        const last = order.pop()!;
+        ctx.saveRouteSoFar(order);
+        hidePreview();
+        update();
+        message.textContent = `Took back ${isPickup(last) ? 'the pickup' : 'the drop-off'} at ${letter(last)}.`;
+      });
       ctx.controls.append(len.el,
         h('div', { class: 'readout small' }, h('span', { class: 'readout-label' }, 'In the van'), van),
         message,
-        h('p', { class: 'route-final' }, h('b', {}, 'No take-backs.'), ' Each stop you tap is locked in, so plan a few moves ahead.'));
+        undo,
+        h('p', { class: 'route-final' }, h('b', {}, 'How it works.'), ' Tap a stop to drive there. Changed your mind? Undo the last stop. The final drop-off sends the van back to the depot and locks the route in.'));
 
       /** A dashed line from where the van is to the stop you're considering. */
       function showPreview(i: number) {
@@ -135,6 +146,8 @@ export function routeView(p: RoutePuzzle): RoundView {
         van.setAttribute('aria-label', load.length ? `Carrying ${load.map(letter).join(' and ')}` : 'Empty');
         const delivered = order.filter((i) => !isPickup(i)).length;
         message.textContent = full ? 'All delivered. Back to the depot.' : `${delivered} of ${PARCELS} delivered.`;
+        undo.disabled = done || !order.length;
+        undo.hidden = done;
         stopEls.forEach((g, i) => g.classList.toggle('blocked', !done && !order.includes(i) && !canVisit(order, i).ok));
         stopEls.forEach((g, i) => {
           g.classList.toggle('visited', order.includes(i));

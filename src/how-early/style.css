@@ -69,7 +69,7 @@
 
 .panel.done .category { color: var(--display-ink); font-size: 15px; }
 .panel.done .category b { color: var(--accent); }
-.panel.done .share { background: #232320; border-color: #33322e; color: var(--display-ink); margin-top: 0; font-size: 13px; }
+.panel.done .share { background: var(--display-well); border-color: var(--display-line); color: var(--display-ink); margin-top: 0; font-size: 13px; }
 .panel.done .next a { color: var(--display-ink); }
 
 /* ---------- answers ---------- */

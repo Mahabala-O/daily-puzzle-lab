@@ -136,6 +136,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .stop.nope { animation: none; }
+  .stop-dot, .route-guess.faded { transition: none; }
 }
 
 .route-preview { stroke: var(--accent); stroke-width: 2.5; stroke-dasharray: 5 6; stroke-linecap: round; opacity: 0; pointer-events: none; }
@@ -143,7 +144,7 @@
 .stop.blocked { opacity: 0.45; }
 .stop.blocked:hover .stop-dot { stroke: var(--ink); }
 .route-final { font-size: 13px; color: var(--ink-2); background: var(--well); border: 1px solid var(--well-line); border-radius: 10px; padding: 10px 12px; }
-.route-final b { color: var(--accent-text); }
+.route-final b { color: var(--ink); }
 
 /* ---------- round strip ---------- */
 
@@ -152,3 +153,12 @@
   .close-rounds .nm { display: none; }
   .close-rounds .sc { margin-left: 0; }
 }
+
+/* ---------- angle: an unset slider shows its track but no thumb (F30) ---------- */
+
+input[type='range'].unset { -webkit-appearance: none; appearance: none; background: transparent; }
+input[type='range'].unset::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--line); }
+input[type='range'].unset::-moz-range-track { height: 6px; border-radius: 3px; background: var(--line); }
+input[type='range'].unset::-moz-range-progress { background: transparent; }
+input[type='range'].unset::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 16px; height: 16px; margin-top: -5px; opacity: 0; }
+input[type='range'].unset::-moz-range-thumb { opacity: 0; }
