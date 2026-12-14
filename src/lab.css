@@ -13,9 +13,9 @@
   --faint: #a3a3a3; /* borders, dashes and art only: too light for text */
   --accent: #ff5a1f; /* decoration: art, bars, rings, focus. Never behind or as small text. */
   --accent-text: #a8340a; /* orange words on case, panel, well and strip (>= 4.5:1) */
-  --primary: #ff5a1f; /* orange surfaces that carry text: primary buttons, chips (ink text 5.8:1) */
-  --primary-hover: #ff7040;
-  --primary-ink: #161616;
+  --primary: #ff5a1f; /* orange surfaces that carry text: primary buttons, chips (white text, 3.1:1 by choice) */
+  --primary-hover: #ef4d12;
+  --primary-ink: #ffffff;
   --accent-soft: rgba(255, 90, 31, 0.16);
   --display: #161616;
   --display-ink: #fafafa;
@@ -46,7 +46,7 @@
     --accent: #ff6a33;
     --accent-text: #ff8b5f;
     --primary: #ff6a33;
-    --primary-hover: #ff8050;
+    --primary-hover: #f25a22;
     --accent-soft: rgba(255, 106, 51, 0.2);
     --display: #0b0b0b;
     --display-ink: #ededed;

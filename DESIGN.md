@@ -14,8 +14,8 @@ colors:
   accent: "#ff5a1f"
   accent-text: "#a8340a"
   primary: "#ff5a1f"
-  primary-hover: "#ff7040"
-  primary-ink: "#161616"
+  primary-hover: "#ef4d12"
+  primary-ink: "#ffffff"
   accent-soft: "rgba(255, 90, 31, 0.16)"
   display: "#161616"
   display-ink: "#fafafa"
@@ -37,7 +37,7 @@ colors:
   accent-soft-dark: "rgba(255, 106, 51, 0.2)"
   accent-text-dark: "#ff8b5f"
   primary-dark: "#ff6a33"
-  primary-hover-dark: "#ff8050"
+  primary-hover-dark: "#f25a22"
   display-dark: "#0b0b0b"
   display-ink-dark: "#ededed"
   display-muted-dark: "#9b9b9b"
@@ -171,7 +171,7 @@ The hub, every game and the stats page share one page frame (taken from In Detai
 
 ### Primary
 
-`accent` is the bright orange identity used for decoration only: drawings, bars, rings, dots and the focus outline. It never colours small text. `primary` is the same bright orange used for every orange surface that carries text (primary buttons, the hub's new-game chip, How Early's own picks and active value, Close Enough's visited stops and top stone), with `primary-ink` near-black text (5.8:1 or better in both themes; white would be only 3.1:1); `primary-hover` lightens it slightly on hover. `accent-text` is orange used as words (warnings, point gains, error notes, labels in diagrams) and passes 4.5:1 on case, panel, well and strip. In Detail's `--detail-accent` is an alias of `accent-text`. `accent-soft` supports selected pips and diagram fills.
+`accent` is the bright orange identity used for decoration only: drawings, bars, rings, dots and the focus outline. It never colours small text. `primary` is the same bright orange used for every orange surface that carries text (primary buttons, the hub's new-game chip, How Early's own picks and active value, Close Enough's visited stops and top stone), with `primary-ink` white text; `primary-hover` darkens it slightly on hover. White on this orange is about 3.1:1, below WCAG AA for normal text; this is a deliberate brand choice, kept because white reads better here than near-black. `accent-text` is orange used as words (warnings, point gains, error notes, labels in diagrams) and passes 4.5:1 on case, panel, well and strip. In Detail's `--detail-accent` is an alias of `accent-text`. `accent-soft` supports selected pips and diagram fills.
 
 ### Neutral
 
