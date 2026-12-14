@@ -45,3 +45,28 @@ export function frameRounds(label: string): HTMLElement {
 export function frameFooter(tagline: Child, home: string | null = '../'): HTMLElement {
   return h('footer', { class: 'foot' }, h('span', {}, tagline), home ? h('a', { href: home }, 'Squint') : null);
 }
+
+/**
+ * Arm-then-confirm for actions that can't be undone (How Early's Give up,
+ * In Detail's Skip). The first press only arms; a second press within `ms`
+ * confirms. Waiting, or any other input (call `disarm`), puts it back.
+ */
+export function armedConfirm(onArmChange: (armed: boolean) => void, ms = 3000) {
+  let armed = false;
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const set = (next: boolean) => {
+    clearTimeout(timer);
+    if (next) timer = setTimeout(() => set(false), ms);
+    if (armed !== next) { armed = next; onArmChange(next); }
+  };
+  return {
+    /** Returns true when this press confirms the action. */
+    press(): boolean {
+      if (armed) { set(false); return true; }
+      set(true);
+      return false;
+    },
+    disarm: () => set(false),
+    get armed() { return armed; },
+  };
+}

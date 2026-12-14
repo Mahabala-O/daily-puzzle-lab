@@ -1,7 +1,7 @@
 .detail-app { --detail-accent: var(--accent-text); }
 .detail-app ::selection { background: var(--primary); color: var(--primary-ink); }
 .detail-app { scrollbar-color: var(--faint) var(--case); }
-.daily-link { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
+.daily-link { display: inline-flex; align-items: center; min-height: 24px; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
 .round-number { font: 500 16px 'DM Mono', monospace; font-variant-numeric: tabular-nums; }
 .round-caption { font-size: 14px; }
 .detail-rounds .current .round-number { font-weight: 700; }
@@ -62,7 +62,10 @@
 .points-note { color: var(--ink-2); font-size: 14px; text-align: center; }
 .points-hint { color: var(--ink-2); font-size: 13px; text-align: center; margin-top: -8px; text-wrap: balance; }
 .wider-button { font-size: 14px; min-height: 44px; }
-.skip-button { justify-self: center; font-size: 14px; min-height: 44px; padding: 8px; background: transparent; color: var(--ink-2); text-decoration: underline; text-underline-offset: 4px; }
+.skip-button { justify-self: center; font-size: 14px; min-height: 44px; padding: 8px 14px; border-radius: 9px; background: transparent; color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
+.skip-button:not(.armed):hover:not(:disabled) { color: var(--ink); text-decoration-color: currentColor; }
+/* Armed: the same ink chip as How Early's Give up (F18). */
+.skip-button.armed { background: var(--ink); color: var(--panel); text-decoration: none; font-weight: 700; }
 .ready-layer { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; gap: 14px; background: var(--well); color: var(--ink); text-align: center; }
 .ready-layer > .detail-icon { width: 34px; height: 34px; color: var(--detail-accent); }
 .ready-layer p { font-size: 14px; color: var(--ink-2); }

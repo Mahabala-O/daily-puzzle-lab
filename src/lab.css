@@ -198,6 +198,12 @@ input[type='range'] { width: 100%; accent-color: var(--accent); height: 28px; cu
   .result .score { font-size: 72px; }
 }
 
+/* Touch and phone: in-game controls get a full 44px target (A1). */
+@media (max-width: 600px), (pointer: coarse) {
+  .step, .secondary, .primary { min-height: 44px; }
+  input[type='range'] { height: 44px; }
+}
+
 @media (max-width: 600px) {
   .brand h1 { font-size: 30px; }
   .total { font-size: 28px; }

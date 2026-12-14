@@ -1,4 +1,4 @@
-import { frameDate, frameFooter, frameHeader, frameNav, frameRounds, frameTotal } from '../lab.ts';
+import { armedConfirm, frameDate, frameFooter, frameHeader, frameNav, frameRounds, frameTotal } from '../lab.ts';
 import './style.css';
 import { h } from '../dom.ts';
 import { nextPuzzleLink } from '../today.ts';
@@ -79,6 +79,7 @@ root.append(
 let clockFace: HTMLElement | null = null;
 let clockBar: HTMLElement | null = null;
 let lastSaid = -1;
+let disarmSkip: (() => void) | null = null;
 function renderStrip() {
   total.textContent = String(progress.rounds.reduce((sum, r) => sum + r.score, 0));
   strip.replaceChildren(...progress.rounds.map((r, i) => h('li', {
@@ -255,8 +256,19 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
     round.wider = true; save(); showRound(relaxed ? 'A little more to go on.' : 'A little more to go on. The timer is still running.');
     focusAnswer(event.detail === 0);
   });
+  // A skip can't be undone, so like How Early's Give up the first tap only arms it (F18).
   const skip = h('button', { class: 'skip-button', type: 'button', disabled: !started }, 'Skip this detail');
-  skip.addEventListener('click', () => { if (!expireRound(round)) round.outcome = 'skipped'; save(); showRound('', 'ran-out'); });
+  const skipGate = armedConfirm(armed => {
+    skip.textContent = armed ? 'Tap again to skip' : 'Skip this detail';
+    skip.classList.toggle('armed', armed);
+    if (armed) announce('Press Skip again to skip this detail.');
+  });
+  skip.addEventListener('click', () => {
+    if (!skipGate.press()) return;
+    if (!expireRound(round)) round.outcome = 'skipped'; save(); showRound('', 'ran-out');
+  });
+  skip.addEventListener('blur', skipGate.disarm);
+  disarmSkip = skipGate.disarm;
   answer.append(wider, skip);
 
   if (!started) {
@@ -304,6 +316,11 @@ function keyHint(what: string): HTMLElement {
 /* Space or Enter anywhere on the page starts the round or moves on, so a
    keyboard player never needs the mouse between rounds. Keys aimed at a
    field, link or button keep their normal meaning. */
+/* Any other tap or key puts an armed Skip back (F18). */
+const otherInput = (e: Event) => { if (!(e.target as HTMLElement).closest?.('.skip-button')) disarmSkip?.(); };
+document.addEventListener('pointerdown', otherInput, true);
+document.addEventListener('keydown', otherInput, true);
+
 document.addEventListener('keydown', e => {
   // Mid-round with nothing focused (after a reload, or a click on the photo): just start typing.
   const field = document.querySelector<HTMLInputElement>('#make-input:not(:disabled)');

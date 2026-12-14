@@ -44,7 +44,7 @@
 .play-link { font: 500 13px 'DM Mono', monospace; color: var(--ink); text-decoration: none; padding: 8px 12px; border-radius: 8px; box-shadow: inset 0 0 0 1px var(--line); white-space: nowrap; }
 .play-link:hover { box-shadow: inset 0 0 0 1px var(--faint); }
 .empty { color: var(--ink-2); }
-.empty a { color: var(--ink); text-underline-offset: 3px; }
+.empty a { display: inline-flex; align-items: center; min-height: 24px; color: var(--ink); text-underline-offset: 3px; }
 
 /* ---------- stat tiles ---------- */
 
@@ -188,4 +188,10 @@
   .day { grid-template-columns: minmax(0, 1fr); gap: 10px; }
   .day-date { display: flex; align-items: baseline; gap: 10px; }
   .bar-list li { grid-template-columns: minmax(96px, 9em) 1fr 2.2em; gap: 10px; }
+}
+
+/* Touch and phone: range buttons and play links get a full 44px target (A1). */
+@media (max-width: 600px), (pointer: coarse) {
+  .range button { min-height: 44px; }
+  .play-link { display: inline-flex; align-items: center; min-height: 44px; }
 }
