@@ -42,30 +42,39 @@ export function angleView(p: AnglePuzzle): RoundView {
       );
       ctx.stage.append(svg);
 
-      let guess = 90;
-      const out = readout('Your guess', `${guess}°`);
-      const input = h('input', { type: 'range', min: '1', max: '179', step: '1', value: String(guess), 'aria-label': 'Angle in degrees' }) as HTMLInputElement;
+      // The slider starts unset so its resting place can't anchor the guess (F30).
+      // Nothing about scoring changes: the locked-in number is scored as before.
+      let guess: number | null = null;
+      const out = readout('Your guess', '—');
+      const input = h('input', { type: 'range', class: 'unset', min: '1', max: '179', step: '1', value: '90', 'aria-label': 'Angle in degrees', 'aria-valuetext': 'Not set yet' }) as HTMLInputElement;
       const set = (v: number) => {
         guess = Math.max(1, Math.min(179, Math.round(v)));
         input.value = String(guess);
+        input.classList.remove('unset');
+        input.removeAttribute('aria-valuetext');
         out.value.textContent = `${guess}°`;
+        lock.disabled = false;
       };
       input.addEventListener('input', () => set(Number(input.value)));
       const lock = lockButton(() => submit());
-      ctx.controls.append(out.el, input, stepper((d) => set(guess + d), '°'), lock);
+      lock.disabled = true;
+      // Fine steps start from the middle of the scale until there is a guess.
+      ctx.controls.append(out.el, input, stepper((d) => set((guess ?? 90) + d), '°'), lock);
 
       async function submit() {
-        const score = scoreAngle(p, guess);
-        const off = Math.abs(guess - p.angle);
-        ctx.finish(guess, score, off === 0 ? `Exactly ${p.angle}°.` : `You said ${guess}°. It was ${p.angle}°, ${off}° off.`);
+        if (guess === null) return;
+        const pick = guess;
+        const score = scoreAngle(p, pick);
+        const off = Math.abs(pick - p.angle);
+        ctx.finish(pick, score, off === 0 ? `Exactly ${p.angle}°.` : `You said ${pick}°. It was ${p.angle}°, ${off}° off.`);
 
         // Your line first, then the real angle sweeps open.
-        const [gx, gy] = at(a0 + guess, LEN + 18);
+        const [gx, gy] = at(a0 + pick, LEN + 18);
         const yours = s('line', { class: 'line-guess', x1: C[0], y1: C[1], x2: C[0], y2: C[1] });
-        const yourLabel = s('text', { class: 'label-guess', x: gx, y: gy, 'text-anchor': 'middle', 'dominant-baseline': 'middle', opacity: 0 }, `you ${guess}°`);
+        const yourLabel = s('text', { class: 'label-guess', x: gx, y: gy, 'text-anchor': 'middle', 'dominant-baseline': 'middle', opacity: 0 }, `you ${pick}°`);
         reveal.append(yours, yourLabel);
         await tween(500, (t) => {
-          const [x, y] = at(a0 + guess, LEN * t);
+          const [x, y] = at(a0 + pick, LEN * t);
           yours.setAttribute('x2', String(x));
           yours.setAttribute('y2', String(y));
         });

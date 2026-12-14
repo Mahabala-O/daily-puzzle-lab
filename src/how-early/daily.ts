@@ -1,4 +1,8 @@
-import { CLUE_COUNT, type GameState } from './game.ts';
+import type { GameState } from './game.ts';
+
+/* Types only from game.ts: the other games read this save through here and
+   must not pull in How Early's word lists. */
+export const CLUE_COUNT = 5;
 
 /** Puzzle Nº 1 is this local date; the number goes up by one each day. */
 const EPOCH = Date.UTC(2026, 10, 29);

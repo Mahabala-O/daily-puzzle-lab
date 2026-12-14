@@ -67,7 +67,7 @@ export function columnChart(opts: { points: Point[]; from: Date; to: Date; max: 
     const every = Math.max(1, Math.ceil(slots / Math.max(2, Math.floor(pw / 70))));
     for (let k = 0; k < slots; k += every) {
       // Leave room for the last date, which is always shown.
-      if (k !== 0 && x(first + slots - 1) - x(first + k) < 62) continue;
+      if (k !== 0 && x(first + slots - 1) - x(first + k) < 76) continue; // half a centred label plus the whole end-anchored one
       labels.push(s('text', { class: 'xlab', x: x(first + k), y: H - 6, 'text-anchor': k === 0 ? 'start' : 'middle' }, short(new Date((first + k) * DAY_MS))));
     }
     labels.push(s('text', { class: 'xlab', x: x(first + slots - 1), y: H - 6, 'text-anchor': 'end' }, short(opts.to)));
@@ -155,7 +155,9 @@ export function calendar(done: Map<string, number>, to: Date, weeks: number, key
       cells.push(h('i', { class: `cal-cell ${future ? 'future' : `l${n}`}${+date === +end ? ' today' : ''}`, title: future ? false : label, 'aria-label': future ? false : label, role: future ? false : 'img' }));
     }
     const month = new Date(start.getFullYear(), start.getMonth(), start.getDate() + w * 7);
-    const showMonth = month.getDate() <= 7;
+    // Name the month where it starts, and on the first column unless the next one starts a month.
+    const startsMonth = (k: number) => new Date(start.getFullYear(), start.getMonth(), start.getDate() + k * 7).getDate() <= 7;
+    const showMonth = w === 0 ? !(weeks > 1 && startsMonth(1)) : startsMonth(w);
     cols.push(h('div', { class: 'cal-col' }, h('span', { class: 'cal-month' }, showMonth ? month.toLocaleDateString('en-GB', { month: 'short' }) : ''), ...cells));
   }
   return h('div', { class: 'cal' },

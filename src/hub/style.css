@@ -1,35 +1,38 @@
 /* Squint hub: one card per game. */
 
-.hub-top { grid-template-columns: 1fr auto; }
 .intro { color: var(--ink-2); font-size: 17px; max-width: 40em; margin-top: -4px; }
 
 .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 18px; }
+/* All three games side by side once there is room, so no half-empty row. */
+@media (min-width: 1040px) { .games { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .game {
   display: grid; grid-template-rows: auto 1fr; color: inherit; text-decoration: none;
   background: var(--panel); border-radius: 18px; box-shadow: inset 0 0 0 1px var(--line); overflow: hidden;
   transition: box-shadow 0.15s, transform 0.15s;
 }
-.game:hover { box-shadow: inset 0 0 0 1px var(--faint), 0 10px 30px rgba(0, 0, 0, 0.08); transform: translateY(-2px); }
+.game:hover { box-shadow: inset 0 0 0 1px var(--faint), var(--shadow-lift); transform: translateY(-2px); }
 .game:focus-visible { outline-offset: 3px; }
 .art-well { background: var(--well); border-bottom: 1px solid var(--well-line); padding: 18px 22px; }
 .art { display: block; width: 100%; height: auto; max-height: 170px; }
 .game-body { padding: 18px 22px 20px; display: grid; gap: 6px; align-content: start; }
 .game h2 { font-size: 32px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; }
 .blurb { color: var(--ink-2); font-size: 15px; }
-.game-foot { display: flex; align-items: center; gap: 12px; margin-top: 10px; }
-.status { font: 500 13px 'DM Mono', monospace; padding: 7px 12px; border-radius: 8px; background: var(--accent); color: var(--accent-ink); }
+.game-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 10px; }
+/* Chip and streak never break inside; in a narrow card the streak and arrow drop to their own line. */
+.status, .streak { white-space: nowrap; }
+.status { font: 500 13px 'DM Mono', monospace; padding: 7px 12px; border-radius: 8px; background: var(--primary); color: var(--primary-ink); }
 .status.playing { background: var(--ink); color: var(--panel); }
 .status.done { background: var(--well); color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
 .streak { font: 400 12px 'DM Mono', monospace; color: var(--muted); }
 .go { margin-left: auto; font-size: 22px; color: var(--muted); transition: transform 0.15s, color 0.15s; }
-.game:hover .go { transform: translateX(3px); color: var(--accent); }
+.game:hover .go { transform: translateX(3px); color: var(--accent-text); }
 
 .stats-link {
   display: flex; align-items: center; gap: 16px; padding: 16px 22px; border-radius: 14px; color: inherit; text-decoration: none;
   background: var(--panel); box-shadow: inset 0 0 0 1px var(--line); transition: box-shadow 0.15s;
 }
 .stats-link:hover { box-shadow: inset 0 0 0 1px var(--faint); }
-.stats-link:hover .go { transform: translateX(3px); color: var(--accent); }
+.stats-link:hover .go { transform: translateX(3px); color: var(--accent-text); }
 .sl-text { font-weight: 600; }
 
 /* Card drawings */
@@ -57,5 +60,11 @@
   .stats-link { flex-wrap: wrap; gap: 4px 12px; }
   .stats-link .kicker { width: 100%; }
   .stats-link .go { margin-left: auto; }
-  .hub-top { grid-template-columns: 1fr auto; }
+  }
+
+/* Hover lifts and nudges stay still for people who ask for less motion (A4). */
+@media (prefers-reduced-motion: reduce) {
+  .game, .go, .stats-link { transition: none; }
+  .game:hover { transform: none; }
+  .game:hover .go, .stats-link:hover .go { transform: none; }
 }

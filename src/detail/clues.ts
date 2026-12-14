@@ -1,12 +1,21 @@
-import profiles from './clues.json';
 import type { Car } from './game.ts';
 
 export type Category = 'lighting' | 'bodywork' | 'gear controls' | 'dashboard' | 'upholstery' | 'wheels' | 'trim';
 export type Difficulty = 'easy' | 'medium' | 'hard';
 export interface Clue { category: Category; difficulty: Difficulty; segment: 'everyday' | 'performance' | 'special'; era: 'classic' | 'modern'; hintCrop?: number[] }
 export const CATEGORIES: Category[] = ['lighting', 'bodywork', 'gear controls', 'dashboard', 'upholstery', 'wheels', 'trim'];
+let profiles: Record<string, Clue> | null = null;
+/**
+ * clues.json loads with the rest of the catalogue (main.ts), so it stays out
+ * of the page script. Call this before choosing or cropping any car.
+ */
+export function useClueProfiles(data: unknown): void { profiles = data as Record<string, Clue>; }
 /** Editorial ratings describe recognition of the crop, not the rarity of the car. */
-export const clueFor = (car: Car): Clue => (profiles as Record<string, Clue>)[car.id];
+export function clueFor(car: Car): Clue {
+  // Throwing beats guessing: a missing profile would silently change the daily set.
+  if (!profiles) throw new Error('In Detail clue profiles are not loaded');
+  return profiles[car.id];
+}
 
 export function cropRect(car: Car, wider: boolean): number[] {
   if (!wider) return car.crop;

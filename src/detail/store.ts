@@ -1,4 +1,6 @@
-import { freshRound, type Progress, type Round } from './game.ts';
+import type { Progress, Round } from './game.ts';
+/* Types only: the hub and the other games read In Detail's saves through this file,
+   so it must not pull in the car catalogue. */
 const PREFIX = 'in-detail:v1:';
 const EPOCH = Date.UTC(2026, 11, 4);
 export function dayNumber(now = new Date()): number {
@@ -6,6 +8,8 @@ export function dayNumber(now = new Date()): number {
 }
 function read(key: string): unknown { try { return JSON.parse(localStorage.getItem(PREFIX + key) ?? 'null'); } catch { return null; } }
 function write(key: string, value: unknown): boolean { try { localStorage.setItem(PREFIX + key, JSON.stringify(value)); return true; } catch { return false; } }
+
+export const freshRound = (): Round => ({ guesses: [], wider: false, deadline: null, outcome: null, score: 0 });
 
 function validRound(v: unknown): v is Round {
   if (!v || typeof v !== 'object') return false;
@@ -26,6 +30,13 @@ export function loadProgress(key: string, ids: string[], bankIds?: string[]): Pr
       // their cars and finished rounds, and carry on under the model rules.
       return { ...value, answerMode: 'model' };
   return { ids, rounds: Array.from({ length: 5 }, freshRound), current: 0, answerMode: 'model' };
+}
+/** First-ever visit: How to play starts open once, then remembers it has been seen (F32).
+    A player who finished a daily set before the flag existed is not new, so it stays shut. */
+export function firstVisit(): boolean {
+  if (read('help-seen') === true) return false;
+  write('help-seen', true);
+  return loadStats().played === 0;
 }
 export const saveProgress = (key: string, p: Progress): boolean => write(key, p);
 export function dailyProgress(n: number): Progress | null {

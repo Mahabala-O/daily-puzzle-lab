@@ -1,4 +1,4 @@
-import { resolve } from 'node:path';
+import { dirname, posix, resolve } from 'node:path';
 import { defineConfig, type Plugin } from 'vite';
 import { handle, memoryStore } from './api/picks.ts';
 
@@ -30,10 +30,37 @@ function devApi(): Plugin {
   };
 }
 
+/**
+ * In Detail loads its car catalogue with import() so the page script stays
+ * small. Vite only preloads static imports, so this adds modulepreload links
+ * for the catalogue chunks: they download in parallel with the page script
+ * instead of after it.
+ */
+function preloadCatalogue(): Plugin {
+  const data = ['/src/detail/cars.json', '/src/detail/vehicles.json', '/src/detail/clues.json'];
+  return {
+    name: 'in-detail-preload-catalogue',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      handler(_html, ctx) {
+        if (!ctx.bundle || ctx.path !== '/in-detail/index.html') return;
+        const chunks = Object.values(ctx.bundle).filter(c => c.type === 'chunk' && c.moduleIds.some(id => data.some(d => id.endsWith(d))));
+        if (chunks.length !== data.length) throw new Error(`In Detail catalogue chunks not found (${chunks.length} of ${data.length})`);
+        return chunks.map(c => ({
+          tag: 'link',
+          attrs: { rel: 'modulepreload', crossorigin: true, href: posix.relative(dirname(ctx.path), `/${c.fileName}`) },
+          injectTo: 'head' as const,
+        }));
+      },
+    },
+  };
+}
+
 export default defineConfig({
   // Relative asset paths, so the build works at any URL path.
   base: './',
-  plugins: [devApi()],
+  plugins: [devApi(), preloadCatalogue()],
   build: {
     rollupOptions: {
       // One page per game.

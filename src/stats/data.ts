@@ -163,3 +163,18 @@ export function summarize(days: { n: number; date: Date }[], score: (d: never) =
 
 /** Plain-date key, so both games line up on the calendar despite different numbering. */
 export const dateKey = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+/**
+ * How many week columns the activity calendar shows: from a couple of weeks
+ * before the first saved day up to this week, at least `min` and at most
+ * `max`, so a new player never sees months of empty weeks.
+ */
+export function calendarWeeks(first: Date | null, today: Date, max: number, lead = 2, min = 4): number {
+  if (!first) return Math.min(min, max);
+  const monday = (d: Date) => {
+    const offset = (d.getDay() + 6) % 7;
+    return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate() - offset);
+  };
+  const span = Math.round((monday(today) - monday(first)) / (7 * 86_400_000)) + 1;
+  return Math.max(Math.min(min, max), Math.min(max, Math.max(span, 1) + lead));
+}

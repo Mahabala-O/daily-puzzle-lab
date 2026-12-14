@@ -1,7 +1,8 @@
-import '../lab.ts';
+import { frameDate, frameFooter, frameHeader, frameNav, frameRounds, frameTotal } from '../lab.ts';
 import './style.css';
 
 import { h } from '../dom.ts';
+import { nextPuzzleLink } from '../today.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 import { dayPuzzles, ROUNDS, shareText, type Day } from './puzzles.ts';
 import { dateOf, dayNumber, loadProgress, recordFinish, saveProgress, loadRecord, type Progress } from './store.ts';
@@ -27,39 +28,32 @@ const roundViews = views(day);
 const icon = (id: string) => s('svg', { class: 'icon', viewBox: '0 0 24 24', 'aria-hidden': 'true' }, s('use', { href: `#i-${id}` }));
 const scores = () => progress.results.map((r) => r?.score ?? 0);
 const total = () => scores().reduce((a, b) => a + b, 0);
-const dateLabel = dateOf(n).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+const dateLabel = frameDate(dateOf(n));
 
 /* ---------- header ---------- */
 
-const strip = h('ol', { class: 'rounds' });
+const strip = frameRounds('Five rounds');
+strip.classList.add('close-rounds');
 const totalEl = h('span', {}, '0');
 const announcer = h('div', { class: 'sr-only', 'aria-live': 'polite' });
 
 function renderStrip(current: number) {
   strip.replaceChildren(...ROUNDS.map((r, i) => {
     const res = progress.results[i];
-    const state = res ? 'done' : i === current ? 'now' : 'next';
-    return h('li', { class: state, 'aria-current': i === current ? 'step' : false },
+    const state = res ? 'finished' : i === current ? 'current' : '';
+    return h('li', { class: state, 'aria-current': i === current ? 'step' : false, 'aria-label': `${r.name}${res ? `, ${res.score} points` : i === current ? ', current' : ', to come'}` },
       icon(r.id), h('span', { class: 'nm' }, r.short), h('span', { class: 'sc' }, res ? res.score : '–'));
   }));
   totalEl.textContent = String(total());
 }
 
 root.append(
-  h('a', { class: 'crumb', href: '../' }, '← All puzzles'),
-  h('header', { class: 'top' },
-    h('div', { class: 'brand' },
-      h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'Close Enough'),
-      h('span', { class: 'no' }, `${practice ? 'Practice · ' : ''}Nº ${n} · ${dateLabel}`)),
-    strip,
-    h('div', { class: 'total', 'aria-label': 'Total score' }, totalEl, h('small', {}, 'of 500')),
-  ),
+  frameNav({ home: '../', stats: '../stats/#close' }),
+  frameHeader('Close Enough', `${practice ? 'Practice · ' : ''}Nº ${n} · ${dateLabel}`, frameTotal(totalEl, 'of 500 points', 'Total score')),
+  strip,
 );
 const main = h('main', { class: 'card' });
-root.append(main, announcer,
-  h('footer', { class: 'foot' },
-    h('span', {}, 'Five rounds by eye, every day.'),
-    h('a', { href: '../stats/' }, 'Your stats')));
+root.append(main, announcer, frameFooter('Five rounds by eye, every day.'));
 
 /* ---------- a round ---------- */
 
@@ -135,6 +129,8 @@ function showSummary() {
     countdown.textContent = formatCountdown(msUntilTomorrow());
   }, 1000);
 
+  // Hand off to the next unplayed game today, or to stats once all three are done (F20).
+  const handoff = nextPuzzleLink('close');
   main.className = 'card summary';
   main.replaceChildren(
     h('header', { class: 'round-head' },
@@ -154,9 +150,10 @@ function showSummary() {
           ? 'Practice rounds don’t count towards your streak.'
           : `Streak ${record.streak} · best ${record.bestStreak} · ${record.played} played · best day ${record.bestScore}`),
         copy,
+        handoff,
         h('p', { class: 'detail' }, 'Next set in ', countdown),
         n > 1 ? h('a', { class: 'secondary link', href: `?day=${n - 1}` }, 'Play yesterday’s set') : null,
-        h('a', { class: 'secondary link', href: '../stats/' }, 'Your stats →'))),
+        handoff.classList.contains('all-done') ? null : h('a', { class: 'secondary link', href: '../stats/' }, 'Your stats →'))),
   );
   (main.querySelector('h2') as HTMLElement).focus({ preventScroll: true });
 }

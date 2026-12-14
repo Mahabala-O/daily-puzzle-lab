@@ -141,6 +141,15 @@ describe('courier run', () => {
     expect(isFullRoute([0, 1, 2, 5, 6, 7, 3, 8, 4, 9])).toBe(false);
     expect(isFullRoute([5, 0, 1, 6, 2, 7, 3, 8, 4, 9])).toBe(false);
   });
+  it('lets the last stop be taken back and replayed (F29)', () => {
+    const order = [0, 1, 5];
+    order.pop(); // undo the drop-off at A
+    expect(canVisit(order, 2)).toEqual({ ok: false, reason: 'van-full' });
+    expect(canVisit(order, 5)).toEqual({ ok: true });
+    order.pop(); // undo the pickup at B
+    expect(canVisit(order, 1)).toEqual({ ok: true });
+    expect(canVisit(order, 6)).toEqual({ ok: false, reason: 'not-picked-up' });
+  });
   it('finds a valid route that no other valid route beats', () => {
     for (const seed of [11, 12, 13]) {
       const p = generateRoute(mulberry32(seed));

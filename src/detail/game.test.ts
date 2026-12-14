@@ -3,11 +3,15 @@ import { existsSync } from 'node:fs';
 import { resolve } from 'node:path';
 import bank from './cars.json';
 import modelNames from './vehicles.json';
-import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round, type Vehicle } from './game.ts';
-import { CATEGORIES, clueFor, cropRect } from './clues.ts';
-import { dayNumber, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
+import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, freshRound, guessMake, guessVehicle, legacyCars, remainingMs, selectCars, shareText, startRound, suggestMakes, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleKey, vehicleLabel, VARIETY_START_DAY, type Car, type Round, type Vehicle } from './game.ts';
+import clueProfiles from './clues.json';
+import { CATEGORIES, clueFor, cropRect, useClueProfiles } from './clues.ts';
+import { PHOTO_WIDTHS, photoSrcset, photoVariant } from './photos.ts';
+import { dayNumber, firstVisit, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 
 const cars = bank as Car[];
+// main.ts loads clues.json lazily and hands it over the same way.
+useClueProfiles(clueProfiles);
 const makes = [...new Set(cars.map(c => c.make))];
 const catalogue = vehicleCatalogue(cars);
 const expandedCatalogue = vehicleCatalogue<Vehicle>([...cars, ...modelNames]);
@@ -70,6 +74,33 @@ describe('model identification', () => {
     expect(vehicleLabel(suggestVehicles('911 Carrera', catalogue)[0])).toBe('Porsche 911');
     expect(vehicleLabel(suggestVehicles('Toyota Supra Mk4', catalogue)[0])).toBe('Toyota Supra');
   });
+  it('ranks make and model prefixes before aliases, and names the alias it matched', () => {
+    const labels = (q: string) => suggestVehicleMatches(q, expandedCatalogue).map(m => vehicleLabel(m.car));
+    // "Mor" starts the Morris and Morgan makes; Kia's Picanto is only "Morning" elsewhere.
+    const mor = labels('Mor');
+    expect(mor[0]).toMatch(/^Mor(gan|ris) /);
+    const kia = mor.indexOf('Kia Picanto');
+    if (kia >= 0) expect(mor.slice(0, kia).every(label => label.startsWith('Mor'))).toBe(true);
+    const morn = suggestVehicleMatches('Morni', expandedCatalogue);
+    expect(vehicleLabel(morn[0].car)).toBe('Kia Picanto');
+    expect(morn[0].alias).toBe('Morning');
+    expect(suggestVehicleMatches('Morning', expandedCatalogue)[0]).toMatchObject({ alias: 'Morning' });
+    // Make typed in full, model begun, comes first.
+    expect(labels('Ford Fie')[0]).toBe('Ford Fiesta');
+    expect(suggestVehicleMatches('Ford Fie', expandedCatalogue)[0].alias).toBeUndefined();
+  });
+  it('orders the tiers: make+model prefix, model prefix, make prefix, alias, fuzzy', () => {
+    const v = (id: string, make: string, model: string, aliases: string[] = []): Vehicle => ({ id, make, model, aliases });
+    const pool = [
+      v('alias', 'Zeta', 'Quiet', ['Abacus']),
+      v('make', 'Abacor', 'One'),
+      v('model', 'Other', 'Abacon'),
+      v('full', 'Aba', 'Cab'),
+      v('typo', 'Nine', 'Abxac'),
+    ];
+    expect(suggestVehicleMatches('Abac', pool).map(m => m.car.id)).toEqual(['full', 'model', 'make', 'alias', 'typo']);
+    expect(suggestVehicleMatches('Abac', pool)[3].alias).toBe('Abacus');
+  });
   it('keeps different photographs out of the answer list and disambiguates shared names', () => {
     const one = { ...cars[0], model: 'Shared', aliases: ['First'] };
     const same = { ...one, id: 'extra-part', aliases: ['Second'] };
@@ -109,6 +140,20 @@ describe('thirty-second rounds', () => {
     expect(guessMake(r, 'Toyota', 'Toyota', 31_000)).toBe('closed');
     expect(r.outcome).toBe('timeout');
     expect(r.score).toBe(0);
+  });
+  it('gives relaxed practice rounds no practical time limit, in the same saved format', () => {
+    const memory = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
+    const p = loadProgress('relaxed-7', ['a', 'b', 'c', 'd', 'e']);
+    startRound(p.rounds[0], 1_000, true);
+    const dayLater = 1_000 + 86_400_000;
+    expect(expireRound(p.rounds[0], dayLater)).toBe(false);
+    expect(guessMake(p.rounds[0], 'Toyota', 'Toyota', dayLater)).toBe('correct');
+    saveProgress('relaxed-7', p);
+    expect(memory.has('in-detail:v1:relaxed-7')).toBe(true);
+    expect(loadProgress('relaxed-7', ['a', 'b', 'c', 'd', 'e']).rounds[0]).toEqual(p.rounds[0]);
+    expect(shareText(1, p.rounds, 'https://x.test/', true, true)).toContain('Relaxed practice');
+    expect(shareText(1, p.rounds, 'https://x.test/')).toContain('Thirty seconds each.');
   });
   it('keeps guesses, wider crop and deadline through a saved reload', () => {
     const memory = new Map<string, string>();
@@ -219,6 +264,18 @@ describe('bank and daily sets', () => {
     }
     expect(cropRect(cars[98], true)[2]).toBeGreaterThan(cars[98].crop[2] * 2);
   });
+  it('keeps the Morris Minor wider crop left of the "Minor 1000" script on the bonnet', () => {
+    const minor = cars.find(c => c.id === 'car-177')!;
+    const [x, , w] = cropRect(minor, true);
+    expect((x + w) * minor.width).toBeLessThan(615); // The script starts at about x = 630px.
+  });
+  it('credits photographers by name, without file names or upload boilerplate', () => {
+    for (const car of cars) {
+      expect(car.author, car.id).not.toMatch(/\.(jpe?g|png|webp|gif|tiff?|svg)\b/i);
+      expect(car.author, car.id).not.toMatch(/derivative work|original uploader|\(talk\)|\n/i);
+      expect(car.author.trim(), car.id).not.toBe('');
+    }
+  });
   it('resumes a v1 practice set with its saved cars, attempts and deadline, under the model rules', () => {
     const memory = new Map<string, string>();
     vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
@@ -233,6 +290,23 @@ describe('bank and daily sets', () => {
     expect(loadProgress('practice-123', oldIds).answerMode).toBe('model');
     const fresh = loadProgress('practice-new', selectCars(cars, 999).map(c => c.id), cars.map(c => c.id));
     expect(fresh.answerMode).toBe('model');
+  });
+});
+
+describe('responsive photos', () => {
+  it('has every smaller copy that srcset lists, with the photo’s own shape', () => {
+    for (const car of cars) {
+      const set = photoSrcset(car).split(', ');
+      expect(set.at(-1)).toBe(`${car.image} ${car.width}w`);
+      for (const w of PHOTO_WIDTHS.filter(w => w < car.width)) {
+        expect(set).toContain(`${photoVariant(car.image, w)} ${w}w`);
+        expect(existsSync(resolve('public', photoVariant(car.image, w).slice(1)))).toBe(true);
+      }
+    }
+  });
+
+  it('never lists a copy wider than the original', () => {
+    expect(photoSrcset({ image: '/cars/x.webp', width: 600 })).toBe('/cars/x-320w.webp 320w, /cars/x.webp 600w');
   });
 });
 
@@ -254,5 +328,19 @@ describe('statistics', () => {
     expect(loadProgress('day-1', ['a', 'b', 'c', 'd', 'e']).rounds.every(r => r.deadline === null)).toBe(true);
     expect(saveProgress('day-1', loadProgress('day-1', []))).toBe(false);
     expect(() => recordFinish(1, done())).not.toThrow();
+  });
+  it('opens How to play on the first visit only, under the in-detail:v1: prefix', () => {
+    const memory = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
+    expect(firstVisit()).toBe(true);
+    expect(memory.get('in-detail:v1:help-seen')).toBe('true');
+    expect(firstVisit()).toBe(false);
+  });
+  it('keeps How to play shut for a returning player whose saves predate the flag', () => {
+    const memory = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
+    recordFinish(3, done());
+    expect(firstVisit()).toBe(false);
+    expect(memory.get('in-detail:v1:help-seen')).toBe('true');
   });
 });

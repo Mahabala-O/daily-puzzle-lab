@@ -1,7 +1,8 @@
 import { judge, keyFor } from './match.ts';
 import { TIER_MULTIPLIER, type Answer, type Round } from './rounds.ts';
+import { CLUE_COUNT } from './daily.ts';
 
-export const CLUE_COUNT = 5;
+export { CLUE_COUNT };
 export const MAX_PICKS = 3;
 
 export type EntryKind = 'pick' | 'near' | 'wrong' | 'fits';
