@@ -1,30 +1,30 @@
-/* Squint · shared "lab instrument" look: a calm grey case, black ink, one orange.
+/* Squint · shared "lab instrument" look: a near-white case, black ink, one orange.
    Used by the hub and every game; each game adds its own drawings on top. */
 
 :root {
-  --case: #e9e8e3;
-  --panel: #f7f6f2;
-  --well: #efeee9;
-  --well-line: #dedcd5;
-  --line: #d4d2cb;
+  --case: #fafafa;
+  --panel: #ffffff;
+  --well: #f4f4f4;
+  --well-line: #e5e5e5;
+  --line: #dedede;
   --ink: #161616;
-  --ink-2: #55534d;
-  --muted: #66645d;
-  --faint: #9b998f; /* borders, dashes and art only: too light for text */
+  --ink-2: #525252;
+  --muted: #636363;
+  --faint: #a3a3a3; /* borders, dashes and art only: too light for text */
   --accent: #ff5a1f; /* decoration: art, bars, rings, focus. Never behind or as small text. */
   --accent-text: #a8340a; /* orange words on case, panel, well and strip (>= 4.5:1) */
-  --primary: #c9440f; /* orange surfaces that carry text: primary buttons, chips (white text 4.86:1) */
-  --primary-hover: #b23b0c;
+  --primary: #ff5a1f; /* orange surfaces that carry text: primary buttons, chips (white text, 3.1:1 by choice) */
+  --primary-hover: #ef4d12;
   --primary-ink: #ffffff;
   --accent-soft: rgba(255, 90, 31, 0.16);
   --display: #161616;
-  --display-ink: #f7f6f2;
-  --display-muted: #b4b2aa;
-  --display-line: #3a3935; /* outlines on the dark result panel */
-  --display-well: #232320; /* a sunken box on the dark result panel */
+  --display-ink: #fafafa;
+  --display-muted: #b5b5b5;
+  --display-line: #3a3a3a; /* outlines on the dark result panel */
+  --display-well: #232323; /* a sunken box on the dark result panel */
   --drink: rgba(255, 90, 31, 0.78);
   --drink-top: #ff8a5c;
-  --strip: #d9d8d2;
+  --strip: #eeeeee;
   --chip: #ffffff;
   --shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
   --shadow-lift: 0 10px 30px rgba(0, 0, 0, 0.08); /* a card lifting on hover */
@@ -34,29 +34,29 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --case: #121211;
-    --panel: #1c1c1a;
-    --well: #232320;
-    --well-line: #2f2e2a;
-    --line: #33322e;
-    --ink: #efeee9;
-    --ink-2: #c3c1b9;
-    --muted: #a09e95;
-    --faint: #6b6963;
+    --case: #121212;
+    --panel: #1c1c1c;
+    --well: #232323;
+    --well-line: #2f2f2f;
+    --line: #333333;
+    --ink: #ededed;
+    --ink-2: #c2c2c2;
+    --muted: #a0a0a0;
+    --faint: #6b6b6b;
     --accent: #ff6a33;
     --accent-text: #ff8b5f;
-    --primary: #cc4712;
-    --primary-hover: #b53c0c;
+    --primary: #ff6a33;
+    --primary-hover: #f25a22;
     --accent-soft: rgba(255, 106, 51, 0.2);
-    --display: #0b0b0a;
-    --display-ink: #efeee9;
-    --display-muted: #9b998f;
-    --display-line: #33322e;
-    --display-well: #1a1a18;
+    --display: #0b0b0b;
+    --display-ink: #ededed;
+    --display-muted: #9b9b9b;
+    --display-line: #333333;
+    --display-well: #1a1a1a;
     --drink: rgba(255, 106, 51, 0.75);
     --drink-top: #ff8d63;
-    --strip: #252522;
-    --chip: #33322e;
+    --strip: #252525;
+    --chip: #333333;
     --shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
     --shadow-lift: 0 10px 30px rgba(0, 0, 0, 0.4);
     --shadow-pop: 0 8px 24px rgba(0, 0, 0, 0.5);
