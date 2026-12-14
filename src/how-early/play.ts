@@ -11,6 +11,7 @@ import {
   type PlayRecord,
 } from './daily.ts';
 import { h } from '../dom.ts';
+import { frameDate, frameFooter, frameHeader, frameNav, frameRounds, frameTotal } from '../lab.ts';
 import {
   CLUE_COUNT,
   MAX_PICKS,
@@ -51,9 +52,9 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
 
   /* ------------------------------------------------------------ shell */
 
-  const dateLabel = new Date().toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
   const totalEl = h('span');
-  const strip = h('ol', { class: 'rounds picks', 'aria-label': 'Your picks' });
+  const strip = frameRounds('Your picks');
+  strip.classList.add('picks');
   const firstVisit = !isPractice && record?.played === 0 && state.log.length === 0;
   const rules = h(
     'details',
@@ -68,30 +69,26 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       h('li', {}, 'A wrong guess opens the next clue. Bank your points whenever you like.'),
       h('li', {}, 'At the end you see every answer on the list, and how other players answered.'),
     ),
-  );
+  ) as HTMLDetailsElement;
   const list = h('ol', { class: 'clues', 'aria-label': 'Clues' });
   const play = h('aside', { class: 'panel' });
   const answersBox = h('section', { class: 'card answers', 'aria-label': 'All answers' });
   const announcer = h('p', { class: 'sr-only', 'aria-live': 'polite' });
   root.append(
-    h('a', { class: 'crumb', href: '../' }, '← All puzzles'),
-    h('header', { class: 'top' },
-      h('div', { class: 'brand' },
-        h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'How Early?'),
-        h('span', { class: 'no' }, isPractice ? label : `${label} · ${dateLabel}`)),
-      strip,
-      h('div', { class: 'total', 'aria-label': 'Score' }, totalEl, h('small', {}, 'points'))),
+    frameNav({ home: '../', stats: '../stats/#early' }),
+    frameHeader('How Early?', isPractice ? label : `${label} · ${frameDate()}`, frameTotal(totalEl, 'points', 'Score')),
+    strip,
     h('main', { class: 'card he' },
       h('header', { class: 'round-head' },
         h('div', { class: 'kicker' }, 'Hidden category', h('span', { class: 'rule' }, 'earlier and rarer scores more')),
-        h('h2', {}, 'Name something that fits'),
-        h('p', { class: 'ask' }, 'The clues start cryptic and get plainer. Guess the category as early as you dare, and pick answers nobody else thinks of.'),
-        rules),
+        h('h2', {}, 'Name something that fits')),
       h('div', { class: 'stage' }, list),
-      play),
+      play,
+      // After the clues and the answer box in reading order, so a phone shows the first clue and the field first.
+      rules),
     answersBox,
     announcer,
-    h('footer', { class: 'foot' }, h('span', {}, 'A hidden category, every day.'), h('a', { href: '../stats/' }, 'Your stats')),
+    frameFooter('A hidden category, every day.'),
   );
 
   /* ----------------------------------------------------------- render */
@@ -112,10 +109,10 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       const p = mine[i];
       const a = p?.answerId ? answerById.get(p.answerId) : undefined;
       return p && a
-        ? h('li', { class: `done ${a.tier}`, title: `${a.label}: ${TIER_NAME[a.tier]} ×${TIER_MULTIPLIER[a.tier]}` },
+        ? h('li', { class: `finished solved ${a.tier}`, title: `${a.label}: ${TIER_NAME[a.tier]} ×${TIER_MULTIPLIER[a.tier]}` },
             h('i', { class: `tier-dot ${a.tier}`, 'aria-hidden': 'true' }),
             h('span', { class: 'nm' }, a.label), h('span', { class: 'sc' }, `+${p.points}`))
-        : h('li', { class: i === mine.length && state.status === 'playing' ? 'now' : 'next' },
+        : h('li', { class: i === mine.length && state.status === 'playing' ? 'current' : '', 'aria-current': i === mine.length && state.status === 'playing' ? 'step' : false },
             h('i', { class: 'tier-dot empty', 'aria-hidden': 'true' }), h('span', { class: 'nm' }, `Pick ${i + 1}`));
     }));
   }
@@ -185,6 +182,9 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
     const bankBtn = h('button', { type: 'button', class: 'secondary' }, score ? `Bank ${score}` : 'Give up');
 
     const suggestBox = suggestion ? suggestPanel(suggestion) : null;
+    // While "Did you mean…?" waits for an answer, Yes and No are the only actions.
+    const guessBtn = h('button', { type: 'submit', class: 'primary', hidden: !!suggestion }, 'Guess');
+    const otherActions = h('div', { class: 'two', hidden: !!suggestion }, revealBtn, bankBtn);
     const form = h(
       'form',
       { class: 'guess' },
@@ -192,8 +192,8 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       h('label', { for: 'guess', class: 'sr-only' }, 'Your answer'),
       input,
       suggestBox,
-      h('button', { type: 'submit', class: 'primary' }, 'Guess'),
-      h('div', { class: 'two' }, revealBtn, bankBtn),
+      guessBtn,
+      otherActions,
       h('p', { class: 'flash', 'aria-live': 'polite' }, flash),
     );
 
@@ -201,6 +201,8 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
       if (suggestion && input.value !== suggestion.text) {
         suggestion = null;
         suggestBox?.remove();
+        guessBtn.hidden = false;
+        otherActions.hidden = false;
       }
     });
     form.addEventListener('submit', (e) => {
@@ -270,6 +272,8 @@ export function renderPlay(root: HTMLElement, params: URLSearchParams): void {
     }
     state = result.state;
     persist();
+    // The rules have done their job once a guess is in; keep the clues and field near the top.
+    rules.open = false;
     announce(o);
     if (state.status === 'done') onFinish();
     render();

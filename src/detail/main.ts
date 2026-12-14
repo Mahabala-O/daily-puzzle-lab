@@ -1,4 +1,4 @@
-import '../lab.ts';
+import { frameDate, frameFooter, frameHeader, frameNav, frameRounds, frameTotal } from '../lab.ts';
 import './style.css';
 import { h } from '../dom.ts';
 import { s } from '../close/ui.ts';
@@ -27,7 +27,8 @@ const answerNoun = 'cars';
 const root = document.querySelector<HTMLDivElement>('#app')!;
 root.classList.add('detail-app');
 const announcer = h('div', { class: 'sr-only', 'aria-live': 'polite', 'aria-atomic': 'true' });
-const strip = h('ol', { class: 'detail-rounds', 'aria-label': 'Five rounds' });
+const strip = frameRounds('Five rounds');
+strip.classList.add('detail-rounds');
 const total = h('span', {}, '0');
 const main = h('main', { class: 'detail-game' });
 const narrowScreen = () => matchMedia('(max-width: 600px)').matches;
@@ -58,26 +59,17 @@ const icon = (kind: 'check' | 'cross' | 'clock') => s('svg', { viewBox: '0 0 24 
   kind === 'check' ? s('path', { d: 'm5 12 4 4 10-10' }) : kind === 'cross' ? s('path', { d: 'm6 6 12 12M18 6 6 18' }) : s('g', {}, s('circle', { cx: 12, cy: 12, r: 9 }), s('path', { d: 'M12 6v6l4 2' })));
 
 root.append(
-  h('nav', { class: 'detail-nav', 'aria-label': 'Puzzle navigation' },
-    h('a', { href: '../' }, 'All puzzles'),
-    h('a', { href: '#your-stats', id: 'stats-link' }, 'Your stats')),
-  h('header', { class: 'top detail-top' },
-    h('div', { class: 'brand' }, h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'In Detail'),
-      h('p', { class: 'detail-date' }, practice ? 'Practice · doesn’t affect your stats' : `Nº ${today} · ${new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })}`)),
-    h('div', { class: 'total' }, total, h('small', {}, 'of 500 points'))),
+  frameNav({ home: '../', stats: '../stats/#detail' }),
+  frameHeader('In Detail', practice ? 'Practice · doesn’t affect your stats' : `Nº ${today} · ${frameDate()}`, frameTotal(total, 'of 500 points', 'Score')),
   strip, main, storageNote,
   h('details', { class: 'detail-help' }, h('summary', {}, 'How to play'),
     h('p', {}, 'Five details, five cars. Name the model, or type the make and model. A unique model name is enough; make-only answers don’t count. Choose a suggestion to complete the name. You have 30 seconds and three guesses per car.'),
     h('p', {}, 'Start at 100 points. Each wrong answer costs 30 points; a wider crop costs 20. A correct answer is worth at least 20. A skip or timeout scores zero. The timer keeps running if you leave or reload the page.'),
     h('p', {}, `${photographedModels.length} models and ${cars.length} photographed details, from everyday cars old and new to performance and special cars. A new daily set arrives at local midnight. Stats stay in this browser; practice doesn’t count.`)),
   statsHost,
-  h('footer', { class: 'foot' }, h('span', {}, 'Small details. Big giveaways.'), h('a', { href: '../' }, 'Squint')),
+  frameFooter('Small details. Big giveaways.'),
   announcer,
 );
-document.querySelector('#stats-link')!.addEventListener('click', () => {
-  const details = document.querySelector<HTMLDetailsElement>('#your-stats');
-  if (details) details.open = true;
-});
 
 let clockFace: HTMLElement | null = null;
 let clockBar: HTMLElement | null = null;
@@ -291,7 +283,7 @@ function renderStats() {
   const wasOpen = document.querySelector<HTMLDetailsElement>('#your-stats')?.open ?? false;
   const stats = loadStats();
   const streak = stats.lastDay >= today - 1 ? stats.streak : 0;
-  const details = h('details', { id: 'your-stats', class: 'detail-stats', open: wasOpen }, h('summary', {}, 'Your stats'),
+  const details = h('details', { id: 'your-stats', class: 'detail-stats', open: wasOpen }, h('summary', {}, 'This game’s stats'),
     h('p', { class: 'stats-explanation' }, 'Daily games, saved in this browser. Practice doesn’t count.'),
     h('p', { class: 'stats-explanation' }, h('a', { class: 'daily-link', href: '../stats/#detail' }, 'View all your Squint stats')),
     h('dl', { class: 'stats-grid' }, ...[
@@ -320,15 +312,17 @@ function showSummary() {
   });
   const countdown = h('span', { class: 'mono' }, formatCountdown(msUntilTomorrow()));
   const interval = setInterval(() => { if (!countdown.isConnected) return clearInterval(interval); countdown.textContent = formatCountdown(msUntilTomorrow()); }, 1000);
-  main.append(h('section', { class: 'summary-content' }, h('h2', { tabindex: '-1' }, found === 5 ? 'An eye for every detail.' : found >= 3 ? 'You know your cars.' : 'It’s all in the details.'),
-    h('p', { class: 'summary-line' }, `${found} of 5 ${answerNoun} found · ${practice ? 'practice complete' : 'today’s set complete'}`),
-    h('ol', { class: 'detail-breakdown' }, ...set.map((car, i) => h('li', {}, h('img', { src: car.image, alt: '', loading: 'lazy' }),
-      h('div', {}, h('strong', {}, car.model), h('span', {}, car.make), h('small', {}, progress.rounds[i].outcome === 'correct' ? 'Found it' : progress.rounds[i].outcome === 'timeout' ? 'Time ran out' : progress.rounds[i].outcome === 'skipped' ? 'Skipped' : 'Three guesses used')),
-      h('span', { class: 'breakdown-score' }, `${progress.rounds[i].score}`))))),
+  // Heading, then score and Copy result, then the breakdown: on a phone the share action sits above the fold.
+  main.append(
+    h('header', { class: 'summary-head' }, h('h2', { tabindex: '-1' }, found === 5 ? 'An eye for every detail.' : found >= 3 ? 'You know your cars.' : 'It’s all in the details.'),
+      h('p', { class: 'summary-line' }, `${found} of 5 ${answerNoun} found · ${practice ? 'practice complete' : 'today’s set complete'}`)),
     h('aside', { class: 'summary-actions' }, h('p', { class: 'summary-score' }, String(score), h('span', {}, '/500')), copy, shared,
       h('a', { class: 'secondary link', href: `?practice=${Date.now() % 2_147_483_647}` }, 'Play a practice set'),
       practice ? h('a', { class: 'daily-link', href: './' }, 'Back to today’s game') : dayNumber() !== today
-        ? h('a', { class: 'daily-link', href: './' }, 'A new daily set is ready') : h('p', { class: 'next-set' }, 'Next daily set in ', countdown)));
+        ? h('a', { class: 'daily-link', href: './' }, 'A new daily set is ready') : h('p', { class: 'next-set' }, 'Next daily set in ', countdown)),
+    h('ol', { class: 'detail-breakdown', 'aria-label': 'Your five cars' }, ...set.map((car, i) => h('li', {}, h('img', { src: car.image, alt: '', loading: 'lazy' }),
+      h('div', {}, h('strong', {}, car.model), h('span', {}, car.make), h('small', {}, progress.rounds[i].outcome === 'correct' ? 'Found it' : progress.rounds[i].outcome === 'timeout' ? 'Time ran out' : progress.rounds[i].outcome === 'skipped' ? 'Skipped' : 'Three guesses used')),
+      h('span', { class: 'breakdown-score' }, `${progress.rounds[i].score}`)))));
   (main.querySelector('h2') as HTMLElement).focus({ preventScroll: true });
 }
 

@@ -1,9 +1,10 @@
 /* Squint hub: one card per game. */
 
-.hub-top { grid-template-columns: 1fr auto; }
 .intro { color: var(--ink-2); font-size: 17px; max-width: 40em; margin-top: -4px; }
 
 .games { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 18px; }
+/* All three games side by side once there is room, so no half-empty row. */
+@media (min-width: 1040px) { .games { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .game {
   display: grid; grid-template-rows: auto 1fr; color: inherit; text-decoration: none;
   background: var(--panel); border-radius: 18px; box-shadow: inset 0 0 0 1px var(--line); overflow: hidden;
@@ -57,5 +58,4 @@
   .stats-link { flex-wrap: wrap; gap: 4px 12px; }
   .stats-link .kicker { width: 100%; }
   .stats-link .go { margin-left: auto; }
-  .hub-top { grid-template-columns: 1fr auto; }
-}
+  }

@@ -1,4 +1,4 @@
-import '../lab.ts';
+import { frameFooter, frameHeader, frameNav, frameTotal } from '../lab.ts';
 import './style.css';
 
 import { h, type Child } from '../dom.ts';
@@ -331,17 +331,14 @@ function render() {
 
 const totalGames = history.close.length + history.early.length + history.detail.length;
 root.append(
-  h('a', { class: 'crumb', href: '../' }, '← All puzzles'),
-  h('header', { class: 'top hub-top' },
-    h('div', { class: 'brand' },
-      h('h1', {}, h('span', { class: 'dot', 'aria-hidden': 'true' }), 'Your stats'),
-      h('span', { class: 'no' }, 'Every game you’ve finished in this browser')),
-    h('div', { class: 'total', 'aria-label': 'Games finished' }, String(totalGames), h('small', {}, totalGames === 1 ? 'game finished' : 'games finished'))),
+  frameNav({ home: '../' }),
+  frameHeader('Your stats', 'Every game you’ve finished in this browser',
+    frameTotal(h('span', {}, String(totalGames)), totalGames === 1 ? 'game finished' : 'games finished', 'Games finished')),
   overview(),
   h('div', { class: 'range-row' }, h('span', { class: 'kicker' }, 'Showing'), filter),
   body,
   historySection(),
   backupSection(),
-  h('footer', { class: 'foot' }, h('span', {}, 'Stats update as soon as you finish a puzzle.'), h('a', { href: '../' }, '← All puzzles')),
+  frameFooter('Stats update as soon as you finish a puzzle.'),
 );
 render();

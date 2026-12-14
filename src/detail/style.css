@@ -1,17 +1,7 @@
 .detail-app { --detail-accent: var(--accent-text); }
 .detail-app ::selection { background: var(--primary); color: var(--primary-ink); }
 .detail-app { scrollbar-color: var(--faint) var(--case); }
-.detail-nav { display: flex; justify-content: space-between; font-size: 14px; }
-.detail-nav a, .daily-link { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
-.detail-top { grid-template-columns: 1fr auto; }
-.detail-top .brand h1 { font-size: 38px; }
-.detail-date { margin: 8px 0 0 24px; color: var(--ink-2); font-size: 14px; }
-.detail-top .total { font-size: 34px; letter-spacing: -0.03em; }
-.detail-rounds { list-style: none; display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
-.detail-rounds li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 2px solid var(--line); color: var(--ink-2); }
-.detail-rounds .current { border-color: var(--accent); color: var(--ink); }
-.detail-rounds .finished { border-color: var(--ink-2); }
-.detail-rounds .solved { border-color: var(--accent); }
+.daily-link { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
 .round-number { font: 500 16px 'DM Mono', monospace; font-variant-numeric: tabular-nums; }
 .round-caption { font-size: 14px; }
 .detail-game { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .85fr); gap: 34px; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; align-items: center; }
@@ -85,8 +75,11 @@
 .distribution-bar { display: block; position: relative; background: var(--well); min-height: 28px; }
 .distribution-bar::before { content: ''; position: absolute; inset: 0 auto 0 0; width: var(--bar); background: var(--line); }
 .distribution-bar span { position: relative; display: block; padding: 4px 10px; color: var(--ink); }
-.detail-summary { align-items: start; }
-.summary-content h2 { font-size: 34px; letter-spacing: -.03em; line-height: 1.1; text-wrap: balance; }
+.detail-summary { align-items: start; grid-template-areas: 'head actions' 'list actions'; grid-template-rows: auto 1fr; row-gap: 0; }
+.summary-head { grid-area: head; }
+.detail-summary .detail-breakdown { grid-area: list; }
+.detail-summary .summary-actions { grid-area: actions; }
+.summary-head h2 { font-size: 34px; letter-spacing: -.03em; line-height: 1.1; text-wrap: balance; }
 .summary-line { margin-top: 10px; color: var(--ink-2); }
 .detail-breakdown { list-style: none; display: grid; margin-top: 24px; }
 .detail-breakdown li { display: flex; gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
@@ -121,11 +114,6 @@
 }
 @media (max-width: 600px) {
   #app.detail-app { gap: 14px; padding: 16px 16px 28px; }
-  .detail-top .brand h1 { font-size: 30px; }
-  .detail-top .total { font-size: 28px; }
-  .detail-date { margin-left: 0; font-size: 13px; }
-  .detail-rounds { gap: 5px; }
-  .detail-rounds li { padding: 7px 3px; justify-content: center; gap: 5px; }
   .round-caption { font-size: 12px; }
   .detail-rounds li:not(.finished):not(.current) .round-caption { display: none; }
   .detail-game { grid-template-columns: 1fr; gap: 16px; padding: 14px; }
@@ -148,7 +136,10 @@
   .detail-controls .reveal-make { font-size: 34px; }
   .is-revealed .detail-photo { max-height: 36vh; width: min(100%, 36vh); }
   .earned { font-size: 48px; margin: 0; }
-  .summary-content h2 { font-size: 29px; }
+  .summary-head h2 { font-size: 29px; }
+  .detail-summary { grid-template-areas: 'head' 'actions' 'list'; grid-template-rows: none; }
+  .detail-summary .summary-actions { margin-top: 18px; }
+  .detail-summary .detail-breakdown { margin-top: 8px; }
   .summary-score { font-size: 60px; }
   .stats-grid { gap: 20px 12px; }
   .stats-grid dd { font-size: 26px; }

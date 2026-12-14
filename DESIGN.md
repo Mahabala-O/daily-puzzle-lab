@@ -159,7 +159,7 @@ components:
 
 The existing implementation calls this a “lab instrument”: a grey case, dark ink and one orange accent. Inter Tight carries instructions and headings; DM Mono carries measurements, scores and progress. This is a code-derived record of the established system, not a newly approved visual direction.
 
-The hub and games share the same shell, panels, controls and ambient-light theme. Each game adds its own subject matter within that case. In Detail adds photography and a make combobox; its darker orange text accent and ink-filled primary button are local variants.
+The hub, every game and the stats page share one page frame (taken from In Detail, built by the `frame*` helpers in `src/lab.ts`), panels, controls and ambient-light theme. Each game adds its own subject matter within that case. In Detail adds photography and a make combobox; its darker orange text accent and ink-filled primary button are local variants.
 
 **Key Characteristics:**
 - Grey case, lighter panels and inset wells.
@@ -225,7 +225,9 @@ Hub status chips use compact DM Mono. New games use primary fill, in-progress ga
 
 ### Navigation
 
-Shared round navigation is a strip with small rounded items and an elevated active chip. At 820px it occupies the full next row and hides the round name. Breadcrumbs use compact DM Mono. In Detail instead uses five equal columns with a bottom rule: orange for current/solved, secondary ink for finished. Its text links stay underlined and its navigation captions compact at 600px.
+Every page wears the same frame, from In Detail: a top nav with underlined text links (“All puzzles” left, “Your stats” right, linking to the game's section of /stats/), the title with its orange dot, a date line in body type indented under the title (“Nº 16 · 14 December”; the hub shows the weekday instead of a number), the running total on the right, and a footer with a one-line tagline and a “Squint” link home. The hub drops “All puzzles”; the stats page drops “Your stats”.
+
+Round progress is an underlined strip of equal columns under the header: a 2px bottom rule in `line`, orange for current and solved, `ink-2` for finished. Each game keeps its own items in it (In Detail's numbers and captions, How Early's three picks, Close Enough's round icons and scores). At 600px the items centre and shorten. Breadcrumbs in compact DM Mono remain only on How Early's internal `?all` review page.
 
 ### Game feedback
 
