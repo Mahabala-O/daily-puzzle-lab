@@ -9,10 +9,13 @@ colors:
   line: "#d4d2cb"
   ink: "#161616"
   ink-2: "#55534d"
-  muted: "#77756e"
+  muted: "#66645d"
   faint: "#9b998f"
   accent: "#ff5a1f"
-  accent-ink: "#ffffff"
+  accent-text: "#a8340a"
+  primary: "#c9440f"
+  primary-hover: "#b23b0c"
+  primary-ink: "#ffffff"
   accent-soft: "rgba(255, 90, 31, 0.16)"
   display: "#161616"
   display-ink: "#f7f6f2"
@@ -28,10 +31,13 @@ colors:
   line-dark: "#33322e"
   ink-dark: "#efeee9"
   ink-2-dark: "#c3c1b9"
-  muted-dark: "#8f8d86"
+  muted-dark: "#a09e95"
   faint-dark: "#6b6963"
   accent-dark: "#ff6a33"
   accent-soft-dark: "rgba(255, 106, 51, 0.2)"
+  accent-text-dark: "#ff8b5f"
+  primary-dark: "#cc4712"
+  primary-hover-dark: "#b53c0c"
   display-dark: "#0b0b0a"
   display-ink-dark: "#efeee9"
   display-muted-dark: "#9b998f"
@@ -39,8 +45,6 @@ colors:
   drink-top-dark: "#ff8d63"
   strip-dark: "#252522"
   chip-dark: "#33322e"
-  detail-accent: "#bd3b0b"
-  detail-accent-dark: "#ff8b5f"
 typography:
   body:
     fontFamily: "Inter Tight, system-ui, sans-serif"
@@ -105,8 +109,8 @@ spacing:
   32: "32px"
 components:
   button-primary:
-    backgroundColor: "{colors.accent}"
-    textColor: "{colors.accent-ink}"
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.primary-ink}"
     rounded: "{rounded.10}"
     padding: "14px 16px"
   button-detail-primary:
@@ -115,7 +119,7 @@ components:
     rounded: "{rounded.10}"
     padding: "14px 16px"
   button-detail-primary-hover:
-    backgroundColor: "{colors.detail-accent}"
+    backgroundColor: "{colors.accent-text}"
     textColor: "{colors.panel}"
   button-secondary:
     backgroundColor: "{colors.well}"
@@ -132,8 +136,8 @@ components:
     textColor: "{colors.ink}"
     rounded: "{rounded.18}"
   status-new:
-    backgroundColor: "{colors.accent}"
-    textColor: "{colors.accent-ink}"
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.primary-ink}"
     rounded: "{rounded.8}"
     padding: "7px 12px"
   game-card:
@@ -167,13 +171,13 @@ The hub and games share the same shell, panels, controls and ambient-light theme
 
 ### Primary
 
-`accent` is the orange identity, focus and game-state color. `accent-soft` supports selected pips and diagram fills; `accent-ink` is its button text. In Detail uses its local `detail-accent` for feedback, urgency and hover text treatments. It does not replace the shared orange.
+`accent` is the bright orange identity used for decoration only: drawings, bars, rings, dots and the focus outline. It never sits behind text or colours small text, because white on it is 3.1:1. `primary` is the darker orange for every orange surface that carries text (primary buttons, the hub's new-game chip, How Early's own picks and active value, Close Enough's visited stops and top stone), with `primary-ink` white text at 4.5:1 or better in both themes; `primary-hover` darkens it on hover. `accent-text` is orange used as words (warnings, point gains, error notes, labels in diagrams) and passes 4.5:1 on case, panel, well and strip. In Detail's `--detail-accent` is an alias of `accent-text`. `accent-soft` supports selected pips and diagram fills.
 
 ### Neutral
 
-`case` is the page; `panel` is the main card; `well` is an inset area. `line` and `well-line` separate surfaces. `ink`, `ink-2`, `muted` and `faint` form the content hierarchy. `display`, `display-ink` and `display-muted` form the dark result panel. `strip` and `chip` form round navigation. `drink` and `drink-top` are established illustration colors rather than general interface accents.
+`case` is the page; `panel` is the main card; `well` is an inset area. `line` and `well-line` separate surfaces. `ink`, `ink-2` and `muted` form the text hierarchy, and all pass 4.5:1 on case, panel and well. `faint` is for borders, dashes and drawings only, never text. Text on the `strip` uses `ink-2`, since `muted` is below 4.5:1 there. `display`, `display-ink` and `display-muted` form the dark result panel. `strip` and `chip` form round navigation. `drink` and `drink-top` are established illustration colors rather than general interface accents.
 
-Unsuffixed frontmatter colors are the light values; `-dark` records the exact dark overrides. Dark mode follows `prefers-color-scheme: dark` unless the root has `data-theme='light'`. Unchanged tokens, including `accent-ink`, retain their light declaration.
+Unsuffixed frontmatter colors are the light values; `-dark` records the exact dark overrides. Dark mode follows `prefers-color-scheme: dark` unless the root has `data-theme='light'`. Unchanged tokens, including `primary-ink`, retain their light declaration.
 
 **The Shared Case Rule.** Use the shared semantic surface and text variables across the hub and games; game-specific variants stay local.
 
@@ -205,7 +209,7 @@ Large cards have rounded corners (18px shared, 16px for In Detail and narrow sha
 
 ### Buttons
 
-Shared primary buttons use orange with `accent-ink` text, bold body type, the frontmatter padding and a brightness hover. Secondary buttons use the well surface with an inset line, stronger border on hover and bold body type. Enabled buttons move down 1px on activation; disabled buttons use 0.4 opacity. In Detail’s primary uses ink with panel text, changes to its local text accent on hover, has a 48px minimum height and uses 0.48 disabled opacity. These variants coexist.
+Shared primary buttons use `primary` with `primary-ink` text, bold body type, the frontmatter padding and a `primary-hover` hover. Secondary buttons use the well surface with an inset line, stronger border on hover and bold body type. Enabled buttons move down 1px on activation; disabled buttons use 0.4 opacity. In Detail’s primary uses ink with panel text, changes to its local text accent on hover, has a 48px minimum height and uses 0.48 disabled opacity. These variants coexist.
 
 ### Inputs / Fields
 
@@ -217,7 +221,7 @@ The hub card combines an illustration well and a text region, clipped to its rou
 
 ### Chips
 
-Hub status chips use compact DM Mono. New games use accent fill, in-progress games ink fill and completed games well fill with an inset line. How Early’s answer chips use pill corners, a well background and inset border; the player’s own entries use accent fill.
+Hub status chips use compact DM Mono. New games use primary fill, in-progress games ink fill and completed games well fill with an inset line. How Early’s answer chips use pill corners, a well background and inset border; the player’s own entries use primary fill.
 
 ### Navigation
 

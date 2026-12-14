@@ -4,7 +4,7 @@
 
 .picks li { min-width: 0; max-width: 190px; }
 .picks .nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.picks li.done .sc { color: var(--accent); }
+.picks li.done .sc { color: var(--accent-text); }
 
 .tier-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; flex: none; border: 2px solid var(--ink); }
 .tier-dot.common { background: transparent; }
@@ -26,8 +26,8 @@
 .clue .n { width: 34px; height: 34px; border-radius: 8px; display: grid; place-items: center; background: var(--ink); color: var(--panel); font: 500 16px 'DM Mono', monospace; }
 .clue p { font-size: 17px; line-height: 1.4; }
 .clue.locked { background: transparent; border-style: dashed; border-color: var(--line); }
-.clue.locked .n { background: transparent; color: var(--faint); box-shadow: inset 0 0 0 1.5px var(--line); }
-.clue .lock { font: 400 13px 'DM Mono', monospace; color: var(--faint); }
+.clue.locked .n { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1.5px var(--line); }
+.clue .lock { font: 400 13px 'DM Mono', monospace; color: var(--muted); }
 .clue.unused { opacity: 0.6; }
 .clue.unused em { font-style: normal; font: 400 12px 'DM Mono', monospace; color: var(--muted); }
 
@@ -47,8 +47,8 @@
 .meter-box .readout-value small { font: 500 16px 'Inter Tight', sans-serif; color: var(--muted); letter-spacing: 0; }
 .value-meter { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
 .value-meter span { height: 30px; border-radius: 6px; display: grid; place-items: center; font: 500 13px 'DM Mono', monospace; background: var(--well); color: var(--muted); box-shadow: inset 0 0 0 1px var(--line); }
-.value-meter span.on { background: var(--accent); color: var(--accent-ink); box-shadow: none; }
-.value-meter span.gone { background: transparent; color: var(--faint); box-shadow: inset 0 0 0 1px var(--well-line); text-decoration: line-through; }
+.value-meter span.on { background: var(--primary); color: var(--primary-ink); box-shadow: none; }
+.value-meter span.gone { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 1px var(--well-line); text-decoration: line-through; }
 .tiers-key { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--muted); }
 .tiers-key span { display: inline-flex; align-items: center; gap: 5px; }
 .tiers-key .tier-dot { width: 10px; height: 10px; }
@@ -60,7 +60,7 @@
 }
 .guess input[type='text']:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .secondary.armed { background: var(--ink); color: var(--panel); }
-.flash { font-size: 13px; color: var(--accent); min-height: 1.2em; }
+.flash { font-size: 13px; color: var(--accent-text); min-height: 1.2em; }
 .suggest { background: var(--well); border: 1px solid var(--well-line); border-radius: 10px; padding: 12px; display: grid; gap: 10px; font-size: 14px; }
 .small { padding: 10px 8px; font-size: 14px; }
 
@@ -81,15 +81,15 @@
 .tier-group h3 { font: 500 12px 'DM Mono', monospace; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
 .chips { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; background: var(--well); box-shadow: inset 0 0 0 1px var(--line); font-size: 14px; }
-.chip.mine { background: var(--accent); color: var(--accent-ink); box-shadow: none; }
+.chip.mine { background: var(--primary); color: var(--primary-ink); box-shadow: none; }
 .chip .pct { font: 400 12px 'DM Mono', monospace; color: var(--muted); }
-.chip.mine .pct { color: var(--accent-ink); opacity: 0.85; }
+.chip.mine .pct { color: var(--primary-ink); }
 
 /* ---------- ?all review page ---------- */
 
 .review-round { background: var(--panel); border-radius: 18px; box-shadow: inset 0 0 0 1px var(--line); padding: 22px 26px; display: grid; gap: 8px; font-size: 14px; }
 .review-round h2 { font-size: 22px; letter-spacing: -0.02em; display: flex; gap: 12px; align-items: baseline; }
-.review-round h2 span { font: 500 13px 'DM Mono', monospace; color: var(--accent); }
+.review-round h2 span { font: 500 13px 'DM Mono', monospace; color: var(--accent-text); }
 .review-round ol { list-style: none; display: grid; gap: 4px; }
 .review-round li b { font-family: 'DM Mono', monospace; display: inline-block; width: 2ch; color: var(--muted); }
 .review-round em { font-style: normal; color: var(--muted); }

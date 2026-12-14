@@ -1,6 +1,5 @@
-.detail-app { --detail-accent: #bd3b0b; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme='light']) .detail-app { --detail-accent: #ff8b5f; } }
-.detail-app ::selection { background: var(--accent); color: var(--ink); }
+.detail-app { --detail-accent: var(--accent-text); }
+.detail-app ::selection { background: var(--primary); color: var(--primary-ink); }
 .detail-app { scrollbar-color: var(--faint) var(--case); }
 .detail-nav { display: flex; justify-content: space-between; font-size: 14px; }
 .detail-nav a, .daily-link { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
