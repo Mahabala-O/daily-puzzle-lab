@@ -1,14 +1,15 @@
 /**
- * Pub Argument pairings: the daily ten (the same for everyone, from the day
- * number) and the "Keep arguing" winner-stays-on run. Pure and seeded.
+ * Pub Argument pairings: every fair pair per stat, the seeded generator, and
+ * the v1 daily ten (all higher-or-lower; v2's mixed day is in daily.ts, and
+ * "Keep arguing" is in endless.ts). Pure and seeded.
  *
  * Difficulty: every fair pair of a stat is ranked by its relative gap, and
  * `ease` is that rank as a fraction (1 = the widest gap of that stat, 0 =
  * the closest fair call). Ranking within a stat keeps difficulty comparable
  * across stats whose gaps differ wildly (production runs vs top speeds).
  */
-import { STAT_KEYS, type EndlessRun, type Pairing, type PubCar, type StatKey } from './types.ts';
-import { gap, isFair, winner } from './questions.ts';
+import { STAT_KEYS, type Pairing, type PubCar, type StatKey } from './types.ts';
+import { gap, isFair } from './questions.ts';
 
 export type Rng = () => number;
 
@@ -32,8 +33,8 @@ export function hashSeed(s: string): number {
   return (h ^ (h >>> 15)) >>> 0;
 }
 
-const pick = <T>(rng: Rng, xs: readonly T[]): T => xs[Math.floor(rng() * xs.length)];
-function shuffle<T>(rng: Rng, xs: T[]): T[] {
+export const pick = <T>(rng: Rng, xs: readonly T[]): T => xs[Math.floor(rng() * xs.length)];
+export function shuffle<T>(rng: Rng, xs: T[]): T[] {
   for (let i = xs.length - 1; i > 0; i--) {
     const j = Math.floor(rng() * (i + 1));
     [xs[i], xs[j]] = [xs[j], xs[i]];
@@ -98,7 +99,7 @@ export function buildPool(cars: readonly PubCar[]): Pool {
  * From candidates, those whose ease is within `width` of `target`, widening
  * until some are found. Returns [] only when there are no candidates at all.
  */
-function nearEase(cands: readonly FairPair[], target: number, width = 0.1): FairPair[] {
+export function nearEase(cands: readonly FairPair[], target: number, width = 0.1): FairPair[] {
   for (let w = width; w <= 1 + width; w += 0.1) {
     const near = cands.filter((p) => Math.abs(p.ease - target) <= w);
     if (near.length) return near;
@@ -106,7 +107,7 @@ function nearEase(cands: readonly FairPair[], target: number, width = 0.1): Fair
   return [];
 }
 
-function orient(rng: Rng, p: FairPair): Pairing {
+export function orient(rng: Rng, p: Pick<FairPair, 'a' | 'b' | 'stat'>): Pairing {
   return rng() < 0.5 ? { a: p.a.id, b: p.b.id, stat: p.stat } : { a: p.b.id, b: p.a.id, stat: p.stat };
 }
 
@@ -153,96 +154,4 @@ export function dailySet(cars: readonly PubCar[], day: number): Pairing[] {
     if (rounds.length === DAILY_ROUNDS) return rounds;
   }
   throw new Error(`Pub Argument: no daily set for day ${day}`);
-}
-
-/* ------------------------------------------------------------- endless */
-
-/** How many recent ids a new challenger avoids. */
-export const RECENT = 12;
-/** Endless gets harder with the streak: target ease falls from 1 to this floor. */
-export const ENDLESS_FLOOR = 0.15;
-export const ENDLESS_RAMP = 12;
-
-export function endlessTarget(streak: number): number {
-  return Math.max(ENDLESS_FLOOR, 1 - streak / ENDLESS_RAMP);
-}
-
-const stepRng = (seed: number, step: number) => mulberry32(hashSeed(`pub-argument:endless:${seed}:${step}`));
-
-/** A fresh seed for a new run (not for the daily: that comes from the day number). */
-export function newSeed(): number {
-  return (Math.random() * 4294967296) >>> 0;
-}
-
-/** The first round of a run: any fair pair at an easy gap. */
-export function startEndless(cars: readonly PubCar[], seed: number): EndlessRun {
-  const pool = buildPool(cars);
-  const rng = stepRng(seed, 0);
-  const stat = pick(rng, STAT_KEYS.filter((k) => pool.pairs[k].length));
-  const p = pick(rng, nearEase(pool.pairs[stat], endlessTarget(0)));
-  const round = orient(rng, p);
-  return { seed, step: 0, streak: 0, round, recent: [round.a, round.b], over: false };
-}
-
-/**
- * The next challenger for `champion`: a random stat the champion can be asked
- * about fairly, a challenger that is neither the champion nor `previous` (the
- * car just beaten) nor recently seen. Falls back to looser exclusions, then
- * to a fresh pair, so a run can always continue.
- */
-export function challenger(cars: readonly PubCar[], seed: number, step: number, champion: string, previous: string, recent: readonly string[], streak: number, lastStat?: StatKey): Pairing {
-  const pool = buildPool(cars);
-  const rng = stepRng(seed, step);
-  const mine = pool.partners.get(champion) ?? {};
-  const other = (p: FairPair) => (p.a.id === champion ? p.b.id : p.a.id);
-  const tiers = [new Set([champion, previous, ...recent]), new Set([champion, previous])];
-  for (const banned of tiers) {
-    const options = STAT_KEYS.map((k) => [k, (mine[k] ?? []).filter((p) => !banned.has(other(p)))] as const).filter(([, ps]) => ps.length);
-    if (!options.length) continue;
-    // Change the subject when possible.
-    const fresh = options.filter(([k]) => k !== lastStat);
-    const [stat, ps] = pick(rng, fresh.length ? fresh : options);
-    const p = pick(rng, nearEase(ps, endlessTarget(streak)));
-    return { a: champion, b: other(p), stat };
-  }
-  // The champion has no fair partner left: retire it and deal a fresh pair.
-  const banned = new Set([champion, previous]);
-  const stat = pick(rng, STAT_KEYS.filter((k) => pool.pairs[k].some((p) => !banned.has(p.a.id) && !banned.has(p.b.id))));
-  const ps = pool.pairs[stat].filter((p) => !banned.has(p.a.id) && !banned.has(p.b.id));
-  return orient(rng, pick(rng, nearEase(ps, endlessTarget(streak))));
-}
-
-/** The right card of a round: 0 for `a`, 1 for `b`. */
-export function rightAnswer(cars: readonly PubCar[], round: Pairing): 0 | 1 {
-  const pool = buildPool(cars);
-  return winner(round.stat, pool.byId.get(round.a)!, pool.byId.get(round.b)!);
-}
-
-/** The run with the last reveal dismissed (the player pressed Next). */
-export function withoutPrev(run: EndlessRun): EndlessRun {
-  if (run.prev === undefined) return run;
-  const { prev: _, ...rest } = run;
-  return rest;
-}
-
-/**
- * Plays one pick in a run. Right: the winner stays on (same side), a new
- * challenger comes in, the streak grows. Wrong: the run is over.
- */
-export function answerEndless(cars: readonly PubCar[], run: EndlessRun, pick: 0 | 1): EndlessRun {
-  if (run.over) return run;
-  run = withoutPrev(run);
-  const right = rightAnswer(cars, run.round);
-  const correct = pick === right;
-  if (!correct) return { ...run, over: true, last: { pick, correct } };
-  const champion = right === 0 ? run.round.a : run.round.b;
-  const loser = right === 0 ? run.round.b : run.round.a;
-  const step = run.step + 1, streak = run.streak + 1;
-  const next = challenger(cars, run.seed, step, champion, loser, run.recent, streak, run.round.stat);
-  // Keep the champion where it was sitting.
-  const round = next.a === champion && right === 1 ? { a: next.b, b: champion, stat: next.stat }
-    : next.b === champion && right === 0 ? { a: champion, b: next.a, stat: next.stat } : next;
-  const recent = [...run.recent, round.a, round.b].filter((id, i, xs) => xs.lastIndexOf(id) === i).slice(-RECENT);
-  const stays = round.a === champion || round.b === champion;
-  return { seed: run.seed, step, streak, round, recent, over: false, last: { pick, correct }, prev: run.round, ...(stays ? { champion } : {}) };
 }

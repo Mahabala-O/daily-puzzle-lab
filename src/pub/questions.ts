@@ -51,6 +51,49 @@ const ASKED_WEIGHT_BASES = ['curb', 'dry'];
 export const EXCLUDE: ReadonlySet<string> = new Set(['tesla-model-s-plaid:topSpeed', 'delorean-dmc12:topSpeed']);
 
 /**
+ * Second figures a player-facing note gives for the same car (another
+ * rating, a mode, a magazine test, a later rating), as `${id}:${stat}`. A
+ * pair is only fair when it stays fair, the same way round, whichever of a
+ * car's figures is used; so is every step of an order and every stat that
+ * tells a spec sheet's decoy apart. Options sold separately (a Tri-Power
+ * GTO, a semi-competition Cobra) are other cars, not alternatives.
+ */
+export const ALT_FIGURES: Readonly<Record<string, { value: number; unit: string }>> = {
+  'tvr-griffith-500:torque': { value: 320, unit: 'lb-ft' },
+  'porsche-taycan-turbo-s:power': { value: 460, unit: 'kW' },
+  'volvo-850-t5r:power': { value: 225, unit: 'PS' },
+  'bmw-m5-e60:power': { value: 294, unit: 'kW' },
+  'buick-gnx:power': { value: 300, unit: 'bhp' },
+  'buick-gnx:torque': { value: 420, unit: 'lb-ft' },
+  'delorean-dmc12:accel': { value: 10.5, unit: '0-60 mph' },
+  'peugeot-205-gti-19:power': { value: 122, unit: 'PS' },
+  'toyota-supra-a80-turbo:power': { value: 280, unit: 'PS' },
+  'chevy-corvette-c8:power': { value: 495, unit: 'hp' },
+  'mini-cooper-s-r53:power': { value: 125, unit: 'kW' },
+  'mini-cooper-s-r53:torque': { value: 220, unit: 'Nm' },
+  'aston-db5:power': { value: 210, unit: 'bhp' },
+  'mazda-rx7-fd:power': { value: 280, unit: 'PS' },
+  'mitsubishi-evo-ix:power': { value: 280, unit: 'PS' },
+  'abarth-500:torque': { value: 206, unit: 'Nm' },
+  'ferrari-enzo:accel': { value: 3.3, unit: '0-60 mph' },
+  'mazda-mx5-na-16:accel': { value: 9.2, unit: '0-60 mph' },
+  'dodge-viper-rt10:accel': { value: 4.4, unit: '0-60 mph' },
+  'jaguar-etype-s1-38:topSpeed': { value: 149.1, unit: 'mph' },
+  'lambo-countach-lp400:topSpeed': { value: 315, unit: 'km/h' },
+  'bugatti-veyron:topSpeed': { value: 343, unit: 'km/h' },
+  'mclaren-f1:produced': { value: 106, unit: 'units' },
+  'pontiac-gto-1964:produced': { value: 32450, unit: 'units' },
+  'koenigsegg-agera-rs:produced': { value: 25, unit: 'units' },
+};
+
+/** Every figure a car has for a stat, in the common unit: the headline, then any alternative from its note. */
+export function figuresOf(stat: StatKey, car: PubCar): number[] {
+  const head = normalise(car.stats[stat]!);
+  const alt = ALT_FIGURES[`${car.id}:${stat}`];
+  return alt ? [head, normalise(alt)] : [head];
+}
+
+/**
  * One model and generation spelled as two models in the data. Both share the
  * family named here, so they are never asked against each other.
  */
@@ -154,13 +197,26 @@ export function minRelFor(stat: StatKey, a: PubCar, b: PubCar): number {
   return def.minRel;
 }
 
-/** A fair question: comparable, and far enough apart that source noise can't flip it. */
+/** Whether two figures (common unit) are far enough apart for this pair. */
+function clears(stat: StatKey, a: PubCar, b: PubCar, x: number, y: number): boolean {
+  const hi = Math.max(x, y), lo = Math.min(x, y);
+  if (hi - lo <= 0) return false;
+  const rel = hi > 0 ? (hi - lo) / hi : 0;
+  // A hair of tolerance so 3.3 − 3.0 counts as the 0.3 s it is.
+  return rel >= minRelFor(stat, a, b) - EPS && hi - lo >= STATS[stat].minAbs - EPS;
+}
+
+/**
+ * A fair question: comparable, and far enough apart that source noise can't
+ * flip it, with the headline figures and with any alternative figure a
+ * note gives (the same way round every time).
+ */
 export function isFair(stat: StatKey, a: PubCar, b: PubCar): boolean {
   if (!comparable(stat, a, b)) return false;
-  const g = gap(stat, a, b);
-  if (g.abs <= 0) return false;
-  // A hair of tolerance so 3.3 − 3.0 counts as the 0.3 s it is.
-  return g.rel >= minRelFor(stat, a, b) - EPS && g.abs >= STATS[stat].minAbs - EPS;
+  const fa = figuresOf(stat, a), fb = figuresOf(stat, b);
+  const up = fa[0] > fb[0];
+  for (const x of fa) for (const y of fb) if (!clears(stat, a, b, x, y) || (x > y) !== up) return false;
+  return true;
 }
 
 /** 0 when `a` is the right answer, 1 when `b` is. Only meaningful for a fair pair. */

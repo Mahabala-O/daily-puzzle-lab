@@ -182,6 +182,7 @@
 .dg-squares { display: grid; grid-template-columns: repeat(10, 12px); gap: 3px; }
 .dg-squares i { width: 12px; height: 12px; border-radius: 3px; background: var(--faint); }
 .dg-squares i.on { background: var(--accent); }
+.dg-squares i.half { background: linear-gradient(135deg, var(--accent) 50%, var(--faint) 50%); }
 .more { justify-self: start; padding: 10px 16px; }
 
 /* ---------- backup ---------- */

@@ -32,14 +32,26 @@ describe('summaries', () => {
 
 describe('reading saved days', () => {
   it('reads only finished Pub Argument days, with each round’s stat', () => {
-    const rounds = Array.from({ length: 10 }, (_, i) => ({ a: `a${i}`, b: `b${i}`, stat: i % 2 ? 'power' as const : 'accel' as const }));
+    const rounds = Array.from({ length: 10 }, (_, i) => ({ type: 'hl' as const, a: `a${i}`, b: `b${i}`, stat: i % 2 ? 'power' as const : 'accel' as const }));
     const answers = Array.from({ length: 9 }, (_, i) => ({ pick: 0 as const, correct: i < 6 }));
     expect(pubDay(1, { rounds, answers })).toBeNull();
     const day = pubDay(3, { rounds, answers: [...answers, { pick: 1, correct: true }] });
     expect(day).toMatchObject({ n: 3, score: 7 });
-    expect(day!.rounds[1]).toEqual({ stat: 'power', correct: true });
+    expect(day!.rounds[1]).toEqual({ type: 'hl', stats: ['power'], score: 1, correct: true });
     expect(day!.date).toEqual(new Date(2026, 11, 16));
     expect(pubDate(1)).toEqual(new Date(2026, 11, 14));
+  });
+  it('counts a two-part claim under both of its stats, and a spec sheet under none', () => {
+    const rounds = [
+      { type: 'claim' as const, a: 'a', b: 'b', parts: [{ stat: 'power' as const, wins: true }, { stat: 'curbWeight' as const, wins: false }] as [{ stat: 'power'; wins: boolean }, { stat: 'curbWeight'; wins: boolean }], tpl: 0 },
+      { type: 'sheet' as const, answer: 'a', options: ['a', 'b', 'c'] as [string, string, string], stats: ['power', 'torque', 'accel'] as ('power' | 'torque' | 'accel')[], era: '1980s' },
+      ...Array.from({ length: 8 }, (_, i) => ({ type: 'hl' as const, a: `a${i}`, b: `b${i}`, stat: 'accel' as const })),
+    ];
+    const answers = Array.from({ length: 10 }, () => ({ pick: 0 as const, correct: true, score: 1 as const }));
+    const day = pubDay(2, { rounds, answers })!;
+    expect(day.rounds[0].stats).toEqual(['power', 'curbWeight']);
+    expect(day.rounds[1].stats).toEqual([]);
+    expect(day.rounds[2].stats).toEqual(['accel']);
   });
   it('reads only completed In Detail games, including hint and timeout counts', () => {
     const progress = { ids: ['1', '2', '3', '4', '5'], current: 0, rounds: Array.from({ length: 5 }, freshRound) };
