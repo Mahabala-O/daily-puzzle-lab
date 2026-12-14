@@ -11,8 +11,8 @@ import { bagOutcome, bestRoute, dayPuzzles, isFullRoute, routeLength } from '../
 import { dateOf, dayNumber, loadProgress, type Progress } from '../close/store.ts';
 import { dailyProgress } from '../detail/store.ts';
 import type { Progress as DetailProgress } from '../detail/game.ts';
-import { dailyProgress as pubProgress, dayNumber as pubDayNumber, ROUNDS as PUB_ROUNDS, type DayProgress as PubProgress } from '../pub/store.ts';
-import type { StatKey } from '../pub/types.ts';
+import { answerScore as pubAnswerScore, dailyProgress as pubProgress, dayNumber as pubDayNumber, ROUNDS as PUB_ROUNDS, type DayProgress as PubProgress } from '../pub/store.ts';
+import type { RoundType, StatKey } from '../pub/types.ts';
 
 export const CLOSE_MAX = 500;
 export const EARLY_MAX = 45;
@@ -22,10 +22,13 @@ export const PUB_MAX = PUB_ROUNDS;
 export interface PubDay {
   n: number;
   date: Date;
-  /** Right answers out of ten. */
+  /** Points out of ten (half points from orders and guesses). */
   score: number;
-  /** Each round's stat and whether it was called right, in order. */
-  rounds: { stat: StatKey; correct: boolean }[];
+  /**
+   * Each round's kind, its stat (the first compared; null for a spec sheet),
+   * its points and whether it was fully right, in order.
+   */
+  rounds: { type: RoundType; stat: StatKey | null; score: number; correct: boolean }[];
 }
 
 /** Pub Argument Nº 1 is 14 December 2026 (local date). */
@@ -33,8 +36,13 @@ export const pubDate = (n: number) => new Date(2026, 11, 14 + n - 1);
 
 export function pubDay(n: number, progress: PubProgress): PubDay | null {
   if (progress.rounds.length !== PUB_ROUNDS || progress.answers.length !== PUB_ROUNDS) return null;
-  const rounds = progress.rounds.map((r, i) => ({ stat: r.stat, correct: progress.answers[i].correct }));
-  return { n, date: pubDate(n), score: rounds.filter((r) => r.correct).length, rounds };
+  const rounds = progress.rounds.map((r, i) => ({
+    type: r.type,
+    stat: r.type === 'claim' ? r.parts[0].stat : r.type === 'sheet' ? null : r.stat,
+    score: pubAnswerScore(progress.answers[i]),
+    correct: progress.answers[i].correct,
+  }));
+  return { n, date: pubDate(n), score: rounds.reduce((s, r) => s + r.score, 0), rounds };
 }
 
 export interface DetailDay {

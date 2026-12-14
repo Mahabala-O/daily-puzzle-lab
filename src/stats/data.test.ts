@@ -32,12 +32,12 @@ describe('summaries', () => {
 
 describe('reading saved days', () => {
   it('reads only finished Pub Argument days, with each round’s stat', () => {
-    const rounds = Array.from({ length: 10 }, (_, i) => ({ a: `a${i}`, b: `b${i}`, stat: i % 2 ? 'power' as const : 'accel' as const }));
+    const rounds = Array.from({ length: 10 }, (_, i) => ({ type: 'hl' as const, a: `a${i}`, b: `b${i}`, stat: i % 2 ? 'power' as const : 'accel' as const }));
     const answers = Array.from({ length: 9 }, (_, i) => ({ pick: 0 as const, correct: i < 6 }));
     expect(pubDay(1, { rounds, answers })).toBeNull();
     const day = pubDay(3, { rounds, answers: [...answers, { pick: 1, correct: true }] });
     expect(day).toMatchObject({ n: 3, score: 7 });
-    expect(day!.rounds[1]).toEqual({ stat: 'power', correct: true });
+    expect(day!.rounds[1]).toEqual({ type: 'hl', stat: 'power', score: 1, correct: true });
     expect(day!.date).toEqual(new Date(2026, 11, 16));
     expect(pubDate(1)).toEqual(new Date(2026, 11, 14));
   });

@@ -5,8 +5,9 @@ import { s } from '../close/ui.ts';
 import { nextPuzzleLink, pubArgumentState } from '../today.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 import data from './cars.json';
-import type { Answer, EndlessRun, Pairing, PubCar } from './types.ts';
-import { answerEndless, dailySet, newSeed, rightAnswer, startEndless, withoutPrev } from './pairs.ts';
+import type { Answer, EndlessRun, HlAnswer, HlRound, Pairing, PubCar, Round } from './types.ts';
+import { dailySet } from './pairs.ts';
+import { answerEndless, newSeed, rightAnswer, startEndless, withoutPrev } from './endless.ts';
 import { answerable, gap, questionText, STATS } from './questions.ts';
 import { formatConverted, formatFigure, marginText, sameScale } from './units.ts';
 import { clearRun, dailyProgress, dayNumber, firstVisit, loadDay, loadRun, loadStats, recordFinish, recordRun, ROUNDS, saveDay, saveRun, seenCount } from './store.ts';
@@ -17,6 +18,14 @@ const byId = new Map(cars.map((c) => [c.id, c]));
 const car = (id: string) => byId.get(id)!;
 /** A saved round can still be drawn and scored: both cars exist and both still have the stat. */
 const okRound = (r: Pairing) => answerable(r.stat, byId.get(r.a), byId.get(r.b));
+/*
+ * Bridge until this page draws the v2 round kinds: it still deals the v1
+ * higher-or-lower ten (as typed 'hl' rounds) and only resumes saves made of
+ * them. The mixed day is dailyRounds() in daily.ts.
+ */
+const okDayRound = (r: Round) => r.type === 'hl' && okRound(r);
+const v1Deal = (day: number): HlRound[] => dailySet(cars, day).map((p) => ({ type: 'hl', ...p }));
+type HlProgress = { rounds: HlRound[]; answers: HlAnswer[]; seen?: number };
 
 const today = dayNumber();
 const endless = new URLSearchParams(location.search).has('keep-arguing');
@@ -184,7 +193,7 @@ function focusQuestion() {
 /* ---------------------------------------------------------------- daily */
 
 function daily() {
-  const progress = loadDay(today, dailySet(cars, today), okRound);
+  const progress = loadDay(today, v1Deal(today), okDayRound) as HlProgress;
   // A reload while a reveal was showing shows it again, rather than skipping to the next question.
   let revealing: number | null = seenCount(progress) < progress.answers.length ? progress.answers.length - 1 : null;
   const save = () => {
@@ -224,7 +233,8 @@ function daily() {
   function pick(side: 0 | 1) {
     const i = progress.answers.length;
     if (i >= ROUNDS || revealing !== null) return;
-    progress.answers.push({ pick: side, correct: rightAnswer(cars, progress.rounds[i]) === side });
+    const correct = rightAnswer(cars, progress.rounds[i]) === side;
+    progress.answers.push({ pick: side, correct, score: correct ? 1 : 0 });
     progress.seen = i;
     revealing = i;
     save();
@@ -405,7 +415,7 @@ document.addEventListener('keydown', (e) => {
 /* ---------------------------------------------------------------- page */
 
 // Read through loadDay so a save the data can no longer show counts as not played, as in the daily itself.
-const dailyDone = endless && dailyProgress(today) !== null && loadDay(today, dailySet(cars, today), okRound).answers.length === ROUNDS;
+const dailyDone = endless && dailyProgress(today) !== null && loadDay(today, v1Deal(today), okDayRound).answers.length === ROUNDS;
 const alt = endless
   ? h('p', { class: 'pub-alt' }, h('a', { class: 'daily-link', href: DAILY_HREF }, dailyDone ? 'Today’s ten: see your result' : 'Back to today’s ten'), ' · same ten for everyone, every day.')
   : h('p', { class: 'pub-alt' }, 'Want more? ', h('a', { class: 'daily-link', href: ENDLESS_HREF }, 'Keep arguing'), ': winner stays on, first wrong answer ends it.');

@@ -1,6 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { clearRun, dailyProgress, dayNumber, dayState, emptyStats, loadDay, loadRun, loadStats, mergeStats, recordFinish, recordRun, saveDay, saveRun, validDay, validRun, validStats } from './store.ts';
-import type { Answer, EndlessRun, Pairing } from './types.ts';
+import type { Answer, EndlessRun, Pairing, Round } from './types.ts';
 
 const memory = new Map<string, string>();
 beforeEach(() => {
@@ -13,8 +13,9 @@ beforeEach(() => {
 });
 afterEach(() => vi.unstubAllGlobals());
 
-const rounds: Pairing[] = Array.from({ length: 10 }, (_, i) => ({ a: `a${i}`, b: `b${i}`, stat: 'power' }));
-const fresh: Pairing[] = Array.from({ length: 10 }, (_, i) => ({ a: `x${i}`, b: `y${i}`, stat: 'torque' }));
+const pairs: Pairing[] = Array.from({ length: 10 }, (_, i) => ({ a: `a${i}`, b: `b${i}`, stat: 'power' }));
+const rounds: Round[] = pairs.map((p) => ({ type: 'hl', ...p }));
+const fresh: Round[] = Array.from({ length: 10 }, (_, i) => ({ type: 'hl', a: `x${i}`, b: `y${i}`, stat: 'torque' }));
 const right = (n: number): Answer[] => Array.from({ length: 10 }, (_, i) => ({ pick: 0, correct: i < n }));
 
 describe('day number', () => {
@@ -43,7 +44,7 @@ describe('daily saves', () => {
     saveDay(4, { rounds, answers: right(3).slice(0, 3) });
     expect(dayState(4)).toBe('playing');
     // e.g. a data update removed a car, or took the saved stat off one of the two cars.
-    expect(loadDay(4, fresh, (r) => r.a !== 'a3').rounds).toEqual(fresh);
+    expect(loadDay(4, fresh, (r) => r.type !== 'hl' || r.a !== 'a3').rounds).toEqual(fresh);
     // The stale save is replaced, so the hub chip and today's handoff agree with the game.
     expect(dailyProgress(4)).toEqual({ rounds: fresh, answers: [] });
     expect(dayState(4)).toBe('new');
@@ -68,7 +69,6 @@ describe('daily saves', () => {
     const junk: unknown[] = [
       null, 3, 'x', [], {}, { rounds, answers: 'no' },
       { rounds: rounds.slice(0, 9), answers: [] },
-      { rounds: [...rounds.slice(0, 9), { a: 'a0', b: 'zz', stat: 'power' }], answers: [] },
       { rounds: [...rounds.slice(0, 9), { a: 'q', b: 'q', stat: 'power' }], answers: [] },
       { rounds: [...rounds.slice(0, 9), { a: 'q', b: 'r', stat: 'priceNew' }], answers: [] },
       { rounds: [...rounds.slice(0, 9), { a: 'q', b: 7, stat: 'power' }], answers: [] },
@@ -97,13 +97,13 @@ describe('daily saves', () => {
   it('only writes under its own prefix', () => {
     saveDay(1, { rounds, answers: [] });
     recordRun(3);
-    saveRun({ seed: 1, step: 0, streak: 0, round: rounds[0], recent: [], over: false });
+    saveRun({ seed: 1, step: 0, streak: 0, round: pairs[0], recent: [], over: false });
     for (const k of memory.keys()) expect(k.startsWith('pub-argument:v1:')).toBe(true);
   });
 });
 
 describe('endless saves', () => {
-  const run: EndlessRun = { seed: 12345, step: 3, streak: 3, round: rounds[0], recent: ['a0', 'b0', 'c'], over: false, last: { pick: 1, correct: true } };
+  const run: EndlessRun = { seed: 12345, step: 3, streak: 3, round: pairs[0], recent: ['a0', 'b0', 'c'], over: false, last: { pick: 1, correct: true } };
   it('round-trips and clears', () => {
     saveRun(run);
     expect(loadRun()).toEqual(run);

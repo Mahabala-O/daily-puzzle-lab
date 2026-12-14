@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { answerEndless, buildPool, challenger, DAILY_ROUNDS, dailySet, hashSeed, MAX_PER_STAT, mulberry32, rightAnswer, startEndless, withoutPrev } from './pairs.ts';
+import { buildPool, DAILY_ROUNDS, dailySet, hashSeed, MAX_PER_STAT, mulberry32 } from './pairs.ts';
+import { answerEndless, challenger, rightAnswer, startEndless, withoutPrev } from './endless.ts';
 import { familyKey, gap, isFair } from './questions.ts';
 import { STAT_KEYS, type EndlessRun, type Pairing, type PubCar } from './types.ts';
 import data from './cars.json';

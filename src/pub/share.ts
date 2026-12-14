@@ -1,12 +1,19 @@
 /** Pub Argument share text: no car names, so nothing is spoiled. */
-import type { Answer } from './types.ts';
+import type { RoundAnswer } from './types.ts';
+import { answerScore, dayScore, formatScore } from './store.ts';
 
-export const squares = (answers: readonly Pick<Answer, 'correct'>[]): string => answers.map((a) => (a.correct ? '🟧' : '⬛')).join('');
+type Scored = Pick<RoundAnswer, 'correct'> & { score?: number };
 
-/** "Pub Argument #N · X/10", the row of ten squares, then the URL. */
-export function shareText(day: number, answers: readonly Pick<Answer, 'correct'>[], url?: string): string {
-  const score = answers.filter((a) => a.correct).length;
-  const lines = [`Pub Argument #${day} · ${score}/${answers.length}`, squares(answers)];
+/** 🟧 a full point, 🟨 a half, ⬛ nothing. */
+export const square = (a: Scored): string => {
+  const s = answerScore(a);
+  return s >= 1 ? '🟧' : s > 0 ? '🟨' : '⬛';
+};
+export const squares = (answers: readonly Scored[]): string => answers.map(square).join('');
+
+/** "Pub Argument #N · X/10" (half points as "7.5/10"), the row of ten squares, then the URL. */
+export function shareText(day: number, answers: readonly Scored[], url?: string): string {
+  const lines = [`Pub Argument #${day} · ${formatScore(dayScore({ answers }))}/${answers.length}`, squares(answers)];
   if (url) lines.push(url);
   return lines.join('\n');
 }
