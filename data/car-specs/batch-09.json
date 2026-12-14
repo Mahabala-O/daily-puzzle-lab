@@ -1,0 +1,1305 @@
+[
+  {
+    "id": "ford-focus-rs-mk3",
+    "make": "Ford",
+    "model": "Focus RS",
+    "variant": "Focus RS Mk3",
+    "generation": "Mk3 (C346)",
+    "years": "2016–2018",
+    "specYear": 2016,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 350,
+        "unit": "hp",
+        "note": "North American spec-table rating. The RS prose says '350 bhp' and the Heritage Edition paragraph gives the standard UK car as 345 bhp, so the bhp figure is inconsistent on the page; the US 350 hp rating is used.",
+        "source": {
+          "title": "Ford Focus (third generation)",
+          "revid": 1386570027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Focus_(third_generation)&oldid=1386570027",
+          "section": "North America (spec table)",
+          "quote": "| 2.3&nbsp;L Turbocharged GDI I4 engine (Focus RS) || 6M || {{cvt|350|hp|kW|0}} at 6000&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 350,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Ford Focus (third generation)",
+          "revid": 1386570027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Focus_(third_generation)&oldid=1386570027",
+          "section": "Focus RS",
+          "quote": "In the Focus RS, the engine itself produces {{cvt|350|bhp|PS kW|0}} at 6000&nbsp;rpm and {{cvt|350|lbft|Nm|0}} at 3200&nbsp;rpm",
+          "ref": "automobile-catalog: 2016 Ford Focus RS Hatch, http://www.automobile-catalog.com/car/2016/2453705/ford_focus_rs_hatch.html"
+        }
+      },
+      "accel": {
+        "value": 4.7,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Ford Focus (third generation)",
+          "revid": 1386570027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Focus_(third_generation)&oldid=1386570027",
+          "section": "Focus RS",
+          "quote": "The RS is capable of accelerating to {{cvt|100|km/h|mph}} in 4.7 seconds.",
+          "ref": "Ford Mediacenter: Ford's All-New Focus RS Sprints to 62 MPH in 4.7 Seconds and Hits 165 MPH (16 Sep 2015), https://media.ford.com/content/fordmedia/fna/us/en/news/2015/09/16/ford-focus-rs-62mph-in-4-7-seconds.html"
+        },
+        "note": "Car and Driver comparison test in spec table: 4.6 s 0-60 mph."
+      },
+      "topSpeed": {
+        "value": 165,
+        "unit": "mph",
+        "source": {
+          "title": "Ford Focus (third generation)",
+          "revid": 1386570027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Focus_(third_generation)&oldid=1386570027",
+          "section": "North America (spec table)",
+          "quote": "| 2.3&nbsp;L Turbocharged GDI I4 engine (Focus RS) || 6M || {{cvt|350|hp|kW|0}} at 6000&nbsp;rpm ||{{cvt|350|lbft|Nm|0}} at 3200&nbsp;rpm || 19 || 25 || 22 ||{{cvt|165|mph|km/h|0}}",
+          "ref": null
+        },
+        "note": "Same 165 mph figure appears in the title of the cited Ford Mediacenter release in the Focus RS section."
+      },
+      "curbWeight": {
+        "value": 3459,
+        "unit": "lb",
+        "source": {
+          "title": "Ford Focus (third generation)",
+          "revid": 1386570027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Focus_(third_generation)&oldid=1386570027",
+          "section": "infobox",
+          "quote": "RS: {{cvt|3459|lb|kg|order=flip}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 2261,
+        "unit": "cc",
+        "source": {
+          "title": "Ford Focus (third generation)",
+          "revid": 1386570027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Focus_(third_generation)&oldid=1386570027",
+          "section": "Focus RS",
+          "quote": "[[Ford EcoBoost engine#2.3 L|{{cvt|2261|cc|L CID|1|order=flip}} EcoBoost engine]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Ford Focus (third generation)",
+          "revid": 1386570027,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Focus_(third_generation)&oldid=1386570027",
+          "section": "infobox",
+          "quote": "| 2.3 L [[Ford EcoBoost engine#2.3 litre|''EcoBoost'']] [[Straight-four engine|I4]] (RS)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Article covers the whole Mk3 Focus; RS figures taken from the RS section, RS spec-table row and RS-labelled infobox lines. Price only given as 'from around £31,000' (approximate, uncited), so omitted. Final 2018 US/Canada run of 1,500 noted but no total RS production figure. Verifier: power changed from 350 bhp (prose, contradicted by the page's 345 bhp UK figure) to the 350 hp North American spec-table rating; power, torque and top speed are US-market figures."
+  },
+  {
+    "id": "audi-rs3-8v",
+    "make": "Audi",
+    "model": "RS 3",
+    "variant": "RS 3 Sportback 8V facelift",
+    "generation": "8V",
+    "years": "2017–2020",
+    "specYear": 2017,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 400,
+        "unit": "PS",
+        "source": {
+          "title": "Audi A3",
+          "revid": 1389033338,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_A3&oldid=1389033338",
+          "section": "Third generation (8V) | Engines (petrol table)",
+          "quote": "| RS&nbsp;3 2.5 TFSI | 2017&ndash;2018 | 2480&nbsp;cc I5 | DAZA | {{cvt|400|PS|kW hp|0}} at 5,850–7,000&nbsp;rpm",
+          "ref": null
+        },
+        "note": "Spec table caption cites an Audi UK 2014 price/spec guide, which predates the 2017 rows, so ref left null."
+      },
+      "torque": {
+        "value": 480,
+        "unit": "Nm",
+        "source": {
+          "title": "Audi A3",
+          "revid": 1389033338,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_A3&oldid=1389033338",
+          "section": "Third generation (8V) | Engines (petrol table)",
+          "quote": "| DAZA | {{cvt|400|PS|kW hp|0}} at 5,850–7,000&nbsp;rpm | {{cvt|480|Nm||0}} at 1,700–5,850&nbsp;rpm",
+          "ref": null
+        },
+        "note": "Spec table caption cites an Audi UK 2014 price/spec guide, which predates the 2017 rows, so ref left null."
+      },
+      "accel": {
+        "value": 4.1,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Audi A3",
+          "revid": 1389033338,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_A3&oldid=1389033338",
+          "section": "Third generation (8V) | Engines (petrol table)",
+          "quote": "| {{cvt|480|Nm||0}} at 1,700–5,850&nbsp;rpm | 4.1&nbsp;s",
+          "ref": null
+        },
+        "note": "2017–2018 (DAZA) row. The 2019–2020 (DNWA) row lists 3.8 s with the same 400 PS / 480 Nm. Spec table caption cites an Audi UK 2014 price/spec guide, which predates the 2017 rows, so ref left null."
+      },
+      "topSpeed": {
+        "value": 280,
+        "unit": "km/h",
+        "source": {
+          "title": "Audi A3",
+          "revid": 1389033338,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_A3&oldid=1389033338",
+          "section": "Third generation (8V) | Engines (petrol table)",
+          "quote": "| 4.1&nbsp;s | {{cvt|280|kph||0|disp=br()}}",
+          "ref": null
+        },
+        "note": "Spec table caption cites an Audi UK 2014 price/spec guide, which predates the 2017 rows, so ref left null. The table does not say whether 280 km/h is the standard or an optional raised limiter; treat with caution."
+      },
+      "displacement": {
+        "value": 2480,
+        "unit": "cc",
+        "source": {
+          "title": "Audi A3",
+          "revid": 1389033338,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_A3&oldid=1389033338",
+          "section": "Third generation (8V) | Engines (petrol table)",
+          "quote": "| RS&nbsp;3 2.5 TFSI | 2017&ndash;2018 | 2480&nbsp;cc I5 | DAZA",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 5,
+        "unit": "count",
+        "source": {
+          "title": "Audi A3",
+          "revid": 1389033338,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_A3&oldid=1389033338",
+          "section": "Third generation (8V) | Engines (petrol table)",
+          "quote": "| RS&nbsp;3 2.5 TFSI | 2017&ndash;2018 | 2480&nbsp;cc I5 | DAZA",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "'Audi RS 3' redirects to 'Audi A3'; figures from the A3 8V petrol engine table (the table does not separate Sportback and saloon). 8V infobox weight is a range for all A3s, so omitted."
+  },
+  {
+    "id": "honda-nsx-na1",
+    "make": "Honda",
+    "model": "NSX",
+    "variant": "NSX NA1 (Acura NSX in North America)",
+    "generation": "NA1",
+    "years": "1990–1997",
+    "specYear": 1991,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 270,
+        "unit": "hp",
+        "source": {
+          "title": "Honda NSX (first generation)",
+          "revid": 1391225104,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_NSX_(first_generation)&oldid=1391225104",
+          "section": "infobox",
+          "quote": "|'''3.0-litre models:''' {{cvt|270|hp|kW PS|0}}<br />{{cvt|210|lbft|Nm|0}}",
+          "ref": null
+        },
+        "note": "Manual 3.0 L. Automatic models: 252 hp. A Honda '1991 Acura NSX Specifications' citation sits on the adjacent automatic-models line."
+      },
+      "torque": {
+        "value": 210,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Honda NSX (first generation)",
+          "revid": 1391225104,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_NSX_(first_generation)&oldid=1391225104",
+          "section": "infobox",
+          "quote": "|'''3.0-litre models:''' {{cvt|270|hp|kW PS|0}}<br />{{cvt|210|lbft|Nm|0}}",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 3010,
+        "unit": "lb",
+        "source": {
+          "title": "Honda NSX (first generation)",
+          "revid": 1391225104,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_NSX_(first_generation)&oldid=1391225104",
+          "section": "infobox",
+          "quote": "|'''(1991–1992):''' {{cvt|3010|lb|kg|0|disp=flip}}",
+          "ref": null
+        },
+        "note": "1993–1994: 3,020 lb; 1995–1996: 3,142 lb."
+      },
+      "displacement": {
+        "value": 2977,
+        "unit": "cc",
+        "source": {
+          "title": "Honda NSX (first generation)",
+          "revid": 1391225104,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_NSX_(first_generation)&oldid=1391225104",
+          "section": "infobox",
+          "quote": "|{{cvt|2977|cc|L|1}} ''[[Honda C engine#C30A|Honda C30A]]'' [[V6 engine|V6]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Honda NSX (first generation)",
+          "revid": 1391225104,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_NSX_(first_generation)&oldid=1391225104",
+          "section": "infobox",
+          "quote": "|{{cvt|2977|cc|L|1}} ''[[Honda C engine#C30A|Honda C30A]]'' [[V6 engine|V6]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Figures are for the 3.0 L C30A manual. From 1997 manual cars got the 3.2 L C32B (290 hp), so the label's 1997 end overlaps the 3.2 L. Page gives 0-60/top speed only for the NSX-R and the 2002 facelift. 'More than 18,000' sold covers all first-gen years 1990–2005, so production is omitted. Verifier: 270 hp is the infobox '3.0-litre models' figure with a Honda '1991 Acura NSX Specifications' citation; it is the North American (Acura) rating, the market is not stated beside it."
+  },
+  {
+    "id": "bmw-m3-g80-comp",
+    "make": "BMW",
+    "model": "M3",
+    "variant": "M3 Competition (G80) saloon",
+    "generation": "G80",
+    "years": "2021–present",
+    "specYear": 2021,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 375,
+        "unit": "kW",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "G80/G81 generation | M3 Competition",
+          "quote": "the Competition increases power output by {{cvt|22|kW|PS hp|0}} to a total of {{cvt|375|kW|PS hp|0}}",
+          "ref": "Barron's: BMW Debuts the Sixth-Generation M3—With a Competition Version, https://www.barrons.com/articles/bmw-debuts-the-sixth-generation-m3with-a-competition-version-01617636596"
+        },
+        "note": "2025 M3 Competition xDrive row in the spec table lists 390 kW."
+      },
+      "torque": {
+        "value": 650,
+        "unit": "Nm",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "G80/G81 generation | M3 Competition",
+          "quote": "torque is increased by {{cvt|100|Nm|lbft|0}} to {{cvt|650|Nm|lbft|0}}",
+          "ref": "Barron's: BMW Debuts the Sixth-Generation M3—With a Competition Version, https://www.barrons.com/articles/bmw-debuts-the-sixth-generation-m3with-a-competition-version-01617636596"
+        }
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "G80 M3 specs table",
+          "quote": "|rowspan=4 |{{cvt|250|km/h|mph|0}}<br />{{cvt|290|km/h|mph|0}} with M driver's package",
+          "ref": null
+        },
+        "note": "Electronically limited; 290 km/h with M Driver's Package."
+      },
+      "curbWeight": {
+        "value": 1730,
+        "unit": "kg",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "G80 M3 specs table",
+          "quote": "|M3 Competition saloon (32AY) |rowspan=3 |{{cvt|375|kW|PS hp|0}} |rowspan=5 |{{cvt|650|Nm|lb·ft|0}} |{{cvt|1,730|kg|lb|0}}",
+          "ref": null
+        },
+        "note": "RWD saloon (32AY). M3 Competition xDrive saloon: 1,780 kg. G80 infobox gives 3,789 lb from a Car and Driver long-term test."
+      },
+      "displacement": {
+        "value": 3.0,
+        "unit": "L",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "G80/G81 generation | infobox",
+          "quote": "| engine = 3.0&nbsp;L [[BMW B58#S58|S58B30T0]] twin-turbo [[Straight-six engine|I6]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "G80/G81 generation | infobox",
+          "quote": "| engine = 3.0&nbsp;L [[BMW B58#S58|S58B30T0]] twin-turbo [[Straight-six engine|I6]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "No dedicated G80 article ('BMW M3 (G80)' does not exist); used the G80 section of 'BMW M3'. Figures are for the launch RWD Competition saloon. The page gives no 0-100 km/h time for the G80."
+  },
+  {
+    "id": "audi-quattro",
+    "make": "Audi",
+    "model": "Quattro",
+    "variant": "Quattro (Ur-Quattro) 10-valve 2.1",
+    "generation": "B2 (Typ 85)",
+    "years": "1980–1987",
+    "specYear": null,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 147,
+        "unit": "kW",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Production history | European market",
+          "quote": "It generated {{cvt|147|kW|PS hp|0}} and torque of {{cvt|285|Nm|0}} at 3,500&nbsp;rpm",
+          "ref": "Audi of America Press Site: 25 Years of Audi Quattro (press release, 22 Feb 2005), http://www.audiusanews.com/newsrelease.do?id=211"
+        },
+        "note": "US/Canada versions were rated 160 hp."
+      },
+      "torque": {
+        "value": 285,
+        "unit": "Nm",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Production history | European market",
+          "quote": "It generated {{cvt|147|kW|PS hp|0}} and torque of {{cvt|285|Nm|0}} at 3,500&nbsp;rpm",
+          "ref": "Audi of America Press Site: 25 Years of Audi Quattro (press release, 22 Feb 2005), http://www.audiusanews.com/newsrelease.do?id=211"
+        }
+      },
+      "accel": {
+        "value": 7.1,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Production history | European market",
+          "quote": "propelling the Quattro from 0 to {{cvt|100|km/h|mph|0}} in 7.1 seconds",
+          "ref": "Audi of America Press Site: 25 Years of Audi Quattro (press release, 22 Feb 2005), http://www.audiusanews.com/newsrelease.do?id=211"
+        }
+      },
+      "displacement": {
+        "value": 2144,
+        "unit": "cc",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Production history | European market",
+          "quote": "The original engine was the {{cvt|2144|cc|L|1}}, [[Longitudinal engine|longitudinally-mounted]] [[straight-5|inline-5-cylinder]] 10&nbsp;valve [[SOHC]]",
+          "ref": "Audi of America Press Site: 25 Years of Audi Quattro (press release, 22 Feb 2005), http://www.audiusanews.com/newsrelease.do?id=211"
+        }
+      },
+      "cylinders": {
+        "value": 5,
+        "unit": "count",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Production history | European market",
+          "quote": "The original engine was the {{cvt|2144|cc|L|1}}, [[Longitudinal engine|longitudinally-mounted]] [[straight-5|inline-5-cylinder]] 10&nbsp;valve [[SOHC]]",
+          "ref": "Audi of America Press Site: 25 Years of Audi Quattro (press release, 22 Feb 2005), http://www.audiusanews.com/newsrelease.do?id=211"
+        }
+      },
+      "priceNew": {
+        "value": 14500,
+        "unit": "GBP",
+        "year": 1981,
+        "market": "United Kingdom",
+        "note": "Price quoted in Autocar's May 1981 road test of a left-hand-drive car (UK cars were LHD only until 1983).",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Press reviews",
+          "quote": "judged that its 1981 £14,500 price tag \"is very good value for money considering its performance",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "curbWeight",
+      "produced"
+    ],
+    "notes": "Top speed is only given as 'over 220 km/h', so omitted. Weight is a 1,290–1,350 kg range for all versions. The 11,452 production total covers 1980–1991 including the 2.2 L and 20v cars, so it is omitted. The later 2.2 L 10v (1987–1989) was also rated 147 kW. Verifier: added priceNew (1981 UK £14,500 from the Autocar road-test paragraph, uncited)."
+  },
+  {
+    "id": "porsche-959",
+    "make": "Porsche",
+    "model": "959",
+    "variant": "959 Komfort",
+    "generation": null,
+    "years": "1986–1988",
+    "specYear": 1987,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 450,
+        "unit": "PS",
+        "source": {
+          "title": "Porsche 959",
+          "revid": 1385897822,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_959&oldid=1385897822",
+          "section": "infobox",
+          "quote": "| powerout = {{convert|450|PS|kW hp|0|abbr=on}}<br/>{{convert|500|Nm|0|abbr=on}}<ref name=\"Csere_Review\"/> of torque",
+          "ref": "Car and Driver (Csaba Csere, Nov 1987): Tested: 1987 Porsche 959, https://www.caranddriver.com/reviews/a15143088/1987-porsche-959-archived-test-review/"
+        }
+      },
+      "torque": {
+        "value": 500,
+        "unit": "Nm",
+        "source": {
+          "title": "Porsche 959",
+          "revid": 1385897822,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_959&oldid=1385897822",
+          "section": "infobox",
+          "quote": "| powerout = {{convert|450|PS|kW hp|0|abbr=on}}<br/>{{convert|500|Nm|0|abbr=on}}<ref name=\"Csere_Review\"/> of torque",
+          "ref": "Car and Driver (Csaba Csere, Nov 1987): Tested: 1987 Porsche 959, https://www.caranddriver.com/reviews/a15143088/1987-porsche-959-archived-test-review/"
+        }
+      },
+      "accel": {
+        "value": 3.6,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Porsche 959",
+          "revid": 1385897822,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_959&oldid=1385897822",
+          "section": "Performance",
+          "quote": "''[[Car and Driver]]'' measured {{convert|0-60|mph|km/h|abbr=on}} in 3.6 seconds in komfort trim",
+          "ref": "Car and Driver: Car and Driver Tested: The 13 Quickest Cars of the 1980s (12 May 2020), https://www.caranddriver.com/features/g15381950/fastest-cars-1980s/"
+        },
+        "note": "Magazine test (no manufacturer figure on page). Road & Track also measured 3.6 s 0-60 mph; Auto, Motor und Sport measured 3.7 s 0-100 km/h."
+      },
+      "topSpeed": {
+        "value": 197,
+        "unit": "mph",
+        "source": {
+          "title": "Porsche 959",
+          "revid": 1385897822,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_959&oldid=1385897822",
+          "section": "lead",
+          "quote": "achieving a top speed of {{convert|197|mph|kph|0|abbr=on|order=flip}}",
+          "ref": null
+        },
+        "note": "Auto, Motor und Sport measured 318 km/h; Road & Track measured 198 mph."
+      },
+      "curbWeight": {
+        "value": 1450,
+        "unit": "kg",
+        "source": {
+          "title": "Porsche 959",
+          "revid": 1385897822,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_959&oldid=1385897822",
+          "section": "infobox",
+          "quote": "| weight = {{convert|1450|kg|lb|0|abbr=on}}",
+          "ref": "Auto, Motor und Sport (Sebastian Renz, 22 Mar 2018): Ein Oldtimer mit 450 PS und Turbolader, https://www.auto-motor-und-sport.de/test/porsche-959/"
+        },
+        "note": "Infobox weight; not labelled by trim."
+      },
+      "displacement": {
+        "value": 2849,
+        "unit": "cc",
+        "source": {
+          "title": "Porsche 959",
+          "revid": 1385897822,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_959&oldid=1385897822",
+          "section": "infobox",
+          "quote": "| engine = {{cvt|2849|cc|L|abbr=on|1|order=flip}} [[twin-turbocharged]] [[Porsche flat-six engine|H6]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Porsche 959",
+          "revid": 1385897822,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_959&oldid=1385897822",
+          "section": "infobox",
+          "quote": "| engine = {{cvt|2849|cc|L|abbr=on|1|order=flip}} [[twin-turbocharged]] [[Porsche flat-six engine|H6]]",
+          "ref": null
+        }
+      },
+      "priceNew": {
+        "value": 431550,
+        "unit": "DEM",
+        "year": 1987,
+        "market": "Germany",
+        "source": {
+          "title": "Porsche 959",
+          "revid": 1385897822,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_959&oldid=1385897822",
+          "section": "Development history and overview",
+          "quote": "the car debuted at a cost of DM431,550 (US$225,000) each",
+          "ref": "Ludvigsen (2003), p. 1032"
+        },
+        "note": "Launch price of the 959 road car, not stated per trim; page also gives US$225,000. Year taken from 'First customer deliveries ... began in 1987'."
+      }
+    },
+    "missing": [
+      "produced"
+    ],
+    "notes": "Page says 292 cars were completed by 1988 (Komfort and Sport together; 29 were 959 S Sport cars) and 337 in total including prototypes, but gives no Komfort-only count. The 1992/93 run of 8 Komfort cars cost DM 747,500."
+  },
+  {
+    "id": "ferrari-laferrari",
+    "make": "Ferrari",
+    "model": "LaFerrari",
+    "variant": "LaFerrari (coupé)",
+    "generation": "F150",
+    "years": "2013–2016",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 963,
+        "unit": "PS",
+        "source": {
+          "title": "LaFerrari",
+          "revid": 1389652650,
+          "url": "https://en.wikipedia.org/w/index.php?title=LaFerrari&oldid=1389652650",
+          "section": "Specifications",
+          "quote": "for a total of {{convert|963|PS|kW hp|0|abbr=on}} and a combined torque of {{convert|900|Nm|lbft|0|abbr=on}}.<ref name=specs />",
+          "ref": "Ferrari: Technical specifications, http://www.laferrari.com/en/techicalspecifications/"
+        },
+        "note": "Combined V12 + HY-KERS. V12 alone: 800 PS; HY-KERS: 163 PS."
+      },
+      "torque": {
+        "value": 900,
+        "unit": "Nm",
+        "source": {
+          "title": "LaFerrari",
+          "revid": 1389652650,
+          "url": "https://en.wikipedia.org/w/index.php?title=LaFerrari&oldid=1389652650",
+          "section": "Specifications",
+          "quote": "for a total of {{convert|963|PS|kW hp|0|abbr=on}} and a combined torque of {{convert|900|Nm|lbft|0|abbr=on}}.<ref name=specs />",
+          "ref": "Ferrari: Technical specifications, http://www.laferrari.com/en/techicalspecifications/"
+        },
+        "note": "Combined. V12 alone: 700 Nm."
+      },
+      "accel": {
+        "value": 2.6,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "LaFerrari",
+          "revid": 1389652650,
+          "url": "https://en.wikipedia.org/w/index.php?title=LaFerrari&oldid=1389652650",
+          "section": "Specifications | Performance",
+          "quote": "It can accelerate {{convert|0-100|kph|0|abbr=on}} in 2.6 seconds",
+          "ref": null
+        },
+        "note": "Sentence says the figures 'were announced by Ferrari'; no ref directly on the 0-100 claim."
+      },
+      "curbWeight": {
+        "value": 3495,
+        "unit": "lb",
+        "source": {
+          "title": "LaFerrari",
+          "revid": 1389652650,
+          "url": "https://en.wikipedia.org/w/index.php?title=LaFerrari&oldid=1389652650",
+          "section": "infobox",
+          "quote": "| weight = {{convert|3495|lb|kg|0|abbr=on|order=flip}}",
+          "ref": "Motor Trend (Carlos Lago, 20 Apr 2015): First Test: Ferrari LaFerrari, http://www.motortrend.com/roadtests/exotic/1504_ferrari_laferrari_first_test/specs.html"
+        },
+        "note": "Weight cited to a Motor Trend test; may be a measured, not manufacturer, figure."
+      },
+      "displacement": {
+        "value": 6262,
+        "unit": "cc",
+        "source": {
+          "title": "LaFerrari",
+          "revid": 1389652650,
+          "url": "https://en.wikipedia.org/w/index.php?title=LaFerrari&oldid=1389652650",
+          "section": "Specifications",
+          "quote": "[[V12 engine]] with a displacement of {{convert|6262|cc|L|1|abbr=on}} generating a maximum power output of {{convert|800|PS|kW hp|0|abbr=on}} at 9,000&nbsp;rpm",
+          "ref": "Ferrari: Technical specifications, http://www.laferrari.com/en/techicalspecifications/"
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "LaFerrari",
+          "revid": 1389652650,
+          "url": "https://en.wikipedia.org/w/index.php?title=LaFerrari&oldid=1389652650",
+          "section": "Specifications",
+          "quote": "[[V12 engine]] with a displacement of {{convert|6262|cc|L|1|abbr=on}} generating a maximum power output of {{convert|800|PS|kW hp|0|abbr=on}} at 9,000&nbsp;rpm",
+          "ref": "Ferrari: Technical specifications, http://www.laferrari.com/en/techicalspecifications/"
+        }
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "priceNew",
+      "produced"
+    ],
+    "notes": "Top speed is given only as 'in excess of 350 km/h' (Ferrari), so omitted. Verifier dropped produced: the page contradicts itself ('Only 499 units were produced' in Design vs. the announced 500th coupé in Auction history), and 500 was inferred from a ref title rather than stated."
+  },
+  {
+    "id": "lambo-urus",
+    "make": "Lamborghini",
+    "model": "Urus",
+    "variant": "Urus (launch model)",
+    "generation": null,
+    "years": "2018–2022",
+    "specYear": 2018,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 478,
+        "unit": "kW",
+        "source": {
+          "title": "Lamborghini Urus",
+          "revid": 1389723862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Urus&oldid=1389723862",
+          "section": "Specifications and performance | Powertrain",
+          "quote": "The engine is rated at a maximum power output of {{convert|478|kW|hp PS|abbr=on|0}} at 6,000 rpm and maximum torque of {{convert|850|Nm|lb·ft|0|abbr=on}} at 2,250–4,500 rpm.",
+          "ref": "Car and Driver: Lamborghini Urus Reviews, https://www.caranddriver.com/lamborghini/urus; Evo: New Lamborghini Urus SUV revealed in full – due in 2018, https://www.evo.co.uk/lamborghini/13233/new-lamborghini-urus-suv-revealed-in-full-due-in-2018"
+        },
+        "note": "Urus S / Performante: 490 kW."
+      },
+      "torque": {
+        "value": 850,
+        "unit": "Nm",
+        "source": {
+          "title": "Lamborghini Urus",
+          "revid": 1389723862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Urus&oldid=1389723862",
+          "section": "Specifications and performance | Powertrain",
+          "quote": "The engine is rated at a maximum power output of {{convert|478|kW|hp PS|abbr=on|0}} at 6,000 rpm and maximum torque of {{convert|850|Nm|lb·ft|0|abbr=on}} at 2,250–4,500 rpm.",
+          "ref": "Car and Driver: Lamborghini Urus Reviews, https://www.caranddriver.com/lamborghini/urus; Evo: New Lamborghini Urus SUV revealed in full – due in 2018, https://www.evo.co.uk/lamborghini/13233/new-lamborghini-urus-suv-revealed-in-full-due-in-2018"
+        }
+      },
+      "accel": {
+        "value": 3.6,
+        "unit": "0-100 km/h",
+        "note": "Powertrain section also states 0-62 mph in 3.6 s.",
+        "source": {
+          "title": "Lamborghini Urus",
+          "revid": 1389723862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Urus&oldid=1389723862",
+          "section": "Specifications and performance",
+          "quote": "The Urus can accelerate from 0–{{convert|100|km/h|mph|0|abbr=on}} in 3.6 seconds",
+          "ref": null
+        }
+      },
+      "topSpeed": {
+        "value": 190,
+        "unit": "mph",
+        "source": {
+          "title": "Lamborghini Urus",
+          "revid": 1389723862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Urus&oldid=1389723862",
+          "section": "Specifications and performance | Powertrain",
+          "quote": "The Urus accelerates from 0 to {{convert|62|mph|km/h|0|abbr=on}} in 3.6 seconds and reaches a top speed of {{convert|190|mph|km/h|0|abbr=on}}.",
+          "ref": null
+        },
+        "note": "Specifications section also states 305 km/h."
+      },
+      "displacement": {
+        "value": 4.0,
+        "unit": "L",
+        "source": {
+          "title": "Lamborghini Urus",
+          "revid": 1389723862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Urus&oldid=1389723862",
+          "section": "Specifications and performance | Powertrain",
+          "quote": "the Urus is powered by a 4.0-litre [[twin-turbocharged]] [[V8 engine|V8]]",
+          "ref": "Car and Driver: Lamborghini Urus Reviews, https://www.caranddriver.com/lamborghini/urus; Evo: New Lamborghini Urus SUV revealed in full – due in 2018, https://www.evo.co.uk/lamborghini/13233/new-lamborghini-urus-suv-revealed-in-full-due-in-2018"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Lamborghini Urus",
+          "revid": 1389723862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Urus&oldid=1389723862",
+          "section": "Specifications and performance | Powertrain",
+          "quote": "the Urus is powered by a 4.0-litre [[twin-turbocharged]] [[V8 engine|V8]]",
+          "ref": "Car and Driver: Lamborghini Urus Reviews, https://www.caranddriver.com/lamborghini/urus; Evo: New Lamborghini Urus SUV revealed in full – due in 2018, https://www.evo.co.uk/lamborghini/13233/new-lamborghini-urus-suv-revealed-in-full-due-in-2018"
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Weight is only given as 'less than 2,200 kg as quoted by the manufacturer' (infobox: 2,200 kg), so omitted. Production milestones (10,000 by July 2020, 20,000 by 2022) are not totals for the launch model. Price only appears as 'the latest $200,000 SUV' in a ref title. Verifier: accel re-quoted to the sentence that states 0–100 km/h directly."
+  },
+  {
+    "id": "mclaren-720s",
+    "make": "McLaren",
+    "model": "720S",
+    "variant": "720S coupé",
+    "generation": null,
+    "years": "2017–2023",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 720,
+        "unit": "PS",
+        "source": {
+          "title": "McLaren 720S",
+          "revid": 1383683499,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_720S&oldid=1383683499",
+          "section": "infobox",
+          "quote": "| powerout = {{convert|720|PS|kW hp|abbr=on}} @ 7,500 rpm <br /> {{convert|770|N.m}} @ 5,500 rpm",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 770,
+        "unit": "Nm",
+        "source": {
+          "title": "McLaren 720S",
+          "revid": 1383683499,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_720S&oldid=1383683499",
+          "section": "infobox",
+          "quote": "| powerout = {{convert|720|PS|kW hp|abbr=on}} @ 7,500 rpm <br /> {{convert|770|N.m}} @ 5,500 rpm",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 2.9,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "McLaren 720S",
+          "revid": 1383683499,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_720S&oldid=1383683499",
+          "section": "Specifications | Performance",
+          "quote": "According to McLaren the 720S can accelerate to {{convert|60|mph|km/h|abbr=on|0|order=flip}} in 2.9 seconds",
+          "ref": "McLaren: McLaren Super Series - 720S - Specification, http://cars.mclaren.com/super-series/720s/specification"
+        },
+        "note": "Wikitext states 60 mph (rendered '97 km/h (60 mph)' because of order=flip). A stock car tested 0-60 mph in 2.5 s. Wikitext pairs 2.9 s with 60 mph (and the Spider paragraph with 97 km/h); a 0-100 km/h vs 0-60 mph mix-up in the article is possible, so treat with caution."
+      },
+      "topSpeed": {
+        "value": 212,
+        "unit": "mph",
+        "source": {
+          "title": "McLaren 720S",
+          "revid": 1383683499,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_720S&oldid=1383683499",
+          "section": "Specifications | Performance",
+          "quote": "can achieve a maximum speed of {{convert|212|mi/h|km/h|abbr=on|0|order=flip}}",
+          "ref": "McLaren: McLaren Super Series - 720S - Specification, http://cars.mclaren.com/super-series/720s/specification"
+        },
+        "note": "765LT section gives the 720S top speed as 341 km/h."
+      },
+      "curbWeight": {
+        "value": 1419,
+        "unit": "kg",
+        "source": {
+          "title": "McLaren 720S",
+          "revid": 1383683499,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_720S&oldid=1383683499",
+          "section": "infobox",
+          "quote": "| weight = {{convert|1419|kg|lb|0|abbr=on|order=flip}} (720S Coupé)",
+          "ref": "Motor Trend: 2018 McLaren 720S First Test: The New Normal is Nuts (31 Jan 2018), https://www.motortrend.com/news/2018-mclaren-720s-first-test-review/"
+        },
+        "note": "Cited to a Motor Trend test; may be measured rather than a factory figure. Spider: 1,468 kg."
+      },
+      "displacement": {
+        "value": 3994,
+        "unit": "cc",
+        "source": {
+          "title": "McLaren 720S",
+          "revid": 1383683499,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_720S&oldid=1383683499",
+          "section": "Specifications | Engine",
+          "quote": "It is a {{convert|3994|cc|L CID|1|abbr=on}} [[twin-turbo]]charged [[V8 engine]].",
+          "ref": "Motor Trend (Agnus MacKenzie, 3 May 2017): 2018 McLaren 720S First Drive: Teacher's Pet, https://www.motortrend.com/news/2018-mclaren-720s-first-drive-review/"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "McLaren 720S",
+          "revid": 1383683499,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_720S&oldid=1383683499",
+          "section": "Specifications | Engine",
+          "quote": "It is a {{convert|3994|cc|L CID|1|abbr=on}} [[twin-turbo]]charged [[V8 engine]].",
+          "ref": "Motor Trend (Agnus MacKenzie, 3 May 2017): 2018 McLaren 720S First Drive: Teacher's Pet, https://www.motortrend.com/news/2018-mclaren-720s-first-drive-review/"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "No total production or base price on the page (only the MSO Apex Collection at £288,813)."
+  },
+  {
+    "id": "ford-escort-rs-cosworth",
+    "make": "Ford",
+    "model": "Escort RS Cosworth",
+    "variant": "Escort RS Cosworth",
+    "generation": "Mk5",
+    "years": "1992–1996",
+    "specYear": 1992,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 227,
+        "unit": "PS",
+        "source": {
+          "title": "Ford Escort RS Cosworth",
+          "revid": 1390703963,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Escort_RS_Cosworth&oldid=1390703963",
+          "section": "Performance",
+          "quote": "Maximum power officially from [[Ford Motor Company|Ford]] was {{cvt|227|PS|bhp kW|0|abbr=on}} at 6,250 rpm and {{cvt|31|kgm|0|abbr=on|order=flip}} of torque at 3,500 rpm",
+          "ref": "carfolio.com: 1992 Ford Escort RS Cosworth Escort Mark 5, https://www.carfolio.com/specifications/models/car/?car=33572"
+        },
+        "note": "1994-on T25 (YBP) cars were 5 PS lower."
+      },
+      "torque": {
+        "value": 31,
+        "unit": "kgm",
+        "source": {
+          "title": "Ford Escort RS Cosworth",
+          "revid": 1390703963,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Escort_RS_Cosworth&oldid=1390703963",
+          "section": "Performance",
+          "quote": "Maximum power officially from [[Ford Motor Company|Ford]] was {{cvt|227|PS|bhp kW|0|abbr=on}} at 6,250 rpm and {{cvt|31|kgm|0|abbr=on|order=flip}} of torque at 3,500 rpm",
+          "ref": "carfolio.com: 1992 Ford Escort RS Cosworth Escort Mark 5, https://www.carfolio.com/specifications/models/car/?car=33572"
+        }
+      },
+      "curbWeight": {
+        "value": 1275,
+        "unit": "kg",
+        "source": {
+          "title": "Ford Escort RS Cosworth",
+          "revid": 1390703963,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Escort_RS_Cosworth&oldid=1390703963",
+          "section": "Performance",
+          "quote": "The car weight was {{cvt|1275|kg|abbr=on}} or {{cvt|1310|kg|abbr=on}} for the Lux edition.",
+          "ref": null
+        },
+        "note": "Lux edition: 1,310 kg."
+      },
+      "displacement": {
+        "value": 1993,
+        "unit": "cc",
+        "source": {
+          "title": "Ford Escort RS Cosworth",
+          "revid": 1390703963,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Escort_RS_Cosworth&oldid=1390703963",
+          "section": "infobox",
+          "quote": "| 1,993&nbsp;cc [[Cosworth#The YB series|Cosworth ''YBT'']] [[Turbocharger|turbo]] [[Straight-four engine|I4]] (1992&ndash;1994)",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Ford Escort RS Cosworth",
+          "revid": 1390703963,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Escort_RS_Cosworth&oldid=1390703963",
+          "section": "infobox",
+          "quote": "| 1,993&nbsp;cc [[Cosworth#The YB series|Cosworth ''YBT'']] [[Turbocharger|turbo]] [[Straight-four engine|I4]] (1992&ndash;1994)",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 7145,
+        "unit": "units",
+        "source": {
+          "title": "Ford Escort RS Cosworth",
+          "revid": 1390703963,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Escort_RS_Cosworth&oldid=1390703963",
+          "section": "Development",
+          "quote": "In total 7,145 vehicles were produced from the start of production on 19 February 1992 until the last car rolled out of the factory on 12 January 1996.",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "priceNew",
+      "topSpeed",
+      "accel"
+    ],
+    "notes": "Figures are for the original 1992 T3/T04B (YBT) car. The page is tagged 'more citations needed'. Verifier dropped topSpeed: 232 km/h is a GPS measurement with the big wing (237 km/h without), uncited, and the Development section gives a conflicting 150 mph; no single factory figure. Verifier dropped accel: 5.7 s 0–100 km/h is uncited, sits in the same clause as the GPS-measured top speed (so may be a measured rather than factory figure), and the article is tagged 'more citations needed'."
+  },
+  {
+    "id": "chevy-corvette-c2-fuelie",
+    "make": "Chevrolet",
+    "model": "Corvette",
+    "variant": "Corvette C2 Sting Ray 327/360 fuel injection",
+    "generation": "C2",
+    "years": "1963",
+    "specYear": 1963,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 360,
+        "unit": "hp",
+        "source": {
+          "title": "Chevrolet Corvette (C2)",
+          "revid": 1388307312,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C2)&oldid=1388307312",
+          "section": "Development | Engineering",
+          "quote": "Again topping the performance chart was a {{cvt|360|hp|0|abbr=}} [[fuel-injected]] V8, available for an extra $430.40.",
+          "ref": "The Editors of Consumer Guide (no further details)"
+        },
+        "note": "Z06 section: Chevrolet rated the L84 at 360 hp."
+      },
+      "accel": {
+        "value": 5.8,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Chevrolet Corvette (C2)",
+          "revid": 1388307312,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C2)&oldid=1388307312",
+          "section": "Reviews",
+          "quote": "They reported 0–60&nbsp;mph (97&nbsp;km/h) in 5.8 seconds",
+          "ref": "MotorTrend (Drew Hardin, 29 Jul 2019): 1963 Chevrolet Corvette Fuel-Injected Coupe 'Unmatched by its Ancestors', https://www.motortrend.com/features/1963-chevrolet-corvette-fuel-injected-coupe-unmatched-ancestors/"
+        },
+        "note": "Motor Trend road test of a four-speed fuel-injected car with 3.70:1 axle (magazine figure)."
+      },
+      "displacement": {
+        "value": 327,
+        "unit": "cu in",
+        "source": {
+          "title": "Chevrolet Corvette (C2)",
+          "revid": 1388307312,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C2)&oldid=1388307312",
+          "section": "Engines",
+          "quote": "| rowspan=\"2\" |327&nbsp;in<sup>3</sup> ''[[Chevrolet small-block engine (first- and second-generation)#327|Small-Block]]'' [[Fuel injection|FI]] [[V8]]||1963||360&nbsp;hp (268&nbsp;kW)",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Chevrolet Corvette (C2)",
+          "revid": 1388307312,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C2)&oldid=1388307312",
+          "section": "Engines",
+          "quote": "| rowspan=\"2\" |327&nbsp;in<sup>3</sup> ''[[Chevrolet small-block engine (first- and second-generation)#327|Small-Block]]'' [[Fuel injection|FI]] [[V8]]||1963||360&nbsp;hp (268&nbsp;kW)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "No torque, top speed or fuel-injection production count on the page. Infobox weight (3,362 lb) and the 1963 base price ($4,037) are not specific to this engine option; FI was a $430.40 option."
+  },
+  {
+    "id": "ford-gt-2005",
+    "make": "Ford",
+    "model": "GT",
+    "variant": "Ford GT (first generation)",
+    "generation": null,
+    "years": "2005–2006",
+    "specYear": 2005,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 550,
+        "unit": "hp",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | Performance and engineering",
+          "quote": "Power output is {{convert|550|hp|kW PS|0|abbr=on}} at 6,500 rpm and {{convert|500|lbft|0|abbr=on}} of torque at 4,500 rpm.",
+          "ref": "Automobile Magazine: 2006 Ford GT Specifications, http://www.automobilemag.com/am/2006/ford/gt/specifications.html"
+        }
+      },
+      "torque": {
+        "value": 500,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | Performance and engineering",
+          "quote": "Power output is {{convert|550|hp|kW PS|0|abbr=on}} at 6,500 rpm and {{convert|500|lbft|0|abbr=on}} of torque at 4,500 rpm.",
+          "ref": "Automobile Magazine: 2006 Ford GT Specifications, http://www.automobilemag.com/am/2006/ford/gt/specifications.html"
+        }
+      },
+      "accel": {
+        "value": 3.8,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | Performance and engineering",
+          "quote": "*{{convert|0-100|km/h|mph|abbr=on|order=flip}}: 3.8 seconds",
+          "ref": null
+        },
+        "note": "Uncited performance list. Car and Driver (Jan 2004) recorded 3.3 s 0-60 mph."
+      },
+      "topSpeed": {
+        "value": 205,
+        "unit": "mph",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | Performance and engineering",
+          "quote": "*Top speed: {{convert|205|mph|km/h|abbr=on}}",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 3485,
+        "unit": "lb",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | infobox",
+          "quote": "| weight = {{convert|3485|lb|abbr=on}}",
+          "ref": "Ford Product Press Information: 2005 GT Dimensions, http://media.ford.com/press_kits_detail.cfm?presskit_id=845&item_id=3493&press_section_id=2861"
+        }
+      },
+      "displacement": {
+        "value": 5.4,
+        "unit": "L",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | infobox",
+          "quote": "| engine = {{cvt|5.4|L|cuin|1|abbr=on}} [[Supercharger|supercharged]] [[Ford Modular engine#5.4&nbsp;L|''Ford Modular'' V8]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | infobox",
+          "quote": "| engine = {{cvt|5.4|L|cuin|1|abbr=on}} [[Supercharger|supercharged]] [[Ford Modular engine#5.4&nbsp;L|''Ford Modular'' V8]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 4038,
+        "unit": "units",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | Production",
+          "quote": "Approximately 550 cars were built in 2004, nearly 1,900 in 2005, and just over 1,600 in 2006, for a total of 4,038 cars.",
+          "ref": null
+        }
+      },
+      "priceNew": {
+        "value": 139995,
+        "unit": "USD",
+        "year": 2005,
+        "market": "United States",
+        "source": {
+          "title": "Ford GT",
+          "revid": 1389888295,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_GT&oldid=1389888295",
+          "section": "First generation | Sales and marketing",
+          "quote": "sold for as much as a US$100,000 premium over the suggested retail price of US$139,995.",
+          "ref": "Ford Motor Company press release: 2005 Ford GT will deliver 550 horsepower in production trim, http://media.ford.com/newsroom/release_display.cfm?release=17670"
+        },
+        "note": "MSRP; year assumed from the 2005-model context of the paragraph."
+      }
+    },
+    "missing": [],
+    "notes": "Production total includes the 346 Heritage editions. Build started in 2004 for the 2005 model year."
+  },
+  {
+    "id": "ford-crown-vic-p71",
+    "make": "Ford",
+    "model": "Crown Victoria Police Interceptor",
+    "variant": "Crown Victoria Police Interceptor P71",
+    "generation": "Second generation (Panther)",
+    "years": "1998–2011",
+    "specYear": 2004,
+    "market": "North America",
+    "stats": {
+      "power": {
+        "value": 250,
+        "unit": "hp",
+        "source": {
+          "title": "Ford Crown Victoria Police Interceptor",
+          "revid": 1380841817,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Crown_Victoria_Police_Interceptor&oldid=1380841817",
+          "section": "Second generation | Horsepower/torque ratings",
+          "quote": "|2004–2011|| {{cvt|250|hp|kW|0}} || {{cvt|297|lbft|Nm|0}} || Mercury Marauder-style air intake",
+          "ref": null
+        },
+        "note": "2004–2011 rating. 1998–2000: 215 hp; 2001–2002: 235 hp; 2003: 239 hp. Prose gives 254 PS for 2004–2011."
+      },
+      "torque": {
+        "value": 297,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Ford Crown Victoria Police Interceptor",
+          "revid": 1380841817,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Crown_Victoria_Police_Interceptor&oldid=1380841817",
+          "section": "Second generation | Horsepower/torque ratings",
+          "quote": "|2004–2011|| {{cvt|250|hp|kW|0}} || {{cvt|297|lbft|Nm|0}} || Mercury Marauder-style air intake",
+          "ref": null
+        },
+        "note": "1998–2000: 285 lb-ft; 2001–2002: 276; 2003: 287."
+      },
+      "topSpeed": {
+        "value": 129,
+        "unit": "mph",
+        "source": {
+          "title": "Ford Crown Victoria Police Interceptor",
+          "revid": 1380841817,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Crown_Victoria_Police_Interceptor&oldid=1380841817",
+          "section": "Comparison with standard Crown Victoria | Engine and drive train",
+          "quote": "are electronically limited to {{cvt|129|mph|km/h|0}} due to critical drive-line speed limitations",
+          "ref": null
+        },
+        "note": "2004–2011 with the standard 3.27:1 axle; 119 mph with the optional 3.55:1 axle; 1999–mid-2001 about 124 mph. Paragraph's only ref is a 1999 Crown Victoria LX review, so ref left null."
+      },
+      "displacement": {
+        "value": 4.6,
+        "unit": "L",
+        "source": {
+          "title": "Ford Crown Victoria Police Interceptor",
+          "revid": 1380841817,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Crown_Victoria_Police_Interceptor&oldid=1380841817",
+          "section": "Second generation | infobox",
+          "quote": "| engine = 4.6 L ''[[Ford Modular engine#4.6|Modular]]'' [[V8 engine|V8]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Ford Crown Victoria Police Interceptor",
+          "revid": 1380841817,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Crown_Victoria_Police_Interceptor&oldid=1380841817",
+          "section": "Second generation | infobox",
+          "quote": "| engine = 4.6 L ''[[Ford Modular engine#4.6|Modular]]'' [[V8 engine|V8]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "From 2010 the VIN code changed from P71 to P7B with no other changes. Power and torque use the final 2004–2011 rating; earlier years are lower (see notes)."
+  },
+  {
+    "id": "citroen-ds",
+    "make": "Citroën",
+    "model": "DS",
+    "variant": "DS 21",
+    "generation": null,
+    "years": "1965–1975",
+    "specYear": 1965,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 106,
+        "unit": "hp",
+        "source": {
+          "title": "Citroën DS",
+          "revid": 1381613862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Citroën_DS&oldid=1381613862",
+          "section": "Technical details | Engines",
+          "quote": "The DS 21 was also introduced for model year 1965. This was a 2175&nbsp;cc, five main bearing engine; power was 106&nbsp;hp DIN",
+          "ref": "Quentin Willson, The Ultimate Classic Car Book (DK Publishing, 1995)"
+        },
+        "note": "DIN rating of the 1965 carburetted engine. Power rose with fuel injection for 1970 (figure not given for the DS 21)."
+      },
+      "displacement": {
+        "value": 2175,
+        "unit": "cc",
+        "source": {
+          "title": "Citroën DS",
+          "revid": 1381613862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Citroën_DS&oldid=1381613862",
+          "section": "Technical details | Engines",
+          "quote": "The DS 21 was also introduced for model year 1965. This was a 2175&nbsp;cc, five main bearing engine",
+          "ref": "Quentin Willson, The Ultimate Classic Car Book (DK Publishing, 1995)"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Citroën DS",
+          "revid": 1381613862,
+          "url": "https://en.wikipedia.org/w/index.php?title=Citroën_DS&oldid=1381613862",
+          "section": "infobox",
+          "quote": "| 2175&nbsp;cc I4 (DS 21)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Article covers all DS models. Infobox weight (1,270 kg saloon) and the 1,455,746 production total are for the whole DS/ID range, so omitted. Verifier dropped priceNew: the sentence names only 'a 115 hp vehicle' (not the DS 21, which the page rates at 106 hp DIN) and is a 1969 price; the DS 21 link exists only via the citation title."
+  }
+]

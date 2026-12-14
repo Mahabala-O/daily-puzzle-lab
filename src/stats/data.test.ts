@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { calendarWeeks, closeDay, detailDay, earlyDay, mean, streaks, summarize } from './data.ts';
+import { calendarWeeks, closeDay, detailDay, earlyDay, mean, pubDate, pubDay, streaks, summarize } from './data.ts';
 import { freshRound } from '../detail/game.ts';
 import { ROUNDS } from '../how-early/rounds.ts';
 import { roundForDay } from '../how-early/schedule.ts';
@@ -31,6 +31,16 @@ describe('summaries', () => {
 });
 
 describe('reading saved days', () => {
+  it('reads only finished Pub Argument days, with each round’s stat', () => {
+    const rounds = Array.from({ length: 10 }, (_, i) => ({ a: `a${i}`, b: `b${i}`, stat: i % 2 ? 'power' as const : 'accel' as const }));
+    const answers = Array.from({ length: 9 }, (_, i) => ({ pick: 0 as const, correct: i < 6 }));
+    expect(pubDay(1, { rounds, answers })).toBeNull();
+    const day = pubDay(3, { rounds, answers: [...answers, { pick: 1, correct: true }] });
+    expect(day).toMatchObject({ n: 3, score: 7 });
+    expect(day!.rounds[1]).toEqual({ stat: 'power', correct: true });
+    expect(day!.date).toEqual(new Date(2026, 11, 16));
+    expect(pubDate(1)).toEqual(new Date(2026, 11, 14));
+  });
   it('reads only completed In Detail games, including hint and timeout counts', () => {
     const progress = { ids: ['1', '2', '3', '4', '5'], current: 0, rounds: Array.from({ length: 5 }, freshRound) };
     expect(detailDay(1, progress)).toBeNull();

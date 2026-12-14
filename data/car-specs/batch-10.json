@@ -1,0 +1,1274 @@
+[
+  {
+    "id": "ford-fiesta-st-mk7",
+    "make": "Ford",
+    "model": "Fiesta ST",
+    "variant": "Fiesta ST Mk7 (2013–2017), 1.6 EcoBoost",
+    "generation": "Mk7 (Wikipedia: sixth generation)",
+    "years": "2013–2017",
+    "specYear": null,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 182,
+        "unit": "PS",
+        "note": "Overboost up to 200 PS for 15 s; ST200 limited edition (2016) 200 PS.",
+        "source": {
+          "title": "Ford Fiesta (sixth generation)",
+          "revid": 1390241327,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Fiesta_(sixth_generation)&oldid=1390241327",
+          "section": "Fiesta ST",
+          "quote": "puts out {{cvt|182|PS|kW hp}} with {{cvt|177|lbft|Nm}} of torque",
+          "ref": "Autocar, 'Ford Fiesta ST performance', https://www.autocar.co.uk/car-review/ford/fiesta-st-2012-2017#chapter-performance"
+        }
+      },
+      "torque": {
+        "value": 177,
+        "unit": "lb-ft",
+        "note": "Engine table (uncited) lists 244 Nm for the 182 PS engine; 177 lb-ft is approx. 240 Nm. ST200: 290 Nm.",
+        "source": {
+          "title": "Ford Fiesta (sixth generation)",
+          "revid": 1390241327,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Fiesta_(sixth_generation)&oldid=1390241327",
+          "section": "Fiesta ST",
+          "quote": "puts out {{cvt|182|PS|kW hp}} with {{cvt|177|lbft|Nm}} of torque",
+          "ref": "Autocar, 'Ford Fiesta ST performance', https://www.autocar.co.uk/car-review/ford/fiesta-st-2012-2017#chapter-performance"
+        }
+      },
+      "topSpeed": {
+        "value": 137,
+        "unit": "mph",
+        "source": {
+          "title": "Ford Fiesta (sixth generation)",
+          "revid": 1390241327,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Fiesta_(sixth_generation)&oldid=1390241327",
+          "section": "Fiesta ST",
+          "quote": "an electronically limited top speed of {{cvt|137|mph|km/h|0}}",
+          "ref": "Autocar, 'Ford Fiesta ST performance', https://www.autocar.co.uk/car-review/ford/fiesta-st-2012-2017#chapter-performance"
+        }
+      },
+      "displacement": {
+        "value": 1598,
+        "unit": "cc",
+        "source": {
+          "title": "Ford Fiesta (sixth generation)",
+          "revid": 1390241327,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Fiesta_(sixth_generation)&oldid=1390241327",
+          "section": "Engines table",
+          "quote": "|rowspan=\"2\"|{{cvt|1598|cc|cuin}} [[Turbocharged petrol engine|turbo]] I4 |{{cvt|182|PS|kW bhp|0}} at 6,500&nbsp;rpm |{{cvt|244|Nm|lbft|0}} at 1,600–5,000&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Ford Fiesta (sixth generation)",
+          "revid": 1390241327,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Fiesta_(sixth_generation)&oldid=1390241327",
+          "section": "Engines table",
+          "quote": "|rowspan=\"2\"|{{cvt|1598|cc|cuin}} [[Turbocharged petrol engine|turbo]] I4 |{{cvt|182|PS|kW bhp|0}} at 6,500&nbsp;rpm |{{cvt|244|Nm|lbft|0}} at 1,600–5,000&nbsp;rpm",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Article lists Fiesta ST under the sixth-generation (2008–2017) article, which is the Mk7 in Ford UK numbering. 0–100 km/h only given as 'under 7 seconds' so omitted. ST200 0–62 mph 6.7 s is a different variant."
+  },
+  {
+    "id": "honda-integra-type-r-dc2",
+    "make": "Honda",
+    "model": "Integra Type R",
+    "variant": "Integra Type R DC2 (1995–2001)",
+    "generation": "DC2",
+    "years": "1995–2001",
+    "specYear": null,
+    "market": "Japan",
+    "stats": {
+      "power": {
+        "value": 200,
+        "unit": "PS",
+        "note": "North American cars 195 hp, UK-spec 187 hp.",
+        "source": {
+          "title": "Honda Integra",
+          "revid": 1388438445,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Integra&oldid=1388438445",
+          "section": "Integra Type R",
+          "quote": "The Japanese specification Type R came standard with a {{cvt|200|PS|kW PS hp|0|order=out}} factory-tuned variant",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 6.2,
+        "unit": "0-60 mph",
+        "note": "Magazine test (Motor Trend), car spec not stated (likely US-market). Other tests: Sport Compact Car 6.1 s, Edmunds (12-year-old car) 6.8 s. No manufacturer figure on page.",
+        "source": {
+          "title": "Honda Integra",
+          "revid": 1388438445,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Integra&oldid=1388438445",
+          "section": "Type R performance and reviews",
+          "quote": "''[[Motor Trend]]'' clocked the Type R at: 0–60&nbsp;mph (97&nbsp;km/h) in 6.2 seconds",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 1.8,
+        "unit": "L",
+        "source": {
+          "title": "Honda Integra",
+          "revid": 1388438445,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Integra&oldid=1388438445",
+          "section": "infobox (third generation)",
+          "quote": "1.8 L ''[[Honda B engine#B18C|B18C]]'' DOHC [[VTEC]] I4 (DB8, DC2)",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Honda Integra",
+          "revid": 1388438445,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Integra&oldid=1388438445",
+          "section": "infobox (third generation)",
+          "quote": "1.8 L ''[[Honda B engine#B18C|B18C]]'' DOHC [[VTEC]] I4 (DB8, DC2)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Hint page 'Honda Integra Type R' redirects to 'Honda Integra'. Power figure is JDM; the accel figure is a magazine test likely of a US-market car, so markets are mixed between stats. Power statement is uncited (a honda.co.jp ref is attached to the preceding sentence). [verifier] accel is a Motor Trend magazine test of unspecified (probably US-market Acura) car while power is the JDM figure; page also lists 6.1 s (Sport Compact Car) and 6.8 s (Edmunds, 12-year-old car)."
+  },
+  {
+    "id": "honda-s2000-ap1",
+    "make": "Honda",
+    "model": "S2000",
+    "variant": "S2000 AP1 (1999–2003)",
+    "generation": "AP1",
+    "years": "1999–2003",
+    "specYear": 2000,
+    "market": "US & EU",
+    "stats": {
+      "power": {
+        "value": 177,
+        "unit": "kW",
+        "note": "JDM F20C: 184 kW.",
+        "source": {
+          "title": "Honda S2000",
+          "revid": 1389511048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_S2000&oldid=1389511048",
+          "section": "Specifications",
+          "quote": "{{convert|177|kW|PS hp|0|abbr=on}} at 8,300&nbsp;rpm (US & EU)<br>{{convert|184|kW|PS hp|0|abbr=on}} at 8,300&nbsp;rpm (JP)",
+          "ref": "Honda Motor Co., 'S2000 Fact Book' (1999-04-15), https://www.honda.co.jp/factbook/auto/s2000/199904/050.html"
+        }
+      },
+      "torque": {
+        "value": 208,
+        "unit": "Nm",
+        "note": "JDM: 218 Nm.",
+        "source": {
+          "title": "Honda S2000",
+          "revid": 1389511048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_S2000&oldid=1389511048",
+          "section": "Specifications",
+          "quote": "{{convert|208|Nm|lbf.ft|0|abbr=on}} at 7,500&nbsp;rpm (US & EU)<br>{{convert|218|Nm|lbf.ft|abbr=on}} at 7,500&nbsp;rpm (JP)",
+          "ref": "Honda Motor Co., 'S2000 Fact Book' (1999-04-15), https://www.honda.co.jp/factbook/auto/s2000/199904/050.html"
+        }
+      },
+      "curbWeight": {
+        "value": 2809,
+        "unit": "lb",
+        "note": "AP1 infobox value, uncited; market not stated (lb suggests US). The 1535 kg in the spec table is GVWR, not kerb weight.",
+        "source": {
+          "title": "Honda S2000",
+          "revid": 1389511048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_S2000&oldid=1389511048",
+          "section": "infobox (AP1)",
+          "quote": "| weight = {{convert|2809|lb|kg|abbr=on|order=flip}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 1997,
+        "unit": "cc",
+        "source": {
+          "title": "Honda S2000",
+          "revid": 1389511048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_S2000&oldid=1389511048",
+          "section": "AP1 (1999–2003)",
+          "quote": "with power delivered by a {{convert|1997|cc|cuin|0|abbr=on}} [[Straight-4|inline four-cylinder]]",
+          "ref": "Honda Owners Site, 'Vehicle Specifications | 2000 Honda S2000', https://owners.honda.com/vehicles/information/2000/S2000/specs"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Honda S2000",
+          "revid": 1389511048,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_S2000&oldid=1389511048",
+          "section": "Specifications",
+          "quote": "! Engine type | colspan=\"4\" | Naturally aspirated inline-4",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Production table gives total S2000 builds by calendar year (1999–2003: 17,059 / 15,321 / 13,882 / 15,334 / 11,088) but no AP1-only total, so produced omitted. Whole-model total 110,673 (1999–2009)."
+  },
+  {
+    "id": "bmw-m5-e39",
+    "make": "BMW",
+    "model": "M5",
+    "variant": "M5 (E39) saloon",
+    "generation": "E39",
+    "years": "1998–2003",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 294,
+        "unit": "kW",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E39 M5 – Engine",
+          "quote": "generates a power output of {{convert|294|kW|PS hp|0|abbr=on}} at 6,600 rpm",
+          "ref": "BMW Group Archiv, 'BMW M5 (E39)', https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3849817"
+        }
+      },
+      "torque": {
+        "value": 500,
+        "unit": "Nm",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E39 M5 – Engine",
+          "quote": "{{convert|500|Nm|lbft|0|abbr=on}} of torque at 3,800 rpm",
+          "ref": "BMW Group Archiv, 'BMW M5 (E39)', https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3849817"
+        }
+      },
+      "accel": {
+        "value": 4.8,
+        "unit": "0-60 mph",
+        "note": "Stated as 0–97 km/h (i.e. 0–60 mph), official figure.",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E39 M5 (1998–2003)",
+          "quote": "The official performance figures are a 0–{{convert|97|km/h|mph|0|abbr=on}} acceleration time of 4.8 seconds",
+          "ref": "Lewin, Tony, 'The BMW Century: The Ultimate Performance Machines', Motorbooks 2016, p.135"
+        }
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "note": "Electronically limited; unrestricted car exceeded 300 km/h in testing.",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E39 M5 (1998–2003)",
+          "quote": "an electronically limited top speed of {{convert|250|km/h|0|abbr=on}}",
+          "ref": "Lewin, Tony, 'The BMW Century: The Ultimate Performance Machines', Motorbooks 2016, p.135"
+        }
+      },
+      "curbWeight": {
+        "value": 1795,
+        "unit": "kg",
+        "note": "Weight basis (kerb/DIN) not stated.",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "infobox (E39)",
+          "quote": "| weight = {{convert|1795|kg|0|abbr=on}}",
+          "ref": "BMW Group Archiv, 'BMW M5 (E39)', https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3849817"
+        }
+      },
+      "displacement": {
+        "value": 4.9,
+        "unit": "L",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "infobox (E39)",
+          "quote": "| engine = 4.9&nbsp;L ''[[BMW M62#S62|S62]]'' [[V8 engine|V8]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "infobox (E39)",
+          "quote": "| engine = 4.9&nbsp;L ''[[BMW M62#S62|S62]]'' [[V8 engine|V8]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 20482,
+        "unit": "units",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E39 M5 (1998–2003)",
+          "quote": "Production totalled to 20,482 cars from 1999 to 2003.",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "No separate E39 M5 article; section of 'BMW M5'. Production statement uncited."
+  },
+  {
+    "id": "audi-sport-quattro",
+    "make": "Audi",
+    "model": "Sport Quattro",
+    "variant": "Sport Quattro (1984)",
+    "generation": null,
+    "years": "1984",
+    "specYear": 1984,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 306,
+        "unit": "PS",
+        "note": "Road-going form; competition cars ~331 kW.",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Motorsport – Sport Quattro",
+          "quote": "In road-going form, the engine was capable of generating {{cvt|306|PS|hp kW|0}} at 6,700 rpm and {{cvt|350|Nm|lbft|0}} at 3,700 rpm",
+          "ref": "ultimatecarpage.com, '1983 - 1984 Audi Sport Quattro', https://www.ultimatecarpage.com/spec/26/Audi-Sport-quattro.html; automobile-catalog.com, '1983 Audi Quattro Sport'"
+        }
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Motorsport – Sport Quattro",
+          "quote": "In road-going form, the engine was capable of generating {{cvt|306|PS|hp kW|0}} at 6,700 rpm and {{cvt|350|Nm|lbft|0}} at 3,700 rpm",
+          "ref": "ultimatecarpage.com, '1983 - 1984 Audi Sport Quattro', https://www.ultimatecarpage.com/spec/26/Audi-Sport-quattro.html; automobile-catalog.com, '1983 Audi Quattro Sport'"
+        }
+      },
+      "displacement": {
+        "value": 2133,
+        "unit": "cc",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Motorsport – Sport Quattro",
+          "quote": "It featured an all [[aluminium alloy|aluminium]] {{cvt|2133|cc|L|}} [[Inline-five engine]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 5,
+        "unit": "count",
+        "note": "Stated as 'Inline-five' (word, not digit).",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Motorsport – Sport Quattro",
+          "quote": "{{cvt|2133|cc|L|}} [[Inline-five engine]] with a bore x stroke",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 224,
+        "unit": "units",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Motorsport – Sport Quattro",
+          "quote": "224 cars in total of this \"short version\" Sport Quattro were built",
+          "ref": "Audi of America press release, '25 Years of Audi Quattro' (2005-02-22), http://www.audiusanews.com/newsrelease.do?id=211"
+        }
+      },
+      "priceNew": {
+        "value": 203850,
+        "unit": "DEM",
+        "year": 1984,
+        "market": "Germany",
+        "note": "Price year and market not stated on page; 1984 assumed from production year, Germany from DM currency.",
+        "source": {
+          "title": "Audi Quattro",
+          "revid": 1390423850,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_Quattro&oldid=1390423850",
+          "section": "Motorsport – Sport Quattro",
+          "quote": "were offered for sale for [[Deutsche Mark|DM]] 203,850.",
+          "ref": "Audi of America press release, '25 Years of Audi Quattro' (2005-02-22), http://www.audiusanews.com/newsrelease.do?id=211"
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight"
+    ],
+    "notes": "'Audi Sport quattro' redirects to 'Audi Quattro'; the Sport Quattro is covered in the Motorsport section (called 'Sport Quattro S1' there). [verifier] displacement/cylinders sentence carries no <ref> of its own (Quattro25 is attached to the preceding sentence), so ref set to null. priceNew year (1984) and market (Germany) are inferred from the 1984 homologation date and DM currency, not stated."
+  },
+  {
+    "id": "porsche-carrera-gt",
+    "make": "Porsche",
+    "model": "Carrera GT",
+    "variant": "Carrera GT (980)",
+    "generation": "980",
+    "years": "2003–2006",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 450,
+        "unit": "kW",
+        "source": {
+          "title": "Porsche Carrera GT",
+          "revid": 1385665800,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Carrera_GT&oldid=1385665800",
+          "section": "Technical specifications",
+          "quote": "**Rated power: {{Convert|450|kW|PS hp|0|abbr=on}} at 8,000 rpm",
+          "ref": "Porsche Newsroom, 'Celebrating 20 years of the Porsche Carrera GT' (2020-11-11), https://newsroom.porsche.com/en/2020/history/porsche-klassik-20-years-carrera-gt-22823.html; auto motor und sport, 'Technische Daten Porsche Carrera GT 5.7 V10' (dead link)"
+        }
+      },
+      "torque": {
+        "value": 590,
+        "unit": "Nm",
+        "source": {
+          "title": "Porsche Carrera GT",
+          "revid": 1385665800,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Carrera_GT&oldid=1385665800",
+          "section": "Technical specifications",
+          "quote": "**Max. torque: {{Convert|590|Nm|lbft|0|abbr=on}} at 5,750 rpm",
+          "ref": "auto motor und sport, 'Technische Daten Porsche Carrera GT 5.7 V10' (dead link)"
+        }
+      },
+      "accel": {
+        "value": 3.5,
+        "unit": "0-60 mph",
+        "note": "Magazine test (Car and Driver, June 2004); no manufacturer figure on page. Auto magazine 11/2008 test: 0–100 km/h 3.57 s.",
+        "source": {
+          "title": "Porsche Carrera GT",
+          "revid": 1385665800,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Carrera_GT&oldid=1385665800",
+          "section": "Design",
+          "quote": "A road test in June 2004 by ''Car and Driver'' showed that the car can accelerate from 0–{{cvt|60|mph|km/h|0}} in 3.5&nbsp;seconds",
+          "ref": "Car and Driver, 'Porsche Carrera GT - Road Test', http://www.caranddriver.com/reviews/porsche-carrera-gt-road-test"
+        }
+      },
+      "topSpeed": {
+        "value": 330,
+        "unit": "km/h",
+        "note": "Official figure; auto motor und sport test listed 334 km/h.",
+        "source": {
+          "title": "Porsche Carrera GT",
+          "revid": 1385665800,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Carrera_GT&oldid=1385665800",
+          "section": "Design",
+          "quote": "The official top speed was {{convert|330|kph|mph|0|abbr=on}}.",
+          "ref": "Car and Driver, 'Porsche Carrera GT - Road Test', http://www.caranddriver.com/reviews/porsche-carrera-gt-road-test"
+        }
+      },
+      "curbWeight": {
+        "value": 1380,
+        "unit": "kg",
+        "source": {
+          "title": "Porsche Carrera GT",
+          "revid": 1385665800,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Carrera_GT&oldid=1385665800",
+          "section": "infobox",
+          "quote": "| weight = {{convert|1380|kg|lb|0|abbr=on}}",
+          "ref": "Porsche, 'Porsche Carrera GT Specifications' (press kit 2005), http://press.porsche.com/archive/products/press_kits/press_kits_2005/pdf/carrera_gt/Carrera_GT%20_specs.pdf"
+        }
+      },
+      "displacement": {
+        "value": 5733,
+        "unit": "cc",
+        "source": {
+          "title": "Porsche Carrera GT",
+          "revid": 1385665800,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Carrera_GT&oldid=1385665800",
+          "section": "Technical specifications",
+          "quote": "**Displacement: {{convert|5733|cc|L cuin|1|abbr=on}}",
+          "ref": "auto motor und sport, 'Technische Daten Porsche Carrera GT 5.7 V10' (dead link)"
+        }
+      },
+      "cylinders": {
+        "value": 10,
+        "unit": "count",
+        "source": {
+          "title": "Porsche Carrera GT",
+          "revid": 1385665800,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Carrera_GT&oldid=1385665800",
+          "section": "Technical specifications",
+          "quote": "**Engine type: 68° V10, aluminium block and heads",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 1270,
+        "unit": "units",
+        "source": {
+          "title": "Porsche Carrera GT",
+          "revid": 1385665800,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Carrera_GT&oldid=1385665800",
+          "section": "infobox",
+          "quote": "| production = 2003–2006<br />1,270 produced",
+          "ref": "Porsche, 'Model Overview Carrera GT', https://www.porsche.com/international/accessoriesandservice/classic/models/980/"
+        }
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "Variant label says 2004–2007 but the article gives production 2003–2006 (production ended 6 May 2006)."
+  },
+  {
+    "id": "ferrari-458",
+    "make": "Ferrari",
+    "model": "458",
+    "variant": "458 Italia",
+    "generation": "F142",
+    "years": "2009–2015",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 570,
+        "unit": "PS",
+        "source": {
+          "title": "Ferrari 458",
+          "revid": 1390997741,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_458&oldid=1390997741",
+          "section": "Specifications – Engine",
+          "quote": "generating a power output of {{convert|570|PS|kW hp|0|abbr=on}} at 9,000 rpm",
+          "ref": "Ferrari, 'Technical specifications 458 Italia', ferrari.com (archived 2010-09-09)"
+        }
+      },
+      "torque": {
+        "value": 540,
+        "unit": "Nm",
+        "source": {
+          "title": "Ferrari 458",
+          "revid": 1390997741,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_458&oldid=1390997741",
+          "section": "Specifications – Engine",
+          "quote": "{{convert|540|Nm|lbft|0|abbr=on}} of torque at 6,000 rpm",
+          "ref": "Ferrari, 'Technical specifications 458 Italia', ferrari.com (archived 2010-09-09)"
+        }
+      },
+      "accel": {
+        "value": 3.4,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Ferrari 458",
+          "revid": 1390997741,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_458&oldid=1390997741",
+          "section": "Specifications – Performance",
+          "quote": "Ferrari's official {{convert|0-100|km/h|mph|abbr=on}} acceleration is 3.4 seconds.",
+          "ref": "Ferrari, 'Technical specifications 458 Italia', ferrari.com (archived 2010-09-09)"
+        }
+      },
+      "topSpeed": {
+        "value": 325,
+        "unit": "km/h",
+        "note": "Stated as 'over 325 km/h'.",
+        "source": {
+          "title": "Ferrari 458",
+          "revid": 1390997741,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_458&oldid=1390997741",
+          "section": "Specifications – Performance",
+          "quote": "The top speed is over {{convert|325|km/h|mph|abbr=on|0}}.",
+          "ref": "Car and Driver, '2010 Ferrari 458 Italia First Drive Review' (2009-12-22), http://www.caranddriver.com/reviews/2010-ferrari-458-italia-review; Ferrari, 'Technical specifications 458 Italia', ferrari.com (archived 2010-09-09)"
+        }
+      },
+      "curbWeight": {
+        "value": 3450,
+        "unit": "lb",
+        "note": "Infobox value cited to a Car and Driver first drive of the 458 Italia; basis (kerb vs. tested) not stated.",
+        "source": {
+          "title": "Ferrari 458",
+          "revid": 1390997741,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_458&oldid=1390997741",
+          "section": "infobox",
+          "quote": "| weight = {{convert|3450|lb|kg|0|abbr=on|order=flip}}",
+          "ref": "Car and Driver, '2010 Ferrari 458 Italia First Drive Review' (2009-12-22), http://www.caranddriver.com/reviews/2010-ferrari-458-italia-review"
+        }
+      },
+      "displacement": {
+        "value": 4497,
+        "unit": "cc",
+        "source": {
+          "title": "Ferrari 458",
+          "revid": 1390997741,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_458&oldid=1390997741",
+          "section": "Specifications – Engine",
+          "quote": "The 458 is powered by a {{convert|4497|cc|L cuin|abbr=on|1}} engine of the [[Ferrari F136 engine|\"Ferrari/Maserati\" F136]] [[V8 engine|V8]] family",
+          "ref": "Ferrari, 'Technical specifications 458 Italia', ferrari.com (archived 2010-09-09)"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Ferrari 458",
+          "revid": 1390997741,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_458&oldid=1390997741",
+          "section": "Specifications – Engine",
+          "quote": "The 458 is powered by a {{convert|4497|cc|L cuin|abbr=on|1}} engine of the [[Ferrari F136 engine|\"Ferrari/Maserati\" F136]] [[V8 engine|V8]] family",
+          "ref": "Ferrari, 'Technical specifications 458 Italia', ferrari.com (archived 2010-09-09)"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "lancia-delta-evo",
+    "make": "Lancia",
+    "model": "Delta HF Integrale",
+    "variant": "Delta HF Integrale 16v Evoluzione (Evo 1)",
+    "generation": "first generation",
+    "years": "October 1991 – 1992 (Evoluzione); Evoluzione II from 1993",
+    "specYear": 1991,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 210,
+        "unit": "PS",
+        "note": "Catalysed 8-valve 'kat' variant: 177 PS. Evoluzione II (1993): 215 PS.",
+        "source": {
+          "title": "Lancia Delta",
+          "revid": 1387681421,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Delta&oldid=1387681421",
+          "section": "Delta HF integrale \"Evoluzione\"",
+          "quote": "but power had increased to {{cvt|210|PS|kW hp|0}} at 5,750&nbsp;rpm",
+          "ref": "La Stampa, 'Avanti con la tecnologia' (1991-09-26), p.32"
+        }
+      },
+      "accel": {
+        "value": 5.7,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Lancia Delta",
+          "revid": 1387681421,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Delta&oldid=1387681421",
+          "section": "Performance",
+          "quote": "|HF integrale \"Evo1\" |1991 |{{convert|1995|cc|disp=table}} |{{convert|210|PS|kW hp|0|disp=table}} |align=right | 5750 |{{convert|298|N.m|0|disp=table}} |align=right | 3500 |align=center | 5.7 |{{convert|220|km/h|0|disp=table}}",
+          "ref": "carsfromitaly.net, 'Lancia/Models', http://www.carsfromitaly.net/lancia/index.html; carfolio.com, 'Search results for \"Lancia Delta\"'"
+        }
+      },
+      "topSpeed": {
+        "value": 220,
+        "unit": "km/h",
+        "source": {
+          "title": "Lancia Delta",
+          "revid": 1387681421,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Delta&oldid=1387681421",
+          "section": "Performance",
+          "quote": "|HF integrale \"Evo1\" |1991 |{{convert|1995|cc|disp=table}} |{{convert|210|PS|kW hp|0|disp=table}} |align=right | 5750 |{{convert|298|N.m|0|disp=table}} |align=right | 3500 |align=center | 5.7 |{{convert|220|km/h|0|disp=table}}",
+          "ref": "carsfromitaly.net, 'Lancia/Models', http://www.carsfromitaly.net/lancia/index.html; carfolio.com, 'Search results for \"Lancia Delta\"'"
+        }
+      },
+      "displacement": {
+        "value": 1995,
+        "unit": "cc",
+        "source": {
+          "title": "Lancia Delta",
+          "revid": 1387681421,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Delta&oldid=1387681421",
+          "section": "Performance",
+          "quote": "|HF integrale \"Evo1\" |1991 |{{convert|1995|cc|disp=table}} |{{convert|210|PS|kW hp|0|disp=table}} |align=right | 5750 |{{convert|298|N.m|0|disp=table}} |align=right | 3500 |align=center | 5.7 |{{convert|220|km/h|0|disp=table}}",
+          "ref": "carsfromitaly.net, 'Lancia/Models', http://www.carsfromitaly.net/lancia/index.html; carfolio.com, 'Search results for \"Lancia Delta\"'"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Lancia Delta",
+          "revid": 1387681421,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Delta&oldid=1387681421",
+          "section": "infobox (Evoluzione)",
+          "quote": "| engine = 2.0 L ''[[Fiat Twin Cam engine|831E5.000]]'' [[Turbocharger|turbo]] I4",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew",
+      "torque"
+    ],
+    "notes": "Variant label spans 1991–1993; figures are for the Evoluzione (Evo 1, built Oct 1991–1992). The 1993 Evoluzione II differs (215 PS, 314 Nm). Infobox weight is a placeholder (NNNN) so omitted. Limited editions have their own production counts, no Evo total. [verifier] torque dropped: page is internally inconsistent: prose says 31 kgf·m (~304 Nm, ref is a carfolio page for the 16v), performance table says 298 Nm (~30.4 kgm) for the Evo1. [verifier] Variant label made explicit as 16v; the 8-valve 'kat' Evoluzione variant had 177 PS."
+  },
+  {
+    "id": "mclaren-570s",
+    "make": "McLaren",
+    "model": "570S",
+    "variant": "570S Coupé",
+    "generation": null,
+    "years": "2015–2021",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 562,
+        "unit": "hp",
+        "note": "Equals 570 PS (infobox: 570 PS, the name's basis).",
+        "source": {
+          "title": "McLaren 570S",
+          "revid": 1380095964,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_570S&oldid=1380095964",
+          "section": "Design and specifications",
+          "quote": "It delivers {{convert|562|hp|PS kW|0|abbr=on}} and {{convert|443|lbft|Nm|0|abbr=on}} of torque",
+          "ref": "McLaren Automotive, 'McLaren 570 S specifications', http://cars.mclaren.com/sports-series/570s-coupe/spec"
+        }
+      },
+      "torque": {
+        "value": 443,
+        "unit": "lb-ft",
+        "source": {
+          "title": "McLaren 570S",
+          "revid": 1380095964,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_570S&oldid=1380095964",
+          "section": "Design and specifications",
+          "quote": "It delivers {{convert|562|hp|PS kW|0|abbr=on}} and {{convert|443|lbft|Nm|0|abbr=on}} of torque",
+          "ref": "McLaren Automotive, 'McLaren 570 S specifications', http://cars.mclaren.com/sports-series/570s-coupe/spec"
+        }
+      },
+      "accel": {
+        "value": 3.2,
+        "unit": "0-100 km/h",
+        "note": "Stated as 0–62 mph (= 0–100 km/h).",
+        "source": {
+          "title": "McLaren 570S",
+          "revid": 1380095964,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_570S&oldid=1380095964",
+          "section": "Design and specifications",
+          "quote": "The car can accelerate from {{cvt|0-62|mph|km/h|0|abbr=on}} in 3.2 seconds",
+          "ref": "McLaren Automotive, 'McLaren 570 S specifications', http://cars.mclaren.com/sports-series/570s-coupe/spec"
+        }
+      },
+      "topSpeed": {
+        "value": 204,
+        "unit": "mph",
+        "source": {
+          "title": "McLaren 570S",
+          "revid": 1380095964,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_570S&oldid=1380095964",
+          "section": "Design and specifications",
+          "quote": "can achieve a top speed of {{cvt|204|mph|km/h|0|abbr=on}}",
+          "ref": "McLaren Automotive, 'McLaren 570 S specifications', http://cars.mclaren.com/sports-series/570s-coupe/spec"
+        }
+      },
+      "curbWeight": {
+        "value": 1452,
+        "unit": "kg",
+        "note": "'With fluids' figure; dry weight 1356 kg (infobox) or 2989 lb (prose).",
+        "source": {
+          "title": "McLaren 570S",
+          "revid": 1380095964,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_570S&oldid=1380095964",
+          "section": "infobox",
+          "quote": "|{{cvt|1452|kg|lb|abbr=on}} (570S coupé) (with fluids)",
+          "ref": "McLaren Automotive, 'McLaren 570S Coupe', http://cars.mclaren.com/sports-series/570s-coupe/spec"
+        }
+      },
+      "displacement": {
+        "value": 3.8,
+        "unit": "L",
+        "source": {
+          "title": "McLaren 570S",
+          "revid": 1380095964,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_570S&oldid=1380095964",
+          "section": "infobox",
+          "quote": "| engine = 3.8 L ''[[McLaren M838T engine|M838T E]]'' [[twin-turbo]] [[V8 engine|V8]]",
+          "ref": "Autocar, 'New McLaren 570S Coupé - pricing, specifications and pictures', http://www.autocar.co.uk/car-news/motor-shows-new-york-motor-show/new-mclaren-570s-coup%C3%A9-pricing-specifications-and-pictures"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "McLaren 570S",
+          "revid": 1380095964,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_570S&oldid=1380095964",
+          "section": "infobox",
+          "quote": "| engine = 3.8 L ''[[McLaren M838T engine|M838T E]]'' [[twin-turbo]] [[V8 engine|V8]]",
+          "ref": "Autocar, 'New McLaren 570S Coupé - pricing, specifications and pictures', http://www.autocar.co.uk/car-news/motor-shows-new-york-motor-show/new-mclaren-570s-coup%C3%A9-pricing-specifications-and-pictures"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": ""
+  },
+  {
+    "id": "mini-cooper-s-1275",
+    "make": "Mini",
+    "model": "Cooper S",
+    "variant": "Mini Cooper S 1275 (1964–1971)",
+    "generation": "Mark I–III",
+    "years": "1964–1971",
+    "specYear": 1967,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 76,
+        "unit": "bhp",
+        "note": "Ref is to a 1967 Austin Mini Cooper S 1275 spec.",
+        "source": {
+          "title": "Mini (Mark I)",
+          "revid": 1366179351,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mini_(Mark_I)&oldid=1366179351",
+          "section": "Cooper and Cooper S",
+          "quote": "producing a maximum power of {{convert|76|bhp|kW PS|abbr=on}} @ 6000 rpm",
+          "ref": "automobile-catalog.com, 'Austin Mini Cooper S 1275 opt. short gearbox', http://www.automobile-catalog.com/car/1967/1751030/austin_mini_cooper_s_1275_opt__short_gearbox.html"
+        }
+      },
+      "torque": {
+        "value": 79,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Mini (Mark I)",
+          "revid": 1366179351,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mini_(Mark_I)&oldid=1366179351",
+          "section": "Cooper and Cooper S",
+          "quote": "a maximum [[torque]] of {{convert|79|lbft|Nm|0|abbr=on}} @ 3000 rpm",
+          "ref": "automobile-catalog.com, 'Austin Mini Cooper S 1275 opt. short gearbox', http://www.automobile-catalog.com/car/1967/1751030/austin_mini_cooper_s_1275_opt__short_gearbox.html"
+        }
+      },
+      "displacement": {
+        "value": 1275,
+        "unit": "cc",
+        "source": {
+          "title": "Mini (Mark I)",
+          "revid": 1366179351,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mini_(Mark_I)&oldid=1366179351",
+          "section": "Cooper and Cooper S",
+          "quote": "The engine was a {{convert|1275|cc|L cuin|1|abbr=on}} [[BMC A-series engine#1275|BMC A-series]] [[Inline-four engine|Inline-4]]",
+          "ref": "automobile-catalog.com, 'Austin Mini Cooper S 1275 opt. short gearbox', http://www.automobile-catalog.com/car/1967/1751030/austin_mini_cooper_s_1275_opt__short_gearbox.html"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Mini (Mark I)",
+          "revid": 1366179351,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mini_(Mark_I)&oldid=1366179351",
+          "section": "Cooper and Cooper S",
+          "quote": "The engine was a {{convert|1275|cc|L cuin|1|abbr=on}} [[BMC A-series engine#1275|BMC A-series]] [[Inline-four engine|Inline-4]]",
+          "ref": "automobile-catalog.com, 'Austin Mini Cooper S 1275 opt. short gearbox', http://www.automobile-catalog.com/car/1967/1751030/austin_mini_cooper_s_1275_opt__short_gearbox.html"
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Hint 'Mini Cooper' is a set-index page; used 'Mini (Mark I)'. 'Mini' article sales split (Mk I Cooper S 19,000 mixing 970/1071/1275 cc; Mk II Cooper S 1275 6,300; Mk III Cooper S 1,570) gives no single 1275 total, so produced omitted."
+  },
+  {
+    "id": "chevy-corvette-c5-z06",
+    "make": "Chevrolet",
+    "model": "Corvette Z06",
+    "variant": "Corvette C5 Z06 (405 hp)",
+    "generation": "C5",
+    "years": "2002–2004 (Z06 introduced 2001)",
+    "specYear": 2002,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 405,
+        "unit": "hp",
+        "note": "2001 Z06: 385 hp.",
+        "source": {
+          "title": "Chevrolet Corvette (C5)",
+          "revid": 1386568473,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C5)&oldid=1386568473",
+          "section": "Z06",
+          "quote": "Starting with the 2002 model year, power was increased to {{cvt|405|hp|PS kW|0}} at 6,000&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 400,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Chevrolet Corvette (C5)",
+          "revid": 1386568473,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C5)&oldid=1386568473",
+          "section": "Z06",
+          "quote": "{{cvt|400|lbft|0}} of torque at 4,800&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 3.9,
+        "unit": "0-60 mph",
+        "note": "Magazine test (GM High-Tech Performance, October 2004), uncited on page; no manufacturer figure.",
+        "source": {
+          "title": "Chevrolet Corvette (C5)",
+          "revid": 1386568473,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C5)&oldid=1386568473",
+          "section": "Z06",
+          "quote": "include an acceleration time from 0–{{cvt|60|mph}} in 3.9 seconds",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 3118,
+        "unit": "lb",
+        "source": {
+          "title": "Chevrolet Corvette (C5)",
+          "revid": 1386568473,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C5)&oldid=1386568473",
+          "section": "Z06",
+          "quote": "The Z06 had a total curb weight of {{cvt|3118|lb|kg|0|abbr=on}}.",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 5.7,
+        "unit": "L",
+        "source": {
+          "title": "Chevrolet Corvette (C5)",
+          "revid": 1386568473,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C5)&oldid=1386568473",
+          "section": "infobox",
+          "quote": "|5.7&nbsp;L [[General Motors LS-based small-block engine#LS6|''LS6'']] V8 (Z06: 2001–04)",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Chevrolet Corvette (C5)",
+          "revid": 1386568473,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C5)&oldid=1386568473",
+          "section": "infobox",
+          "quote": "|5.7&nbsp;L [[General Motors LS-based small-block engine#LS6|''LS6'']] V8 (Z06: 2001–04)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew",
+      "topSpeed"
+    ],
+    "notes": "Production/base-price table covers all C5 models, not Z06 alone. 2004 Commemorative Edition Z06 (Z16): 2,025 built. [verifier] topSpeed dropped: the only figure (171 mph) is an anecdotal owner-video speed ('has been recorded to be', cited to a GM Authority story about an 82-year-old driver), not a factory or instrumented test figure."
+  },
+  {
+    "id": "ac-cobra-427",
+    "make": "AC / Shelby",
+    "model": "Cobra",
+    "variant": "Shelby/AC Cobra 427 (Mark III, standard street model)",
+    "generation": "Mark III",
+    "years": "1965–1967",
+    "specYear": null,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 425,
+        "unit": "bhp",
+        "note": "Semi-competition (S/C): 485 bhp. ~105 street cars used the 428 FE engine instead.",
+        "source": {
+          "title": "AC Cobra",
+          "revid": 1390014312,
+          "url": "https://en.wikipedia.org/w/index.php?title=AC_Cobra&oldid=1390014312",
+          "section": "Cobra 427",
+          "quote": "[[Holley Performance Products|Holley]] [[carburetor]] rated at {{cvt|425|bhp|kW hp PS|0|order=out}} at 6000&nbsp;rpm",
+          "ref": "thecarsource.com, 'Cobra Specifications' (2005), http://www.thecarsource.com/shelby/cobra/cobraspecs.shtml"
+        }
+      },
+      "torque": {
+        "value": 480,
+        "unit": "lb-ft",
+        "source": {
+          "title": "AC Cobra",
+          "revid": 1390014312,
+          "url": "https://en.wikipedia.org/w/index.php?title=AC_Cobra&oldid=1390014312",
+          "section": "Cobra 427",
+          "quote": "{{cvt|480|lbft|Nm|0|order=flip}} at 3700&nbsp;rpm of [[Torque#Machine torque|torque]]",
+          "ref": "thecarsource.com, 'Cobra Specifications' (2005), http://www.thecarsource.com/shelby/cobra/cobraspecs.shtml"
+        }
+      },
+      "topSpeed": {
+        "value": 164,
+        "unit": "mph",
+        "note": "S/C: 185 mph.",
+        "source": {
+          "title": "AC Cobra",
+          "revid": 1390014312,
+          "url": "https://en.wikipedia.org/w/index.php?title=AC_Cobra&oldid=1390014312",
+          "section": "Cobra 427",
+          "quote": "which provided a top speed of {{cvt|164|mph|0|order=flip}} in the standard model.",
+          "ref": "thecarsource.com, 'Cobra Specifications' (2005), http://www.thecarsource.com/shelby/cobra/cobraspecs.shtml"
+        }
+      },
+      "curbWeight": {
+        "value": 2355,
+        "unit": "lb",
+        "note": "Basis (dry/kerb) not stated.",
+        "source": {
+          "title": "AC Cobra",
+          "revid": 1390014312,
+          "url": "https://en.wikipedia.org/w/index.php?title=AC_Cobra&oldid=1390014312",
+          "section": "infobox (MkIII)",
+          "quote": "| weight = {{cvt|2355|lb|0|order=flip}}",
+          "ref": "Carfolio.com, '1968 Shelby Cobra 427 car technical specifications', http://www.carfolio.com/specifications/models/car/?car=4950"
+        }
+      },
+      "displacement": {
+        "value": 427,
+        "unit": "cu in",
+        "source": {
+          "title": "AC Cobra",
+          "revid": 1390014312,
+          "url": "https://en.wikipedia.org/w/index.php?title=AC_Cobra&oldid=1390014312",
+          "section": "Cobra 427",
+          "quote": "It was powered by the [[Ford FE engine#427|Ford {{cvt|427|CID|L|1|adj=mid|order=flip}} FE \"side oiler\" engine]]",
+          "ref": "thecarsource.com, 'Cobra Specifications' (2005), http://www.thecarsource.com/shelby/cobra/cobraspecs.shtml"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "AC Cobra",
+          "revid": 1390014312,
+          "url": "https://en.wikipedia.org/w/index.php?title=AC_Cobra&oldid=1390014312",
+          "section": "infobox (MkIII)",
+          "quote": "| engine = {{cvt|427 or 289|CID|L|1|order=flip}} [[V8 engine|V8]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Production only approximate: 'Some 260 Cobra 427s were produced as street cars' plus 56 competition chassis, so produced omitted."
+  },
+  {
+    "id": "ford-taurus-sho-1989",
+    "make": "Ford",
+    "model": "Taurus SHO",
+    "variant": "Taurus SHO first generation",
+    "generation": "first generation",
+    "years": "1989–1991",
+    "specYear": null,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 220,
+        "unit": "hp",
+        "source": {
+          "title": "Ford Taurus SHO",
+          "revid": 1375299249,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Taurus_SHO&oldid=1375299249",
+          "section": "First generation (1989–1991)",
+          "quote": "The SHO had a {{convert|220|hp|kW|abbr=on}} [[Yamaha Motor Company|Yamaha]]-built [[Ford SHO V6 engine|V-6 engine]]",
+          "ref": "Official SHO Shop, 'Birth of the Ford Taurus SHO', http://www.shoshop.com/SHO/Ford_Taurus_SHO_Birth.asp"
+        }
+      },
+      "accel": {
+        "value": 6.6,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Ford Taurus SHO",
+          "revid": 1375299249,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Taurus_SHO&oldid=1375299249",
+          "section": "First generation (1989–1991)",
+          "quote": "The first generation Taurus SHO can accelerate from 0-60&nbsp;mph in 6.6 seconds",
+          "ref": "Ford Media, 'Super High-Output Heritage: New Taurus SHO Revives Performance Model From 1989-1999' (2009-02-11), http://media.ford.com/article_display.cfm?article_id=29856"
+        }
+      },
+      "topSpeed": {
+        "value": 143,
+        "unit": "mph",
+        "note": "Magazine figure (Car and Driver, Dec 1989).",
+        "source": {
+          "title": "Ford Taurus SHO",
+          "revid": 1375299249,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Taurus_SHO&oldid=1375299249",
+          "section": "First generation (1989–1991)",
+          "quote": "''Car and Driver'' reported a top speed of {{Convert|143|mi/h|km/h|abbr=on}} in their December 1989 issue.",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 3285,
+        "unit": "lb",
+        "note": "Basis not stated.",
+        "source": {
+          "title": "Ford Taurus SHO",
+          "revid": 1375299249,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Taurus_SHO&oldid=1375299249",
+          "section": "infobox (first generation)",
+          "quote": "| weight = {{convert|3285|lb|kg||abbr=on}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 3.0,
+        "unit": "L",
+        "source": {
+          "title": "Ford Taurus SHO",
+          "revid": 1375299249,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Taurus_SHO&oldid=1375299249",
+          "section": "infobox (first generation)",
+          "quote": "| engine = 3.0&nbsp;L ''[[Ford SHO V6 engine#3.0 L|SHO]]'' [[V6 engine|V6]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Ford Taurus SHO",
+          "revid": 1375299249,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Taurus_SHO&oldid=1375299249",
+          "section": "infobox (first generation)",
+          "quote": "| engine = 3.0&nbsp;L ''[[Ford SHO V6 engine#3.0 L|SHO]]'' [[V6 engine|V6]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "3.0 L torque not stated directly (only implied as 15 lb-ft below the 1993 3.2 L's 215 lb-ft), so omitted."
+  },
+  {
+    "id": "kia-stinger-gt",
+    "make": "Kia",
+    "model": "Stinger",
+    "variant": "Stinger GT 3.3 twin-turbo (pre-facelift)",
+    "generation": "CK",
+    "years": "2017–2023",
+    "specYear": 2018,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 370,
+        "unit": "PS",
+        "note": "2020–2023 facelift: 373 PS.",
+        "source": {
+          "title": "Kia Stinger",
+          "revid": 1390521275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Kia_Stinger&oldid=1390521275",
+          "section": "Powertrain",
+          "quote": "|rowspan=2|Lambda II 3.3 T-GDi||2018–2020||{{convert|370|PS|kW hp|0|abbr=on}} @ 6,000 rpm",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 510,
+        "unit": "Nm",
+        "note": "Powertrain table gives 52 kgm.",
+        "source": {
+          "title": "Kia Stinger",
+          "revid": 1390521275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Kia_Stinger&oldid=1390521275",
+          "section": "Overview",
+          "quote": "{{convert|510|Nm|abbr=on|0}} of [[Torque#Machine torque|torque]] from 1,300-4,500 rpm for the [[All-wheel drive|AWD]] variant.",
+          "ref": "Car and Driver, '2018 Kia Stinger: A Rear-Drive Shot Across the Germans' Bow' (2017-03-01), http://www.caranddriver.com/features/the-2018-kia-stinger-is-a-car-worth-waiting-for-feature"
+        }
+      },
+      "topSpeed": {
+        "value": 269,
+        "unit": "km/h",
+        "note": "269 km/h on all-season tyres, 270 km/h on summer tyres; US model governed at 167 mph per Car and Driver.",
+        "source": {
+          "title": "Kia Stinger",
+          "revid": 1390521275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Kia_Stinger&oldid=1390521275",
+          "section": "Powertrain",
+          "quote": "rowspan=2|{{convert|269|km/h|0|abbr=on}}<ref>All-season tires</ref><br />{{convert|270|km/h|0|abbr=on}}<ref>Summer tires</ref>",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 3342,
+        "unit": "cc",
+        "source": {
+          "title": "Kia Stinger",
+          "revid": 1390521275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Kia_Stinger&oldid=1390521275",
+          "section": "Overview",
+          "quote": "and a {{convert|3342|cc|L CID|1|abbr=on}} [[twin-turbo]] [[V6 engine]]",
+          "ref": "Car and Driver, '2018 Kia Stinger: A Rear-Drive Shot Across the Germans' Bow' (2017-03-01), http://www.caranddriver.com/features/the-2018-kia-stinger-is-a-car-worth-waiting-for-feature"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Kia Stinger",
+          "revid": 1390521275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Kia_Stinger&oldid=1390521275",
+          "section": "infobox",
+          "quote": "3.3&nbsp;L ''[[Hyundai Lambda engine#G6DP|Lambda II]]'' T-GDi [[V6 engine|V6]]<ref name=\"C&D\"/>",
+          "ref": "Car and Driver, '2018 Kia Stinger: A Rear-Drive Shot Across the Germans' Bow' (2017-03-01), http://www.caranddriver.com/features/the-2018-kia-stinger-is-a-car-worth-waiting-for-feature"
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew",
+      "accel"
+    ],
+    "notes": "Infobox weight is a range (1638–1913 kg) for all versions, so omitted. [verifier] accel dropped: variant does not specify drivetrain; the official table gives 4.6 s (RWD) and 4.7–4.9 s (AWD), so 4.9 s (uncited Kia claim) is only the AWD upper bound. [verifier] Torque 510 Nm is stated in prose 'for the AWD variant'; the engine table gives 52 kgm (~510 Nm) for the 3.3 T-GDi regardless of drivetrain."
+  }
+]

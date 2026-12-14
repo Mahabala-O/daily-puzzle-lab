@@ -1,0 +1,1380 @@
+[
+  {
+    "id": "vw-golf-gti-mk1",
+    "make": "Volkswagen",
+    "model": "Golf GTI",
+    "variant": "Golf GTI Mk1 1.6 (fuel injection)",
+    "generation": "Mk1",
+    "years": "1976–1983",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 110,
+        "unit": "PS",
+        "source": {
+          "title": "Volkswagen Golf Mk1",
+          "revid": 1383283495,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk1&oldid=1383283495",
+          "section": "Golf GTI",
+          "quote": "This resulted in an engine that produced {{cvt|110|PS|hp kW|0}} at 6,100&nbsp;rpm",
+          "ref": "Ultimatespecs, 'Volkswagen Golf 1 1.6 GTI Specs', https://www.ultimatespecs.com/car-specs/Volkswagen/2841/Volkswagen-Golf-1-16-GTI.html"
+        }
+      },
+      "torque": {
+        "value": 140,
+        "unit": "Nm",
+        "source": {
+          "title": "Volkswagen Golf Mk1",
+          "revid": 1383283495,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk1&oldid=1383283495",
+          "section": "Golf GTI",
+          "quote": "{{cvt|140|Nm|0}} at 5,000&nbsp;rpm.<ref name=\"ultimate1600\"/>",
+          "ref": "Ultimatespecs, 'Volkswagen Golf 1 1.6 GTI Specs', https://www.ultimatespecs.com/car-specs/Volkswagen/2841/Volkswagen-Golf-1-16-GTI.html"
+        },
+        "note": "The page's spec table (uncited) gives 137 Nm for the GTI (1976–1982) column."
+      },
+      "accel": {
+        "value": 9.2,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Volkswagen Golf Mk1",
+          "revid": 1383283495,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk1&oldid=1383283495",
+          "section": "Golf GTI",
+          "quote": "With a [[curb weight]] of {{cvt|810|kg|lb|0}}, the GTI could accelerate from {{cvt|0-100|kph|mph|0}} in 9.2 seconds.",
+          "ref": "Volkswagen, '40 Years of the Golf GTI' booklet (2016), https://www.volkswagen.nl/nieuws/download/162299/40years-gti-booklet.pdf"
+        },
+        "note": "Uncited spec table gives 10 s for the GTI column."
+      },
+      "topSpeed": {
+        "value": 182,
+        "unit": "km/h",
+        "source": {
+          "title": "Volkswagen Golf Mk1",
+          "revid": 1383283495,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk1&oldid=1383283495",
+          "section": "Golf GTI",
+          "quote": "Top speed was {{cvt|182|kph|mph|1}}.<ref name=\"40yearsbroch\"/>",
+          "ref": "Volkswagen, '40 Years of the Golf GTI' booklet (2016), https://www.volkswagen.nl/nieuws/download/162299/40years-gti-booklet.pdf"
+        },
+        "note": "Uncited spec table gives 183 km/h."
+      },
+      "curbWeight": {
+        "value": 810,
+        "unit": "kg",
+        "source": {
+          "title": "Volkswagen Golf Mk1",
+          "revid": 1383283495,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk1&oldid=1383283495",
+          "section": "Golf GTI",
+          "quote": "With a [[curb weight]] of {{cvt|810|kg|lb|0}}, the GTI could accelerate",
+          "ref": "Volkswagen, '40 Years of the Golf GTI' booklet (2016), https://www.volkswagen.nl/nieuws/download/162299/40years-gti-booklet.pdf"
+        }
+      },
+      "displacement": {
+        "value": 1588,
+        "unit": "cc",
+        "source": {
+          "title": "Volkswagen Golf Mk1",
+          "revid": 1383283495,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk1&oldid=1383283495",
+          "section": "Golf GTI",
+          "quote": "that [[Engine displacement|displaced]] {{cvt|1588|cc|L cuin|1}}.<ref name=\"essentialbook\"/>",
+          "ref": "Cservenka & Copping, 'Volkswagen Golf GTI: The Essential Buyer's Guide' (Veloce, 2009), ISBN 978-1845841881"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Volkswagen Golf Mk1",
+          "revid": 1383283495,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk1&oldid=1383283495",
+          "section": "infobox",
+          "quote": "1.6L {{cvt|110|PS|kW|0}} ''[[Volkswagen EA827 engine#EG|EG]]'' I4 (GTI)",
+          "ref": null
+        }
+      },
+      "priceNew": {
+        "value": 4705,
+        "unit": "GBP",
+        "year": 1979,
+        "market": "United Kingdom",
+        "source": {
+          "title": "Volkswagen Golf Mk1",
+          "revid": 1383283495,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk1&oldid=1383283495",
+          "section": "Golf GTI",
+          "quote": "A factory right-hand drive version finally became available in July 1979, priced at £4705.",
+          "ref": "EVO, 'Birth of an icon: Volkswagen Golf GTI Mk1' (2010), http://www.evo.co.uk/volkswagen/golf/11531/birth-of-an-icon-volkswagen-golf-gti-mk1"
+        }
+      }
+    },
+    "missing": [
+      "produced"
+    ],
+    "notes": "Figures are for the 1.6 EG engine (110 PS). A 1.8 DX version (112 PS) replaced it in 1982; US Rabbit GTI (1983) had a 90 hp 1.8 and is a different spec. VERIFIER: Dropped produced: the page's 462,000 counts all Mk1 GTIs including the 1982-83 1.8 cars, not only the 1.6 variant labelled here."
+  },
+  {
+    "id": "peugeot-205-gti-19",
+    "make": "Peugeot",
+    "model": "205 GTI",
+    "variant": "205 GTI 1.9",
+    "generation": null,
+    "years": "1986–1993",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 128,
+        "unit": "PS",
+        "source": {
+          "title": "Peugeot 205",
+          "revid": 1390315049,
+          "url": "https://en.wikipedia.org/w/index.php?title=Peugeot_205&oldid=1390315049",
+          "section": "205 GTI/CTI",
+          "quote": "The 1.9 litre GTI came with an XU9JA engine producing {{convert|128|PS|kW hp|0|abbr=on}}",
+          "ref": null
+        },
+        "note": "Later catalysed cars: 122 PS. Export-market (e.g. Australia, Switzerland) 1.9s: 105 bhp."
+      },
+      "displacement": {
+        "value": 1905,
+        "unit": "cc",
+        "source": {
+          "title": "Peugeot 205",
+          "revid": 1390315049,
+          "url": "https://en.wikipedia.org/w/index.php?title=Peugeot_205&oldid=1390315049",
+          "section": "Models table",
+          "quote": "|205 GTi||3-door Hatchback||1984–1994 <br />1986–1993||4-cyl 1580&nbsp;cc <br />4-cyl 1905&nbsp;cc",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Peugeot 205",
+          "revid": 1390315049,
+          "url": "https://en.wikipedia.org/w/index.php?title=Peugeot_205&oldid=1390315049",
+          "section": "Models table",
+          "quote": "|205 GTi||3-door Hatchback||1984–1994 <br />1986–1993||4-cyl 1580&nbsp;cc <br />4-cyl 1905&nbsp;cc",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "No dedicated 205 GTI article; 'Peugeot 205 GTi' redirects to 'Peugeot 205'. Page gives 1.9 GTI years as 1986–1993 in the models table, while prose says the GTI was discontinued in 1994. No torque, 0-100, top speed, GTI-specific weight, production or price on the page. All recorded figures are uncited on the page."
+  },
+  {
+    "id": "toyota-supra-a80-turbo",
+    "make": "Toyota",
+    "model": "Supra",
+    "variant": "Supra Turbo (A80, 2JZ-GTE)",
+    "generation": "A80",
+    "years": "May 1993 – August 2002",
+    "specYear": null,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 239,
+        "unit": "kW",
+        "note": "Export (US) rating from cited prose; same output as the uncited powertrain table's US/Canada row (320 hp). Japan 280 PS / 431 Nm; Europe 243 kW (table: 330 PS / 441 Nm).",
+        "source": {
+          "title": "Toyota Supra",
+          "revid": 1388826298,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Supra&oldid=1388826298",
+          "section": "Fourth generation (A80)",
+          "quote": "This increased the power output to {{convert|239|kW|hp PS|abbr=on|0}} at 5,600 rpm and {{convert|315|lbft|Nm|0|abbr=on}} of torque at 4,000 rpm",
+          "ref": "mkiv.supras.org.nz, 'Toyota Supra A80 : A80 Specifications' (7 August 2009), http://mkiv.supras.org.nz/specs.htm"
+        }
+      },
+      "torque": {
+        "value": 315,
+        "unit": "lb-ft",
+        "note": "Export (US) figure from cited prose; matches the uncited table's US/Canada row. Europe: 325 lb-ft (prose) / 441 Nm (table).",
+        "source": {
+          "title": "Toyota Supra",
+          "revid": 1388826298,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Supra&oldid=1388826298",
+          "section": "Fourth generation (A80)",
+          "quote": "This increased the power output to {{convert|239|kW|hp PS|abbr=on|0}} at 5,600 rpm and {{convert|315|lbft|Nm|0|abbr=on}} of torque at 4,000 rpm",
+          "ref": "mkiv.supras.org.nz, 'Toyota Supra A80 : A80 Specifications' (7 August 2009), http://mkiv.supras.org.nz/specs.htm"
+        }
+      },
+      "accel": {
+        "value": 4.6,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Toyota Supra",
+          "revid": 1388826298,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Supra&oldid=1388826298",
+          "section": "Performance",
+          "quote": "The turbocharged variant could accelerate {{convert|0-60|mph|km/h|order=flip|0|abbr=on}} in as low as 4.6 seconds",
+          "ref": "Car and Driver, 'Toyota Supra Turbo: Think of it as a Lexus for Smokey Yunick', March 1993, p. 41, http://mkiv.com/publications/car%26driver/3_93/6-cd3-93.jpg"
+        },
+        "note": "Magazine test (Car and Driver, 1993), not a manufacturer figure; the page notes C/D subtracts a ~0.3 s rollout."
+      },
+      "curbWeight": {
+        "value": 3450,
+        "unit": "lb",
+        "note": "Turbo with manual transmission; automatic adds 10 lb. Lb figures indicate the US-market car; preceding sentence calls the base-model figure a curb weight.",
+        "source": {
+          "title": "Toyota Supra",
+          "revid": 1388826298,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Supra&oldid=1388826298",
+          "section": "Fourth generation (A80)",
+          "quote": "The turbo model weighed {{convert|3450|lb|0|abbr=on|order=flip}} with a manual transmission while the automatic added another {{convert|10|lb|abbr=on|order=flip}} to the overall weight.",
+          "ref": "Road & Track, 'The 300 Horsepower Club' (26 March 2003), http://www.roadandtrack.com/car-reviews/car-comparison-tests/the-300-horsepower-club"
+        }
+      },
+      "displacement": {
+        "value": 2997,
+        "unit": "cc",
+        "source": {
+          "title": "Toyota Supra",
+          "revid": 1388826298,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Supra&oldid=1388826298",
+          "section": "Fourth generation – Powertrain table",
+          "quote": "{{convert|2997|cc|L cuin|1|abbr=on}} [[Toyota JZ engine#2JZ-GTE|Toyota 2JZ-GTE]] [[Twin-turbo#Sequential turbocharging|twin-turbocharged]] [[Straight-six engine|I6]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Toyota Supra",
+          "revid": 1388826298,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Supra&oldid=1388826298",
+          "section": "Fourth generation – Powertrain table",
+          "quote": "{{convert|2997|cc|L cuin|1|abbr=on}} [[Toyota JZ engine#2JZ-GTE|Toyota 2JZ-GTE]] [[Twin-turbo#Sequential turbocharging|twin-turbocharged]] [[Straight-six engine|I6]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Power/torque are the export/US rating (US sales May 1993 - Aug 1998). Curb weight 3450 lb (manual) is from the Performance/weight prose; the infobox range (1490-1570 kg) was not used. VERIFIER: topSpeed left missing: page gives a Car and Driver tested 160 mph alongside a 250 km/h (155 mph) restriction 'in worldwide markets', which conflict for a US car. No turbo-only production or price on the page."
+  },
+  {
+    "id": "toyota-ae86-gts",
+    "make": "Toyota",
+    "model": "Corolla Sport GT-S / Sprinter Trueno",
+    "variant": "Corolla Sport GT-S (AE86, 4A-GEC) – North America",
+    "generation": "AE86",
+    "years": "May 1983 – July 1987",
+    "specYear": null,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 112,
+        "unit": "hp",
+        "source": {
+          "title": "Toyota AE86",
+          "revid": 1376143573,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_AE86&oldid=1376143573",
+          "section": "Technicals",
+          "quote": "Power was rated (SAE net) at {{convert|112|hp|PS kW|0|abbr=on}}",
+          "ref": "Toyota USA, '1984 MY Toyota Corolla Brochure: RWD Section' and '1986 MY Toyota Corolla Brochure' (via Instagram)"
+        },
+        "note": "Japanese-market Sprinter Trueno/Levin 4A-GEU: 130 PS gross and 149 Nm (Toyota brochure)."
+      },
+      "torque": {
+        "value": 132,
+        "unit": "Nm",
+        "source": {
+          "title": "Toyota AE86",
+          "revid": 1376143573,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_AE86&oldid=1376143573",
+          "section": "GT-S specifications",
+          "quote": "* Torque: {{convert|132|Nm|lbft|0|abbr=on}} at 4800&nbsp;rpm",
+          "ref": null
+        },
+        "note": "Technicals prose gives a range of 97–100 lb-ft for the US 4A-GEC."
+      },
+      "displacement": {
+        "value": 1587,
+        "unit": "cc",
+        "source": {
+          "title": "Toyota AE86",
+          "revid": 1376143573,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_AE86&oldid=1376143573",
+          "section": "GT-S specifications",
+          "quote": "* Engine: 4A-GEC, {{convert|1587|cc|L CID|1|abbr=on}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Toyota AE86",
+          "revid": 1376143573,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_AE86&oldid=1376143573",
+          "section": "GT-S specifications",
+          "quote": "* Engine type: DOHC 16-valve Inline-4 AFM Multiport Fuel Injection w/T-VIS",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Variant label mixes the JDM Sprinter Trueno and the US Corolla GT-S; figures recorded are for the US GT-S (id suggests GT-S), which was sold from August 1984. JDM Trueno: 130 PS gross / 149 Nm. GT-S weight is given only as 'approximately 2200 to 2300 lb' (range, omitted). Page says 'over 360,000 AE86s are estimated' in total across all trims (estimate, not GT-S specific, omitted). No 0-60 or top speed."
+  },
+  {
+    "id": "bmw-m5-e60",
+    "make": "BMW",
+    "model": "M5",
+    "variant": "M5 (E60) saloon, S85 V10",
+    "generation": "E60",
+    "years": "2004–2010",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 373,
+        "unit": "kW",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E60/E61 M5 – Engine",
+          "quote": "which generates a power output of {{convert|373|kW|PS hp|0|abbr=on}} at 7,750 rpm",
+          "ref": "BMW, 'BMW M5 Limousine, BMW M5 Touring' brochure, https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3428072; BMW, 'BMW M5 Sedan Engine and Chassis Technical Data', bmw.com (archived)"
+        },
+        "note": "Default P400 mode limits output to 294 kW; full 373 kW in P500 mode."
+      },
+      "torque": {
+        "value": 520,
+        "unit": "Nm",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E60/E61 M5 – Engine",
+          "quote": "{{convert|520|Nm|lbft|0|abbr=on}} of torque at 6,100 rpm.",
+          "ref": "BMW, 'BMW M5 Limousine, BMW M5 Touring' brochure, https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3428072"
+        }
+      },
+      "accel": {
+        "value": 4.7,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E60/E61 M5",
+          "quote": "The official 0 to {{convert|100|km/h|mph|0|abbr=on}} acceleration figure is 4.7 seconds for the saloon,",
+          "ref": "BMW, 'BMW M5 Limousine, BMW M5 Touring' brochure, https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3428072"
+        },
+        "note": "Magazine tests recorded as low as 4.1 s (Road & Track)."
+      },
+      "topSpeed": {
+        "value": 250,
+        "unit": "km/h",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E60/E61 M5",
+          "quote": "top speed is electronically restricted to {{convert|250|km/h|mph|0|abbr=on}}",
+          "ref": "BMW, 'BMW M5 Limousine, BMW M5 Touring' brochure, https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3428072"
+        },
+        "note": "Electronically limited; 305 km/h with the optional M-driver's package."
+      },
+      "curbWeight": {
+        "value": 1855,
+        "unit": "kg",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "infobox (E60/E61)",
+          "quote": "|quote=M5 Limousine 1855 kg M5 Touring 1955 kg",
+          "ref": "BMW, 2009 BMW M5 brochure (German), via m5board.com"
+        },
+        "note": "Saloon (Limousine) figure from the brochure quoted in the infobox ref; Car and Driver measured 4110 lb."
+      },
+      "displacement": {
+        "value": 5.0,
+        "unit": "L",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E60/E61 M5 – Engine",
+          "quote": "The [[BMW S85]] is a {{convert|5.0|L|cuin|0|abbr=on}} V10 engine",
+          "ref": "BMW, 'BMW M5 Limousine, BMW M5 Touring' brochure, https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3428072"
+        }
+      },
+      "cylinders": {
+        "value": 10,
+        "unit": "count",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E60/E61 M5 – Engine",
+          "quote": "The [[BMW S85]] is a {{convert|5.0|L|cuin|0|abbr=on}} V10 engine",
+          "ref": "BMW, 'BMW M5 Limousine, BMW M5 Touring' brochure, https://bmw-grouparchiv.de/research/detail/index.xhtml?id=3428072"
+        }
+      },
+      "produced": {
+        "value": 19564,
+        "unit": "units",
+        "source": {
+          "title": "BMW M5",
+          "revid": 1391051830,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M5&oldid=1391051830",
+          "section": "E60/E61 M5",
+          "quote": "20,589 units were built: 19,564 saloons and 1,025 Touring/estates.",
+          "ref": "The Motor Report, 'E60 BMW M5 Production Ends Ahead Of F10 BMW M5 Arrival' (8 July 2010), http://www.themotorreport.com.au/50557/bmw-m5-production-ends-ahead-of-next-generation-model"
+        },
+        "note": "Saloons only (E60). Total including E61 Touring: 20,589."
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "E60 is the saloon; E61 Touring excluded. Page heading says 2004–2010 (model years 2005–2010)."
+  },
+  {
+    "id": "audi-rs2",
+    "make": "Audi",
+    "model": "RS 2 Avant",
+    "variant": "RS 2 Avant",
+    "generation": "B4 (8C)",
+    "years": "March 1994 – July 1995",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 315,
+        "unit": "PS",
+        "source": {
+          "title": "Audi RS 2 Avant",
+          "revid": 1383201219,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_2_Avant&oldid=1383201219",
+          "section": "Overview",
+          "quote": "This internal combustion engine produced a motive power output of {{convert|315|PS|bhp kW|0|abbr=on}} at 6500&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 410,
+        "unit": "Nm",
+        "source": {
+          "title": "Audi RS 2 Avant",
+          "revid": 1383201219,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_2_Avant&oldid=1383201219",
+          "section": "Overview",
+          "quote": "{{convert|410|Nm|lbft|0|abbr=on}} at 3000 rpm of [[torque]]",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 4.8,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Audi RS 2 Avant",
+          "revid": 1383201219,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_2_Avant&oldid=1383201219",
+          "section": "Overview",
+          "quote": "The RS 2 could accelerate from 0 to {{convert|100|km/h|abbr=on}} in 4.8 seconds",
+          "ref": null
+        }
+      },
+      "topSpeed": {
+        "value": 262,
+        "unit": "km/h",
+        "source": {
+          "title": "Audi RS 2 Avant",
+          "revid": 1383201219,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_2_Avant&oldid=1383201219",
+          "section": "Overview",
+          "quote": "achieve a maximum speed of {{convert|262|km/h|abbr=on}} (electronically restricted)",
+          "ref": null
+        },
+        "note": "Electronically restricted."
+      },
+      "displacement": {
+        "value": 2226,
+        "unit": "cc",
+        "source": {
+          "title": "Audi RS 2 Avant",
+          "revid": 1383201219,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_2_Avant&oldid=1383201219",
+          "section": "Overview",
+          "quote": "modified version of their {{convert|2226|cc|L CID|1|abbr=on}} [[Straight-five engine|inline-five]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 5,
+        "unit": "count",
+        "source": {
+          "title": "Audi RS 2 Avant",
+          "revid": 1383201219,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_2_Avant&oldid=1383201219",
+          "section": "infobox",
+          "quote": "| engine = 2.2 [[List of discontinued Volkswagen Group petrol engines#2.2 R5 20v T 232kW (RS2)|I5 turbo]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 2891,
+        "unit": "units",
+        "source": {
+          "title": "Audi RS 2 Avant",
+          "revid": 1383201219,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_RS_2_Avant&oldid=1383201219",
+          "section": "Overview",
+          "quote": "Approximately 2200 RS 2s were to be built initially, but due to demand the total was 2891 cars built.",
+          "ref": null
+        },
+        "note": "Sentence is inside a {{citation needed span}} on the page (uncited since 2016)."
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "Article is tagged 'More citations needed'; none of the recorded performance figures carries an inline citation. Weight is given only as 'over 1600 kg' (not exact, omitted). No price."
+  },
+  {
+    "id": "porsche-918",
+    "make": "Porsche",
+    "model": "918 Spyder",
+    "variant": "918 Spyder",
+    "generation": null,
+    "years": "September 2013 – June 2015",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 887,
+        "unit": "PS",
+        "source": {
+          "title": "Porsche 918 Spyder",
+          "revid": 1390468494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_918_Spyder&oldid=1390468494",
+          "section": "Specifications",
+          "quote": "The total system delivers {{cvt|887|PS|kW PS hp|0|order=out}} and {{cvt|1280|Nm|0}} of torque.",
+          "ref": "Porsche AG, 'Press Information 918 Spyder' (2013), https://presse.porsche.de/presskits_until_2015/products/2013/spyder/text/presskit/918_Spyder_Fahrvorstellung_EN6_hp.pdf"
+        },
+        "note": "Combined system output; V8 alone 447 kW, electric motors 210 kW."
+      },
+      "torque": {
+        "value": 1280,
+        "unit": "Nm",
+        "source": {
+          "title": "Porsche 918 Spyder",
+          "revid": 1390468494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_918_Spyder&oldid=1390468494",
+          "section": "Specifications",
+          "quote": "The total system delivers {{cvt|887|PS|kW PS hp|0|order=out}} and {{cvt|1280|Nm|0}} of torque.",
+          "ref": "Porsche AG, 'Press Information 918 Spyder' (2013), https://presse.porsche.de/presskits_until_2015/products/2013/spyder/text/presskit/918_Spyder_Fahrvorstellung_EN6_hp.pdf"
+        },
+        "note": "Combined system torque; V8 alone 540 Nm."
+      },
+      "accel": {
+        "value": 2.6,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Porsche 918 Spyder",
+          "revid": 1390468494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_918_Spyder&oldid=1390468494",
+          "section": "Specifications",
+          "quote": "Porsche provided official performance figures of {{cvt|0{{ndash}}100|km/h}} in 2.6 seconds",
+          "ref": "Horst von Saurma, 'Porsche 918 Spyder im Supertest', Sport auto / auto-motor-und-sport.de (28 June 2014)"
+        },
+        "note": "Independent tests: 2.5 s (0–100 km/h); Car and Driver 2.2 s 0–60 mph."
+      },
+      "topSpeed": {
+        "value": 345,
+        "unit": "km/h",
+        "source": {
+          "title": "Porsche 918 Spyder",
+          "revid": 1390468494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_918_Spyder&oldid=1390468494",
+          "section": "Specifications",
+          "quote": "a top speed of {{cvt|345|km/h|0}}.<ref name=\"AMS\"/>",
+          "ref": "Horst von Saurma, 'Porsche 918 Spyder im Supertest', Sport auto (2014); Road & Track, 'Final numbers for the 918 Spyder' (2013)"
+        },
+        "note": "Independent tests recorded 352 km/h."
+      },
+      "displacement": {
+        "value": 4593,
+        "unit": "cc",
+        "source": {
+          "title": "Porsche 918 Spyder",
+          "revid": 1390468494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_918_Spyder&oldid=1390468494",
+          "section": "Specifications",
+          "quote": "The 918 Spyder is powered by a {{cvt|4593|cc|L CID|1}} naturally aspirated V8 engine",
+          "ref": "Porsche, 'Service Information 2015 Technik Introduction 918 Spyder' (via Scribd)"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Porsche 918 Spyder",
+          "revid": 1390468494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_918_Spyder&oldid=1390468494",
+          "section": "Specifications",
+          "quote": "The 918 Spyder is powered by a {{cvt|4593|cc|L CID|1}} naturally aspirated V8 engine",
+          "ref": "Porsche, 'Service Information 2015 Technik Introduction 918 Spyder' (via Scribd)"
+        }
+      },
+      "produced": {
+        "value": 918,
+        "unit": "units",
+        "source": {
+          "title": "Porsche 918 Spyder",
+          "revid": 1390468494,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_918_Spyder&oldid=1390468494",
+          "section": "Sales and production",
+          "quote": "The 918 Spyder was produced in a limited series of 918 units",
+          "ref": "Michael Harley, '2014 Porsche 918 Spyder', Autoblog (1 October 2012), http://www.autoblog.com/2012/10/01/2014-porsche-918-spyder-deep-dive-review/"
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "Plug-in hybrid: power/torque are combined system figures. Infobox weight is a range (3602–3791 lb), so omitted. VERIFIER: Dropped priceNew: the page gives only an approximate starting price ('≈€781,000 (US$845,000 or £711,000)'), with the USD/GBP figures apparently currency conversions; no exact list price or market is stated."
+  },
+  {
+    "id": "ferrari-testarossa",
+    "make": "Ferrari",
+    "model": "Testarossa",
+    "variant": "Testarossa",
+    "generation": "F110",
+    "years": "1984–1991",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 287,
+        "unit": "kW",
+        "source": {
+          "title": "Ferrari Testarossa",
+          "revid": 1381693263,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_Testarossa&oldid=1381693263",
+          "section": "Testarossa – Engine",
+          "quote": "These combine to provide a maximum power of {{convert|287|kW|PS hp|0|abbr=on}} at 6,300 rpm",
+          "ref": "Wouter Melissen, '1984-1991 Ferrari Testarossa', Ultimate car page (2004), http://www.ultimatecarpage.com/car/1889/Ferrari-Testarossa.html; Red-headed.com, 'Testarossa Specifications' (archived)"
+        },
+        "note": "Early US cars: 283 kW. Uncited-by-row spec table (ultimatespecs) lists 390 PS Europe, 385 PS US, 370–381 PS catalyst versions."
+      },
+      "torque": {
+        "value": 490,
+        "unit": "Nm",
+        "source": {
+          "title": "Ferrari Testarossa",
+          "revid": 1381693263,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_Testarossa&oldid=1381693263",
+          "section": "Testarossa – Engine",
+          "quote": "maximum torque of {{convert|490|Nm|lbft|0|abbr=on}} at 4,500 rpm.",
+          "ref": "Wouter Melissen, '1984-1991 Ferrari Testarossa', Ultimate car page (2004), http://www.ultimatecarpage.com/car/1889/Ferrari-Testarossa.html"
+        },
+        "note": "Cited prose 490 Nm; the ultimatespecs table gives 480 Nm for the 1984–89 Europe-market car (451–480 Nm across markets)."
+      },
+      "accel": {
+        "value": 5.8,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Ferrari Testarossa",
+          "revid": 1381693263,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_Testarossa&oldid=1381693263",
+          "section": "Testarossa – Engine",
+          "quote": "The Testarossa can accelerate from 0–{{convert|100|km/h|mph|0|abbr=on}} in 5.8&nbsp;seconds",
+          "ref": "Auto Editors of Consumer Guide, 'Ferrari Testarossa', HowStuffWorks"
+        },
+        "note": "Motor Trend recorded 5.29 s 0–60 mph."
+      },
+      "topSpeed": {
+        "value": 290,
+        "unit": "km/h",
+        "source": {
+          "title": "Ferrari Testarossa",
+          "revid": 1381693263,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_Testarossa&oldid=1381693263",
+          "section": "Testarossa – Engine",
+          "quote": "The top speed of the Testarossa is estimated at {{convert|290|km/h|mph|0|abbr=on}}.",
+          "ref": "Ferrari World: Testarossa, ferrariworld.com (archived 2008)"
+        },
+        "note": "Page calls this an estimate."
+      },
+      "curbWeight": {
+        "value": 3766,
+        "unit": "lb",
+        "source": {
+          "title": "Ferrari Testarossa",
+          "revid": 1381693263,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_Testarossa&oldid=1381693263",
+          "section": "Testarossa infobox",
+          "quote": "| weight = {{convert|3766|lb|kg|1|abbr=on|order=flip}}",
+          "ref": "Car and Driver, Ferrari Testarossa specs, http://media.caranddriver.com/files/1986-ferrari-testarossa-review-car-and-driver1985-ferrari-testerossa-specs.pdf"
+        },
+        "note": "Infobox |weight= field (rendered by the template as curb weight), sourced to a Car and Driver spec sheet (US-market car); the page does not say kerb or dry explicitly."
+      },
+      "displacement": {
+        "value": 4943,
+        "unit": "cc",
+        "source": {
+          "title": "Ferrari Testarossa",
+          "revid": 1381693263,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_Testarossa&oldid=1381693263",
+          "section": "Testarossa – Engine",
+          "quote": "{{convert|4943|cc|L|1|abbr=on|order=flip}} longitudinally-mounted, [[Ferrari flat-12 engine#Tipo F113A/B/D/G|''Tipo F113'' flat-12 engine]]",
+          "ref": "Wouter Melissen, '1984-1991 Ferrari Testarossa', Ultimate car page (2004), http://www.ultimatecarpage.com/car/1889/Ferrari-Testarossa.html"
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Ferrari Testarossa",
+          "revid": 1381693263,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_Testarossa&oldid=1381693263",
+          "section": "Testarossa – Engine",
+          "quote": "{{convert|4943|cc|L|1|abbr=on|order=flip}} longitudinally-mounted, [[Ferrari flat-12 engine#Tipo F113A/B/D/G|''Tipo F113'' flat-12 engine]]",
+          "ref": "Wouter Melissen, '1984-1991 Ferrari Testarossa', Ultimate car page (2004), http://www.ultimatecarpage.com/car/1889/Ferrari-Testarossa.html"
+        }
+      },
+      "produced": {
+        "value": 7177,
+        "unit": "units",
+        "source": {
+          "title": "Ferrari Testarossa",
+          "revid": 1381693263,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_Testarossa&oldid=1381693263",
+          "section": "Testarossa infobox",
+          "quote": "| production = 1984–1991 (7,177 produced)",
+          "ref": "Wouter Melissen, '1984-1991 Ferrari Testarossa', Ultimate car page (2004), http://www.ultimatecarpage.com/car/1889/Ferrari-Testarossa.html; Ferrari, 'Ferrari Testarossa', https://auto.ferrari.com/en_EN/sports-cars-models/past-models/testarossa/"
+        }
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "Excludes 512 TR and F512 M (whole-family total on the page is 9,939). Power/torque figures differ between the cited prose and the ultimatespecs table; prose (Ultimate car page) recorded."
+  },
+  {
+    "id": "lancia-stratos",
+    "make": "Lancia",
+    "model": "Stratos HF",
+    "variant": "Stratos HF Stradale",
+    "generation": "Tipo 829",
+    "years": "1973–1978",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 140,
+        "unit": "kW",
+        "note": "Road car (Stradale) figure from cited prose ({{cvt|140|kW|...|order=flip}}, stated unit kW). The infobox gives 'Stradale: 190 hp' from the same source; 140 kW is about 190 PS / 188 hp, so the infobox unit looks like PS mislabelled as hp.",
+        "source": {
+          "title": "Lancia Stratos",
+          "revid": 1384191483,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Stratos&oldid=1384191483",
+          "section": "History",
+          "quote": "resulted in a power output of {{cvt|140|kW|PS bhp|0|order=flip}} at 7,000&nbsp;rpm",
+          "ref": "rallycars.com, 'Lancia Stratos HF Group 4 and Stradale Specification', http://www.rallycars.com/Cars/Lancia/Stratos1.html"
+        }
+      },
+      "torque": {
+        "value": 23,
+        "unit": "kgm",
+        "source": {
+          "title": "Lancia Stratos",
+          "revid": 1384191483,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Stratos&oldid=1384191483",
+          "section": "History",
+          "quote": "{{cvt|23|kgm|0|order=flip}} at 4,000&nbsp;rpm of [[Torque#Machine torque|torque]], giving the road car",
+          "ref": "rallycars.com, 'Lancia Stratos HF Group 4 and Stradale Specification', http://www.rallycars.com/Cars/Lancia/Stratos1.html"
+        }
+      },
+      "accel": {
+        "value": 6.8,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Lancia Stratos",
+          "revid": 1384191483,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Stratos&oldid=1384191483",
+          "section": "History",
+          "quote": "giving the road car a 0–{{cvt|100|km/h}} time of 6.8 seconds",
+          "ref": "rallycars.com, 'Lancia Stratos HF Group 4 and Stradale Specification', http://www.rallycars.com/Cars/Lancia/Stratos1.html"
+        }
+      },
+      "topSpeed": {
+        "value": 232,
+        "unit": "km/h",
+        "source": {
+          "title": "Lancia Stratos",
+          "revid": 1384191483,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Stratos&oldid=1384191483",
+          "section": "History",
+          "quote": "and a top speed of {{cvt|232|km/h|mi/h}} initially fitting 205/70VR14 Pirelli Cinturato CN36",
+          "ref": "rallycars.com, 'Lancia Stratos HF Group 4 and Stradale Specification', http://www.rallycars.com/Cars/Lancia/Stratos1.html"
+        }
+      },
+      "curbWeight": {
+        "value": 980,
+        "unit": "kg",
+        "source": {
+          "title": "Lancia Stratos",
+          "revid": 1384191483,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Stratos&oldid=1384191483",
+          "section": "infobox",
+          "quote": "| weight = Stradale: {{cvt|980|kg|lb|0}}",
+          "ref": "carfolio.com, 'Technical specifications of 1974 Lancia Stratos', http://www.carfolio.com/specifications/models/car/?car=43285"
+        },
+        "note": "Infobox |weight= field (rendered by the template as curb weight); the page does not say kerb or dry explicitly. Group 4 rally car: 880 kg."
+      },
+      "displacement": {
+        "value": 2418,
+        "unit": "cc",
+        "source": {
+          "title": "Lancia Stratos",
+          "revid": 1384191483,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Stratos&oldid=1384191483",
+          "section": "infobox",
+          "quote": "[[Lancia]] {{cvt|2418|cc|0|lk=on}} ''[[Ferrari Dino engine#65°|Tipo 829A.000]]'' [[V6 engine|V6]]",
+          "ref": "Derrick & Clay, 'Million Dollar Classics: The World's Most Expensive Cars' (Chartwell Books, 2013), ISBN 978-0-7858-3051-1"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Lancia Stratos",
+          "revid": 1384191483,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lancia_Stratos&oldid=1384191483",
+          "section": "infobox",
+          "quote": "[[Lancia]] {{cvt|2418|cc|0|lk=on}} ''[[Ferrari Dino engine#65°|Tipo 829A.000]]'' [[V6 engine|V6]]",
+          "ref": "Derrick & Clay, 'Million Dollar Classics: The World's Most Expensive Cars' (Chartwell Books, 2013), ISBN 978-0-7858-3051-1"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Production given only as 'ca. 492' for all Stratos HF (and 'thought that only 492 were made'), not specifically Stradale; omitted. No price on the page. VERIFIER: power corrected 190 hp -> 140 kW (cited road-car prose); torque 23 kgm, 0-100 km/h 6.8 s and top speed 232 km/h added from the same paragraph, which ends 'The car was sold as the Lancia Stratos HF Stradale.'"
+  },
+  {
+    "id": "jaguar-etype-s1-38",
+    "make": "Jaguar",
+    "model": "E-Type",
+    "variant": "E-Type Series 1 3.8",
+    "generation": "Series 1",
+    "years": "1961–1964",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 265,
+        "unit": "bhp",
+        "source": {
+          "title": "Jaguar E-Type",
+          "revid": 1391354361,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_E-Type&oldid=1391354361",
+          "section": "Series 1",
+          "quote": "The 4.2-litre engine produced the same power as the 3.8-litre ({{convert|265|bhp|kW|abbr=on|disp=semicolon|0}})",
+          "ref": "Motor Magazine 1964"
+        }
+      },
+      "torque": {
+        "value": 240,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Jaguar E-Type",
+          "revid": 1391354361,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_E-Type&oldid=1391354361",
+          "section": "Series 1",
+          "quote": "but increased torque 18% from {{convert|240|to|283|lbft|Nm|0|abbr=on}}",
+          "ref": "Motor Magazine 1964"
+        },
+        "note": "240 lb-ft is the 3.8; 283 lb-ft is the later 4.2."
+      },
+      "accel": {
+        "value": 7.1,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Jaguar E-Type",
+          "revid": 1391354361,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_E-Type&oldid=1391354361",
+          "section": "Series 1",
+          "quote": "could accelerate from {{convert|0|to|60|mph|km/h|abbr=on}} in 7.1&nbsp;seconds",
+          "ref": "Motor (magazine), 'The Jaguar E-Type', 22 March 1961"
+        },
+        "note": "Motor 1961 road test of an open two-seater 3.8 (works-prepared car). Same section says 0-60 times were 'around 6.4 seconds' for both engines."
+      },
+      "topSpeed": {
+        "value": 150,
+        "unit": "mph",
+        "source": {
+          "title": "Jaguar E-Type",
+          "revid": 1391354361,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_E-Type&oldid=1391354361",
+          "section": "Series 1",
+          "quote": "and same top speed ({{convert|150|mph|km/h|abbr=on|disp=semicolon|0}})",
+          "ref": "Motor Magazine 1964"
+        },
+        "note": "Motor's 1961 test of an open 3.8 recorded 149.1 mph; page notes the 150 mph test cars were works-prepared on racing tyres."
+      },
+      "displacement": {
+        "value": 3.8,
+        "unit": "L",
+        "source": {
+          "title": "Jaguar E-Type",
+          "revid": 1391354361,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_E-Type&oldid=1391354361",
+          "section": "Series 1 infobox",
+          "quote": "| engine = 3.8&nbsp;L ''[[Jaguar XK engine|XK]]'' [[Straight-6|I6]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Jaguar E-Type",
+          "revid": 1391354361,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_E-Type&oldid=1391354361",
+          "section": "Series 1 infobox",
+          "quote": "| engine = 3.8&nbsp;L ''[[Jaguar XK engine|XK]]'' [[Straight-6|I6]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 15498,
+        "unit": "units",
+        "source": {
+          "title": "Jaguar E-Type",
+          "revid": 1391354361,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_E-Type&oldid=1391354361",
+          "section": "Series 1 – production table",
+          "quote": "! scope=\"row\" | S1 3.8 | 7,670 | 7,828 | 0 | 15,498",
+          "ref": "xkedata.com stats, http://www.xkedata.com/stats/"
+        },
+        "note": "7,670 FHC + 7,828 OTS. Robson (A–Z British Cars) gives 15,490."
+      },
+      "priceNew": {
+        "value": 2097,
+        "unit": "GBP",
+        "year": 1961,
+        "market": "United Kingdom",
+        "source": {
+          "title": "Jaguar E-Type",
+          "revid": 1391354361,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_E-Type&oldid=1391354361",
+          "section": "Series 1",
+          "quote": "The test car cost £2,097 including taxes.",
+          "ref": "Motor (magazine), 'The Jaguar E-Type', 22 March 1961"
+        },
+        "note": "Price of Motor's 1961 open two-seater test car, including taxes."
+      }
+    },
+    "missing": [
+      "curbWeight"
+    ],
+    "notes": "Body style not specified in the variant; Series 1 infobox weights (2900 lb FHC, 2770 lb OTS) cover 3.8 and 4.2 cars, so curb weight omitted."
+  },
+  {
+    "id": "land-rover-defender-l663-p400",
+    "make": "Land Rover",
+    "model": "Defender",
+    "variant": "Defender 110 P400 (MHEV)",
+    "generation": "L663",
+    "years": "2019–",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 400,
+        "unit": "PS",
+        "source": {
+          "title": "Land Rover Defender (L663)",
+          "revid": 1383157988,
+          "url": "https://en.wikipedia.org/w/index.php?title=Land_Rover_Defender_(L663)&oldid=1383157988",
+          "section": "Defender 110 engine specifications",
+          "quote": "!P400 MHEV |2019–||{{convert|2996|cc|cuin|1|abbr=on}}||Petrol |{{convert|90|L|impgal usgal|abbr=on}}||{{convert|400|PS|kW bhp|0|abbr=on}}||{{convert|550|Nm|ftlb-f|0|abbr=on}}|| 6.1 s",
+          "ref": "Ultimatespecs, 'Land Rover L663 Defender 110 - Technical specifications', http://www.ultimatespecs.com/car-specs/Land-Rover/M10656/L663-Defender-110"
+        },
+        "note": "Mechanical specifications prose gives 395 bhp for the P400."
+      },
+      "torque": {
+        "value": 550,
+        "unit": "Nm",
+        "source": {
+          "title": "Land Rover Defender (L663)",
+          "revid": 1383157988,
+          "url": "https://en.wikipedia.org/w/index.php?title=Land_Rover_Defender_(L663)&oldid=1383157988",
+          "section": "Defender 110 engine specifications",
+          "quote": "!P400 MHEV |2019–||{{convert|2996|cc|cuin|1|abbr=on}}||Petrol |{{convert|90|L|impgal usgal|abbr=on}}||{{convert|400|PS|kW bhp|0|abbr=on}}||{{convert|550|Nm|ftlb-f|0|abbr=on}}|| 6.1 s",
+          "ref": "Ultimatespecs, 'Land Rover L663 Defender 110 - Technical specifications', http://www.ultimatespecs.com/car-specs/Land-Rover/M10656/L663-Defender-110"
+        }
+      },
+      "accel": {
+        "value": 6.1,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Land Rover Defender (L663)",
+          "revid": 1383157988,
+          "url": "https://en.wikipedia.org/w/index.php?title=Land_Rover_Defender_(L663)&oldid=1383157988",
+          "section": "Defender 110 engine specifications",
+          "quote": "!P400 MHEV |2019–||{{convert|2996|cc|cuin|1|abbr=on}}||Petrol |{{convert|90|L|impgal usgal|abbr=on}}||{{convert|400|PS|kW bhp|0|abbr=on}}||{{convert|550|Nm|ftlb-f|0|abbr=on}}|| 6.1 s",
+          "ref": "Ultimatespecs, 'Land Rover L663 Defender 110 - Technical specifications', http://www.ultimatespecs.com/car-specs/Land-Rover/M10656/L663-Defender-110"
+        },
+        "note": "Defender 90 P400: 6.0 s."
+      },
+      "displacement": {
+        "value": 2996,
+        "unit": "cc",
+        "source": {
+          "title": "Land Rover Defender (L663)",
+          "revid": 1383157988,
+          "url": "https://en.wikipedia.org/w/index.php?title=Land_Rover_Defender_(L663)&oldid=1383157988",
+          "section": "Defender 110 engine specifications",
+          "quote": "!P400 MHEV |2019–||{{convert|2996|cc|cuin|1|abbr=on}}||Petrol |{{convert|90|L|impgal usgal|abbr=on}}||{{convert|400|PS|kW bhp|0|abbr=on}}||{{convert|550|Nm|ftlb-f|0|abbr=on}}|| 6.1 s",
+          "ref": "Ultimatespecs, 'Land Rover L663 Defender 110 - Technical specifications', http://www.ultimatespecs.com/car-specs/Land-Rover/M10656/L663-Defender-110"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Land Rover Defender (L663)",
+          "revid": 1383157988,
+          "url": "https://en.wikipedia.org/w/index.php?title=Land_Rover_Defender_(L663)&oldid=1383157988",
+          "section": "Mechanical specifications",
+          "quote": "P400 3.0-litre 6-cylinder turbo petrol [[mild hybrid]] of {{convert|395|bhp|abbr=on}}",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Table years give 2019– (launched Sept 2019; variant label says 2020–). Infobox weight is a range across the family (4912–5946 lb); no P400-specific weight, top speed, production or price on the page."
+  },
+  {
+    "id": "chevy-corvette-c8",
+    "make": "Chevrolet",
+    "model": "Corvette",
+    "variant": "Corvette Stingray (C8)",
+    "generation": "C8",
+    "years": "February 2020–present",
+    "specYear": 2020,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 490,
+        "unit": "hp",
+        "source": {
+          "title": "Chevrolet Corvette (C8)",
+          "revid": 1391325404,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C8)&oldid=1391325404",
+          "section": "Stingray – Engine",
+          "quote": "is rated at {{cvt|490|hp|kW PS|0}} at 6,450&nbsp;rpm",
+          "ref": "Todd Lassa, '2020 Chevrolet Corvette C8 Specs: Horsepower, Chassis, Dimensions, and More', Motor Trend (19 July 2019), https://www.motortrend.com/news/2020-chevrolet-corvette-c8-specs-horsepower-dimensions-torque/"
+        },
+        "note": "495 hp with the optional NPP performance exhaust."
+      },
+      "torque": {
+        "value": 465,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Chevrolet Corvette (C8)",
+          "revid": 1391325404,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C8)&oldid=1391325404",
+          "section": "Stingray – Engine",
+          "quote": "{{cvt|465|lbft|Nm|0}} of torque at 5,150&nbsp;rpm",
+          "ref": "Todd Lassa, '2020 Chevrolet Corvette C8 Specs: Horsepower, Chassis, Dimensions, and More', Motor Trend (19 July 2019), https://www.motortrend.com/news/2020-chevrolet-corvette-c8-specs-horsepower-dimensions-torque/"
+        },
+        "note": "470 lb-ft with the NPP exhaust."
+      },
+      "curbWeight": {
+        "value": 3647,
+        "unit": "lb",
+        "source": {
+          "title": "Chevrolet Corvette (C8)",
+          "revid": 1391325404,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C8)&oldid=1391325404",
+          "section": "infobox",
+          "quote": "| weight = {{cvt|3647|lb|kg}} Stingray",
+          "ref": "Rich Ceppos, '2020 Chevrolet Corvette Is More Than the Best Corvette Ever', Car and Driver (15 October 2019), https://www.caranddriver.com/reviews/a29462701/2020-chevy-corvette-by-the-numbers/"
+        },
+        "note": "Car and Driver measured weight of a 2020 Stingray test car (configuration not stated on the page), not a manufacturer figure."
+      },
+      "displacement": {
+        "value": 6.2,
+        "unit": "L",
+        "source": {
+          "title": "Chevrolet Corvette (C8)",
+          "revid": 1391325404,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C8)&oldid=1391325404",
+          "section": "Stingray – Engine",
+          "quote": "The new [[Naturally aspirated engine|naturally aspirated]] 6.2&nbsp;L OHV V8",
+          "ref": "Todd Lassa, '2020 Chevrolet Corvette C8 Specs: Horsepower, Chassis, Dimensions, and More', Motor Trend (19 July 2019), https://www.motortrend.com/news/2020-chevrolet-corvette-c8-specs-horsepower-dimensions-torque/"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Chevrolet Corvette (C8)",
+          "revid": 1391325404,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C8)&oldid=1391325404",
+          "section": "Stingray – Engine",
+          "quote": "The new [[Naturally aspirated engine|naturally aspirated]] 6.2&nbsp;L OHV V8",
+          "ref": "Todd Lassa, '2020 Chevrolet Corvette C8 Specs: Horsepower, Chassis, Dimensions, and More', Motor Trend (19 July 2019), https://www.motortrend.com/news/2020-chevrolet-corvette-c8-specs-horsepower-dimensions-torque/"
+        }
+      },
+      "priceNew": {
+        "value": 60995,
+        "unit": "USD",
+        "year": 2021,
+        "market": "United States",
+        "source": {
+          "title": "Chevrolet Corvette (C8)",
+          "revid": 1391325404,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Corvette_(C8)&oldid=1391325404",
+          "section": "2021 model year – Production",
+          "quote": "Chevrolet also increased the base price of the Corvette by $1,000 in the middle of the 2021 model year, to $60,995.",
+          "ref": "Sean Szymkowski, '2021 Chevy Corvette prices quietly increased, despite previous announcement', CNET Roadshow (5 March 2021), https://www.cnet.com/roadshow/news/2021-chevy-corvette-price-increase/"
+        },
+        "note": "Base price after the mid-2021 increase; later model years were higher (2023: $65,595; 2025 coupe: $69,995)."
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced"
+    ],
+    "notes": "Figures are for the 2020–2026 LT2 Stingray (2027+ Stingray is rated 535 hp per the infobox). Still in production, so total production not recorded. No Stingray top speed on the page. VERIFIER: Dropped accel: Chevrolet's 2.9 s 0-60 mph applies only 'when equipped with the optional Z51 package' (which also carries the 495 hp exhaust), not the base 490 hp Stingray recorded here; Car and Driver's 2.8 s is a magazine test of an unspecified configuration."
+  },
+  {
+    "id": "tesla-model-s-plaid",
+    "make": "Tesla",
+    "model": "Model S",
+    "variant": "Model S Plaid",
+    "generation": "2021 refresh (Palladium)",
+    "years": "2021–2026",
+    "specYear": null,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 1020,
+        "unit": "hp",
+        "source": {
+          "title": "Tesla Model S",
+          "revid": 1387336749,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tesla_Model_S&oldid=1387336749",
+          "section": "2019–2026: Second major update",
+          "quote": "The trio produce a total output of {{convert|1020|hp|kW|abbr=on|order=flip}}",
+          "ref": "Jonathan M. Gitlin, 'Tesla takes aim at upstarts with 390-mile range, 200 mph Model S Plaid', Ars Technica (11 June 2021), https://arstechnica.com/cars/2021/06/tesla-takes-aim-at-upstarts-with-390-mile-range-200-mph-model-s-plaid/"
+        }
+      },
+      "torque": {
+        "value": 1050,
+        "unit": "Nm",
+        "source": {
+          "title": "Tesla Model S",
+          "revid": 1387336749,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tesla_Model_S&oldid=1387336749",
+          "section": "2019–2026: Second major update",
+          "quote": "{{convert|1050|Nm|abbr=on|sp=us|lbft}}, providing the car with a 0 to {{convert|60|mph|abbr=on}} acceleration",
+          "ref": "Jonathan M. Gitlin, 'Tesla takes aim at upstarts with 390-mile range, 200 mph Model S Plaid', Ars Technica (11 June 2021), https://arstechnica.com/cars/2021/06/tesla-takes-aim-at-upstarts-with-390-mile-range-200-mph-model-s-plaid/"
+        }
+      },
+      "accel": {
+        "value": 1.98,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Tesla Model S",
+          "revid": 1387336749,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tesla_Model_S&oldid=1387336749",
+          "section": "2019–2026: Second major update",
+          "quote": "providing the car with a 0 to {{convert|60|mph|abbr=on}} acceleration of 1.98 seconds",
+          "ref": "Christian Seabaugh, '2022 Tesla Model S Plaid first test: 0–60 MPH in 1.98 seconds', Motor Trend (17 June 2021), https://www.motortrend.com/reviews/2022-tesla-model-s-plaid-first-test-review/"
+        },
+        "note": "Sentence cites Ars Technica and Motor Trend's instrumented test ('0–60 MPH in 1.98 seconds'); not identified as a Tesla claim."
+      },
+      "topSpeed": {
+        "value": 200,
+        "unit": "mph",
+        "source": {
+          "title": "Tesla Model S",
+          "revid": 1387336749,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tesla_Model_S&oldid=1387336749",
+          "section": "2019–2026: Second major update",
+          "quote": "a maximum speed of {{convert|200|mph|km/h|0|abbr=on}}, with a range of {{convert|390|mi}}",
+          "ref": "Jonathan M. Gitlin, 'Tesla takes aim at upstarts with 390-mile range, 200 mph Model S Plaid', Ars Technica (11 June 2021), https://arstechnica.com/cars/2021/06/tesla-takes-aim-at-upstarts-with-390-mile-range-200-mph-model-s-plaid/"
+        },
+        "note": "Figure as reported by Ars Technica (Tesla's stated maximum). The page also cites a Car and Driver article titled 'Tesla Model S Plaid can't go 200 MPH', though only for drivetrain facts."
+      },
+      "cylinders": {
+        "value": 0,
+        "unit": "count",
+        "note": "Battery-electric car; 0 cylinders is inferred from the quote (which does not itself contain '0'). Plaid uses three electric motors.",
+        "source": {
+          "title": "Tesla Model S",
+          "revid": 1387336749,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tesla_Model_S&oldid=1387336749",
+          "section": "lead",
+          "quote": "'''Tesla Model S''' is a [[battery-electric]], four-door [[full-size car]] that the American automaker [[Tesla, Inc.|Tesla]] produced from 2012 to 2026.",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "displacement",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Infobox weight covers the whole Model S range (4323–4960 lb), so omitted. No Plaid-specific production or price on the page. Page says 2026 is the final model year."
+  },
+  {
+    "id": "toyota-camry-v6-xv40",
+    "make": "Toyota",
+    "model": "Camry",
+    "variant": "Camry V6 (GSV40, 3.5 2GR-FE)",
+    "generation": "XV40",
+    "years": "2006–2011",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 200,
+        "unit": "kW",
+        "source": {
+          "title": "Toyota Camry (XV40)",
+          "revid": 1390529943,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Camry_(XV40)&oldid=1390529943",
+          "section": "Powertrain table",
+          "quote": "3.5&nbsp;L ''[[Toyota GR engine|2GR-FE]]'' V6 (gasoline) || {{convert|200|kW|hp|0|abbr=on}} || {{convert|336|Nm|lbft|0|abbr=on}}",
+          "ref": "Toyota Reference, 'Camry', http://www.toyotareference.com/camry"
+        }
+      },
+      "torque": {
+        "value": 336,
+        "unit": "Nm",
+        "source": {
+          "title": "Toyota Camry (XV40)",
+          "revid": 1390529943,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Camry_(XV40)&oldid=1390529943",
+          "section": "Powertrain table",
+          "quote": "3.5&nbsp;L ''[[Toyota GR engine|2GR-FE]]'' V6 (gasoline) || {{convert|200|kW|hp|0|abbr=on}} || {{convert|336|Nm|lbft|0|abbr=on}}",
+          "ref": "Toyota Reference, 'Camry', http://www.toyotareference.com/camry"
+        }
+      },
+      "displacement": {
+        "value": 3.5,
+        "unit": "L",
+        "source": {
+          "title": "Toyota Camry (XV40)",
+          "revid": 1390529943,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Camry_(XV40)&oldid=1390529943",
+          "section": "Powertrain table",
+          "quote": "3.5&nbsp;L ''[[Toyota GR engine|2GR-FE]]'' V6 (gasoline) || {{convert|200|kW|hp|0|abbr=on}} || {{convert|336|Nm|lbft|0|abbr=on}}",
+          "ref": "Toyota Reference, 'Camry', http://www.toyotareference.com/camry"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Toyota Camry (XV40)",
+          "revid": 1390529943,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_Camry_(XV40)&oldid=1390529943",
+          "section": "Powertrain table",
+          "quote": "3.5&nbsp;L ''[[Toyota GR engine|2GR-FE]]'' V6 (gasoline) || {{convert|200|kW|hp|0|abbr=on}} || {{convert|336|Nm|lbft|0|abbr=on}}",
+          "ref": "Toyota Reference, 'Camry', http://www.toyotareference.com/camry"
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Powertrain table does not name a market for the GSV40 row. No V6 0-60/0-100, top speed, kerb weight, production or price on the page."
+  },
+  {
+    "id": "nissan-leaf-ze0",
+    "make": "Nissan",
+    "model": "Leaf",
+    "variant": "Leaf ZE0 (first generation, EM61 motor)",
+    "generation": "ZE0",
+    "years": "2010–2012",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 80,
+        "unit": "kW",
+        "source": {
+          "title": "Nissan Leaf (first generation)",
+          "revid": 1389727434,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Leaf_(first_generation)&oldid=1389727434",
+          "section": "infobox",
+          "quote": "| motor = 80&nbsp;kW [[Nissan EM motor|EM61]] (2010{{nbndash}}2012)",
+          "ref": null
+        },
+        "note": "Infobox: 80 kW EM61 (2010–2012). Lead prose ('The 80 kW AC electric motor') agrees but is uncited."
+      },
+      "cylinders": {
+        "value": 0,
+        "unit": "count",
+        "source": {
+          "title": "Nissan Leaf (first generation)",
+          "revid": 1389727434,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Leaf_(first_generation)&oldid=1389727434",
+          "section": "lead",
+          "quote": "It is the first mass-marketed and [[mass production|series-produced]] [[battery electric vehicle]]",
+          "ref": null
+        },
+        "note": "Battery electric vehicle; 0 cylinders inferred, the quote contains no '0'."
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "displacement",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Used the dedicated 'Nissan Leaf (first generation)' article. Infobox model codes: ZE0 (2010–2012), AZE0 (2013–2017). 280 Nm on the page is for the EV-11 prototype, not the production car (omitted). Weight is a range (3307–3354 lb). No 0-60, top speed, first-gen production total or price. VERIFIER: Variant narrowed from 'ZE0/AZE0' to ZE0: the infobox states 80 kW only for the EM61 motor (2010–2012); the AZE0's EM57 has no stated output in the infobox. Years set from the infobox model_code line 'ZE0 (2010–2012)'."
+  }
+]

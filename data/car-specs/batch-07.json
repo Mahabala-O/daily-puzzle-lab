@@ -1,0 +1,1275 @@
+[
+  {
+    "id": "honda-civic-type-r-fk8",
+    "make": "Honda",
+    "model": "Civic Type R",
+    "variant": "Civic Type R (FK8)",
+    "generation": "FK8",
+    "years": "2017–2021",
+    "specYear": 2017,
+    "market": "Europe/Japan",
+    "stats": {
+      "power": {
+        "value": 320,
+        "unit": "PS",
+        "note": "320 PS is the European/Japanese rating; other markets 310 PS (306 hp in US/Canada/Australia).",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "FK8 – Engine and other specifications",
+          "quote": "increased power to {{cvt|320|PS|kW hp|0}} in the European and Japanese versions but remains the same {{cvt|310|PS|kW hp|0|abbr=on}} in other markets",
+          "ref": "Top Gear, 'Honda Civic Type R (2017-2021) Review', https://www.topgear.com/car-reviews/honda/civic-type-r-2017-2021; hondanews.eu, '2017 Honda Civic Type R', https://hondanews.eu/eu/en/cars/media/pressreleases/108909/2017-honda-civic-type-r1"
+        }
+      },
+      "torque": {
+        "value": 295,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "FK8 – Engine and other specifications",
+          "quote": "Both versions produce the same torque at {{Convert|295|lbft|Nm|0|abbr=on}}",
+          "ref": "Top Gear, 'Honda Civic Type R (2017-2021) Review', https://www.topgear.com/car-reviews/honda/civic-type-r-2017-2021; hondanews.eu, '2017 Honda Civic Type R', https://hondanews.eu/eu/en/cars/media/pressreleases/108909/2017-honda-civic-type-r1"
+        }
+      },
+      "accel": {
+        "value": 5.7,
+        "unit": "0-100 km/h",
+        "note": "Manufacturer claim; Car and Driver measured 0-60 mph in 4.9 s.",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "FK8 – Engine and other specifications",
+          "quote": "a claimed 0-62 mph (100 km/h) time of 5.7 seconds for the European and Japanese models",
+          "ref": "Top Gear, 'Honda Civic Type R (2017-2021) Review', https://www.topgear.com/car-reviews/honda/civic-type-r-2017-2021; hondanews.eu, '2017 Honda Civic Type R', https://hondanews.eu/eu/en/cars/media/pressreleases/108909/2017-honda-civic-type-r1"
+        }
+      },
+      "topSpeed": {
+        "value": 169,
+        "unit": "mph",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "FK8 – Engine and other specifications",
+          "quote": "The FK8 has a top speed of {{cvt|169|mph|kph|0|abbr=on|order=flip}}",
+          "ref": "Top Gear, 'Honda Civic Type R (2017-2021) Review', https://www.topgear.com/car-reviews/honda/civic-type-r-2017-2021; hondanews.eu, '2017 Honda Civic Type R', https://hondanews.eu/eu/en/cars/media/pressreleases/108909/2017-honda-civic-type-r1"
+        }
+      },
+      "displacement": {
+        "value": 1996,
+        "unit": "cc",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "infobox (FK8)",
+          "quote": "| engine = 1996 cc ''[[Honda K engine#K20C1|K20C1]]''",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Honda Civic Type R",
+          "revid": 1385997020,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Civic_Type_R&oldid=1385997020",
+          "section": "infobox (FK8)",
+          "quote": "[[Turbocharger|turbo]] [[Straight-four engine|I4]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Infobox weight is a range (1380-1390 kg), so curb weight omitted. Figures describe the European/Japanese 320 PS car."
+  },
+  {
+    "id": "mitsubishi-evo-ix",
+    "make": "Mitsubishi",
+    "model": "Lancer Evolution",
+    "variant": "Lancer Evolution IX",
+    "generation": "CT9A",
+    "years": "March 2005 – June 2007",
+    "specYear": 2005,
+    "market": "Japan/Europe",
+    "stats": {
+      "power": {
+        "value": 291,
+        "unit": "PS",
+        "note": "Japan-market cars were advertised at 280 PS under the gentlemen's agreement; UK FQ-300/320/340/360 models had higher outputs.",
+        "source": {
+          "title": "Mitsubishi Lancer Evolution",
+          "revid": 1385286006,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mitsubishi_Lancer_Evolution&oldid=1385286006",
+          "section": "Evolution IX",
+          "quote": "boosting official power output at the [[crankshaft]] to {{convert|291|PS|kW hp|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 1997,
+        "unit": "cc",
+        "source": {
+          "title": "Mitsubishi Lancer Evolution",
+          "revid": 1385286006,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mitsubishi_Lancer_Evolution&oldid=1385286006",
+          "section": "Evolution IX",
+          "quote": "The {{convert|1997|cc|L|1|abbr=on|order=flip}} [[Mitsubishi Sirius engine#4G63|4G63]] [[Inline-four engine]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Mitsubishi Lancer Evolution",
+          "revid": 1385286006,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mitsubishi_Lancer_Evolution&oldid=1385286006",
+          "section": "infobox (Evolution IX)",
+          "quote": "[[MIVEC]] [[Turbocharger|Turbo]] [[Straight-four engine|I4]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Torque omitted: article gives 392 Nm (prose/infobox) but also says GSR 400 Nm and RS/GT 407 Nm, so conflicting. 0-60 only as a 4.2-4.5 s range across trims; weight only as range 1310-1490 kg. Power statement is not directly cited."
+  },
+  {
+    "id": "mazda-mx5-na-16",
+    "make": "Mazda",
+    "model": "MX-5",
+    "variant": "MX-5 (NA) 1.6",
+    "generation": "NA",
+    "years": "April 1989–1997",
+    "specYear": 1990,
+    "market": "US",
+    "stats": {
+      "power": {
+        "value": 86,
+        "unit": "kW",
+        "note": "Manual-transmission 1.6; automatic cars were tuned to 78.5 kW.",
+        "source": {
+          "title": "Mazda MX-5 (NA)",
+          "revid": 1391309466,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_MX-5_(NA)&oldid=1391309466",
+          "section": "Overview",
+          "quote": "inline four-cylinder engine]], producing {{convert|86|kW|bhp|abbr=on}} at 6,500 rpm",
+          "ref": "Garrett, Mazda Miata Performance Handbook (Motorbooks, 1998) p.9; Long, Mazda MX-5 Miata: The book of the World's Favourite Sportscar (David & Charles, 2014)"
+        }
+      },
+      "torque": {
+        "value": 136,
+        "unit": "Nm",
+        "source": {
+          "title": "Mazda MX-5 (NA)",
+          "revid": 1391309466,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_MX-5_(NA)&oldid=1391309466",
+          "section": "Overview",
+          "quote": "and {{convert|136|Nm|lbf.ft|abbr=on}} of [[torque]] at 5,500 rpm",
+          "ref": "Garrett, Mazda Miata Performance Handbook (Motorbooks, 1998) p.9; Long, Mazda MX-5 Miata: The book of the World's Favourite Sportscar (David & Charles, 2014)"
+        }
+      },
+      "accel": {
+        "value": 8.6,
+        "unit": "0-60 mph",
+        "note": "Mazda figure; Car and Driver measured 9.2 s, Motor Trend 8.9 s.",
+        "source": {
+          "title": "Mazda MX-5 (NA)",
+          "revid": 1391309466,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_MX-5_(NA)&oldid=1391309466",
+          "section": "Overview",
+          "quote": "Mazda reported that the 1990 NA would reach 0-{{convert|60|mph|km/h|abbr=on}} in 8.6 seconds",
+          "ref": "Yamaguchi & Thompson, Miata, Mazda MX-5 (St Martin's Press, 1989) p.79"
+        }
+      },
+      "topSpeed": {
+        "value": 116.8,
+        "unit": "mph",
+        "note": "Japanese-market Eunos limited to 180 km/h (uncited).",
+        "source": {
+          "title": "Mazda MX-5 (NA)",
+          "revid": 1391309466,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_MX-5_(NA)&oldid=1391309466",
+          "section": "Overview",
+          "quote": "with a top speed of {{convert|116.8|mph|km/h|abbr=on}}",
+          "ref": "Yamaguchi & Thompson, Miata, Mazda MX-5 (St Martin's Press, 1989) p.79"
+        }
+      },
+      "displacement": {
+        "value": 1597,
+        "unit": "cc",
+        "source": {
+          "title": "Mazda MX-5 (NA)",
+          "revid": 1391309466,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_MX-5_(NA)&oldid=1391309466",
+          "section": "infobox",
+          "quote": "*1,597&nbsp;cc [[Mazda B engine#B6ZE(RS)|''B6ZE(RS)'']] [[Overhead camshaft#Dual overhead camshaft|DOHC]] [[Straight-four engine|I4]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Mazda MX-5 (NA)",
+          "revid": 1391309466,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_MX-5_(NA)&oldid=1391309466",
+          "section": "infobox",
+          "quote": "[[Overhead camshaft#Dual overhead camshaft|DOHC]] [[Straight-four engine|I4]]",
+          "ref": null
+        }
+      },
+      "priceNew": {
+        "value": 13995,
+        "unit": "USD",
+        "year": 1989,
+        "market": "United States",
+        "note": "Base model at launch (1990 model year). Article also states a Chicago Auto Show price tag of US$14,000 (flagged unreliable source) and JPY 1,700,000 for the Eunos Roadster.",
+        "source": {
+          "title": "Mazda MX-5 (NA)",
+          "revid": 1391309466,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mazda_MX-5_(NA)&oldid=1391309466",
+          "section": "Overview",
+          "quote": "In the US, the base model was offered for [[United States dollar|US$]]13,995 at launch",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "curbWeight"
+    ],
+    "notes": "Production figure 431,506 covers the whole NA run including 1.8 L cars (1989-1997), so not recorded for the 1.6 variant. Verifier: curbWeight dropped. The infobox 2210 lb (Car and Driver, Sept 1989) is a road-test figure covering the whole NA generation infobox and the test car had the optional hardtop fitted; the only other figure, 'Without options, the NA weighs 980 kg', is uncited and names no market. The two disagree (~1002 vs 980 kg), so neither is recorded."
+  },
+  {
+    "id": "bmw-m3-e46",
+    "make": "BMW",
+    "model": "M3",
+    "variant": "M3 (E46)",
+    "generation": "E46",
+    "years": "September 2000 – August 2006",
+    "specYear": null,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 252,
+        "unit": "kW",
+        "note": "US-market cars rated at 333 hp.",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "E46 generation – Engine",
+          "quote": "The S54 is rated at {{convert|252|kW|PS hp|abbr=on}} at 7,900&nbsp;rpm",
+          "ref": "autoevolution, 'BMW M3 Cabriolet (E46) 2001 – 2007', http://www.autoevolution.com/cars/bmw-m3-cabriolet-e46-2001.html"
+        }
+      },
+      "torque": {
+        "value": 365,
+        "unit": "Nm",
+        "note": "US-market cars rated at 262 lb-ft.",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "E46 generation – Engine",
+          "quote": "{{convert|365|Nm|lb·ft|abbr=on}} at 4,900&nbsp;rpm",
+          "ref": "autoevolution, 'BMW M3 Cabriolet (E46) 2001 – 2007', http://www.autoevolution.com/cars/bmw-m3-cabriolet-e46-2001.html"
+        }
+      },
+      "accel": {
+        "value": 5.2,
+        "unit": "0-100 km/h",
+        "note": "Coupé; US official 0-60 mph 4.8 s; CSL 4.9 s.",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "E46 generation",
+          "quote": "acceleration time of 5.2 seconds for the coupé, with either the manual or SMG-II transmission",
+          "ref": "BMW M, 'Driving machine for ages', https://www.bmw-m.com/en/topics/magazine-article-pool/bmw-m3-e46-portraet.html; autoevolution; Evo, 'BMW M3 E46 buying guide'"
+        }
+      },
+      "topSpeed": {
+        "value": 155,
+        "unit": "mph",
+        "note": "Electronically limited.",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "E46 generation",
+          "quote": "The top speed is electronically limited to {{convert|155|mi/h|km/h|abbr=on|round=5|order=flip}}",
+          "ref": "Evo, 'BMW M3 E46 buying guide' (2013), http://www.evo.co.uk/bmw/3-series-coupe/14054/bmw-m3-e46-buying-guide"
+        }
+      },
+      "curbWeight": {
+        "value": 3450,
+        "unit": "lb",
+        "note": "Car and Driver first-drive figure (Dec 2001, US-market coupé), not a European figure; CSL section implies a lighter regular-M3 weight (1385+110 = 1495 kg), so the weight is market-dependent.",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "E46 generation",
+          "quote": "The kerb weight is {{convert|3450|lb|kg|0|abbr=on|order=flip}}",
+          "ref": "Car and Driver, 'First Drive of a Future Icon: The E46 BMW M3' (Dec 2001), https://www.caranddriver.com/reviews/a15139599/2001-bmw-m3-first-drive-review/"
+        }
+      },
+      "displacement": {
+        "value": 3.2,
+        "unit": "L",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "E46 generation – Engine",
+          "quote": "The {{convert|3.2|L|cuin|abbr=on}} S54 engine is the final evolution",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "infobox (E46)",
+          "quote": "''[[BMW M54#S54B32|S54B32]]'' [[Straight-six engine|I6]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 85766,
+        "unit": "units",
+        "note": "56,133 coupés + 29,633 convertibles (includes CSL).",
+        "source": {
+          "title": "BMW M3",
+          "revid": 1391051817,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_M3&oldid=1391051817",
+          "section": "E46 generation",
+          "quote": "production was from September 2000 until August 2006, for a total of 85,766 cars",
+          "ref": "BMW M Registry, 'FAQ E46 M3', http://www.bmwmregistry.com/model_faq.php?id=19"
+        }
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "Coupé figures; power/torque are the European rating. Verifier: power/torque/accel are European figures (US: 333 hp, 262 lb-ft, 0-60 mph 4.8 s); curbWeight is a US Car and Driver figure."
+  },
+  {
+    "id": "mercedes-amg-gt-r",
+    "make": "Mercedes-AMG",
+    "model": "GT",
+    "variant": "GT R (C190)",
+    "generation": "C190",
+    "years": "2017–2021",
+    "specYear": 2017,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 430,
+        "unit": "kW",
+        "source": {
+          "title": "Mercedes-AMG GT",
+          "revid": 1390627073,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-AMG_GT&oldid=1390627073",
+          "section": "Variants – Mercedes-AMG GT R (2017–2021)",
+          "quote": "The M178 engine in this variant is tuned to an output of {{convert|430|kW|PS hp|0|abbr=on}} at 6,250 rpm",
+          "ref": "Autocar, 'Mercedes-AMG GT R revealed' (24 June 2016), http://www.autocar.co.uk/car-news/new-cars/mercedes-amg-gt-r-revealed"
+        }
+      },
+      "torque": {
+        "value": 700,
+        "unit": "Nm",
+        "note": "Spec table gives 700 Nm at 1,900-5,500 rpm.",
+        "source": {
+          "title": "Mercedes-AMG GT",
+          "revid": 1390627073,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-AMG_GT&oldid=1390627073",
+          "section": "Variants – Mercedes-AMG GT R (2017–2021)",
+          "quote": "{{convert|700|Nm|lbft|0|abbr=on}} of torque at 5,500 rpm",
+          "ref": "Autocar, 'Mercedes-AMG GT R revealed' (24 June 2016), http://www.autocar.co.uk/car-news/new-cars/mercedes-amg-gt-r-revealed"
+        }
+      },
+      "accel": {
+        "value": 3.6,
+        "unit": "0-100 km/h",
+        "note": "Same 3.6 s in the specification table, cited to a Mercedes-AMG brochure.",
+        "source": {
+          "title": "Mercedes-AMG GT",
+          "revid": 1390627073,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-AMG_GT&oldid=1390627073",
+          "section": "Variants – Mercedes-AMG GT R (2017–2021)",
+          "quote": "The GT R accelerates from 0 to {{convert|100|km/h|mph|abbr=on}} in 3.6 seconds",
+          "ref": "Autocar, 'Mercedes-AMG GT R revealed' (24 June 2016), http://www.autocar.co.uk/car-news/new-cars/mercedes-amg-gt-r-revealed"
+        }
+      },
+      "topSpeed": {
+        "value": 198,
+        "unit": "mph",
+        "note": "Specification table lists 318 km/h (uncited cell).",
+        "source": {
+          "title": "Mercedes-AMG GT",
+          "revid": 1390627073,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-AMG_GT&oldid=1390627073",
+          "section": "Variants – Mercedes-AMG GT R (2017–2021)",
+          "quote": "has a claimed top speed of {{convert|198|mph|km/h|abbr=on|order=flip}}",
+          "ref": "Autocar, 'Mercedes-AMG GT R revealed' (24 June 2016), http://www.autocar.co.uk/car-news/new-cars/mercedes-amg-gt-r-revealed"
+        }
+      },
+      "displacement": {
+        "value": 3982,
+        "unit": "cc",
+        "source": {
+          "title": "Mercedes-AMG GT",
+          "revid": 1390627073,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-AMG_GT&oldid=1390627073",
+          "section": "Specifications and performance (table)",
+          "quote": "{{convert|3982|cc|cuin|abbr=on}} [[twin-turbocharged]] [[V8 engine|V8]] [[petrol engine]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Mercedes-AMG GT",
+          "revid": 1390627073,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-AMG_GT&oldid=1390627073",
+          "section": "infobox",
+          "quote": "''[[Mercedes-Benz M176/M177/M178 engine|M178]]'' ([[Mercedes-AMG]]) [[twin-turbocharged]] [[V8 engine|V8]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Coupé. Only a generation-wide weight range (1554-1645 kg) is given. Roadster limited to 750 units; no total for the GT R. GT R Pro price (USD 200,645) belongs to a different variant."
+  },
+  {
+    "id": "porsche-991-gt3-rs",
+    "make": "Porsche",
+    "model": "911 GT3 RS",
+    "variant": "911 GT3 RS (991.2)",
+    "generation": "991.2",
+    "years": "2018–2019",
+    "specYear": 2018,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 520,
+        "unit": "PS",
+        "source": {
+          "title": "Porsche 911 GT3",
+          "revid": 1389267508,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_GT3&oldid=1389267508",
+          "section": "Specifications (road cars)",
+          "quote": "| 991.2 GT3 RS || 2018–2019 || 3,996 || {{cvt|520|PS|kW hp|0|order=flip}}",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 470,
+        "unit": "Nm",
+        "source": {
+          "title": "Porsche 911 GT3",
+          "revid": 1389267508,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_GT3&oldid=1389267508",
+          "section": "Specifications (road cars)",
+          "quote": "{{cvt|520|PS|kW hp|0|order=flip}} || {{convert|470|Nm|0|abbr=on}} || {{convert|1430|kg|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 3.2,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Porsche 911 GT3",
+          "revid": 1389267508,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_GT3&oldid=1389267508",
+          "section": "Specifications (road cars)",
+          "quote": "|| 4,880{{Citation needed|date=February 2020}} || 3.2 seconds (PDK) || {{convert|312|km/h|mi/h|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "topSpeed": {
+        "value": 312,
+        "unit": "km/h",
+        "source": {
+          "title": "Porsche 911 GT3",
+          "revid": 1389267508,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_GT3&oldid=1389267508",
+          "section": "Specifications (road cars)",
+          "quote": "|| 3.2 seconds (PDK) || {{convert|312|km/h|mi/h|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 1430,
+        "unit": "kg",
+        "note": "DIN kerb weight column.",
+        "source": {
+          "title": "Porsche 911 GT3",
+          "revid": 1389267508,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_GT3&oldid=1389267508",
+          "section": "Specifications (road cars)",
+          "quote": "{{convert|470|Nm|0|abbr=on}} || {{convert|1430|kg|0|abbr=on}} || 4,880",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 3996,
+        "unit": "cc",
+        "source": {
+          "title": "Porsche 911 GT3",
+          "revid": 1389267508,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_GT3&oldid=1389267508",
+          "section": "Specifications (road cars)",
+          "quote": "| 991.2 GT3 RS || 2018–2019 || 3,996 ||",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Porsche 911 GT3",
+          "revid": 1389267508,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_GT3&oldid=1389267508",
+          "section": "infobox (991 GT3)",
+          "quote": "|4.0&nbsp;L ''[[Porsche flat-six engine|Porsche MA1.76/MDG.G]]'' Flat-6 (991.2 - gasoline direct injection)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "All figures from the uncited road-car spec table. Units built (4,880) is tagged {{Citation needed}} so not recorded. Porsche press release (2018) is cited in the 991.2 GT3 RS section but only for the +20 PS / +10 Nm increase."
+  },
+  {
+    "id": "ferrari-f50",
+    "make": "Ferrari",
+    "model": "F50",
+    "variant": "F50",
+    "generation": null,
+    "years": "1995–1997",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 520,
+        "unit": "PS",
+        "source": {
+          "title": "Ferrari F50",
+          "revid": 1368067704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F50&oldid=1368067704",
+          "section": "Engine specifications",
+          "quote": "*Max. power: {{cvt|520|PS|kW PS hp|0|order=out}} at 8,500 rpm",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 471,
+        "unit": "Nm",
+        "source": {
+          "title": "Ferrari F50",
+          "revid": 1368067704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F50&oldid=1368067704",
+          "section": "Engine specifications",
+          "quote": "*Max. [[Torque#Machine torque|torque]]: {{convert|471|Nm|kgm lbft|0|abbr=on}} at 6,500 rpm",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 3.8,
+        "unit": "0-60 mph",
+        "note": "Car and Driver road-test figure; no manufacturer figure given.",
+        "source": {
+          "title": "Ferrari F50",
+          "revid": 1368067704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F50&oldid=1368067704",
+          "section": "Performance",
+          "quote": "*0–{{convert|60|mi/h|km/h|abbr=on|order=flip}}: 3.8 seconds",
+          "ref": "Car and Driver, 'Ferrari F50 — Why it took 13 months to get our hands on this supercar' (Jan 1997), http://www.caranddriver.com/reviews/ferrari-f50-road-test"
+        }
+      },
+      "topSpeed": {
+        "value": 325,
+        "unit": "km/h",
+        "source": {
+          "title": "Ferrari F50",
+          "revid": 1368067704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F50&oldid=1368067704",
+          "section": "Performance",
+          "quote": "*Top speed: {{Convert|325|km/h|mph|0|abbr=on}} (claimed)",
+          "ref": "Ferrari, 'Ferrari F50 (1995) - Ferrari.com', https://www.ferrari.com/en-EN/auto/f50"
+        }
+      },
+      "displacement": {
+        "value": 4698.5,
+        "unit": "cc",
+        "source": {
+          "title": "Ferrari F50",
+          "revid": 1368067704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F50&oldid=1368067704",
+          "section": "Engine specifications",
+          "quote": "*[[Engine displacement|Displacement]]: {{cvt|4698.50|cc|L cuin|1|abbr=on}}",
+          "ref": "Ferrari, 'Ferrari F50 (1995) - Ferrari.com', http://auto.ferrari.com/en_EN/sports-cars-models/past-models/f50/"
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Ferrari F50",
+          "revid": 1368067704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F50&oldid=1368067704",
+          "section": "Engine specifications",
+          "quote": "[[Longitudinal engine|longitudinally-mounted]] 65° [[V12 engine|V12]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 349,
+        "unit": "units",
+        "source": {
+          "title": "Ferrari F50",
+          "revid": 1368067704,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_F50&oldid=1368067704",
+          "section": "Introduction",
+          "quote": "A total of 349 cars were made, with the last car rolling off the production line in July 1997.",
+          "ref": "Ferrari, 'Ferrari F50 (1995) - Ferrari.com', http://auto.ferrari.com/en_EN/sports-cars-models/past-models/f50/"
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "Infobox weight 1230 kg (cited Car and Driver + Ferrari.com) does not say whether it is kerb or dry; omitted to avoid mislabelling. Power/torque lines in the spec list are uncited (displacement line cites Ferrari.com)."
+  },
+  {
+    "id": "lambo-huracan-lp610",
+    "make": "Lamborghini",
+    "model": "Huracán",
+    "variant": "Huracán LP 610-4 Coupé",
+    "generation": null,
+    "years": "2014–2019",
+    "specYear": 2014,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 610,
+        "unit": "PS",
+        "source": {
+          "title": "Lamborghini Huracán",
+          "revid": 1388184229,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Huracán&oldid=1388184229",
+          "section": "Technical information (table)",
+          "quote": "| colspan=2 | {{convert|610|PS|kW hp PS|0|abbr=on|order=out}} at 8,250 rpm",
+          "ref": "Lamborghini, 'Lamborghini Huracán Coupè', https://www.lamborghini.com/en-en/models/huracan/huracan-coupe"
+        }
+      },
+      "torque": {
+        "value": 560,
+        "unit": "Nm",
+        "source": {
+          "title": "Lamborghini Huracán",
+          "revid": 1388184229,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Huracán&oldid=1388184229",
+          "section": "Technical information (table)",
+          "quote": "| Torque (at rpm) | colspan=2 | {{convert|560|Nm|lbft|0|abbr=on}} at 6,500 rpm",
+          "ref": "Lamborghini, 'Lamborghini Huracán Coupè', https://www.lamborghini.com/en-en/models/huracan/huracan-coupe"
+        }
+      },
+      "accel": {
+        "value": 3.1,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Lamborghini Huracán",
+          "revid": 1388184229,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Huracán&oldid=1388184229",
+          "section": "Technical information (table)",
+          "quote": "| style=\"text-align:right;\" | {{convert|0-100|km/h|mph|abbr=on}} (seconds) | 3.1",
+          "ref": "Lamborghini, 'Lamborghini Huracán Coupè', https://www.lamborghini.com/en-en/models/huracan/huracan-coupe"
+        }
+      },
+      "topSpeed": {
+        "value": 325,
+        "unit": "km/h",
+        "source": {
+          "title": "Lamborghini Huracán",
+          "revid": 1388184229,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Huracán&oldid=1388184229",
+          "section": "Technical information (table)",
+          "quote": "| style=\"text-align:right;\" | Top speed | {{convert|325|km/h|mph|abbr=on}}",
+          "ref": "Lamborghini, 'Lamborghini Huracán Coupè', https://www.lamborghini.com/en-en/models/huracan/huracan-coupe"
+        }
+      },
+      "curbWeight": {
+        "value": 1553,
+        "unit": "kg",
+        "note": "Table implies 1422 kg without fluids; Car and Driver measured 3423 lb with fluids.",
+        "source": {
+          "title": "Lamborghini Huracán",
+          "revid": 1388184229,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Huracán&oldid=1388184229",
+          "section": "Performance",
+          "quote": "With a kerb weight of {{convert|1553|kg|lb|abbr=on}}, the Huracán LP 610-4",
+          "ref": "CNET, 'Lamborghini unveils 610hp Huracán luxury super sports car', http://reviews.cnet.com/8301-13746_7-57616123-48/lamborghini-unveils-610hp-hurac-aacute-n-luxury-super-sports-car/"
+        }
+      },
+      "displacement": {
+        "value": 5204,
+        "unit": "cc",
+        "source": {
+          "title": "Lamborghini Huracán",
+          "revid": 1388184229,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Huracán&oldid=1388184229",
+          "section": "Technical information (table)",
+          "quote": "[[Lamborghini V10|{{convert|5204|cc|L cuin|1|abbr=on}}]] [[naturally aspirated engine|naturally aspirated]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 10,
+        "unit": "count",
+        "source": {
+          "title": "Lamborghini Huracán",
+          "revid": 1388184229,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Huracán&oldid=1388184229",
+          "section": "Engine",
+          "quote": "5.2-litre [[naturally aspirated engine|naturally aspirated]] [[Lamborghini V10|Audi/Lamborghini V10 engine]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Coupé (first column of the manufacturer spec table). Production table gives only 2014 (1,540) per-variant figures, no total for LP 610-4."
+  },
+  {
+    "id": "mclaren-f1",
+    "make": "McLaren",
+    "model": "F1",
+    "variant": "F1 (road car)",
+    "generation": null,
+    "years": "1992–1998",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 461,
+        "unit": "kW",
+        "source": {
+          "title": "McLaren F1",
+          "revid": 1390522441,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_F1&oldid=1390522441",
+          "section": "Engine – Specifications",
+          "quote": "to produce a maximum power output of {{convert|461|kW|hp PS|0|abbr=on}} at 7,400 rpm",
+          "ref": "McLaren Automotive, 'standard F1 specifications', http://www.mclarenautomotive.com/cars/f1_specifications.htm (archived)"
+        }
+      },
+      "torque": {
+        "value": 650,
+        "unit": "Nm",
+        "source": {
+          "title": "McLaren F1",
+          "revid": 1390522441,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_F1&oldid=1390522441",
+          "section": "Engine – Specifications",
+          "quote": "and {{convert|650|Nm|lbft|0|abbr=on}} of torque at 5,600 rpm",
+          "ref": "McLaren Automotive, 'standard F1 specifications', http://www.mclarenautomotive.com/cars/f1_specifications.htm (archived)"
+        }
+      },
+      "curbWeight": {
+        "value": 1260,
+        "unit": "kg",
+        "note": "Infobox also gives 1140 kg dry.",
+        "source": {
+          "title": "McLaren F1",
+          "revid": 1390522441,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_F1&oldid=1390522441",
+          "section": "infobox",
+          "quote": "{{convert|1140|kg|lb|0|abbr=on}} dry<br/>{{convert|1260|kg|lb|0|abbr=on}} kerb",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 6064,
+        "unit": "cc",
+        "source": {
+          "title": "McLaren F1",
+          "revid": 1390522441,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_F1&oldid=1390522441",
+          "section": "Engine – Specifications",
+          "quote": "designed and built Murray a {{convert|6064|cc|L CID|1|abbr=on}} 60º [[V12 engine]]",
+          "ref": "Ultimatecarpage, 'specifications for the standard F1', http://www.ultimatecarpage.com/car/349/McLaren-F1.html"
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "McLaren F1",
+          "revid": 1390522441,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_F1&oldid=1390522441",
+          "section": "Engine – Specifications",
+          "quote": "{{convert|6064|cc|L CID|1|abbr=on}} 60º [[V12 engine]] called the",
+          "ref": "Ultimatecarpage, 'specifications for the standard F1', http://www.ultimatecarpage.com/car/349/McLaren-F1.html"
+        }
+      },
+      "produced": {
+        "value": 64,
+        "unit": "units",
+        "note": "64 standard road cars; 106 in total including 5 prototypes, LM, GT and 28 GTR race cars.",
+        "source": {
+          "title": "McLaren F1",
+          "revid": 1390522441,
+          "url": "https://en.wikipedia.org/w/index.php?title=McLaren_F1&oldid=1390522441",
+          "section": "Purchase and maintenance",
+          "quote": "Only 106 cars were manufactured: 5 prototypes (XP1, XP2, XP3, XP4, XP5), 64 road versions (F1)",
+          "ref": "McLaren Automotive, 'Production', http://www.mclarenautomotive.com/cars/f1_production.htm (archived)"
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "priceNew"
+    ],
+    "notes": "No manufacturer 0-60/0-100 figure for the standard F1 on the page (Motor Trend figures are for the LM). The famous 240.1 mph run used the XP5 prototype with a raised rev limiter; Car and Driver/Autocar reached 221 mph at the redline, so no standard top speed recorded. Price not stated."
+  },
+  {
+    "id": "caterham-620r",
+    "make": "Caterham",
+    "model": "Seven",
+    "variant": "Seven 620R",
+    "generation": null,
+    "years": "2013–",
+    "specYear": 2013,
+    "market": "UK",
+    "stats": {
+      "power": {
+        "value": 315,
+        "unit": "PS",
+        "note": "The '620' range section separately says 310 hp (uncited).",
+        "source": {
+          "title": "Caterham 7",
+          "revid": 1373455521,
+          "url": "https://en.wikipedia.org/w/index.php?title=Caterham_7&oldid=1373455521",
+          "section": "History",
+          "quote": "supercharged]] [[straight-four engine]] rated at {{cvt|315|PS|bhp kW|0|abbr=on}} at 7700&nbsp;rpm",
+          "ref": "carfolio.com, '2013 Caterham Seven 620R', https://www.carfolio.com/specifications/models/car/?car=342947"
+        }
+      },
+      "torque": {
+        "value": 297,
+        "unit": "Nm",
+        "source": {
+          "title": "Caterham 7",
+          "revid": 1373455521,
+          "url": "https://en.wikipedia.org/w/index.php?title=Caterham_7&oldid=1373455521",
+          "section": "History",
+          "quote": "{{cvt|297|Nm|lbft|0|abbr=on}} at 7350&nbsp;rpm of [[Torque#Machine torque|torque]]",
+          "ref": "carfolio.com, '2013 Caterham Seven 620R', https://www.carfolio.com/specifications/models/car/?car=342947"
+        }
+      },
+      "displacement": {
+        "value": 1999,
+        "unit": "cc",
+        "source": {
+          "title": "Caterham 7",
+          "revid": 1373455521,
+          "url": "https://en.wikipedia.org/w/index.php?title=Caterham_7&oldid=1373455521",
+          "section": "History",
+          "quote": "[[Fuel injection#Direct injection systems|direct injection]] {{convert|1999|cc|L|1|disp=flip|adj=on}} [[supercharged]]",
+          "ref": "carfolio.com, '2013 Caterham Seven 620R', https://www.carfolio.com/specifications/models/car/?car=342947"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "note": "Article prose also describes the 620R engine as a supercharged straight-four (carfolio ref).",
+        "source": {
+          "title": "Caterham 7",
+          "revid": 1373455521,
+          "url": "https://en.wikipedia.org/w/index.php?title=Caterham_7&oldid=1373455521",
+          "section": "infobox",
+          "quote": "*2.0&nbsp;L ''Ford Duratec'' [[supercharged]] I4 (Seven 620)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Page title is 'Caterham 7'. The '620' section (0-60 in 2.79 s, from GBP 58,490) describes the current Seven 620 range generically, not explicitly the 620R, and is uncited, so not recorded. Infobox weight 545 kg is for the range, not the 620R."
+  },
+  {
+    "id": "ford-mustang-gt-s550",
+    "make": "Ford",
+    "model": "Mustang",
+    "variant": "Mustang GT 5.0 V8 (S550, pre-facelift)",
+    "generation": "S550",
+    "years": "2015–2017",
+    "specYear": 2015,
+    "market": "US",
+    "stats": {
+      "power": {
+        "value": 435,
+        "unit": "hp",
+        "note": "2018 facelift raised output to 460 hp.",
+        "source": {
+          "title": "Ford Mustang (sixth generation)",
+          "revid": 1390234617,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Mustang_(sixth_generation)&oldid=1390234617",
+          "section": "Powertrains – 5.0-liter V8",
+          "quote": "The engine produces {{convert|435|hp}} at 6,500&nbsp;rpm",
+          "ref": "Car and Driver, '2015 Ford Mustang: Everything you need to know about its engines' (24 July 2014), https://www.caranddriver.com/news/a15362352/2015-ford-mustang-everything-you-need-to-know-about-its-v-6-v-8-and-ecoboost-engines/"
+        }
+      },
+      "torque": {
+        "value": 400,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Ford Mustang (sixth generation)",
+          "revid": 1390234617,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Mustang_(sixth_generation)&oldid=1390234617",
+          "section": "Powertrains – 5.0-liter V8",
+          "quote": "and {{convert|400|lbft}} at 4,250&nbsp;rpm",
+          "ref": "Car and Driver, '2015 Ford Mustang: Everything you need to know about its engines' (24 July 2014), https://www.caranddriver.com/news/a15362352/2015-ford-mustang-everything-you-need-to-know-about-its-v-6-v-8-and-ecoboost-engines/"
+        }
+      },
+      "accel": {
+        "value": 4.6,
+        "unit": "0-60 mph",
+        "note": "Magazine test figure (Motor Trend 2016 GT).",
+        "source": {
+          "title": "Ford Mustang (sixth generation)",
+          "revid": 1390234617,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Mustang_(sixth_generation)&oldid=1390234617",
+          "section": "Powertrains – 5.0-liter V8",
+          "quote": "The Mustang GT accelerates from zero to {{cvt|60|mph}} in 4.6 seconds",
+          "ref": "Motor Trend, '2016 Ford Mustang GT First Test Review' (27 Oct 2015), https://www.motortrend.com/reviews/2016-ford-mustang-gt-first-test-review/; The Sunday Times/driving.co.uk, 'The Clarkson review: 2016 Ford Mustang Fastback 5.0 V8 GT Auto'"
+        }
+      },
+      "topSpeed": {
+        "value": 155,
+        "unit": "mph",
+        "source": {
+          "title": "Ford Mustang (sixth generation)",
+          "revid": 1390234617,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Mustang_(sixth_generation)&oldid=1390234617",
+          "section": "Powertrains – 5.0-liter V8",
+          "quote": "and has a maximum speed of {{convert|155|mph}}",
+          "ref": "Motor Trend, '2016 Ford Mustang GT First Test Review' (27 Oct 2015), https://www.motortrend.com/reviews/2016-ford-mustang-gt-first-test-review/; The Sunday Times/driving.co.uk, 'The Clarkson review: 2016 Ford Mustang Fastback 5.0 V8 GT Auto'"
+        }
+      },
+      "displacement": {
+        "value": 4951,
+        "unit": "cc",
+        "source": {
+          "title": "Ford Mustang (sixth generation)",
+          "revid": 1390234617,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Mustang_(sixth_generation)&oldid=1390234617",
+          "section": "Powertrains – 5.0-liter V8",
+          "quote": "The {{cvt|4951|cc|L cuin|1}} [[Ford Modular engine#5.0 L Coyote|''Coyote'']] V8 engine was designed for the GT model.",
+          "ref": "Motor Trend, '5.0 Coyote Engine Similarities and Differences' (3 Mar 2023), https://www.motortrend.com/how-to/5-0-coyote-engine-ford-f-150-mustang-gt-comparison/; Smart (2022) p.87"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Ford Mustang (sixth generation)",
+          "revid": 1390234617,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Mustang_(sixth_generation)&oldid=1390234617",
+          "section": "infobox",
+          "quote": "5.0&nbsp;L ''[[Ford Modular engine#5.0&nbsp;L Coyote|Coyote]]'' [[V8 engine|V8]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Weight given only as a generation-wide range (3491-4171 lb)."
+  },
+  {
+    "id": "pontiac-gto-1964",
+    "make": "Pontiac",
+    "model": "GTO",
+    "variant": "GTO (1964, standard 389 four-barrel)",
+    "generation": "First generation (A-body)",
+    "years": "1964 model year",
+    "specYear": 1964,
+    "market": "US",
+    "stats": {
+      "power": {
+        "value": 325,
+        "unit": "hp",
+        "note": "Optional Tri-Power engine rated at 348 bhp. Brochure ref follows later in the same sentence.",
+        "source": {
+          "title": "Pontiac GTO",
+          "revid": 1389924497,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pontiac_GTO&oldid=1389924497",
+          "section": "First generation – 1964",
+          "quote": "[[V8 engine|V8]] rated at {{convert|325|hp|abbr=on}} at 4,800&nbsp;rpm with a single Carter AFB four-barrel [[carburetor]]",
+          "ref": "Oldcarbrochures.com, '1964 Pontiac GTO Brochure' p.7, http://www.oldcarbrochures.com/static/NA/Pontiac/1964%20Pontiac/1964_Pontiac_GTO_Brochure/1964%20Pontiac%20GTO-07.html"
+        }
+      },
+      "displacement": {
+        "value": 389,
+        "unit": "cu in",
+        "source": {
+          "title": "Pontiac GTO",
+          "revid": 1389924497,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pontiac_GTO&oldid=1389924497",
+          "section": "First generation – 1964",
+          "quote": "The US$295 package ({{Inflation|US|295|1964|r=-1|fmt=eq}}) included a {{convert|389|CID|L|1|abbr=on}} [[V8 engine|V8]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Pontiac GTO",
+          "revid": 1389924497,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pontiac_GTO&oldid=1389924497",
+          "section": "First generation – 1964",
+          "quote": "included a {{convert|389|CID|L|1|abbr=on}} [[V8 engine|V8]] rated at",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 24205,
+        "unit": "units",
+        "note": "1964 GTO with the standard 389 four-barrel (389-4 column of the production table). The GTO package as a whole (incl. 8,245 Tri-Power 389-6 cars) sold 32,450 units.",
+        "source": {
+          "title": "Pontiac GTO",
+          "revid": 1389924497,
+          "url": "https://en.wikipedia.org/w/index.php?title=Pontiac_GTO&oldid=1389924497",
+          "section": "Production numbers",
+          "quote": "| '''1964'''\n| 24,205\n| 8,245",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "GTO was a US$295 option package on the LeMans; 'about $4,500 with every option' and 'around 3,500 lb' are fully-optioned approximations, so not recorded. Verifier: produced changed 32,450 -> 24,205 so it matches the variant label (standard 389 four-barrel); 32,450 covers both engines."
+  },
+  {
+    "id": "ford-model-t",
+    "make": "Ford",
+    "model": "Model T",
+    "variant": "Model T (2.9 L)",
+    "generation": null,
+    "years": "October 1908 – August 1927",
+    "specYear": null,
+    "market": "US",
+    "stats": {
+      "power": {
+        "value": 20,
+        "unit": "hp",
+        "source": {
+          "title": "Ford Model T",
+          "revid": 1389782279,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Model_T&oldid=1389782279",
+          "section": "Characteristics and design – Engine",
+          "quote": "[[Straight-four engine|inline four-cylinder]] engine, producing {{convert|20|hp|kW|abbr=on}}",
+          "ref": "UltimateSpecs, 'Ford Model T Specs', https://www.ultimatespecs.com/car-specs/Ford/20867/Ford-Model-T-.html"
+        }
+      },
+      "topSpeed": {
+        "value": 42,
+        "unit": "mph",
+        "source": {
+          "title": "Ford Model T",
+          "revid": 1389782279,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Model_T&oldid=1389782279",
+          "section": "Characteristics and design – Engine",
+          "quote": "for a top speed of {{convert|42|mph|abbr=on|0}}",
+          "ref": "UltimateSpecs, 'Ford Model T Specs', https://www.ultimatespecs.com/car-specs/Ford/20867/Ford-Model-T-.html"
+        }
+      },
+      "displacement": {
+        "value": 177,
+        "unit": "cu in",
+        "source": {
+          "title": "Ford Model T",
+          "revid": 1389782279,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Model_T&oldid=1389782279",
+          "section": "Characteristics and design – Engine",
+          "quote": "The Model T has a front-mounted {{convert|177|cuin|L|1|adj=on}} [[Straight-four engine|inline four-cylinder]] engine",
+          "ref": "UltimateSpecs, 'Ford Model T Specs', https://www.ultimatespecs.com/car-specs/Ford/20867/Ford-Model-T-.html"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Ford Model T",
+          "revid": 1389782279,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Model_T&oldid=1389782279",
+          "section": "infobox",
+          "quote": "| engine = 177&nbsp;C.I.D. (2.9&nbsp;L) 20 hp [[straight-4|I4]]",
+          "ref": null
+        }
+      },
+      "priceNew": {
+        "value": 825,
+        "unit": "USD",
+        "year": 1909,
+        "market": "United States",
+        "note": "Runabout; fell to US$260 by 1925. Touring car was $850 in 1909.",
+        "source": {
+          "title": "Ford Model T",
+          "revid": 1389782279,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ford_Model_T&oldid=1389782279",
+          "section": "Production – Price and production",
+          "quote": "In 1909, the cost of the Runabout started at {{US$|825|long=no|year=1909|round=-1}}.",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "curbWeight",
+      "produced"
+    ],
+    "notes": "Weight given only as a range (1200-1650 lb). Article's lead says production 1908-1927; task label says 1909-1927. Verifier: produced dropped. The page gives no single production total: the '15-millionth Model T' (and 'Ford said the last Model T was the 15 millionth vehicle produced') is a milestone serial, while the US production table totals 14,689,525 (US only, fiscal years). Conflicting/approximate, so omitted."
+  },
+  {
+    "id": "fiat-nuova-500",
+    "make": "Fiat",
+    "model": "500",
+    "variant": "Nuova 500",
+    "generation": null,
+    "years": "1957–1960",
+    "specYear": 1957,
+    "market": "Italy",
+    "stats": {
+      "power": {
+        "value": 13,
+        "unit": "hp",
+        "note": "Original 1957 Nuova 500; later 500 D/F/L/R had 499 cc / 594 cc engines with more power.",
+        "source": {
+          "title": "Fiat 500",
+          "revid": 1391085397,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500&oldid=1391085397",
+          "section": "Models – Nuova 500 (1957–1960)",
+          "quote": "[[Straight-twin engine|two-cylinder]] engine, hence the name, producing just {{cvt|13|hp|0}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 479,
+        "unit": "cc",
+        "source": {
+          "title": "Fiat 500",
+          "revid": 1391085397,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500&oldid=1391085397",
+          "section": "Models – Nuova 500 (1957–1960)",
+          "quote": "The 500 features a 479&nbsp;cc (500&nbsp;cc nominal) [[Straight-twin engine|two-cylinder]] engine",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 2,
+        "unit": "count",
+        "source": {
+          "title": "Fiat 500",
+          "revid": 1391085397,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500&oldid=1391085397",
+          "section": "infobox",
+          "quote": "| engine = {{unbulleted list |479&nbsp;[[Cubic centimetre|cc]] [[Straight-twin engine|I2]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 181036,
+        "unit": "units",
+        "note": "Nuova 500 (1957-1960) including the 500 Sport. The whole 500 family 1957-1975 (D, F, L, R, Giardiniera) totals 3,893,294.",
+        "source": {
+          "title": "Fiat 500",
+          "revid": 1391085397,
+          "url": "https://en.wikipedia.org/w/index.php?title=Fiat_500&oldid=1391085397",
+          "section": "Nuova 500 (1957–1960)",
+          "quote": "Including the Sport model, in total 181,036 examples of the ''Nuova'' 500 were produced from 1957 until 1960.",
+          "ref": "Fiat—Tutti i modelli del Novecento I, pp. 316–317 (book, sfn)"
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "Page title is 'Fiat 500'. Engine stats are for the 1957 launch Nuova 500; production is for the 1957-1975 family. Infobox weight 499 kg is not tied to a specific model, so omitted. Verifier: produced changed 3,893,294 (whole 1957-1975 family) -> 181,036 (Nuova 500 1957-1960 incl. Sport) and years set to the Nuova 500 section's 1957–1960, so production and engine figures describe the same car."
+  },
+  {
+    "id": "ariel-atom-3",
+    "make": "Ariel",
+    "model": "Atom",
+    "variant": "Atom 3",
+    "generation": null,
+    "years": "2007–",
+    "specYear": null,
+    "market": null,
+    "stats": {},
+    "missing": [
+      "power",
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "displacement",
+      "cylinders",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "The Ariel Atom article's Atom 3 section only says it used a Honda Civic drivetrain and Type-R motor (no figures). Infobox engine list and 612 kg weight are not tied to the Atom 3; no separate Atom 3 article exists."
+  }
+]

@@ -1,0 +1,1385 @@
+[
+  {
+    "id": "vw-golf-r32-mk4",
+    "make": "Volkswagen",
+    "model": "Golf R32",
+    "variant": "Golf R32 Mk4",
+    "generation": "Mk4",
+    "years": "2002–2004",
+    "specYear": 2003,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 241,
+        "unit": "PS",
+        "source": {
+          "title": "Volkswagen Golf Mk4",
+          "revid": 1374791877,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk4&oldid=1374791877",
+          "section": "Golf R32 (2003)",
+          "quote": "[[VR6 engine]] (ID codes: BFH/BML), which produced {{convert|241|PS|bhp kW|0|abbr=on}} at 6,250 rpm",
+          "ref": "carfolio.com, '2002 Volkswagen Golf R32 Golf 4', https://www.carfolio.com/specifications/models/car/?car=101596"
+        },
+        "note": "Engine table (uncited) gives {{convert|177|kW|...}} for the 3.2 R32, consistent with 241 PS."
+      },
+      "torque": {
+        "value": 320,
+        "unit": "Nm",
+        "source": {
+          "title": "Volkswagen Golf Mk4",
+          "revid": 1374791877,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk4&oldid=1374791877",
+          "section": "Golf R32 (2003)",
+          "quote": "and {{convert|320|Nm|lbft|0|abbr=on}} at 2,800 rpm.",
+          "ref": "carfolio.com, '2002 Volkswagen Golf R32 Golf 4', https://www.carfolio.com/specifications/models/car/?car=101596"
+        }
+      },
+      "accel": {
+        "value": 6.6,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Volkswagen Golf Mk4",
+          "revid": 1374791877,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk4&oldid=1374791877",
+          "section": "Golf R32 (2003)",
+          "quote": "The R32 is capable of 0-{{convert|100|km/h|1|abbr=on}} in 6.6&nbsp;seconds, reduced to 6.4&nbsp;seconds with the [[dual clutch gearbox]],<ref name=\"VMS\" />",
+          "ref": "Volkswagen Media Services, 'Press Release: Volkswagen DSG - World's first dual-clutch gearbox in a production car' (22 Nov 2002), https://www.volkswagen-media-services.com/medias_publish/ms/content/en/pressemitteilungen/2002/11/22/volkswagen_dsg_-_world.standard.gid-oeffentlichkeit.html"
+        },
+        "note": "6.6 s with the six-speed manual; 6.4 s with DSG."
+      },
+      "displacement": {
+        "value": 3189,
+        "unit": "cc",
+        "source": {
+          "title": "Volkswagen Golf Mk4",
+          "revid": 1374791877,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk4&oldid=1374791877",
+          "section": "Golf R32 (2003)",
+          "quote": "including the {{convert|3189|cc|L CID|1|abbr=on}} [[Overhead camshaft#Dual overhead camshaft|DOHC]] 24v [[VR6 engine]]",
+          "ref": "carfolio.com, '2002 Volkswagen Golf R32 Golf 4', https://www.carfolio.com/specifications/models/car/?car=101596"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Volkswagen Golf Mk4",
+          "revid": 1374791877,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk4&oldid=1374791877",
+          "section": "Golf R32 (2003)",
+          "quote": "{{convert|3189|cc|L CID|1|abbr=on}} [[Overhead camshaft#Dual overhead camshaft|DOHC]] 24v [[VR6 engine]]",
+          "ref": "carfolio.com, '2002 Volkswagen Golf R32 Golf 4', https://www.carfolio.com/specifications/models/car/?car=101596"
+        },
+        "note": "VR6 = six cylinders."
+      }
+    },
+    "missing": [
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Used the 'Volkswagen Golf Mk4' article (the 'Volkswagen Golf Mk4 R32' title redirects there; 'Volkswagen Golf R32' is a disambiguation page). Engine table gives years 2001–2004; prose says produced in 2002 as a 2003 model year. 'Five thousand cars' figure is the US allotment only (uncited), not total production, so produced is omitted. No top speed, curb weight or price on the page."
+  },
+  {
+    "id": "toyota-gr-yaris",
+    "make": "Toyota",
+    "model": "GR Yaris",
+    "variant": "GR Yaris (pre-facelift, G16E-GTS, 6-speed manual)",
+    "generation": "GXPA16",
+    "years": "September 2020 – present",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "topSpeed": {
+        "value": 230,
+        "unit": "km/h",
+        "source": {
+          "title": "Toyota GR Yaris",
+          "revid": 1389723180,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_GR_Yaris&oldid=1389723180",
+          "section": "History (production car)",
+          "quote": "It has a claimed {{convert|0|–|100|km/h|mph|0|abbr=on}} acceleration in 5.2–5.5&nbsp;seconds and an electronically limited top speed of {{convert|230|km/h|mph|0|abbr=on}}.",
+          "ref": null
+        },
+        "note": "Electronically limited; manufacturer claim, sentence uncited."
+      },
+      "displacement": {
+        "value": 1618,
+        "unit": "cc",
+        "source": {
+          "title": "Toyota GR Yaris",
+          "revid": 1389723180,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_GR_Yaris&oldid=1389723180",
+          "section": "infobox",
+          "quote": "1618&nbsp;cc ''[[Toyota G16E engine#G16E-GTS|G16E-GTS]]'' [[Turbocharger|turbo]] [[Straight-three engine|I3]] (GXPA16)",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 3,
+        "unit": "count",
+        "source": {
+          "title": "Toyota GR Yaris",
+          "revid": 1389723180,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_GR_Yaris&oldid=1389723180",
+          "section": "infobox",
+          "quote": "''[[Toyota G16E engine#G16E-GTS|G16E-GTS]]'' [[Turbocharger|turbo]] [[Straight-three engine|I3]] (GXPA16)",
+          "ref": null
+        },
+        "note": "I3 = three cylinders."
+      }
+    },
+    "missing": [
+      "power",
+      "torque",
+      "accel",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Pre-facelift (2020–2023) figures are given only as ranges that vary by market: power 192–200 kW, torque 360–370 Nm, 0–100 km/h 5.2–5.5 s; so power, torque and accel are omitted. The 2024 facelift is 224 kW (Japan). Infobox weight is a range (1110–1280 kg). Production total and a launch price are not on the page."
+  },
+  {
+    "id": "nissan-skyline-gtr-r34",
+    "make": "Nissan",
+    "model": "Skyline GT-R",
+    "variant": "Skyline GT-R (R34, BNR34)",
+    "generation": "R34",
+    "years": "January 1999 – November 2002",
+    "specYear": null,
+    "market": "Japan",
+    "stats": {
+      "power": {
+        "value": 206,
+        "unit": "kW",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "Powertrain",
+          "quote": "The GT-R of the 1990s included a 2.6&nbsp;L [[straight-6|straight six-cylinder]] [[turbocharger|twin-turbo]] engine producing {{convert|206|kW|PS hp|abbr=on|0}}.",
+          "ref": null
+        },
+        "note": "Advertised figure; the page says Nissan kept to a gentlemen's agreement among Japanese makers not to exceed 206 kW. The section is tagged unreferenced; the R34 section also says the Nür 'was advertised as having 206 kW but it actually had over 246 kW'. Real output was higher."
+      },
+      "curbWeight": {
+        "value": 1560,
+        "unit": "kg",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "infobox (R34)",
+          "quote": "| weight = {{cvt|1560|kg|lb|0}}<ref name=\"Evo II\">",
+          "ref": "Evo (John Barker, 27 April 2018), 'Nissan Skyline GT-R R34: review, history and specs of an icon', https://www.evo.co.uk/nissan/skyline/gt-r-r34"
+        },
+        "note": "Single generation-level infobox value; trim not specified."
+      },
+      "displacement": {
+        "value": 2.6,
+        "unit": "L",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "infobox (R34)",
+          "quote": "| engine = 2.6&nbsp;L ''[[Nissan RB engine#RB26DETT|RB26DETT]]'' [[twin-turbo]] [[Straight-six engine|I6]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "infobox (R34)",
+          "quote": "2.6&nbsp;L ''[[Nissan RB engine#RB26DETT|RB26DETT]]'' [[twin-turbo]] [[Straight-six engine|I6]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 11578,
+        "unit": "units",
+        "source": {
+          "title": "Nissan Skyline GT-R",
+          "revid": 1389737555,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_Skyline_GT-R&oldid=1389737555",
+          "section": "Production figures (R34)",
+          "quote": "* ''Total'' = 11,578<ref name=en-r34-colours>",
+          "ref": "GTR-Registry.com, 'Nissan Skyline R34 Production Numbers', http://gtr-registry.com/en-r34-colours.php"
+        },
+        "note": "All R34 GT-R versions combined (GT-R, V·spec, V·spec II, N1, M·spec, Nür); excludes the 19 Z-tune conversions."
+      }
+    },
+    "missing": [
+      "torque",
+      "accel",
+      "topSpeed",
+      "priceNew"
+    ],
+    "notes": "Used the 'Nissan Skyline GT-R' article, R34 section ('Nissan Skyline (R34)' redirects to the general Skyline page). No torque figure, factory 0–100 km/h, or top speed for the R34 on the page (155 mph limiter applies only to UK V·spec cars). Power is the advertised 206 kW from an unreferenced section."
+  },
+  {
+    "id": "nissan-350z",
+    "make": "Nissan",
+    "model": "350Z",
+    "variant": "350Z coupé (2003–04, VQ35DE, base trim)",
+    "generation": "Z33",
+    "years": "July 2002–2008 (coupé)",
+    "specYear": 2003,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 287,
+        "unit": "hp",
+        "source": {
+          "title": "Nissan 350Z",
+          "revid": 1390242556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_350Z&oldid=1390242556",
+          "section": "Specifications (2003–04)",
+          "quote": "| [[Nissan VQ engine#VQ35DE|VQ35DE]] {{cvt|3.5|L|cuin}} V6<br /> {{cvt|287|hp|kW PS|0}} at 6,200&nbsp;rpm",
+          "ref": null
+        },
+        "note": "Later: 300 hp 'Rev-up' VQ35DE (2005–06 manuals), 306 hp VQ35HR (2007–09)."
+      },
+      "torque": {
+        "value": 274,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Nissan 350Z",
+          "revid": 1390242556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_350Z&oldid=1390242556",
+          "section": "Specifications (2003–04)",
+          "quote": "{{cvt|287|hp|kW PS|0}} at 6,200&nbsp;rpm<br />{{cvt|274|lb·ft|Nm|0}} at 4,800&nbsp;rpm",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 3188,
+        "unit": "lb",
+        "source": {
+          "title": "Nissan 350Z",
+          "revid": 1390242556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_350Z&oldid=1390242556",
+          "section": "Specifications (2003–04)",
+          "quote": "| colspan=\"2\" | '''Coupé:'''<br />{{cvt|3188|lb|kg}} (Base)",
+          "ref": null
+        },
+        "note": "Base coupé; other 2003–05 coupé trims 3197–3247 lb, roadster 3428–3462 lb."
+      },
+      "displacement": {
+        "value": 3.5,
+        "unit": "L",
+        "source": {
+          "title": "Nissan 350Z",
+          "revid": 1390242556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_350Z&oldid=1390242556",
+          "section": "Specifications (2003–04)",
+          "quote": "| [[Nissan VQ engine#VQ35DE|VQ35DE]] {{cvt|3.5|L|cuin}} V6<br /> {{cvt|287|hp|kW PS|0}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Nissan 350Z",
+          "revid": 1390242556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Nissan_350Z&oldid=1390242556",
+          "section": "Specifications (2003–04)",
+          "quote": "[[Nissan VQ engine#VQ35DE|VQ35DE]] {{cvt|3.5|L|cuin}} V6<br /> {{cvt|287|hp|kW PS|0}}",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Launch model taken as the 2003–04 US-market coupé, base trim (the spec table is US-oriented and uncited). No acceleration, top speed, total production or launch price on the page; the sales table is US/Europe sales by year, not production."
+  },
+  {
+    "id": "mercedes-190e-evo2",
+    "make": "Mercedes-Benz",
+    "model": "190 E",
+    "variant": "190 E 2.5-16 Evolution II",
+    "generation": "W201",
+    "years": "1990–1991",
+    "specYear": 1990,
+    "market": "Germany",
+    "stats": {
+      "power": {
+        "value": 235,
+        "unit": "PS",
+        "source": {
+          "title": "Mercedes-Benz W201",
+          "revid": 1389963423,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_W201&oldid=1389963423",
+          "section": "Evolution II",
+          "quote": "producing a maximum power output of {{cvt|235|PS|kW hp|0}} at 7,200 rpm",
+          "ref": "Mercedes 190E 16v portal, 'March 1990 Introduction 190E 2.5-16 Evolution II', http://www.mb190e16v.com/Templates/Mercedes_the%20car%20index.htm (archived)"
+        }
+      },
+      "torque": {
+        "value": 245,
+        "unit": "Nm",
+        "source": {
+          "title": "Mercedes-Benz W201",
+          "revid": 1389963423,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_W201&oldid=1389963423",
+          "section": "Evolution II",
+          "quote": "and {{cvt|245|Nm|lbft|0|abbr=on}} of torque at 5,000 rpm",
+          "ref": "Mercedes 190E 16v portal, 'March 1990 Introduction 190E 2.5-16 Evolution II', http://www.mb190e16v.com/Templates/Mercedes_the%20car%20index.htm (archived)"
+        }
+      },
+      "topSpeed": {
+        "value": 155,
+        "unit": "mph",
+        "source": {
+          "title": "Mercedes-Benz W201",
+          "revid": 1389963423,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_W201&oldid=1389963423",
+          "section": "Engines (table)",
+          "quote": "|I4 16V Evolution II |{{Convert|235|PS|kW hp|0|abbr=on}} |{{Convert|155|mph|0|abbr=on}}",
+          "ref": "mercedes-seite.de, 'Mercedes-Benz PKW vehicle list', http://www.mercedes-seite.de/mercedes/pkw/index.html (archived)"
+        }
+      },
+      "displacement": {
+        "value": 2463,
+        "unit": "cc",
+        "source": {
+          "title": "Mercedes-Benz W201",
+          "revid": 1389963423,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_W201&oldid=1389963423",
+          "section": "Evolution II",
+          "quote": "fitted to the same short-stroke {{cvt|2463|cc|L|1|abbr=on}} [[inline-four engine]]",
+          "ref": "Mercedes 190E 16v portal, 'March 1990 Introduction 190E 2.5-16 Evolution II', http://www.mb190e16v.com/Templates/Mercedes_the%20car%20index.htm (archived)"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Mercedes-Benz W201",
+          "revid": 1389963423,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_W201&oldid=1389963423",
+          "section": "Model history (table)",
+          "quote": "Evolution II |2.5 L ''[[Mercedes-Benz M102 engine|M102.992]]'' I4 DOHC",
+          "ref": null
+        },
+        "note": "I4 = four cylinders; prose also says 'inline-four engine'."
+      },
+      "produced": {
+        "value": 502,
+        "unit": "units",
+        "source": {
+          "title": "Mercedes-Benz W201",
+          "revid": 1389963423,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_W201&oldid=1389963423",
+          "section": "Model history (table)",
+          "quote": "|2.5 L ''[[Mercedes-Benz M102 engine|M102.992]]'' I4 DOHC |05.1990–07.1990 |502",
+          "ref": null
+        },
+        "note": "Prose: '502-unit production' (citation-needed span); 500 blue-black plus 2 astral silver."
+      },
+      "priceNew": {
+        "value": 136720,
+        "unit": "DEM",
+        "year": 1990,
+        "market": "Germany",
+        "source": {
+          "title": "Mercedes-Benz W201",
+          "revid": 1389963423,
+          "url": "https://en.wikipedia.org/w/index.php?title=Mercedes-Benz_W201&oldid=1389963423",
+          "section": "Evolution II",
+          "quote": "This car retailed in 1990 for DM 136,720.",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "curbWeight"
+    ],
+    "notes": "The hint title 'Mercedes-Benz 190E 2.5-16 Evolution II' has no article; used the 'Mercedes-Benz W201' article. Model-history table gives build dates 05.1990–07.1990, while prose says production started in 1990 and ended in 1991. Market for the DM price assumed Germany (currency). No curb weight or acceleration figure for the Evo II."
+  },
+  {
+    "id": "porsche-911-rs-27",
+    "make": "Porsche",
+    "model": "911",
+    "variant": "911 Carrera RS 2.7 (Touring)",
+    "generation": "F series",
+    "years": "1972–1973",
+    "specYear": 1973,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 210,
+        "unit": "PS",
+        "source": {
+          "title": "Porsche 911 (classic)",
+          "revid": 1390234275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(classic)&oldid=1390234275",
+          "section": "Carrera RS 2.7 & RSR 2.8 (1972–1973)",
+          "quote": "developing {{cvt|210|PS|kW|0}} at 6,300&nbsp;rpm",
+          "ref": "Supercars.net, '1973 Porsche 911 Carrera RS 2.7 Lightweight' (24 April 2016), https://www.supercars.net/blog/1973-porsche-911-carrera-rs-2-7-lightweight/"
+        }
+      },
+      "torque": {
+        "value": 255,
+        "unit": "Nm",
+        "source": {
+          "title": "Porsche 911 (classic)",
+          "revid": 1390234275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(classic)&oldid=1390234275",
+          "section": "Carrera RS 2.7 & RSR 2.8 (1972–1973)",
+          "quote": "{{cvt|255|Nm|lbft|0}} of torque at 5,100&nbsp;rpm with [[Robert Bosch GmbH|Bosch]] [[mechanical fuel injection]]",
+          "ref": "Supercars.net, '1973 Porsche 911 Carrera RS 2.7 Lightweight' (24 April 2016), https://www.supercars.net/blog/1973-porsche-911-carrera-rs-2-7-lightweight/"
+        }
+      },
+      "curbWeight": {
+        "value": 1075,
+        "unit": "kg",
+        "source": {
+          "title": "Porsche 911 (classic)",
+          "revid": 1390234275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(classic)&oldid=1390234275",
+          "section": "Carrera RS 2.7 & RSR 2.8 (1972–1973)",
+          "quote": "In RS Touring form it weighed {{cvt|1075|kg|0}}, in Sport Lightweight form it was about {{cvt|100|kg|0}} lighter",
+          "ref": null
+        },
+        "note": "RS Touring; Sport Lightweight about 100 kg lighter. Weight basis (kerb vs dry) not stated."
+      },
+      "displacement": {
+        "value": 2687,
+        "unit": "cc",
+        "source": {
+          "title": "Porsche 911 (classic)",
+          "revid": 1390234275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(classic)&oldid=1390234275",
+          "section": "Carrera RS 2.7 & RSR 2.8 (1972–1973)",
+          "quote": "the Carrera 2.7 RS had a larger {{cvt|2687|cc|L CID|1|order=flip}}",
+          "ref": "Supercars.net, '1973 Porsche 911 Carrera RS 2.7 Lightweight' (24 April 2016), https://www.supercars.net/blog/1973-porsche-911-carrera-rs-2-7-lightweight/"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Porsche 911 (classic)",
+          "revid": 1390234275,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_911_(classic)&oldid=1390234275",
+          "section": "Carrera RS 2.7 & RSR 2.8 (1972–1973)",
+          "quote": "[[List of Porsche engines#Porsche 911 (911/930/964/993/996/997/991/992) engines|boxer-6 twin-ignition]] (911/83) engine",
+          "ref": "Supercars.net, '1973 Porsche 911 Carrera RS 2.7 Lightweight' (24 April 2016), https://www.supercars.net/blog/1973-porsche-911-carrera-rs-2-7-lightweight/"
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "priceNew",
+      "produced"
+    ],
+    "notes": "'Porsche 911 Carrera RS' redirects to the general 'Porsche 911' article; used the more specific 'Porsche 911 (classic)' article. No 0–60/0–100, top speed or price for the RS 2.7 on the page. Verifier dropped produced: the page's 1,580 is the total for all Carrera RS 2.7 cars (Touring, Sport Lightweight and the 55 RSR conversions), not the Touring variant this entry is labelled as; no Touring-only count is given."
+  },
+  {
+    "id": "porsche-taycan-turbo-s",
+    "make": "Porsche",
+    "model": "Taycan",
+    "variant": "Taycan Turbo S (saloon, pre-facelift, 93 kWh)",
+    "generation": "9J1 I",
+    "years": "2019–present (Turbo S table row: 2020–)",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 560,
+        "unit": "kW",
+        "source": {
+          "title": "Porsche Taycan",
+          "revid": 1385524242,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Taycan&oldid=1385524242",
+          "section": "Models (Porsche Taycan performance table)",
+          "quote": "! style=\"background:#f99;\" | Taycan Turbo S<ref name=\"Turbo-S\" /><ref name=\"PorUSTay\" /> |{{cvt|560|kW|PS hp|0|abbr=on}}",
+          "ref": "InsideEVs, 'Porsche Taycan By The Numbers: Specs, Range, Performance & More', http://insideevs.com/news/368305/porsche-taycan-sports-sedan-by-the-numbers/; Porsche USA, 'Porsche Taycan Turbo', https://www.porsche.com/usa/models/taycan/taycan-models/taycan-turbo/"
+        },
+        "note": "Overboost with Launch Control; the notes under the table give 460 kW without overboost for Turbo and Turbo S."
+      },
+      "torque": {
+        "value": 1050,
+        "unit": "Nm",
+        "source": {
+          "title": "Porsche Taycan",
+          "revid": 1385524242,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Taycan&oldid=1385524242",
+          "section": "Models (Porsche Taycan performance table)",
+          "quote": "|{{cvt|560|kW|PS hp|0|abbr=on}} |{{cvt|1050|Nm|lbft|0|abbr=on}}",
+          "ref": "InsideEVs, 'Porsche Taycan By The Numbers: Specs, Range, Performance & More', http://insideevs.com/news/368305/porsche-taycan-sports-sedan-by-the-numbers/; Porsche USA, 'Porsche Taycan Turbo', https://www.porsche.com/usa/models/taycan/taycan-models/taycan-turbo/"
+        }
+      },
+      "accel": {
+        "value": 2.8,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Porsche Taycan",
+          "revid": 1385524242,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Taycan&oldid=1385524242",
+          "section": "Models (Porsche Taycan performance table)",
+          "quote": "|{{cvt|1050|Nm|lbft|0|abbr=on}} |{{cvt|2295|kg|0|abbr=on}} |2.6 sec |2.8 sec",
+          "ref": "InsideEVs, 'Porsche Taycan By The Numbers: Specs, Range, Performance & More', http://insideevs.com/news/368305/porsche-taycan-sports-sedan-by-the-numbers/; Porsche USA, 'Porsche Taycan Turbo', https://www.porsche.com/usa/models/taycan/taycan-models/taycan-turbo/"
+        },
+        "note": "0–60 mph is 2.6 s in the same row."
+      },
+      "topSpeed": {
+        "value": 260,
+        "unit": "km/h",
+        "source": {
+          "title": "Porsche Taycan",
+          "revid": 1385524242,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Taycan&oldid=1385524242",
+          "section": "Models (Porsche Taycan performance table)",
+          "quote": "|3.0 sec |3.2 sec | rowspan=\"2\" |{{cvt|260|kph|mph|0|abbr=on}}",
+          "ref": null
+        },
+        "note": "The cell spans the Turbo and Turbo S rows (rowspan=2); the cited refs are on the Turbo/Turbo S header cells."
+      },
+      "curbWeight": {
+        "value": 2295,
+        "unit": "kg",
+        "source": {
+          "title": "Porsche Taycan",
+          "revid": 1385524242,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Taycan&oldid=1385524242",
+          "section": "Models (Porsche Taycan performance table)",
+          "quote": "|{{cvt|1050|Nm|lbft|0|abbr=on}} |{{cvt|2295|kg|0|abbr=on}}",
+          "ref": "InsideEVs, 'Porsche Taycan By The Numbers: Specs, Range, Performance & More', http://insideevs.com/news/368305/porsche-taycan-sports-sedan-by-the-numbers/; Porsche USA, 'Porsche Taycan Turbo', https://www.porsche.com/usa/models/taycan/taycan-models/taycan-turbo/"
+        },
+        "note": "DIN weight, per the table header."
+      },
+      "cylinders": {
+        "value": 0,
+        "unit": "count",
+        "source": {
+          "title": "Porsche Taycan",
+          "revid": 1385524242,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Taycan&oldid=1385524242",
+          "section": "infobox",
+          "quote": "| engine = 2× [[Synchronous motor#Permanent-magnet|AC synchronous electric motors]]",
+          "ref": null
+        },
+        "note": "Battery-electric, two electric motors: 0 cylinders, inferred. The quote has no '0'."
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Figures are from the first-generation (2019–2024) saloon performance table. The separate powertrain table (refs to Porsche Germany, 2025 model data) covers the facelift and was not used. Displacement does not apply (EV). No production total or launch price for the Turbo S."
+  },
+  {
+    "id": "lambo-miura-sv",
+    "make": "Lamborghini",
+    "model": "Miura",
+    "variant": "Miura P400 SV",
+    "generation": null,
+    "years": "1971–73",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 385,
+        "unit": "PS",
+        "source": {
+          "title": "Lamborghini Miura",
+          "revid": 1387305665,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Miura&oldid=1387305665",
+          "section": "P400SV",
+          "quote": "to {{convert|385|PS|kW hp|0|abbr=on}} at 7,850 rpm",
+          "ref": "Carscoops (Brad Anderson, 2 Aug 2023), 'This Beautiful Blue-Gold 1972 Lamborghini Miura P400 SV Is The Perfect Italian Stallion', https://www.carscoops.com/2023/08/this-beautiful-blue-gold-1972-lamborghini-miura-p400-sv-is-the-perfect-italian-stallion/; Autoblog (Ronan Glon, 29 Mar 2023), 'Lamborghini Miura Retro Review', https://www.autoblog.com/2023/03/29/lamborghini-miura-retro-review/"
+        }
+      },
+      "torque": {
+        "value": 400,
+        "unit": "Nm",
+        "source": {
+          "title": "Lamborghini Miura",
+          "revid": 1387305665,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Miura&oldid=1387305665",
+          "section": "P400SV",
+          "quote": "a maximum [[Torque#Machine torque|torque]] of {{convert|400|Nm|lbft|0|abbr=on}} at 5,750 rpm",
+          "ref": "Carscoops (Brad Anderson, 2 Aug 2023), 'This Beautiful Blue-Gold 1972 Lamborghini Miura P400 SV Is The Perfect Italian Stallion', https://www.carscoops.com/2023/08/this-beautiful-blue-gold-1972-lamborghini-miura-p400-sv-is-the-perfect-italian-stallion/; Autoblog (Ronan Glon, 29 Mar 2023), 'Lamborghini Miura Retro Review', https://www.autoblog.com/2023/03/29/lamborghini-miura-retro-review/"
+        }
+      },
+      "topSpeed": {
+        "value": 300,
+        "unit": "km/h",
+        "source": {
+          "title": "Lamborghini Miura",
+          "revid": 1387305665,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Miura&oldid=1387305665",
+          "section": "Specifications (table)",
+          "quote": "|Top speed (claimed): | colspan=\"3\" |{{cvt|300|km/h|mph|0}}",
+          "ref": null
+        },
+        "note": "Claimed figure shared across P400, P400S and P400SV (colspan=3). The table has no measured top speed for the SV (P400 measured 275 km/h, P400S 278 km/h)."
+      },
+      "curbWeight": {
+        "value": 1298,
+        "unit": "kg",
+        "basis": "dry",
+        "source": {
+          "title": "Lamborghini Miura",
+          "revid": 1387305665,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Miura&oldid=1387305665",
+          "section": "Specifications (table)",
+          "quote": "|{{convert|1298|kg|lb||abbr=on}} |{{convert|1298|kg|lb||abbr=on}} |- |Track front/",
+          "ref": null
+        },
+        "note": "Dry weight; the table lists 1298 kg for both the P400S and P400SV (the second value is the SV column)."
+      },
+      "displacement": {
+        "value": 3929,
+        "unit": "cc",
+        "source": {
+          "title": "Lamborghini Miura",
+          "revid": 1387305665,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Miura&oldid=1387305665",
+          "section": "Specifications (table)",
+          "quote": "|[[Engine displacement|Displacement]]:&nbsp; | colspan=\"3\" |{{convert|3929|cc|L CID|1|abbr=on}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Lamborghini Miura",
+          "revid": 1387305665,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Miura&oldid=1387305665",
+          "section": "Specifications (table)",
+          "quote": "| colspan=\"3\" |60° [[Lamborghini V12#First Generation|V-12]] [[four-stroke]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 150,
+        "unit": "units",
+        "source": {
+          "title": "Lamborghini Miura",
+          "revid": 1387305665,
+          "url": "https://en.wikipedia.org/w/index.php?title=Lamborghini_Miura&oldid=1387305665",
+          "section": "P400SV",
+          "quote": "A total of 150 SVs were produced.",
+          "ref": "Carscoops (Brad Anderson, 2 Aug 2023), 'This Beautiful Blue-Gold 1972 Lamborghini Miura P400 SV Is The Perfect Italian Stallion', https://www.carscoops.com/2023/08/this-beautiful-blue-gold-1972-lamborghini-miura-p400-sv-is-the-perfect-italian-stallion/; Autoblog (Ronan Glon, 29 Mar 2023), 'Lamborghini Miura Retro Review', https://www.autoblog.com/2023/03/29/lamborghini-miura-retro-review/"
+        },
+        "note": "The spec table also gives '1971–73 <br /> 150 built'."
+      }
+    },
+    "missing": [
+      "accel",
+      "priceNew"
+    ],
+    "notes": "No 0–60 time for the SV (the table cell is blank) and no price."
+  },
+  {
+    "id": "alfa-4c",
+    "make": "Alfa Romeo",
+    "model": "4C",
+    "variant": "4C coupé (European specification)",
+    "generation": "Type 960",
+    "years": "2013–2019 (Coupé)",
+    "specYear": null,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 240,
+        "unit": "PS",
+        "source": {
+          "title": "Alfa Romeo 4C",
+          "revid": 1387996572,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_4C&oldid=1387996572",
+          "section": "Powertrain and performance",
+          "quote": "producing {{convert|240|PS|0}} at 6000 rpm. The engine has been designed for minimum weight.",
+          "ref": "Alfa Romeo press, 'World première: Alfa Romeo 4C' (2013), http://www.alfaromeopress.com/press/detail/11640"
+        },
+        "note": "The spec table repeats 240 PS at 6,000 rpm."
+      },
+      "torque": {
+        "value": 350,
+        "unit": "Nm",
+        "source": {
+          "title": "Alfa Romeo 4C",
+          "revid": 1387996572,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_4C&oldid=1387996572",
+          "section": "Powertrain and performance (specifications table)",
+          "quote": "| {{convert|350|Nm|lbft|0|abbr=on}} at 2,100-3,750 rpm",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 4.5,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Alfa Romeo 4C",
+          "revid": 1387996572,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_4C&oldid=1387996572",
+          "section": "Powertrain and performance (specifications table)",
+          "quote": "! 0–{{convert|100|km/h|mph|0|abbr=on}} |4.5&nbsp;seconds",
+          "ref": null
+        },
+        "note": "Prose (cited) gives 0–62 mph in 4.5 s; the North American version is slightly slower. A Quattroruote test reached 4.2 s using a launch technique."
+      },
+      "topSpeed": {
+        "value": 258,
+        "unit": "km/h",
+        "source": {
+          "title": "Alfa Romeo 4C",
+          "revid": 1387996572,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_4C&oldid=1387996572",
+          "section": "Powertrain and performance",
+          "quote": "the top speed is {{Convert|258|km/h|mi/h|0}},<ref name=\"4C Specs\"/>",
+          "ref": "4c.alfaromeo.com, 'Efficiency', http://4c.alfaromeo.com/en/efficiency (archived 2013-07-05)"
+        }
+      },
+      "curbWeight": {
+        "value": 940,
+        "unit": "kg",
+        "source": {
+          "title": "Alfa Romeo 4C",
+          "revid": 1387996572,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_4C&oldid=1387996572",
+          "section": "Body and chassis",
+          "quote": "a total vehicle curb weight of just {{convert|940|kg|lb|abbr=on}}.<ref name=\"Autocar_2016\">",
+          "ref": "Autocar, 'Alfa Romeo 4C', issue 6185 (27 Jan 2016), pp. 50–56"
+        },
+        "note": "European coupé. The infobox gives 1080 kg for the Spider and 2464 lb for the US coupé."
+      },
+      "displacement": {
+        "value": 1742,
+        "unit": "cc",
+        "source": {
+          "title": "Alfa Romeo 4C",
+          "revid": 1387996572,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_4C&oldid=1387996572",
+          "section": "Powertrain and performance",
+          "quote": "The 4C uses a new all-aluminium 1.75 L (1,742 cc) inline 4 cylinder",
+          "ref": "Alfa Romeo press, 'World première: Alfa Romeo 4C' (2013), http://www.alfaromeopress.com/press/detail/11640"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Alfa Romeo 4C",
+          "revid": 1387996572,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_4C&oldid=1387996572",
+          "section": "Powertrain and performance",
+          "quote": "1.75 L (1,742 cc) inline 4 cylinder [[turbocharge]]d engine",
+          "ref": "Alfa Romeo press, 'World première: Alfa Romeo 4C' (2013), http://www.alfaromeopress.com/press/detail/11640"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Variant years: the infobox gives coupé production as 2013–2019, model years 2014–2020 (Spider continued to 2020). No total production or launch price on the page."
+  },
+  {
+    "id": "aston-vanquish-v12",
+    "make": "Aston Martin",
+    "model": "Vanquish",
+    "variant": "V12 Vanquish (first generation, non-S)",
+    "generation": "First generation",
+    "years": "2001–2005",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 466,
+        "unit": "PS",
+        "source": {
+          "title": "Aston Martin Vanquish",
+          "revid": 1386567562,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_Vanquish&oldid=1386567562",
+          "section": "V12 Vanquish (2001–2005)",
+          "quote": "produced {{cvt|466|PS|kW hp|order=flip}} at 6,500 rpm",
+          "ref": "automobile-catalog.com, '2001 Aston Martin V12 Vanquish', http://www.automobile-catalog.com/car/2001/228890/aston_martin_v12_vanquish.html"
+        },
+        "note": "The template's input unit is PS (displayed kW-first via order=flip)."
+      },
+      "torque": {
+        "value": 400,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Aston Martin Vanquish",
+          "revid": 1386567562,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_Vanquish&oldid=1386567562",
+          "section": "V12 Vanquish (2001–2005)",
+          "quote": "and {{convert|400|lbft|0|abbr=on}} of torque at 5,000 rpm.<ref>",
+          "ref": "automobile-catalog.com, '2001 Aston Martin V12 Vanquish', http://www.automobile-catalog.com/car/2001/228890/aston_martin_v12_vanquish.html"
+        }
+      },
+      "accel": {
+        "value": 4.5,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Aston Martin Vanquish",
+          "revid": 1386567562,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_Vanquish&oldid=1386567562",
+          "section": "Technical specifications (table)",
+          "quote": "{{convert|306|km/h|mi/h|0|abbr=on}}||4.5 seconds<ref>{{cite web|url=https://www.motortrend.com/reviews/2002-aston-martin-vanquish/",
+          "ref": "Motor Trend, 'First Drive: 2002 Aston Martin Vanquish' (22 Oct 2002), https://www.motortrend.com/reviews/2002-aston-martin-vanquish/"
+        },
+        "note": "Prose (uncited) also gives 0–60 mph in 4.5 seconds."
+      },
+      "topSpeed": {
+        "value": 306,
+        "unit": "km/h",
+        "source": {
+          "title": "Aston Martin Vanquish",
+          "revid": 1386567562,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_Vanquish&oldid=1386567562",
+          "section": "Technical specifications (table)",
+          "quote": "{{convert|400|lbft|0|abbr=on}} at 5,000||{{convert|306|km/h|mi/h|0|abbr=on}}||4.5 seconds",
+          "ref": null
+        },
+        "note": "Prose (uncited) gives 190 mph, which is consistent."
+      },
+      "curbWeight": {
+        "value": 1835,
+        "unit": "kg",
+        "source": {
+          "title": "Aston Martin Vanquish",
+          "revid": 1386567562,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_Vanquish&oldid=1386567562",
+          "section": "infobox (first generation)",
+          "quote": "| weight = {{convert|1835|kg|lb|0|abbr=on}} (Vanquish)",
+          "ref": null
+        },
+        "note": "Vanquish S: 1875 kg."
+      },
+      "displacement": {
+        "value": 5935,
+        "unit": "cc",
+        "source": {
+          "title": "Aston Martin Vanquish",
+          "revid": 1386567562,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_Vanquish&oldid=1386567562",
+          "section": "V12 Vanquish (2001–2005)",
+          "quote": "a more highly tuned version of the naturally aspirated {{convert|5935|cc|L cuin|1|abbr=on}} Aston Martin V12 engine",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Aston Martin Vanquish",
+          "revid": 1386567562,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_Vanquish&oldid=1386567562",
+          "section": "V12 Vanquish (2001–2005)",
+          "quote": "naturally aspirated {{convert|5935|cc|L cuin|1|abbr=on}} Aston Martin V12 engine",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 1492,
+        "unit": "units",
+        "source": {
+          "title": "Aston Martin Vanquish",
+          "revid": 1386567562,
+          "url": "https://en.wikipedia.org/w/index.php?title=Aston_Martin_Vanquish&oldid=1386567562",
+          "section": "infobox (first generation)",
+          "quote": "|Vanquish: 1,492 units |Vanquish S: 1,086 units",
+          "ref": null
+        },
+        "note": "Non-S Vanquish only; Vanquish S: 1,086."
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "Section heading gives 2001–2005; the spec table row says 2001–2004. No launch price on the page."
+  },
+  {
+    "id": "bentley-continental-gt-2003",
+    "make": "Bentley",
+    "model": "Continental GT",
+    "variant": "Continental GT W12 coupé (first generation, standard)",
+    "generation": "First generation",
+    "years": "2003–2011",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 560,
+        "unit": "PS",
+        "source": {
+          "title": "Bentley Continental GT",
+          "revid": 1386567778,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bentley_Continental_GT&oldid=1386567778",
+          "section": "Continental GT (2003–2011)",
+          "quote": "[[Deutsches Institut für Normung|DIN]]-rated power output of {{convert|560|PS|kW bhp|0|abbr=on}} at 6,100&nbsp;rpm",
+          "ref": "BentleyMotors.com, 'Bentley Continental GT specification', http://www.bentleymotors.com/models/continental_series/continental_gt/specification/default.aspx"
+        }
+      },
+      "torque": {
+        "value": 650,
+        "unit": "Nm",
+        "source": {
+          "title": "Bentley Continental GT",
+          "revid": 1386567778,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bentley_Continental_GT&oldid=1386567778",
+          "section": "Continental GT (2003–2011)",
+          "quote": "and torque of {{convert|650|Nm|0|abbr=on}} at 1,600–6,100&nbsp;rpm.",
+          "ref": "BentleyMotors.com, 'Bentley Continental GT specification', http://www.bentleymotors.com/models/continental_series/continental_gt/specification/default.aspx"
+        }
+      },
+      "accel": {
+        "value": 4.8,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Bentley Continental GT",
+          "revid": 1386567778,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bentley_Continental_GT&oldid=1386567778",
+          "section": "Continental GT (2003–2011)",
+          "quote": "It can accelerate from {{convert|0|to|100|km/h|abbr=on|1}} in 4.8&nbsp;seconds",
+          "ref": "BentleyMotors.com, 'Bentley Continental GT specification', http://www.bentleymotors.com/models/continental_series/continental_gt/specification/default.aspx"
+        }
+      },
+      "topSpeed": {
+        "value": 318,
+        "unit": "km/h",
+        "source": {
+          "title": "Bentley Continental GT",
+          "revid": 1386567778,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bentley_Continental_GT&oldid=1386567778",
+          "section": "Continental GT (2003–2011)",
+          "quote": "and go on to reach a top speed of {{convert|318|km/h|1|abbr=on}}.<ref name=\"BentleyMotors.comGT\"/>",
+          "ref": "BentleyMotors.com, 'Bentley Continental GT specification', http://www.bentleymotors.com/models/continental_series/continental_gt/specification/default.aspx"
+        }
+      },
+      "curbWeight": {
+        "value": 2350,
+        "unit": "kg",
+        "source": {
+          "title": "Bentley Continental GT",
+          "revid": 1386567778,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bentley_Continental_GT&oldid=1386567778",
+          "section": "infobox (first generation)",
+          "quote": "| weight = {{convert|2350|kg|0|abbr=on}}<ref name=\"BentleyMotors.comGT\"/>",
+          "ref": "BentleyMotors.com, 'Bentley Continental GT specification', http://www.bentleymotors.com/models/continental_series/continental_gt/specification/default.aspx"
+        },
+        "note": "Coupé; GTC convertible 2485 kg."
+      },
+      "displacement": {
+        "value": 6.0,
+        "unit": "L",
+        "source": {
+          "title": "Bentley Continental GT",
+          "revid": 1386567778,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bentley_Continental_GT&oldid=1386567778",
+          "section": "Continental GT (2003–2011)",
+          "quote": "The Continental GT is equipped with a 6.0&nbsp;litre [[twin-turbo]]charged [[Volkswagen Group W12 engine|W12 engine]]",
+          "ref": "BentleyMotors.com, 'Bentley Continental GT specification', http://www.bentleymotors.com/models/continental_series/continental_gt/specification/default.aspx"
+        }
+      },
+      "cylinders": {
+        "value": 12,
+        "unit": "count",
+        "source": {
+          "title": "Bentley Continental GT",
+          "revid": 1386567778,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bentley_Continental_GT&oldid=1386567778",
+          "section": "Continental GT (2003–2011)",
+          "quote": "6.0&nbsp;litre [[twin-turbo]]charged [[Volkswagen Group W12 engine|W12 engine]]",
+          "ref": "BentleyMotors.com, 'Bentley Continental GT specification', http://www.bentleymotors.com/models/continental_series/continental_gt/specification/default.aspx"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Figures are for the original 2003 coupé (the later Speed and Supersports versions are more powerful). The page says only that the launch price was 'less than half the price of the Continental R', with no figure. No production total."
+  },
+  {
+    "id": "dodge-viper-rt10",
+    "make": "Dodge",
+    "model": "Viper",
+    "variant": "Viper RT/10 (SR I)",
+    "generation": "SR I",
+    "years": "1991–1995",
+    "specYear": 1992,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 400,
+        "unit": "hp",
+        "source": {
+          "title": "Dodge Viper (SR I)",
+          "revid": 1391313110,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Viper_(SR_I)&oldid=1391313110",
+          "section": "Specifications and performance",
+          "quote": "The V10 engine generated a maximum power output of {{convert|400|hp|kW PS|abbr=on|0}} at 4,600&nbsp;rpm",
+          "ref": "Road & Track (Ron Sessions, Feb 1992), 'Road Test: 1992 Dodge Viper', https://bringatrailer.com/2020/09/29/road-track-road-test-1992-dodge-viper/"
+        }
+      },
+      "accel": {
+        "value": 4.5,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Dodge Viper (SR I)",
+          "revid": 1391313110,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Viper_(SR_I)&oldid=1391313110",
+          "section": "Specifications and performance",
+          "quote": "Chrysler claimed the Viper is able to accelerate from {{convert|0-60|mph|km/h|abbr=on}} in 4.5 seconds",
+          "ref": "Car and Driver, '1992 Dodge Viper RT/10 vs. 1965 Shelby 427SC Cobra', https://www.caranddriver.com/reviews/comparison-test/a19576294/1992-dodge-viper-rt-10-vs-shelby-427-cobra-comparison-test-from-the-archives/"
+        },
+        "note": "Manufacturer claim. Car and Driver measured 4.4 s. The paragraph's only ref follows the Car and Driver figures."
+      },
+      "topSpeed": {
+        "value": 163,
+        "unit": "mph",
+        "source": {
+          "title": "Dodge Viper (SR I)",
+          "revid": 1391313110,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Viper_(SR_I)&oldid=1391313110",
+          "section": "Specifications and performance",
+          "quote": "and a maximum speed of {{convert|163|mph|km/h|0|abbr=on}}.<ref>",
+          "ref": "Car and Driver, '1992 Dodge Viper RT/10 vs. 1965 Shelby 427SC Cobra', https://www.caranddriver.com/reviews/comparison-test/a19576294/1992-dodge-viper-rt-10-vs-shelby-427-cobra-comparison-test-from-the-archives/"
+        },
+        "note": "Car and Driver test figure; the page gives no manufacturer top speed."
+      },
+      "curbWeight": {
+        "value": 1490,
+        "unit": "kg",
+        "source": {
+          "title": "Dodge Viper (SR I)",
+          "revid": 1391313110,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Viper_(SR_I)&oldid=1391313110",
+          "section": "Specifications and performance",
+          "quote": "The Viper has a curb weight of {{convert|1490|kg|lbs|0|abbr=on}}",
+          "ref": "Car and Driver, 'Tested: 1992 Dodge Viper RT/10' (1 Mar 1992), https://www.caranddriver.com/reviews/a15142786/dodge-viper-rt-10-archived-test-review/; vipercentral.com, 'Dodge Viper (1992-1994) Specifications', http://www.vipercentral.com/specifications/"
+        }
+      },
+      "displacement": {
+        "value": 8.0,
+        "unit": "L",
+        "source": {
+          "title": "Dodge Viper (SR I)",
+          "revid": 1391313110,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Viper_(SR_I)&oldid=1391313110",
+          "section": "infobox",
+          "quote": "| engine = 8.0-liter (488.1 cu in) odd-firing ''[[Viper engine#First generation|Viper EWA]]'' [[V10 engine|V10]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 10,
+        "unit": "count",
+        "source": {
+          "title": "Dodge Viper (SR I)",
+          "revid": 1391313110,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Viper_(SR_I)&oldid=1391313110",
+          "section": "infobox",
+          "quote": "8.0-liter (488.1 cu in) odd-firing ''[[Viper engine#First generation|Viper EWA]]'' [[V10 engine|V10]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 5988,
+        "unit": "units",
+        "source": {
+          "title": "Dodge Viper (SR I)",
+          "revid": 1391313110,
+          "url": "https://en.wikipedia.org/w/index.php?title=Dodge_Viper_(SR_I)&oldid=1391313110",
+          "section": "infobox",
+          "quote": "| production = 1991–1995<br />5,988 units",
+          "ref": null
+        },
+        "note": "Total for the SR I generation."
+      }
+    },
+    "missing": [
+      "priceNew",
+      "torque"
+    ],
+    "notes": "Used the dedicated 'Dodge Viper (SR I)' article. Model years 1992–1995. No launch price on either Viper page. Verifier dropped torque: the page contradicts itself (prose 450 lb-ft cited to a Road & Track test; infobox 465 lb-ft uncited), so neither value can be confirmed."
+  },
+  {
+    "id": "jeep-trackhawk",
+    "make": "Jeep",
+    "model": "Grand Cherokee",
+    "variant": "Grand Cherokee SRT Trackhawk (WK2)",
+    "generation": "WK2",
+    "years": "2018–2021",
+    "specYear": 2018,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 707,
+        "unit": "hp",
+        "source": {
+          "title": "Jeep Grand Cherokee (WK2)",
+          "revid": 1389573897,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jeep_Grand_Cherokee_(WK2)&oldid=1389573897",
+          "section": "Powertrain (engine table)",
+          "quote": "376&nbsp;CID (6,166&nbsp;cc)|| {{convert|707|hp|kW PS|0|abbr=on}}",
+          "ref": "Jeep.com, '2021 Jeep Grand Cherokee Performance - Trackhawk & SRT', http://www.jeep.com/grand-cherokee/trackhawk.html (archived 2017-04-15)"
+        }
+      },
+      "torque": {
+        "value": 645,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Jeep Grand Cherokee (WK2)",
+          "revid": 1389573897,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jeep_Grand_Cherokee_(WK2)&oldid=1389573897",
+          "section": "Powertrain (engine table)",
+          "quote": "{{convert|707|hp|kW PS|0|abbr=on}} || {{convert|645|lbft|Nm|0|abbr=on}} ||SRT Trackhawk",
+          "ref": "Jeep.com, '2021 Jeep Grand Cherokee Performance - Trackhawk & SRT', http://www.jeep.com/grand-cherokee/trackhawk.html (archived 2017-04-15)"
+        }
+      },
+      "displacement": {
+        "value": 6166,
+        "unit": "cc",
+        "source": {
+          "title": "Jeep Grand Cherokee (WK2)",
+          "revid": 1389573897,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jeep_Grand_Cherokee_(WK2)&oldid=1389573897",
+          "section": "Powertrain (engine table)",
+          "quote": "|2018–2021||6.2&nbsp;L [[Supercharger|supercharged]] ''[[Chrysler Hemi engine#6.2 Hellcat|Hemi]]'' V8||376&nbsp;CID (6,166&nbsp;cc)",
+          "ref": "Jeep.com, '2021 Jeep Grand Cherokee Performance - Trackhawk & SRT', http://www.jeep.com/grand-cherokee/trackhawk.html (archived 2017-04-15)"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Jeep Grand Cherokee (WK2)",
+          "revid": 1389573897,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jeep_Grand_Cherokee_(WK2)&oldid=1389573897",
+          "section": "Powertrain (engine table)",
+          "quote": "6.2&nbsp;L [[Supercharger|supercharged]] ''[[Chrysler Hemi engine#6.2 Hellcat|Hemi]]'' V8||376&nbsp;CID",
+          "ref": "Jeep.com, '2021 Jeep Grand Cherokee Performance - Trackhawk & SRT', http://www.jeep.com/grand-cherokee/trackhawk.html (archived 2017-04-15)"
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "produced",
+      "priceNew",
+      "curbWeight"
+    ],
+    "notes": "No 0–60, top speed, production total or price for the Trackhawk on the WK2 page. Verifier dropped curbWeight: the only figure (5363 lb) is explicitly marked 'estimated' in an uncited pre-launch spec list, so it is not a confirmed curb weight."
+  },
+  {
+    "id": "volvo-850-t5r",
+    "make": "Volvo",
+    "model": "850",
+    "variant": "850 T-5R 2.3 (manual)",
+    "generation": null,
+    "years": "1995–1996",
+    "specYear": 1995,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 240,
+        "unit": "PS",
+        "source": {
+          "title": "Volvo 850",
+          "revid": 1381387198,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volvo_850&oldid=1381387198",
+          "section": "Engines (petrol table, T-5R Manual)",
+          "quote": "| T-5R <small>(Manual)</small> || B5234T5 || 1995–1996 || Bosch Motronic 4.3 || {{ubl |{{convert|225|PS|kW hp|0|abbr=on}} at 5600 |{{convert|240|PS|kW hp|0|abbr=on}} with overboost}}",
+          "ref": "Volvo price list (Dutch), 'Prijslijste Volvo 850 T-5R', https://www.volvo850t-5r.com/wp-content/uploads/2014/06/p04.jpg (archived)"
+        },
+        "note": "240 PS with overboost; 225 PS without. The prose says 'a total of 243 hp' (cited to The Independent)."
+      },
+      "torque": {
+        "value": 330,
+        "unit": "Nm",
+        "source": {
+          "title": "Volvo 850",
+          "revid": 1381387198,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volvo_850&oldid=1381387198",
+          "section": "Engines (petrol table, T-5R Manual)",
+          "quote": "{{convert|240|PS|kW hp|0|abbr=on}} with overboost}} || {{convert|330|Nm|lb·ft|0|abbr=on}} at 3000 || 6.9s",
+          "ref": "Volvo price list (Dutch), 'Prijslijste Volvo 850 T-5R', https://www.volvo850t-5r.com/wp-content/uploads/2014/06/p04.jpg (archived)"
+        },
+        "note": "Automatic: 300 Nm. The prose gives 250 lb-ft."
+      },
+      "accel": {
+        "value": 6.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Volvo 850",
+          "revid": 1381387198,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volvo_850&oldid=1381387198",
+          "section": "Engines (petrol table, T-5R Manual)",
+          "quote": "{{convert|330|Nm|lb·ft|0|abbr=on}} at 3000 || 6.9s || {{convert|245|km/h|mi/h|0|abbr=on}}",
+          "ref": "Volvo price list (Dutch), 'Prijslijste Volvo 850 T-5R', https://www.volvo850t-5r.com/wp-content/uploads/2014/06/p04.jpg (archived)"
+        },
+        "note": "Automatic: 7.4 s (citation needed)."
+      },
+      "topSpeed": {
+        "value": 245,
+        "unit": "km/h",
+        "source": {
+          "title": "Volvo 850",
+          "revid": 1381387198,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volvo_850&oldid=1381387198",
+          "section": "Engines (petrol table, T-5R Manual)",
+          "quote": "|| 6.9s || {{convert|245|km/h|mi/h|0|abbr=on}} || align=\"center\" |<ref>",
+          "ref": "Volvo price list (Dutch), 'Prijslijste Volvo 850 T-5R', https://www.volvo850t-5r.com/wp-content/uploads/2014/06/p04.jpg (archived)"
+        }
+      },
+      "displacement": {
+        "value": 2319,
+        "unit": "cc",
+        "source": {
+          "title": "Volvo 850",
+          "revid": 1381387198,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volvo_850&oldid=1381387198",
+          "section": "Engines (petrol table, T-5R)",
+          "quote": "{{convert|300|Nm|lb·ft|0|abbr=on}} at 2000 || rowspan=4 | {{cvt|2319|cc|cuin|1}}",
+          "ref": null
+        },
+        "note": "This cell spans the T-5R Auto, T-5R Manual and 850 R rows."
+      },
+      "cylinders": {
+        "value": 5,
+        "unit": "count",
+        "source": {
+          "title": "Volvo 850",
+          "revid": 1381387198,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volvo_850&oldid=1381387198",
+          "section": "Design",
+          "quote": "This space is achieved by mounting the in-line 5-cylinder engine [[transverse engine|transversely]]",
+          "ref": null
+        },
+        "note": "General 850 statement; all 850 petrol engines are five-cylinder."
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "priceNew",
+      "produced"
+    ],
+    "notes": "Figures are the European manual 2.3 car from the engine table. An Italian 2.0 T-5R (211 PS) also existed. No curb weight or price on the page. Verifier dropped produced: 6,964 covers all T-5Rs (manual and automatic, saloon and estate, and 914 Italian-market 2.0 cars), not the 2.3 manual variant this entry is labelled as."
+  },
+  {
+    "id": "bugatti-chiron",
+    "make": "Bugatti",
+    "model": "Chiron",
+    "variant": "Chiron (base model)",
+    "generation": null,
+    "years": "2016–2024",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 1103,
+        "unit": "kW",
+        "source": {
+          "title": "Bugatti Chiron",
+          "revid": 1382983269,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Chiron&oldid=1382983269",
+          "section": "Specifications and performance",
+          "quote": "The engine in the Chiron has a peak power output of {{convert|1103|kW|hp PS|0|abbr=on}} at 6,700 rpm",
+          "ref": "Bugatti, '180301_Bugatti_Chiron_en.pdf' (media kit), https://www.bugatti.com/fileadmin/media/Media/MediaKit/180301_Bugatti_Chiron_en.pdf"
+        }
+      },
+      "torque": {
+        "value": 1600,
+        "unit": "Nm",
+        "source": {
+          "title": "Bugatti Chiron",
+          "revid": 1382983269,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Chiron&oldid=1382983269",
+          "section": "Specifications and performance",
+          "quote": "and {{convert|1600|Nm|lbft|0|abbr=on}} of torque starting from 2,000 to 6,000 rpm.",
+          "ref": "Bugatti, '180301_Bugatti_Chiron_en.pdf' (media kit), https://www.bugatti.com/fileadmin/media/Media/MediaKit/180301_Bugatti_Chiron_en.pdf"
+        }
+      },
+      "accel": {
+        "value": 2.4,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Bugatti Chiron",
+          "revid": 1382983269,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Chiron&oldid=1382983269",
+          "section": "Specifications and performance",
+          "quote": "The Chiron can accelerate from {{convert|0-100|kph|mph|abbr=on}} in 2.4 seconds according to the manufacturer",
+          "ref": "Volkswagen AG, '0-400-0 km/h in 42 seconds: Bugatti Chiron sets world record' (11 Sep 2017), https://www.volkswagenag.com/en/news/2017/09/Bugatti_Chiron.html"
+        }
+      },
+      "topSpeed": {
+        "value": 261,
+        "unit": "mph",
+        "source": {
+          "title": "Bugatti Chiron",
+          "revid": 1382983269,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Chiron&oldid=1382983269",
+          "section": "Specifications and performance",
+          "quote": "The Chiron's top speed is electronically limited to {{convert|261|mph|kph|0|abbr=on|order=flip}}",
+          "ref": "Car and Driver (Alexander Stoklosa, Feb 2016), 'Bugatti Chiron', http://www.caranddriver.com/bugatti/chiron"
+        },
+        "note": "Electronically limited (needs the speed key); without the key 233–236 mph."
+      },
+      "displacement": {
+        "value": 7993,
+        "unit": "cc",
+        "source": {
+          "title": "Bugatti Chiron",
+          "revid": 1382983269,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Chiron&oldid=1382983269",
+          "section": "Specifications and performance",
+          "quote": "is the {{cvt|7993|cc|L cuin|1|abbr=on}} quad-[[turbocharged]] [[W16 engine]]",
+          "ref": "Bugatti, '180301_Bugatti_Chiron_en.pdf' (media kit), https://www.bugatti.com/fileadmin/media/Media/MediaKit/180301_Bugatti_Chiron_en.pdf"
+        }
+      },
+      "cylinders": {
+        "value": 16,
+        "unit": "count",
+        "source": {
+          "title": "Bugatti Chiron",
+          "revid": 1382983269,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Chiron&oldid=1382983269",
+          "section": "Specifications and performance",
+          "quote": "{{cvt|7993|cc|L cuin|1|abbr=on}} quad-[[turbocharged]] [[W16 engine]]",
+          "ref": "Bugatti, '180301_Bugatti_Chiron_en.pdf' (media kit), https://www.bugatti.com/fileadmin/media/Media/MediaKit/180301_Bugatti_Chiron_en.pdf"
+        }
+      },
+      "priceNew": {
+        "value": 2400000,
+        "unit": "EUR",
+        "year": 2016,
+        "market": null,
+        "source": {
+          "title": "Bugatti Chiron",
+          "revid": 1382983269,
+          "url": "https://en.wikipedia.org/w/index.php?title=Bugatti_Chiron&oldid=1382983269",
+          "section": "Sales",
+          "quote": "The base price is €2,400,000<ref>",
+          "ref": "Car and Driver (Aaron Robinson), '2017 Bugatti Chiron: Again with the Overkill', http://www.caranddriver.com/features/2017-bugatti-chiron-25-cars-worth-waiting-for-feature-1; Car and Driver, 'Bugatti Has Sold the First 200 Chirons' (19 Aug 2016)"
+        },
+        "note": "Base price; the page names no market. Year taken as launch (2016)."
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced"
+    ],
+    "notes": "Weight on the page is only an estimate (4400 lb, Motor Trend), so it is omitted. The production table gives about 207 base Chirons ('~207'), so produced is omitted. The total across all Chiron variants is 501."
+  }
+]

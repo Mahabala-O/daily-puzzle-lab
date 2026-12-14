@@ -155,17 +155,48 @@ Impeccable is installed as a local Codex skill at
 confirmed game brief and design direction. Its engine is not a runtime
 dependency of the game.
 
+## Puzzle 4: Pub Argument
+
+At `/pub-argument/`. Higher or lower for car people: two exact variants side
+by side and one question (more power, more torque, quicker 0–60 mph or
+0–100 km/h, higher top speed, lighter, bigger engine, more cylinders, more
+built). Pick a card (click, tap, `1`/`2` or `←`/`→`). The reveal shows both
+figures in their source's own units, the other unit when they differ, a
+Source link to the pinned Wikipedia revision and any note on the figure.
+
+- **Daily**: ten rounds, the same for everyone, seeded from the day number
+  (Nº 1 is 14 December 2026). Easy gaps first, close calls last, each stat at
+  most twice, no car twice. A wrong answer doesn't end the day; score out of 10.
+- **Keep arguing** (`?keep-arguing`): winner stays on against a new challenger
+  and a new stat; the first wrong answer ends the run. Best run is kept.
+- **Fair questions only**: acceleration only within one unit, weight only on
+  the same stated basis (kerb or dry; weights of unknown basis and magazine
+  test weights are never asked), engine size and cylinders only for piston
+  engines, pre-1972 (gross) power and torque only against each other, and
+  minimum gaps (6% for most stats, 20% for pre-1972 power and torque, 15% for
+  production, 0.5 s and 5% for acceleration, which covers a magazine rollout)
+  so source noise can't decide it. A few figures the source itself
+  contradicts are never asked (`EXCLUDE` in `questions.ts`).
+- **Data**: `data/car-specs/cars.json` (148 sourced variants, checked by
+  `scripts/check_car_specs.py`) is trimmed for the browser into
+  `src/pub/cars.json` by `node scripts/build_pub_data.ts`. A test fails if the
+  two drift apart. Price is left out (mixed currencies and years). The data
+  set's own notes are curators' audit notes and are not shipped: players see
+  only the short notes, weight bases and card labels kept in
+  `src/pub/curation.ts`.
+
 ## Your stats
 
 At `/stats/`. Worked out from what each game already saves per day, so it goes
 back to the first game played in that browser:
 
-- a calendar of every day played (one, two or all three games), days played, lab streak
+- a calendar of every day played (one, some or all of today's games), days played, lab streak
 - per game: average, best day, last 7 against the 7 before, games played and streaks
 - a chart of daily scores with a 7-day average, filtered to 30 days, 90 days or all time
 - Close Enough: average per round, perfect rounds, bag busts, how close your courier routes get
 - How Early?: how rare your picks are, which clue you pick on, your best single pick
 - In Detail: daily scores, cars identified, perfect sets, wider crops used and timeouts
+- Pub Argument: daily scores, score distribution, how often each question goes your way, best Keep arguing run
 - every previous day, with the category, your picks and each round's score
 - a backup file to download and restore, since everything lives in the browser
 
@@ -231,6 +262,8 @@ npm run preview
 - `src/close/views/` — one view per round, with its reveal animation
 - `stats/index.html`, `src/stats/` — the stats page: reading saved days (`data.ts`), charts (`chart.ts`)
 - `src/how-early/schedule.ts` — which round is the daily on each day
+- `pub-argument/index.html`, `src/pub/` — Pub Argument: page (`main.ts`), pairing engine (`pairs.ts`), fairness rules (`questions.ts`), units (`units.ts`), saves (`store.ts`)
+- `src/today.ts` — today's set (`TODAY_GAMES`): hub chips, "Next puzzle" handoffs and every games-per-day count
 
 ## Deployment
 

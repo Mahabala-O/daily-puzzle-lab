@@ -405,7 +405,7 @@ function showSummary() {
     h('header', { class: 'summary-head' }, h('h2', { tabindex: '-1' }, found === 5 ? 'An eye for every detail.' : found >= 3 ? 'You know your cars.' : 'It’s all in the details.'),
       h('p', { class: 'summary-line' }, `${found} of 5 ${answerNoun} found · ${practice ? 'practice complete' : 'today’s set complete'}`)),
     h('aside', { class: 'summary-actions' }, h('p', { class: 'summary-score' }, String(score), h('span', {}, '/500')), copy,
-      // Hand off to the next unplayed game today, or to stats once all three are done (F20).
+      // Hand off to the next unplayed game today, or to stats once every game is done (F20).
       nextPuzzleLink('detail'), shared,
       h('a', { class: 'secondary link', href: `?practice=${Date.now() % 2_147_483_647}` }, 'Play a practice set'),
       h('a', { class: 'daily-link', href: relaxedLink() }, 'Relaxed practice, no timer'),

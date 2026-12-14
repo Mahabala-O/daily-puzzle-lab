@@ -11,10 +11,31 @@ import { bagOutcome, bestRoute, dayPuzzles, isFullRoute, routeLength } from '../
 import { dateOf, dayNumber, loadProgress, type Progress } from '../close/store.ts';
 import { dailyProgress } from '../detail/store.ts';
 import type { Progress as DetailProgress } from '../detail/game.ts';
+import { dailyProgress as pubProgress, dayNumber as pubDayNumber, ROUNDS as PUB_ROUNDS, type DayProgress as PubProgress } from '../pub/store.ts';
+import type { StatKey } from '../pub/types.ts';
 
 export const CLOSE_MAX = 500;
 export const EARLY_MAX = 45;
 export const DETAIL_MAX = 500;
+export const PUB_MAX = PUB_ROUNDS;
+
+export interface PubDay {
+  n: number;
+  date: Date;
+  /** Right answers out of ten. */
+  score: number;
+  /** Each round's stat and whether it was called right, in order. */
+  rounds: { stat: StatKey; correct: boolean }[];
+}
+
+/** Pub Argument Nº 1 is 14 December 2026 (local date). */
+export const pubDate = (n: number) => new Date(2026, 11, 14 + n - 1);
+
+export function pubDay(n: number, progress: PubProgress): PubDay | null {
+  if (progress.rounds.length !== PUB_ROUNDS || progress.answers.length !== PUB_ROUNDS) return null;
+  const rounds = progress.rounds.map((r, i) => ({ stat: r.stat, correct: progress.answers[i].correct }));
+  return { n, date: pubDate(n), score: rounds.filter((r) => r.correct).length, rounds };
+}
 
 export interface DetailDay {
   n: number;
@@ -94,7 +115,7 @@ export function earlyDay(n: number, g: GameState): EarlyDay | null {
   };
 }
 
-export function loadHistory(): { close: CloseDay[]; early: EarlyDay[]; detail: DetailDay[] } {
+export function loadHistory(): { close: CloseDay[]; early: EarlyDay[]; detail: DetailDay[]; pub: PubDay[] } {
   const close: CloseDay[] = [];
   for (let n = 1; n <= dayNumber(); n++) {
     const d = closeDay(n, loadProgress(n));
@@ -112,7 +133,13 @@ export function loadHistory(): { close: CloseDay[]; early: EarlyDay[]; detail: D
     const day = progress && detailDay(n, progress);
     if (day) detail.push(day);
   }
-  return { close, early, detail };
+  const pub: PubDay[] = [];
+  for (let n = 1; n <= pubDayNumber(); n++) {
+    const progress = pubProgress(n);
+    const day = progress && pubDay(n, progress);
+    if (day) pub.push(day);
+  }
+  return { close, early, detail, pub };
 }
 
 /* ---------------------------------------------------------------- maths */

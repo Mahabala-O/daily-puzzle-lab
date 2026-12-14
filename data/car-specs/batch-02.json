@@ -1,0 +1,1216 @@
+[
+  {
+    "id": "vw-golf-gti-mk2-16v",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "variant": "Golf GTI 16V (Mk2)",
+    "generation": "Mk2 (Typ 19E)",
+    "years": "1986–1991",
+    "specYear": 1986,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 139,
+        "unit": "PS",
+        "source": {
+          "title": "Volkswagen Golf Mk2",
+          "revid": 1391100254,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk2&oldid=1391100254",
+          "section": "Golf GTI & GTI 16v",
+          "quote": "'''Golf GTI 16V''' was introduced; here the 1.8 litre engine output was {{cvt|139|PS|hp kW|0}} at 6,100 rpm",
+          "ref": "carfolio.com, \"1986 Volkswagen Golf GTi 16v Typ 330 (A3)\", https://www.carfolio.com/specifications/models/car/?car=40458"
+        }
+      },
+      "torque": {
+        "value": 168,
+        "unit": "Nm",
+        "source": {
+          "title": "Volkswagen Golf Mk2",
+          "revid": 1391100254,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk2&oldid=1391100254",
+          "section": "Golf GTI & GTI 16v",
+          "quote": "{{cvt|129|PS|kW|0}} for the catalyst version) and {{cvt|168|Nm|lbft|0}} at 4,600 rpm of torque",
+          "ref": "carfolio.com, \"1986 Volkswagen Golf GTi 16v Typ 330 (A3)\", https://www.carfolio.com/specifications/models/car/?car=40458"
+        }
+      },
+      "displacement": {
+        "value": 1781,
+        "unit": "cc",
+        "source": {
+          "title": "Volkswagen Golf Mk2",
+          "revid": 1391100254,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk2&oldid=1391100254",
+          "section": "Engines (table), row 1.8 GTI 16v",
+          "quote": "|1986&ndash;1991||{{convert|1781|cc|cuin|1|abbr=on}}||[[Volkswagen EA827 engine#129.E2.80.93139 hp 1.8 16V|KR]] (EA827)",
+          "ref": "automobile-catalog.com, \"1986 Volkswagen Golf GTi 16V (model since mid-year 1986 for Europe) specifications\", http://www.automobile-catalog.com/car/1986/56945/volkswagen_golf_gti_16v.html"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Volkswagen Golf Mk2",
+          "revid": 1391100254,
+          "url": "https://en.wikipedia.org/w/index.php?title=Volkswagen_Golf_Mk2&oldid=1391100254",
+          "section": "infobox",
+          "quote": "| 1.8&nbsp;L [[Volkswagen EA827 engine|''EA827'']] 8V/16V I4",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Power/torque are the European non-catalyst KR engine; catalyst version 129 PS. North American GTI 16V differs: 1.8 16v PL 123 hp (1987–1989) and 2.0 16v 9A 134 hp (1990–1992). Infobox weight is a range for the whole Mk2 range; no GTI 16V-specific 0-60, top speed, weight, production or price on the page."
+  },
+  {
+    "id": "renault-clio-v6",
+    "make": "Renault",
+    "model": "Clio",
+    "variant": "Clio V6 Renault Sport Phase 2",
+    "generation": "Phase 2 (Clio II based)",
+    "years": "2003–2005",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 255,
+        "unit": "PS",
+        "source": {
+          "title": "Renault Clio V6 RS",
+          "revid": 1339662764,
+          "url": "https://en.wikipedia.org/w/index.php?title=Renault_Clio_V6_RS&oldid=1339662764",
+          "section": "Engines (table), Phase 2",
+          "quote": "| Phase 2 || [[PSA ES engine|ES9J4]] [[V6]] || 2003–2005 || {{convert|255|PS|bhp kW|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 300,
+        "unit": "Nm",
+        "source": {
+          "title": "Renault Clio V6 RS",
+          "revid": 1339662764,
+          "url": "https://en.wikipedia.org/w/index.php?title=Renault_Clio_V6_RS&oldid=1339662764",
+          "section": "Engines (table), Phase 2",
+          "quote": "2003–2005 || {{convert|255|PS|bhp kW|0|abbr=on}} || {{convert|300|Nm|lbft|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 2946,
+        "unit": "cc",
+        "source": {
+          "title": "Renault Clio V6 RS",
+          "revid": 1339662764,
+          "url": "https://en.wikipedia.org/w/index.php?title=Renault_Clio_V6_RS&oldid=1339662764",
+          "section": "Engines (table), Phase 2",
+          "quote": "|| {{convert|255|PS|bhp kW|0|abbr=on}} || {{convert|300|Nm|lbft|0|abbr=on}} || {{convert|2946|cc|L cuin|1|abbr=on}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Renault Clio V6 RS",
+          "revid": 1339662764,
+          "url": "https://en.wikipedia.org/w/index.php?title=Renault_Clio_V6_RS&oldid=1339662764",
+          "section": "Engines (table), Phase 2",
+          "quote": "| Phase 2 || [[PSA ES engine|ES9J4]] [[V6]] || 2003–2005",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 1400,
+        "unit": "kg",
+        "source": {
+          "title": "Renault Clio V6 RS",
+          "revid": 1339662764,
+          "url": "https://en.wikipedia.org/w/index.php?title=Renault_Clio_V6_RS&oldid=1339662764",
+          "section": "infobox",
+          "quote": "Phase 2 – {{convert|1400|kg|lb|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 1309,
+        "unit": "units",
+        "source": {
+          "title": "Renault Clio V6 RS",
+          "revid": 1339662764,
+          "url": "https://en.wikipedia.org/w/index.php?title=Renault_Clio_V6_RS&oldid=1339662764",
+          "section": "Clio V6 Phase 2 (2003–2005)",
+          "quote": "There were 1,309 production cars built in total between 2003 and 2005.",
+          "ref": "Renault UK press release, \"Celebrating 20 Years of a Performance Icon: The Renault Clio V6\", https://www.press.renault.co.uk/en-gb/releases/2805"
+        }
+      },
+      "priceNew": {
+        "value": 27125,
+        "unit": "GBP",
+        "year": null,
+        "market": "United Kingdom",
+        "source": {
+          "title": "Renault Clio V6 RS",
+          "revid": 1339662764,
+          "url": "https://en.wikipedia.org/w/index.php?title=Renault_Clio_V6_RS&oldid=1339662764",
+          "section": "Clio V6 Phase 2 (2003–2005)",
+          "quote": "The Phase 2 Clio V6 retailed for £27,125 in the United Kingdom, until it was withdrawn from sale in 2005",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed"
+    ],
+    "notes": "The page gives 0-60 mph (6.2 s) and top speed (146 mph) only for the Phase 1 car, so they are not recorded. Price year is not stated (car was on sale 2003–2005), so priceNew.year is null. Phase 2 power claim (255 PS) in prose is tagged citation needed; table is uncited. Verifier: infobox 'weight' is not labelled curb or dry; kept as the only single weight figure for this variant."
+  },
+  {
+    "id": "toyota-gr-supra-30",
+    "make": "Toyota",
+    "model": "GR Supra",
+    "variant": "GR Supra 3.0 (A90), 2019–2020 launch spec (B58B30C)",
+    "generation": "J29/DB (A90)",
+    "years": "March 2019 – March 2026",
+    "specYear": 2020,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 250,
+        "unit": "kW",
+        "source": {
+          "title": "Toyota GR Supra",
+          "revid": 1390637438,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_GR_Supra&oldid=1390637438",
+          "section": "Models (table), DB41/DB51/DB52/DB42/DB43",
+          "quote": "| rowspan=\"5\" |{{convert|250|kW|hp PS|abbr=on|0}}<br />{{convert|285|kW|hp PS|abbr=on|0}} (some countries)",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 500,
+        "unit": "Nm",
+        "source": {
+          "title": "Toyota GR Supra",
+          "revid": 1390637438,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_GR_Supra&oldid=1390637438",
+          "section": "Models (table), DB41",
+          "quote": "| rowspan=\"4\" |{{convert|500|Nm|lbft|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 2998,
+        "unit": "cc",
+        "source": {
+          "title": "Toyota GR Supra",
+          "revid": 1390637438,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_GR_Supra&oldid=1390637438",
+          "section": "Models (table), DB41",
+          "quote": "!DB41 | rowspan=\"5\" |{{convert|2998|cc|L cuin||abbr=on}} [[BMW B58|BMW B58B30C]] [[Inline-6|I6]]",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Toyota GR Supra",
+          "revid": 1390637438,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_GR_Supra&oldid=1390637438",
+          "section": "Models (table), DB41",
+          "quote": "!DB41 | rowspan=\"5\" |{{convert|2998|cc|L cuin||abbr=on}} [[BMW B58|BMW B58B30C]] [[Inline-6|I6]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Figures are the launch B58B30C engine (DB41, Europe). The same table cell notes 285 kW in some countries; from MY2021 the US/Japan/Europe B58B30O1 makes 285 kW and 368 lb-ft; 2020 US cars list 365 lb-ft. Only a Car and Driver test 0-60 (3.7 s, 1-ft rollout) is given and Toyota's claim is only implied as 0.3 s slower, so accel omitted. Infobox weight is a 1410–1520 kg range covering 2.0 and 3.0. Verifier: variant label narrowed to the 250 kW launch engine because later 3.0 cars (B58B30O1, MY2021+) make 285 kW."
+  },
+  {
+    "id": "toyota-gr86",
+    "make": "Toyota",
+    "model": "GR86",
+    "variant": "GR86",
+    "generation": "ZN8",
+    "years": "October 2021 – present",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "torque": {
+        "value": 250,
+        "unit": "Nm",
+        "source": {
+          "title": "Toyota 86",
+          "revid": 1386574257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_86&oldid=1386574257",
+          "section": "Second generation (ZN8/ZD8; 2021) – Subaru BRZ",
+          "quote": "and a torque output of {{convert|250|Nm|lbft kgm|0|abbr=on}} at 3,700&nbsp;rpm",
+          "ref": "Subaru press release (5 April 2021), https://www.media.subaru-global.com/ja/news/3083"
+        }
+      },
+      "displacement": {
+        "value": 2387,
+        "unit": "cc",
+        "source": {
+          "title": "Toyota 86",
+          "revid": 1386574257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_86&oldid=1386574257",
+          "section": "Second generation (ZN8/ZD8; 2021) – Subaru BRZ",
+          "quote": "It has a displacement of {{convert|2387|cc|cuin|abbr=on}} using a",
+          "ref": "Subaru press release (5 April 2021), https://www.media.subaru-global.com/ja/news/3083"
+        }
+      },
+      "cylinders": {
+        "value": 4,
+        "unit": "count",
+        "source": {
+          "title": "Toyota 86",
+          "revid": 1386574257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Toyota_86&oldid=1386574257",
+          "section": "infobox (second generation)",
+          "quote": "| engine = 2.4&nbsp;L ''[[Subaru FA engine#FA24D|FA24D]]'' [[Flat-four engine|H4]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "power",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Engine figures are stated for the shared FA24D (Subaru BRZ/GR86 twins). Power is only given as a 231–235 PS range, so not recorded. Weight is a 1270–1307 kg range. The only 0-60 (5.4 s) and top speed (140 mph) are a Car and Driver test of the Subaru BRZ, not the GR86."
+  },
+  {
+    "id": "bmw-1m",
+    "make": "BMW",
+    "model": "1 Series M Coupé",
+    "variant": "1 Series M Coupé (1M)",
+    "generation": "E82",
+    "years": "2011–2012",
+    "specYear": 2011,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 250,
+        "unit": "kW",
+        "source": {
+          "title": "BMW 1 Series (E87)",
+          "revid": 1391051735,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_1_Series_(E87)&oldid=1391051735",
+          "section": "1 Series M Coupé",
+          "quote": "has rated outputs of {{Convert|250|kW|bhp|0|abbr=on}} at 5,900 rpm",
+          "ref": "CNET Roadshow, \"This rare BMW from 2011 is worth more than it was when new\", https://www.cnet.com/roadshow/news/bmw-1-series-m-coupe-now-worth-more-than-all-other-m-models/"
+        }
+      },
+      "torque": {
+        "value": 450,
+        "unit": "Nm",
+        "source": {
+          "title": "BMW 1 Series (E87)",
+          "revid": 1391051735,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_1_Series_(E87)&oldid=1391051735",
+          "section": "1 Series M Coupé",
+          "quote": "and {{Convert|450|Nm|lbft|0|abbr=on}} from 1,500 to 4,500&nbsp;rpm",
+          "ref": "CNET Roadshow, \"This rare BMW from 2011 is worth more than it was when new\", https://www.cnet.com/roadshow/news/bmw-1-series-m-coupe-now-worth-more-than-all-other-m-models/"
+        }
+      },
+      "curbWeight": {
+        "value": 3296,
+        "unit": "lb",
+        "source": {
+          "title": "BMW 1 Series (E87)",
+          "revid": 1391051735,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_1_Series_(E87)&oldid=1391051735",
+          "section": "1 Series M Coupé",
+          "quote": "The curb weight is {{Convert|3296|lb|abbr=on}}.",
+          "ref": "Automoblog.net, \"BMW 1-Series M Photos and Details\", http://www.automoblog.net/2010/12/16/bmw-1-series-m-photos-and-details/"
+        }
+      },
+      "produced": {
+        "value": 6309,
+        "unit": "units",
+        "source": {
+          "title": "BMW 1 Series (E87)",
+          "revid": 1391051735,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_1_Series_(E87)&oldid=1391051735",
+          "section": "1 Series M Coupé",
+          "quote": "Initial plans were to limit production of the 1M Coupe to 2,700 units, but the final production total was 6,309.",
+          "ref": "bmwblog.com, \"BMW 1M – Still One Of The Best Bimmers Ever\", https://www.bmwblog.com/2014/05/13/bmw-1m-still-one-best-bimmers-ever/; bmwmregistry.com FAQ E82 1 Series M Coupe"
+        }
+      },
+      "displacement": {
+        "value": 3.0,
+        "unit": "L",
+        "source": {
+          "title": "BMW 1 Series (E87)",
+          "revid": 1391051735,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_1_Series_(E87)&oldid=1391051735",
+          "section": "Engines – Petrol (table), 1M Coupe",
+          "quote": "|2011–2012 || 3.0 L ''[[BMW N54#N54B30TO .28250 kW version.29|N54]]'' <br /> inline-6 turbo",
+          "ref": "Automobil Revue catalogue editions 2006/2008 (table-level citation)"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "BMW 1 Series (E87)",
+          "revid": 1391051735,
+          "url": "https://en.wikipedia.org/w/index.php?title=BMW_1_Series_(E87)&oldid=1391051735",
+          "section": "Engines – Petrol (table), 1M Coupe",
+          "quote": "|2011–2012 || 3.0 L ''[[BMW N54#N54B30TO .28250 kW version.29|N54]]'' <br /> inline-6 turbo",
+          "ref": "Automobil Revue catalogue editions 2006/2008 (table-level citation)"
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "priceNew"
+    ],
+    "notes": "The 1M has its own section in the BMW 1 Series (E87) article (no standalone article). Torque rises to 500 Nm on overboost (+50 Nm), per BMW press kit. No 0-60/0-100, top speed or price stated."
+  },
+  {
+    "id": "audi-r8-v10-gen1",
+    "make": "Audi",
+    "model": "R8",
+    "variant": "R8 V10 Coupé 5.2 FSI quattro (first generation)",
+    "generation": "Type 42",
+    "years": "2009–2012 (V10 Coupé section); 525 PS listed 2009–2015",
+    "specYear": 2010,
+    "market": "United Kingdom",
+    "stats": {
+      "power": {
+        "value": 525,
+        "unit": "PS",
+        "source": {
+          "title": "Audi R8 (Type 42)",
+          "revid": 1391180838,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_R8_(Type_42)&oldid=1391180838",
+          "section": "R8 Coupé 5.2 FSI quattro (2009–2012)",
+          "quote": "but is re-tuned to have a power output of {{convert|525|PS|kW hp|0|abbr=on}}",
+          "ref": "Audi UK, \"The Audi R8 Coupé and Spyder – Pricing and Specification guide – valid from January 2010\", http://www.audi.co.uk/content/dam/audi/production/PDF/PriceAndSpecGuides/r8.pdf"
+        }
+      },
+      "torque": {
+        "value": 530,
+        "unit": "Nm",
+        "source": {
+          "title": "Audi R8 (Type 42)",
+          "revid": 1391180838,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_R8_(Type_42)&oldid=1391180838",
+          "section": "R8 Coupé 5.2 FSI quattro (2009–2012)",
+          "quote": "{{convert|525|PS|kW hp|0|abbr=on}}, and {{convert|530|Nm|0|abbr=on}} of torque.",
+          "ref": "Audi UK, \"The Audi R8 Coupé and Spyder – Pricing and Specification guide – valid from January 2010\", http://www.audi.co.uk/content/dam/audi/production/PDF/PriceAndSpecGuides/r8.pdf"
+        }
+      },
+      "accel": {
+        "value": 3.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Audi R8 (Type 42)",
+          "revid": 1391180838,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_R8_(Type_42)&oldid=1391180838",
+          "section": "R8 Coupé 5.2 FSI quattro (2009–2012)",
+          "quote": "Audi states the new {{convert|0|to|100|km/h|0|abbr=on}} acceleration time as 3.9&nbsp;seconds",
+          "ref": "Audi UK, \"The Audi R8 Coupé and Spyder – Pricing and Specification guide – valid from January 2010\", http://www.audi.co.uk/content/dam/audi/production/PDF/PriceAndSpecGuides/r8.pdf"
+        }
+      },
+      "topSpeed": {
+        "value": 316,
+        "unit": "km/h",
+        "source": {
+          "title": "Audi R8 (Type 42)",
+          "revid": 1391180838,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_R8_(Type_42)&oldid=1391180838",
+          "section": "R8 Coupé 5.2 FSI quattro (2009–2012)",
+          "quote": "in 8.1&nbsp;seconds, and a top speed of {{convert|316|km/h|0|abbr=on}}.",
+          "ref": "Audi UK, \"The Audi R8 Coupé and Spyder – Pricing and Specification guide – valid from January 2010\", http://www.audi.co.uk/content/dam/audi/production/PDF/PriceAndSpecGuides/r8.pdf"
+        }
+      },
+      "curbWeight": {
+        "value": 1625,
+        "unit": "kg",
+        "source": {
+          "title": "Audi R8 (Type 42)",
+          "revid": 1391180838,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_R8_(Type_42)&oldid=1391180838",
+          "section": "Specifications – Road models (table), R8 Coupé 5.2 FSI quattro",
+          "quote": "|{{convert|1625|kg|lb|0|abbr=on}} (MY2012: {{convert|1700|kg|lb|0|abbr=on}})",
+          "ref": "Audi UK, \"Gen 1 Specs\" (R8 price and spec guide PDF), http://www.audi.co.uk/content/dam/audi/production/PDF/PriceAndSpecGuides/r8.pdf"
+        }
+      },
+      "displacement": {
+        "value": 5204,
+        "unit": "cc",
+        "source": {
+          "title": "Audi R8 (Type 42)",
+          "revid": 1391180838,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_R8_(Type_42)&oldid=1391180838",
+          "section": "Specifications – Road models (table)",
+          "quote": "| colspan=\"4\" |{{convert|5204|cc|L|1|abbr=on}} Odd firing 40 valve DOHC [[Lamborghini V10|V10]]",
+          "ref": "Audi UK, \"Gen 1 Specs\" (table header citation), http://www.audi.co.uk/content/dam/audi/production/PDF/PriceAndSpecGuides/r8.pdf"
+        }
+      },
+      "cylinders": {
+        "value": 10,
+        "unit": "count",
+        "source": {
+          "title": "Audi R8 (Type 42)",
+          "revid": 1391180838,
+          "url": "https://en.wikipedia.org/w/index.php?title=Audi_R8_(Type_42)&oldid=1391180838",
+          "section": "Specifications – Road models (table)",
+          "quote": "| colspan=\"4\" |{{convert|5204|cc|L|1|abbr=on}} Odd firing 40 valve DOHC [[Lamborghini V10|V10]]",
+          "ref": "Audi UK, \"Gen 1 Specs\" (table header citation), http://www.audi.co.uk/content/dam/audi/production/PDF/PriceAndSpecGuides/r8.pdf"
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Figures are for the V10 Coupé (not Spyder: 4.1 s, 313 km/h, 1800 kg). 0-100 km/h 3.9 s is R-Tronic/manual; spec table lists 3.6 s with S-Tronic (post-2012 facelift) and 3.5 s for the 550 PS V10 plus. Curb weight 1625 kg is S/R-Tronic (manual -5 kg); MY2012 table value 1700 kg; infobox gives 1620–1625 kg."
+  },
+  {
+    "id": "porsche-boxster-986",
+    "make": "Porsche",
+    "model": "Boxster",
+    "variant": "Boxster 2.5 (986), manual",
+    "generation": "986",
+    "years": "1996–1999",
+    "specYear": 1996,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 204,
+        "unit": "PS",
+        "source": {
+          "title": "Porsche Boxster (986)",
+          "revid": 1369731412,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_(986)&oldid=1369731412",
+          "section": "Boxster 986 model history (table), 1996",
+          "quote": "|rowspan=2|1996|| rowspan=2|2.5L, {{cvt|204|PS|kW|0|order=flip}}",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 6.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Porsche Boxster (986)",
+          "revid": 1369731412,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_(986)&oldid=1369731412",
+          "section": "Boxster 986 model history (table), 1996 Manual",
+          "quote": "2.5L, {{cvt|204|PS|kW|0|order=flip}}||Manual||6.9 seconds",
+          "ref": null
+        }
+      },
+      "topSpeed": {
+        "value": 240,
+        "unit": "km/h",
+        "source": {
+          "title": "Porsche Boxster (986)",
+          "revid": 1369731412,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_(986)&oldid=1369731412",
+          "section": "Boxster 986 model history (table), 1996 Manual",
+          "quote": "||Manual||6.9 seconds |6.7 seconds||{{cvt|240|km/h|mph|0}}",
+          "ref": null
+        }
+      },
+      "displacement": {
+        "value": 2.5,
+        "unit": "L",
+        "source": {
+          "title": "Porsche Boxster (986)",
+          "revid": 1369731412,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_(986)&oldid=1369731412",
+          "section": "infobox",
+          "quote": "|2.5&nbsp;L Porsche ''M96.20'' [[flat-6]] (1996–1999)",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Porsche Boxster (986)",
+          "revid": 1369731412,
+          "url": "https://en.wikipedia.org/w/index.php?title=Porsche_Boxster_(986)&oldid=1369731412",
+          "section": "infobox",
+          "quote": "|2.5&nbsp;L Porsche ''M96.20'' [[flat-6]] (1996–1999)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "torque",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Accel and top speed are for the manual; table also gives 0-60 mph 6.7 s (manual), and Tiptronic 7.6 s 0-100 / 235 km/h. Spec table is uncited. Infobox weight is a 1250–1320 kg range for the whole 986 line. Verifier: variant label now says manual because accel/topSpeed are the manual-gearbox row."
+  },
+  {
+    "id": "ferrari-360-modena",
+    "make": "Ferrari",
+    "model": "360",
+    "variant": "360 Modena",
+    "generation": "F131",
+    "years": "1999–2005 (Modena section); infobox production 1999–2004",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 400,
+        "unit": "PS",
+        "source": {
+          "title": "Ferrari 360",
+          "revid": 1382907268,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_360&oldid=1382907268",
+          "section": "Specifications (Modena and Spider) – Engine",
+          "quote": "* Maximum power: {{cvt|400|PS|kW hp|0}} at 8,500&nbsp;rpm",
+          "ref": "Car and Driver, \"Aston Martin DB7 Vantage vs. Porsche 911 Turbo, Ferrari 360 Modena F1\" (PDF), http://media.caranddriver.com/files/aston-martin-db7-vantage-vs-porsche-911-turbo-ferrari-360-modena-f11224-horses-no-cup-holders-2.pdf"
+        }
+      },
+      "torque": {
+        "value": 373,
+        "unit": "Nm",
+        "source": {
+          "title": "Ferrari 360",
+          "revid": 1382907268,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_360&oldid=1382907268",
+          "section": "Specifications (Modena and Spider) – Engine",
+          "quote": "* Maximum torque: {{cvt|373|Nm|lbft|0}} at 4,750&nbsp;rpm",
+          "ref": "channel4.com 4car, \"Ferrari 360 Modena: Full Specification\", http://www.channel4.com/4car/road-tests/full-specification.jsp?version_id=479"
+        }
+      },
+      "accel": {
+        "value": 4.5,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Ferrari 360",
+          "revid": 1382907268,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_360&oldid=1382907268",
+          "section": "Development history",
+          "quote": "the {{0to100kmh}} acceleration time improved from 4.7 to 4.5 seconds",
+          "ref": null
+        },
+        "note": "Manufacturer figure ('According to Ferrari'); consistent with the page's statement that the Challenge Stradale's 3.9 s is 0.6 s quicker than the standard 360 Modena F1. Magazine alternatives: Car and Driver 0-60 mph 4.6 s (Modena F1 / Spider tests); Car magazine Nov 1999 0-100 km/h 4.98 s."
+      },
+      "topSpeed": {
+        "value": 183,
+        "unit": "mph",
+        "source": {
+          "title": "Ferrari 360",
+          "revid": 1382907268,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_360&oldid=1382907268",
+          "section": "Specifications (Modena and Spider) – Performance",
+          "quote": "Manufacturer claim - {{convert|183|mph|km/h|abbr=on|order=flip}}",
+          "ref": "Covello, Mike, \"Standard Catalog of Ferrari 1947-2003\", Krause Publications (2003)"
+        }
+      },
+      "curbWeight": {
+        "value": 3291,
+        "unit": "lb",
+        "source": {
+          "title": "Ferrari 360",
+          "revid": 1382907268,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_360&oldid=1382907268",
+          "section": "infobox",
+          "quote": "| weight = {{cvt|3291|lb|kg|0|order=flip}} (Modena)",
+          "ref": "Car and Driver, \"Aston Martin DB7 Vantage vs. Porsche 911 Turbo, Ferrari 360 Modena F1\" (PDF), http://media.caranddriver.com/files/aston-martin-db7-vantage-vs-porsche-911-turbo-ferrari-360-modena-f11224-horses-no-cup-holders-2.pdf"
+        }
+      },
+      "displacement": {
+        "value": 3586,
+        "unit": "cc",
+        "source": {
+          "title": "Ferrari 360",
+          "revid": 1382907268,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_360&oldid=1382907268",
+          "section": "Specifications (Modena and Spider) – Engine",
+          "quote": "* Total displacement: {{convert|3586|cc|L CID|1|abbr=on}}",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Ferrari 360",
+          "revid": 1382907268,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_360&oldid=1382907268",
+          "section": "Specifications (Modena and Spider) – Engine",
+          "quote": "* Type: 90° V8 F1310-00",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 8800,
+        "unit": "units",
+        "source": {
+          "title": "Ferrari 360",
+          "revid": 1382907268,
+          "url": "https://en.wikipedia.org/w/index.php?title=Ferrari_360&oldid=1382907268",
+          "section": "Lead",
+          "quote": "There were 8,800 Modenas, 7,565 Spiders and 1,288 Challenge Stradale produced worldwide.",
+          "ref": "Ahlgrim, Steve, \"2004 Ferrari 360 Modena Spider F1\", Sports Car Market, March 2013, pp. 40–41"
+        }
+      }
+    },
+    "missing": [
+      "priceNew"
+    ],
+    "notes": "0-60 mph 4.6 s is a Car and Driver magazine test (cited to both Modena F1 and Spider tests); no manufacturer acceleration figure given (Car magazine Nov 1999 test: 0-100 km/h 4.98 s). Top speed 183 mph is labelled 'manufacturer claim' but cited to a Krause book; C&D measured redline-limited 175 mph. Curb weight 3291 lb is the Car and Driver test weight (F1 car); the page's 'Curb weight 1553 kg' line cites the Spider test, and 'Weight 1350 kg' is unqualified (likely dry), so neither used. Verifier: accel replaced (was C&D magazine test 4.6 s 0-60 mph) with Ferrari's own 0-100 km/h 4.5 s from the Development history section (uncited sentence). Curb weight 3291 lb remains a Car and Driver test-car (Modena F1) figure; no factory curb weight is given for the Modena."
+  },
+  {
+    "id": "alfa-giulia-qv",
+    "make": "Alfa Romeo",
+    "model": "Giulia",
+    "variant": "Giulia Quadrifoglio (952), automatic",
+    "generation": "952",
+    "years": "2016–",
+    "specYear": 2016,
+    "market": "Europe",
+    "stats": {
+      "power": {
+        "value": 510,
+        "unit": "PS",
+        "source": {
+          "title": "Alfa Romeo Giulia (2015)",
+          "revid": 1390757257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_Giulia_(2015)&oldid=1390757257",
+          "section": "Quadrifoglio",
+          "quote": "power output of {{cvt|510|PS|kW hp|0}} at 6,500&nbsp;rpm",
+          "ref": "Autocar, \"2015 Alfa Romeo Giulia revealed\" (24 June 2015), http://www.autocar.co.uk/car-news/new-cars/2015-alfa-romeo-giulia-revealed/"
+        }
+      },
+      "torque": {
+        "value": 600,
+        "unit": "Nm",
+        "source": {
+          "title": "Alfa Romeo Giulia (2015)",
+          "revid": 1390757257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_Giulia_(2015)&oldid=1390757257",
+          "section": "Quadrifoglio",
+          "quote": "and {{cvt|600|Nm|lbft|0}} of torque between 2,500 and 5,000&nbsp;rpm.",
+          "ref": "Nascimbene, Massimo, \"I segreti di Giulia\", Quattroruote (Editoriale Domus), August 2015, pp. 174–177"
+        }
+      },
+      "accel": {
+        "value": 3.9,
+        "unit": "0-100 km/h",
+        "source": {
+          "title": "Alfa Romeo Giulia (2015)",
+          "revid": 1390757257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_Giulia_(2015)&oldid=1390757257",
+          "section": "Quadrifoglio – Performance",
+          "quote": "According to Alfa Romeo, the Giulia Quadrifoglio accelerates from 0 to {{cvt|100|km/h|mph|0}} in 3.9&nbsp;seconds",
+          "ref": "FCA press release, \"World preview of the Alfa Romeo Giulia\" (24 June 2015), http://www.alfaromeopress.com/press/article/117019"
+        }
+      },
+      "topSpeed": {
+        "value": 307,
+        "unit": "km/h",
+        "source": {
+          "title": "Alfa Romeo Giulia (2015)",
+          "revid": 1390757257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_Giulia_(2015)&oldid=1390757257",
+          "section": "Quadrifoglio – Performance",
+          "quote": "The Quadrifoglio can attain a top speed of {{cvt|307|kph|mph|0}}.",
+          "ref": "CarAdvice, \"Alfa Romeo Giulia QV priced from €79,000 to €95,000; laps Nurburgring in 7:39m\", http://www.caradvice.com.au/382657/"
+        }
+      },
+      "curbWeight": {
+        "value": 1620,
+        "unit": "kg",
+        "source": {
+          "title": "Alfa Romeo Giulia (2015)",
+          "revid": 1390757257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_Giulia_(2015)&oldid=1390757257",
+          "section": "Quadrifoglio",
+          "quote": "Official factory \"wet weight\" is 1620&nbsp;kg for the automatic gearbox version and 1580&nbsp;kg for the manual version.",
+          "ref": "Il Sole 24 Ore (Motori24), \"Alfa Romeo è tornata: ecco la nuova Giulia da 510 cavalli\" (24 June 2015), http://www.motori24.ilsole24ore.com/Auto-Novita/2015/06/Alfa-Romeo-nuova-giulia-quadrifoglio.php"
+        },
+        "note": "Factory wet (kerb) weight, automatic; manual 1580 kg. US figure 3822 lb (Car and Driver test / US owner's manual) not used to keep the record on one (European) market."
+      },
+      "displacement": {
+        "value": 2891,
+        "unit": "cc",
+        "source": {
+          "title": "Alfa Romeo Giulia (2015)",
+          "revid": 1390757257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_Giulia_(2015)&oldid=1390757257",
+          "section": "Quadrifoglio",
+          "quote": "for a total of {{cvt|2891|cc|cuin L|1}}.",
+          "ref": "Nascimbene, Massimo, \"I segreti di Giulia\", Quattroruote (Editoriale Domus), August 2015, pp. 174–177"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Alfa Romeo Giulia (2015)",
+          "revid": 1390757257,
+          "url": "https://en.wikipedia.org/w/index.php?title=Alfa_Romeo_Giulia_(2015)&oldid=1390757257",
+          "section": "Quadrifoglio",
+          "quote": "90° ''[[Alfa Romeo 690T engine|690T]]'' [[V6 engine]]",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Power/torque/accel are launch (2015 reveal, European) figures. Curb weight 3822 lb is the US figure (C&D test / US owner's manual); page also states official factory 'wet weight' 1620 kg (automatic) and 1580 kg (manual). Top speed is written as 307 kph in the wikitext; recorded as km/h.  A CarAdvice ref title mentions EUR 79,000–95,000 pricing but the article text does not state a price, so priceNew omitted. Verifier: curbWeight switched from the US 3822 lb to the factory European wet weight 1620 kg (automatic) so all figures describe the European 510 PS car; market set to Europe and variant labelled automatic (the AT8 row gives the same 510 PS / 3.9 s / 307 km/h)."
+  },
+  {
+    "id": "jaguar-xj220",
+    "make": "Jaguar",
+    "model": "XJ220",
+    "variant": "XJ220 (production version)",
+    "generation": null,
+    "years": "1992–1994",
+    "specYear": 1992,
+    "market": null,
+    "stats": {
+      "power": {
+        "value": 550,
+        "unit": "PS",
+        "source": {
+          "title": "Jaguar XJ220",
+          "revid": 1390663061,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_XJ220&oldid=1390663061",
+          "section": "Production version – Engine",
+          "quote": "it was rated at a power output of {{cvt|550|PS|kW hp|0}} at 7,200&nbsp;rpm",
+          "ref": "Jaguar Cars, \"Jaguar XJ220 Information Sheet\" (1992), http://www.jag-lovers.org/brochures/xj220_infosheet.html; also Octane spec page, PistonHeads \"Jaguar XJ220 – the inside story\", Road & Track Jan 1995"
+        }
+      },
+      "torque": {
+        "value": 475,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Jaguar XJ220",
+          "revid": 1390663061,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_XJ220&oldid=1390663061",
+          "section": "Production version – Engine",
+          "quote": "and torque of {{cvt|475|lbft|Nm|}} at 4,500&nbsp;rpm.",
+          "ref": "Jaguar Cars, \"Jaguar XJ220 Information Sheet\" (1992), http://www.jag-lovers.org/brochures/xj220_infosheet.html; also Octane spec page, PistonHeads \"Jaguar XJ220 – the inside story\", Road & Track Jan 1995"
+        }
+      },
+      "accel": {
+        "value": 3.6,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Jaguar XJ220",
+          "revid": 1390663061,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_XJ220&oldid=1390663061",
+          "section": "Production version – Engine",
+          "quote": "The XJ220 could accelerate from 0–{{cvt|60|mph}} in 3.6 seconds",
+          "ref": "Jaguar Cars, \"Jaguar XJ220 Information Sheet\" (1992), http://www.jag-lovers.org/brochures/xj220_infosheet.html; also Octane spec page, PistonHeads \"Jaguar XJ220 – the inside story\", Road & Track Jan 1995"
+        }
+      },
+      "topSpeed": {
+        "value": 212.3,
+        "unit": "mph",
+        "source": {
+          "title": "Jaguar XJ220",
+          "revid": 1390663061,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_XJ220&oldid=1390663061",
+          "section": "Production version – Engine",
+          "quote": "and could attain a top speed of {{cvt|212.3|mph}}.",
+          "ref": "Jaguar Cars, \"Jaguar XJ220 Information Sheet\" (1992), http://www.jag-lovers.org/brochures/xj220_infosheet.html; also Octane spec page, PistonHeads \"Jaguar XJ220 – the inside story\", Road & Track Jan 1995"
+        }
+      },
+      "curbWeight": {
+        "value": 1470,
+        "unit": "kg",
+        "source": {
+          "title": "Jaguar XJ220",
+          "revid": 1390663061,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_XJ220&oldid=1390663061",
+          "section": "infobox",
+          "quote": "| weight = {{cvt|1470|kg|lb|1}}<ref name='JaguarInfoSheet' />",
+          "ref": "Jaguar Cars, \"Jaguar XJ220 Information Sheet\" (1992), http://www.jag-lovers.org/brochures/xj220_infosheet.html"
+        }
+      },
+      "displacement": {
+        "value": 3498,
+        "unit": "cc",
+        "source": {
+          "title": "Jaguar XJ220",
+          "revid": 1390663061,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_XJ220&oldid=1390663061",
+          "section": "infobox",
+          "quote": "|{{cvt|3498|cc|L|1|order=flip}} [[twin-turbocharged]] [[Austin-Rover V64V engine|Jaguar JRV-6]] [[V6 engine|V6]]",
+          "ref": "Jaguar Cars, \"Jaguar XJ220 Information Sheet\" (1992), http://www.jag-lovers.org/brochures/xj220_infosheet.html"
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Jaguar XJ220",
+          "revid": 1390663061,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_XJ220&oldid=1390663061",
+          "section": "infobox",
+          "quote": "|{{cvt|3498|cc|L|1|order=flip}} [[twin-turbocharged]] [[Austin-Rover V64V engine|Jaguar JRV-6]] [[V6 engine|V6]]",
+          "ref": "Jaguar Cars, \"Jaguar XJ220 Information Sheet\" (1992), http://www.jag-lovers.org/brochures/xj220_infosheet.html"
+        }
+      },
+      "priceNew": {
+        "value": 470000,
+        "unit": "GBP",
+        "year": 1992,
+        "market": "United Kingdom",
+        "source": {
+          "title": "Jaguar XJ220",
+          "revid": 1390663061,
+          "url": "https://en.wikipedia.org/w/index.php?title=Jaguar_XJ220&oldid=1390663061",
+          "section": "Lead",
+          "quote": "A total of just 275 cars were produced by the time production ended, each with a retail price of £470,000 in 1992",
+          "ref": "Jaguar Land Rover Newsroom, \"Marking 20 Years Since The Launch of the Jaguar XJ220\" (30 January 2012), http://media.jaguar.com/news/2012/01/marking-20-years-launch-jaguar-xj220; Auto Express, \"Jaguar XJ220\" (2 February 2010), http://www.autoexpress.co.uk/car-reviews/39429/jaguar-xj220"
+        },
+        "note": "1992 retail price after contract indexation; the 1 January 1990 announcement list price was £290,000 ex VAT. Unsold cars later went for £127,550 + VAT in 1997."
+      }
+    },
+    "missing": [
+      "produced"
+    ],
+    "notes": "Road & Track tested 0-60 mph in 4.8 s and 210.5 mph; 217.1 mph at Nardo was with catalytic converters removed and rev limit raised. Weight field is not labelled curb/dry; recorded as given. Price: the page gives a 1 Jan 1990 list price of GBP 290,000 ex VAT at announcement, which rose with indexation before 1992 deliveries, so no single new price is recorded. Verifier: produced DROPPED because the page gives three conflicting totals (infobox 282; lead 275; Sales section 281). priceNew added from the lead (£470,000 in 1992, cited to a Jaguar press release)."
+  },
+  {
+    "id": "range-rover-sport-svr",
+    "make": "Land Rover",
+    "model": "Range Rover Sport",
+    "variant": "Range Rover Sport SVR (pre-facelift)",
+    "generation": "L494",
+    "years": "2015–2018 (pre-facelift SVR section)",
+    "specYear": 2015,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 550,
+        "unit": "hp",
+        "source": {
+          "title": "Range Rover Sport",
+          "revid": 1378680556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Range_Rover_Sport&oldid=1378680556",
+          "section": "Special models – SVR (2015–2018; pre-facelift)",
+          "quote": "with a power output of {{convert|550|hp|kW|0|abbr=on}}",
+          "ref": null
+        }
+      },
+      "torque": {
+        "value": 502,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Range Rover Sport",
+          "revid": 1378680556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Range_Rover_Sport&oldid=1378680556",
+          "section": "Special models – SVR (2015–2018; pre-facelift)",
+          "quote": "and torque output of {{convert|502|lbft|Nm|abbr=on}}",
+          "ref": null
+        }
+      },
+      "accel": {
+        "value": 4.5,
+        "unit": "0-60 mph",
+        "source": {
+          "title": "Range Rover Sport",
+          "revid": 1378680556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Range_Rover_Sport&oldid=1378680556",
+          "section": "Special models – SVR (2015–2018; pre-facelift)",
+          "quote": "The improvements make the SVR capable of 0-60&nbsp;mph (97&nbsp;km/h) in 4.5 seconds",
+          "ref": "Seriouswheels.com, \"2015 Land Rover Range Rover Sport SVR\", http://www.seriouswheels.com/cars/2015/top-2015-Land-Rover-Range-Rover-Sport-SVR.html"
+        }
+      },
+      "topSpeed": {
+        "value": 162,
+        "unit": "mph",
+        "source": {
+          "title": "Range Rover Sport",
+          "revid": 1378680556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Range_Rover_Sport&oldid=1378680556",
+          "section": "Special models – SVR (2015–2018; pre-facelift)",
+          "quote": "and a top speed of {{convert|162|mi/h|km/h|abbr=on}}",
+          "ref": "Seriouswheels.com, \"2015 Land Rover Range Rover Sport SVR\", http://www.seriouswheels.com/cars/2015/top-2015-Land-Rover-Range-Rover-Sport-SVR.html"
+        }
+      },
+      "displacement": {
+        "value": 5.0,
+        "unit": "L",
+        "source": {
+          "title": "Range Rover Sport",
+          "revid": 1378680556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Range_Rover_Sport&oldid=1378680556",
+          "section": "Special models – SVR (2015–2018; pre-facelift)",
+          "quote": "Performance upgrades for the SVR including the 5.0L supercharged V8",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Range Rover Sport",
+          "revid": 1378680556,
+          "url": "https://en.wikipedia.org/w/index.php?title=Range_Rover_Sport&oldid=1378680556",
+          "section": "Special models – SVR (2015–2018; pre-facelift)",
+          "quote": "Performance upgrades for the SVR including the 5.0L supercharged V8",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Figures are for the pre-facelift SVR (2015–2018). The facelifted SVR (2018–2022) is described only as '575 HP' in uncited prose, so not recorded. Power/torque sentence has no inline ref; the paragraph's only ref (Seriouswheels) follows the top-speed clause. Verifier: market set to United States: figures are in hp / lb-ft / 0-60 mph and the cited source is the US 2015 model-year Seriouswheels page (European rating is quoted as PS / Nm / 0-100 km/h, not on this page)."
+  },
+  {
+    "id": "chevy-camaro-z28-1969",
+    "make": "Chevrolet",
+    "model": "Camaro",
+    "variant": "Camaro Z/28 (1969)",
+    "generation": "First generation",
+    "years": "1969",
+    "specYear": 1969,
+    "market": "United States",
+    "stats": {
+      "power": {
+        "value": 290,
+        "unit": "hp",
+        "source": {
+          "title": "Chevrolet Camaro (first generation)",
+          "revid": 1378522482,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(first_generation)&oldid=1378522482",
+          "section": "1969",
+          "quote": "small block producing {{convert|290|hp|PS kW|0|abbr=on}} at 5800 rpm",
+          "ref": "automobile-catalog.com, \"1969 Chevrolet Camaro Z28 Sport Coupe\", https://www.automobile-catalog.com/car/1969/446330/chevrolet_camaro_z28_sport_coupe.html"
+        }
+      },
+      "torque": {
+        "value": 290,
+        "unit": "lb-ft",
+        "source": {
+          "title": "Chevrolet Camaro (first generation)",
+          "revid": 1378522482,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(first_generation)&oldid=1378522482",
+          "section": "1969",
+          "quote": "and {{convert|290|lbft|0|abbr=on}} of torque at 4200 rpm.",
+          "ref": "automobile-catalog.com, \"1969 Chevrolet Camaro Z28 Sport Coupe\", https://www.automobile-catalog.com/car/1969/446330/chevrolet_camaro_z28_sport_coupe.html"
+        }
+      },
+      "displacement": {
+        "value": 302,
+        "unit": "cu in",
+        "source": {
+          "title": "Chevrolet Camaro (first generation)",
+          "revid": 1378522482,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(first_generation)&oldid=1378522482",
+          "section": "1969",
+          "quote": "Z/28 sales soared from 7,200 to over 20,000, available with the same {{convert|302|cuin|L|1|abbr=on}} small block",
+          "ref": "automobile-catalog.com, \"1969 Chevrolet Camaro Z28 Sport Coupe\", https://www.automobile-catalog.com/car/1969/446330/chevrolet_camaro_z28_sport_coupe.html"
+        }
+      },
+      "cylinders": {
+        "value": 8,
+        "unit": "count",
+        "source": {
+          "title": "Chevrolet Camaro (first generation)",
+          "revid": 1378522482,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(first_generation)&oldid=1378522482",
+          "section": "Z/28 (1967)",
+          "quote": "The Z/28 featured a high-output small-block [[Chevrolet small-block engine (first- and second-generation)#302|{{convert|302|cuin|L|1|abbr=on}} V8]]",
+          "ref": null
+        }
+      },
+      "produced": {
+        "value": 20302,
+        "unit": "units",
+        "source": {
+          "title": "Chevrolet Camaro (first generation)",
+          "revid": 1378522482,
+          "url": "https://en.wikipedia.org/w/index.php?title=Chevrolet_Camaro_(first_generation)&oldid=1378522482",
+          "section": "1969 – Production numbers",
+          "quote": "|Z/28:||align=\"right\"|20,302{{Citation needed",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "priceNew"
+    ],
+    "notes": "Advertised 290 hp (gross) was intentionally under-rated per the article; the 1967 section gives the rating at 5300 rpm while the 1969 section says 5800 rpm. 1969 Z/28 production figure 20,302 is tagged citation needed."
+  },
+  {
+    "id": "tesla-model-3-performance",
+    "make": "Tesla",
+    "model": "Model 3",
+    "variant": "Model 3 Performance (dual motor, pre-2021)",
+    "generation": null,
+    "years": "Jun 2018 – Jan 2024 (discontinued-table column)",
+    "specYear": 2018,
+    "market": "United States",
+    "stats": {
+      "topSpeed": {
+        "value": 155,
+        "unit": "mph",
+        "source": {
+          "title": "Tesla Model 3",
+          "revid": 1387120576,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tesla_Model_3&oldid=1387120576",
+          "section": "Specifications table – Discontinued, Performance",
+          "quote": "|{{Convert|155|mph|km/h|0|abbr=on}}<ref name=\"official-speed-2018-11-01\" />",
+          "ref": "Tesla, \"Model 3\" (US website, archived 31 October 2018), https://www.tesla.com/model3"
+        }
+      },
+      "curbWeight": {
+        "value": 4072,
+        "unit": "lb",
+        "source": {
+          "title": "Tesla Model 3",
+          "revid": 1387120576,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tesla_Model_3&oldid=1387120576",
+          "section": "Specifications table – Discontinued, Long Range AWD / Performance",
+          "quote": "| colspan=\"2\" |{{cvt|4072|lb}}<ref name=\"official\" />",
+          "ref": "Tesla, \"Model 3\" (US website, archived 30 June 2018), https://www.tesla.com/model3"
+        }
+      },
+      "cylinders": {
+        "value": 0,
+        "unit": "count",
+        "source": {
+          "title": "Tesla Model 3",
+          "revid": 1387120576,
+          "url": "https://en.wikipedia.org/w/index.php?title=Tesla_Model_3&oldid=1387120576",
+          "section": "Specifications table – Discontinued, Motor",
+          "quote": "| colspan=\"2\" | Interior permanent magnet, synchronous, reluctance (rear) & induction (front)",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "power",
+      "torque",
+      "accel",
+      "displacement",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Battery-electric, so cylinders = 0; the quote shows the electric motors (no numeral exists to quote). Curb weight cell is shared by Long Range AWD and Performance. The table's 0-60 mph for the discontinued Performance is 3.1 s, but it spans 2018–2024 and Tesla's 3.1 s rating postdates 2020, so it is not attributed to the 2018–2020 car. No power or torque figures for the Performance on the page."
+  },
+  {
+    "id": "honda-accord-v6-gen8",
+    "make": "Honda",
+    "model": "Accord",
+    "variant": "Accord V6 (eighth generation, North America)",
+    "generation": "CP3 (sedan) / CS2 (coupe)",
+    "years": "2008–2012 model years",
+    "specYear": null,
+    "market": "North America",
+    "stats": {
+      "displacement": {
+        "value": 3471,
+        "unit": "cc",
+        "source": {
+          "title": "Honda Accord (North America eighth generation)",
+          "revid": 1390219104,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Accord_(North_America_eighth_generation)&oldid=1390219104",
+          "section": "Mechanical – Engines (table)",
+          "quote": "|Accord EX/EX-L V6 Sedan/Coupe 5AT||2008-||{{convert|3471|cc|L cuin||abbr=on}} SOHC i-VTEC VCM V6",
+          "ref": null
+        }
+      },
+      "cylinders": {
+        "value": 6,
+        "unit": "count",
+        "source": {
+          "title": "Honda Accord (North America eighth generation)",
+          "revid": 1390219104,
+          "url": "https://en.wikipedia.org/w/index.php?title=Honda_Accord_(North_America_eighth_generation)&oldid=1390219104",
+          "section": "Mechanical – Engines (table)",
+          "quote": "|Accord EX/EX-L V6 Sedan/Coupe 5AT||2008-||{{convert|3471|cc|L cuin||abbr=on}} SOHC i-VTEC VCM V6",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "power",
+      "torque",
+      "accel",
+      "topSpeed",
+      "curbWeight",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "Engine table lists two ratings for each V6 (268 bhp / 248 lb-ft and 271 bhp / 254 lb-ft for the 5AT J35Z2; 268/248 and 271/251 for the 6MT J35Z3 coupe) and says the V6 was re-rated for MY2009, but does not label which rating belongs to which year, so power and torque are omitted rather than guessed. No performance, weight, production or price figures."
+  },
+  {
+    "id": "smart-fortwo-w450",
+    "make": "Smart",
+    "model": "Fortwo",
+    "variant": "Fortwo / City-Coupé (W450)",
+    "generation": "450 (C450 coupé)",
+    "years": "1998–2007",
+    "specYear": null,
+    "market": null,
+    "stats": {
+      "cylinders": {
+        "value": 3,
+        "unit": "count",
+        "source": {
+          "title": "Smart Fortwo",
+          "revid": 1390662892,
+          "url": "https://en.wikipedia.org/w/index.php?title=Smart_Fortwo&oldid=1390662892",
+          "section": "First generation (450 series; 1998) – Engine",
+          "quote": "The engines are [[turbocharger|turbocharged]] with [[straight-3|three cylinders]].",
+          "ref": null
+        }
+      },
+      "curbWeight": {
+        "value": 730,
+        "unit": "kg",
+        "source": {
+          "title": "Smart Fortwo",
+          "revid": 1390662892,
+          "url": "https://en.wikipedia.org/w/index.php?title=Smart_Fortwo&oldid=1390662892",
+          "section": "infobox (first generation)",
+          "quote": "| weight = {{cvt|730|kg|lb|0}}",
+          "ref": null
+        }
+      }
+    },
+    "missing": [
+      "power",
+      "torque",
+      "accel",
+      "topSpeed",
+      "displacement",
+      "produced",
+      "priceNew"
+    ],
+    "notes": "W450 used several engines (599 cc petrol 45/51/61 PS, 698 cc 50/61 PS from 2002, 799 cc cdi diesel 41 PS, Brabus 75 PS), so no single power/torque/displacement applies to the generic variant. Infobox weight 730 kg is uncited and not tied to a specific engine or basis. No acceleration, top speed, production or price figures for the W450. Verifier: infobox 'weight' is not labelled curb or dry; kept as the only single weight figure for this variant."
+  }
+]
