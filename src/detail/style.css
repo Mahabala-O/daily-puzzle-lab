@@ -37,9 +37,9 @@
 .make-combobox input::placeholder { color: var(--ink-2); }
 .make-combobox input:disabled { opacity: .55; }
 .make-options { position: absolute; top: calc(100% + 4px); left: 0; width: 100%; z-index: 5; background: var(--panel); border: 1px solid var(--faint); border-radius: 8px; padding: 4px; box-shadow: var(--shadow-pop); max-height: 240px; overflow-y: auto; }
-.make-options button { display: block; width: 100%; text-align: left; background: transparent; color: var(--ink); padding: 10px 10px 10px 13px; border-radius: 0 4px 4px 0; min-height: 44px; }
-/* Fill plus a 3px bar: the bar alone clears 3:1 against the list in both themes (F2). */
-.make-options button:hover, .make-options [aria-selected='true'] { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent-text); }
+.make-options button { display: block; width: 100%; text-align: left; background: transparent; color: var(--ink); padding: 10px; border-radius: 4px; min-height: 44px; }
+/* Fill plus a full 1px ring: the ring alone clears 3:1 against the list in both themes (F2). */
+.make-options button:hover, .make-options [aria-selected='true'] { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent-text); }
 .option-alias { color: var(--ink-2); }
 .options-note { padding: 8px 10px 10px; margin-bottom: 4px; border-bottom: 1px solid var(--line); font-size: 14px; line-height: 1.4; }
 .input-help { color: var(--ink-2); font-size: 13px; }

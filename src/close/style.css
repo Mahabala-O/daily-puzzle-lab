@@ -70,7 +70,7 @@
 .tok.crack { border-radius: 8px; border-style: dashed; color: var(--accent-text); border-color: var(--accent); font-size: 18px; background: transparent; }
 .bag-count .tok { width: 30px; height: 30px; font-size: 12px; }
 .tok.ghost { opacity: 0.45; }
-.tok.pop { animation: pop 0.28s cubic-bezier(.2,1.6,.5,1); }
+.tok.pop { animation: pop 0.32s cubic-bezier(.16,1,.3,1); } /* the site's one ease-out, no overshoot */
 @keyframes pop { from { transform: scale(0.3); opacity: 0; } }
 .best-mark { font: 500 11px 'DM Mono', monospace; color: var(--accent-text); border-left: 2px solid var(--accent); padding: 12px 0 12px 6px; text-transform: uppercase; letter-spacing: 0.06em; }
 
@@ -135,7 +135,7 @@
   .bag-rules { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .stop.nope { animation: none; }
+  .stop.nope, .tok.pop { animation: none; }
   .stop-dot, .route-guess.faded { transition: none; }
 }
 

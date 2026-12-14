@@ -78,6 +78,6 @@ export function nextPuzzleLink(current: GameId, root = '../', states: TodayState
   }
   const href = next.id === current ? './' : `${root}${next.path}`;
   return h('a', { class: 'next-puzzle', href, 'aria-label': `Next puzzle: ${next.name}. ${next.left} of 3 left today.` },
-    h('span', { class: 'np-line' }, tally, `Next puzzle · ${next.left} of 3 left`),
+    h('span', { class: 'np-line' }, tally, h('span', {}, 'Next puzzle · ', h('span', { class: 'np-left' }, `${next.left} of 3 left`))),
     h('span', { class: 'np-name' }, next.name, h('span', { class: 'np-go', 'aria-hidden': 'true' }, '→')));
 }

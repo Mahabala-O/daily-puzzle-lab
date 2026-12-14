@@ -336,4 +336,11 @@ describe('statistics', () => {
     expect(memory.get('in-detail:v1:help-seen')).toBe('true');
     expect(firstVisit()).toBe(false);
   });
+  it('keeps How to play shut for a returning player whose saves predate the flag', () => {
+    const memory = new Map<string, string>();
+    vi.stubGlobal('localStorage', { getItem: (k: string) => memory.get(k) ?? null, setItem: (k: string, v: string) => memory.set(k, v) });
+    recordFinish(3, done());
+    expect(firstVisit()).toBe(false);
+    expect(memory.get('in-detail:v1:help-seen')).toBe('true');
+  });
 });

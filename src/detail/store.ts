@@ -31,11 +31,12 @@ export function loadProgress(key: string, ids: string[], bankIds?: string[]): Pr
       return { ...value, answerMode: 'model' };
   return { ids, rounds: Array.from({ length: 5 }, freshRound), current: 0, answerMode: 'model' };
 }
-/** First-ever visit: How to play starts open once, then remembers it has been seen (F32). */
+/** First-ever visit: How to play starts open once, then remembers it has been seen (F32).
+    A player who finished a daily set before the flag existed is not new, so it stays shut. */
 export function firstVisit(): boolean {
   if (read('help-seen') === true) return false;
   write('help-seen', true);
-  return true;
+  return loadStats().played === 0;
 }
 export const saveProgress = (key: string, p: Progress): boolean => write(key, p);
 export function dailyProgress(n: number): Progress | null {
