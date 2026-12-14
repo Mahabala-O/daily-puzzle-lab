@@ -2,49 +2,49 @@
 name: Squint
 description: Shared visual system for small daily browser games.
 colors:
-  case: "#e9e8e3"
-  panel: "#f7f6f2"
-  well: "#efeee9"
-  well-line: "#dedcd5"
-  line: "#d4d2cb"
+  case: "#fafafa"
+  panel: "#ffffff"
+  well: "#f4f4f4"
+  well-line: "#e5e5e5"
+  line: "#dedede"
   ink: "#161616"
-  ink-2: "#55534d"
-  muted: "#66645d"
-  faint: "#9b998f"
+  ink-2: "#525252"
+  muted: "#636363"
+  faint: "#a3a3a3"
   accent: "#ff5a1f"
   accent-text: "#a8340a"
-  primary: "#c9440f"
-  primary-hover: "#b23b0c"
-  primary-ink: "#ffffff"
+  primary: "#ff5a1f"
+  primary-hover: "#ff7040"
+  primary-ink: "#161616"
   accent-soft: "rgba(255, 90, 31, 0.16)"
   display: "#161616"
-  display-ink: "#f7f6f2"
-  display-muted: "#b4b2aa"
+  display-ink: "#fafafa"
+  display-muted: "#b5b5b5"
   drink: "rgba(255, 90, 31, 0.78)"
   drink-top: "#ff8a5c"
-  strip: "#d9d8d2"
+  strip: "#eeeeee"
   chip: "#ffffff"
-  case-dark: "#121211"
-  panel-dark: "#1c1c1a"
-  well-dark: "#232320"
-  well-line-dark: "#2f2e2a"
-  line-dark: "#33322e"
-  ink-dark: "#efeee9"
-  ink-2-dark: "#c3c1b9"
-  muted-dark: "#a09e95"
-  faint-dark: "#6b6963"
+  case-dark: "#121212"
+  panel-dark: "#1c1c1c"
+  well-dark: "#232323"
+  well-line-dark: "#2f2f2f"
+  line-dark: "#333333"
+  ink-dark: "#ededed"
+  ink-2-dark: "#c2c2c2"
+  muted-dark: "#a0a0a0"
+  faint-dark: "#6b6b6b"
   accent-dark: "#ff6a33"
   accent-soft-dark: "rgba(255, 106, 51, 0.2)"
   accent-text-dark: "#ff8b5f"
-  primary-dark: "#cc4712"
-  primary-hover-dark: "#b53c0c"
-  display-dark: "#0b0b0a"
-  display-ink-dark: "#efeee9"
-  display-muted-dark: "#9b998f"
+  primary-dark: "#ff6a33"
+  primary-hover-dark: "#ff8050"
+  display-dark: "#0b0b0b"
+  display-ink-dark: "#ededed"
+  display-muted-dark: "#9b9b9b"
   drink-dark: "rgba(255, 106, 51, 0.75)"
   drink-top-dark: "#ff8d63"
-  strip-dark: "#252522"
-  chip-dark: "#33322e"
+  strip-dark: "#252525"
+  chip-dark: "#333333"
 typography:
   body:
     fontFamily: "Inter Tight, system-ui, sans-serif"
@@ -171,11 +171,11 @@ The hub, every game and the stats page share one page frame (taken from In Detai
 
 ### Primary
 
-`accent` is the bright orange identity used for decoration only: drawings, bars, rings, dots and the focus outline. It never sits behind text or colours small text, because white on it is 3.1:1. `primary` is the darker orange for every orange surface that carries text (primary buttons, the hub's new-game chip, How Early's own picks and active value, Close Enough's visited stops and top stone), with `primary-ink` white text at 4.5:1 or better in both themes; `primary-hover` darkens it on hover. `accent-text` is orange used as words (warnings, point gains, error notes, labels in diagrams) and passes 4.5:1 on case, panel, well and strip. In Detail's `--detail-accent` is an alias of `accent-text`. `accent-soft` supports selected pips and diagram fills.
+`accent` is the bright orange identity used for decoration only: drawings, bars, rings, dots and the focus outline. It never colours small text. `primary` is the same bright orange used for every orange surface that carries text (primary buttons, the hub's new-game chip, How Early's own picks and active value, Close Enough's visited stops and top stone), with `primary-ink` near-black text (5.8:1 or better in both themes; white would be only 3.1:1); `primary-hover` lightens it slightly on hover. `accent-text` is orange used as words (warnings, point gains, error notes, labels in diagrams) and passes 4.5:1 on case, panel, well and strip. In Detail's `--detail-accent` is an alias of `accent-text`. `accent-soft` supports selected pips and diagram fills.
 
 ### Neutral
 
-`case` is the page; `panel` is the main card; `well` is an inset area. `line` and `well-line` separate surfaces. `ink`, `ink-2` and `muted` form the text hierarchy, and all pass 4.5:1 on case, panel and well. `faint` is for borders, dashes and drawings only, never text. Text on the `strip` uses `ink-2`, since `muted` is below 4.5:1 there. `display`, `display-ink` and `display-muted` form the dark result panel. `strip` and `chip` form round navigation. `drink` and `drink-top` are established illustration colors rather than general interface accents.
+The neutrals are true greys with no warm or green tint: `case` is a near-white `#fafafa` page; `panel` is the main card in pure white, separated from the page by a 1px `line`; `well` is an inset area. `line` and `well-line` separate surfaces. `ink`, `ink-2` and `muted` form the text hierarchy, and all pass 4.5:1 on case, panel and well. `faint` is for borders, dashes and drawings only, never text. Text on the `strip` uses `ink-2`, since `muted` is below 4.5:1 there. `display`, `display-ink` and `display-muted` form the dark result panel. `strip` and `chip` form round navigation. `drink` and `drink-top` are established illustration colors rather than general interface accents.
 
 Unsuffixed frontmatter colors are the light values; `-dark` records the exact dark overrides. Dark mode follows `prefers-color-scheme: dark` unless the root has `data-theme='light'`. Unchanged tokens, including `primary-ink`, retain their light declaration.
 
