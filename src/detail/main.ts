@@ -5,7 +5,7 @@ import { nextPuzzleLink } from '../today.ts';
 import { reducedMotion, s } from '../close/ui.ts';
 import { availablePoints, dailyCars, exactMake, exactVehicle, expireRound, guessVehicle, normalise, remainingMs, selectCars, shareText, startRound, suggestVehicleMatches, suggestVehicles, vehicleCatalogue, vehicleLabel, type Car, type Vehicle } from './game.ts';
 import { cropRect, useClueProfiles } from './clues.ts';
-import { photoSrcset } from './photos.ts';
+import { photoSrcset, revealKeyframes } from './photos.ts';
 import { dayNumber, firstVisit, loadProgress, loadStats, recordFinish, saveProgress } from './store.ts';
 import { formatCountdown, msUntilTomorrow } from '../time.ts';
 
@@ -122,13 +122,14 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
   const revealed = round.outcome !== null;
   const typing = main.dataset.round === String(i) && main.classList.contains('is-typing');
   if (!typing) typingHeight = null;
+  // Where the crop sat on screen, so the reveal can open out from exactly there (F22).
+  // Measure before the is-revealed class lands: it reshapes the old frame to the photo's ratio.
+  const cropBox = revealed && animate ? main.querySelector('.detail-photo')?.getBoundingClientRect() : undefined;
   main.dataset.round = String(i);
   main.className = `detail-game ${revealed ? 'is-revealed' : ''} ${typing ? 'is-typing' : ''} ${animate}`;
   // No src yet: the right size is chosen once the frame is laid out (below).
   const image = h('img', { alt: revealed ? `${car.make} ${car.model}` : `Cropped car ${car.detail.toLowerCase()}. Identify the model.`, class: 'detail-image', style: revealed ? '' : cropStyle(car, round.wider), decoding: 'async', draggable: 'false' }) as HTMLImageElement;
   const frame = h('div', { class: `detail-photo ${!started && !revealed ? 'is-covered' : ''}` }, image);
-  // Where the crop sat on screen, so the reveal can open out from exactly there (F22).
-  const cropBox = revealed && animate ? main.querySelector('.detail-photo')?.getBoundingClientRect() : undefined;
   if (revealed && animate === 'celebrate') {
     frame.append(h('div', { class: 'confetti', 'aria-hidden': 'true' }, ...Array.from({ length: 14 }, (_, n) => h('i', { style: `--n:${n};--dx:${Math.cos(n * 2.4) * 160}px;--dy:${Math.sin(n * 2.4) * 160}px;--rotation:${n * 67}deg` }))));
   }
@@ -317,13 +318,11 @@ function showRound(feedback = '', animate = '', tone: 'info' | 'error' = 'info')
  */
 function openOut(frame: HTMLElement, image: HTMLElement, crop: number[], from: DOMRect) {
   const to = frame.getBoundingClientRect();
-  const [x, y, w] = crop;
-  if (reducedMotion() || !to.width || !from.width || !w || typeof frame.animate !== 'function') return;
-  const k = from.width / (w * to.width);
+  const keys = revealKeyframes(from, to, crop);
+  if (reducedMotion() || !keys || typeof frame.animate !== 'function') return;
   const timing = { duration: 720, easing: 'cubic-bezier(.16, 1, .3, 1)' };
-  const size = { width: `${to.width}px`, height: `${to.height}px` };
-  frame.animate([{ width: `${from.width}px`, height: `${from.height}px` }, size], timing);
-  image.animate([{ ...size, transform: `translate(${-x * to.width * k}px, ${-y * to.height * k}px) scale(${k})` }, { ...size, transform: 'none' }], timing);
+  frame.animate(keys.frame, timing);
+  image.animate(keys.image, timing);
 }
 
 /** "Space or Enter" hint for keyboard players; hidden on touch screens. */
